@@ -1,18 +1,18 @@
 {
-  "cursor": 115,
+  "cursor": 129,
   "items": {
     "119232": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1795829546.5375576,
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370996.2727442,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "119232",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/119232-drawa-i-25-jezior",
+      "page": "https://powiatdrawski.tv-polska.eu/film/119232-drawa-i-25-jezior",
       "published": "2014-01-01",
       "title": "Drawa i 25 jezior",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-04"
     },
     "126976": {
       "channel": "Biały Bór",
@@ -65,6 +65,19 @@
       "title": "Biblioteka w Dębnie",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "13256": {
+      "channel": "Powiat Kamieński",
+      "checked_ts": 1796371025.0770576,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "13256",
+      "media": "",
+      "page": "https://powiatkamienski.tv-polska.eu/film/13256-biskupie-miasto",
+      "published": "2009-01-01",
+      "title": "Biskupie miasto",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "13257": {
       "channel": "Stargard",
@@ -196,18 +209,31 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
-    "13278": {
-      "channel": "Darłowo",
-      "checked_ts": 1795909512.4198146,
+    "13277": {
+      "channel": "Powiat Goleniowski",
+      "checked_ts": 1796371011.8734288,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "13277",
+      "media": "",
+      "page": "https://powiatgoleniowski.tv-polska.eu/film/13277-stepnica",
+      "published": "2009-01-01",
+      "title": "Stepnica",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "13278": {
+      "channel": "Powiat Sławieński",
+      "checked_ts": 1796371228.5044606,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13278",
       "media": "",
-      "page": "https://darlowo.tv-polska.eu/film/13278-swiatynia-gertrudy",
+      "page": "https://powiatslawienski.tv-polska.eu/film/13278-swiatynia-gertrudy",
       "published": "2009-01-01",
       "title": "Świątynia Gertrudy",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-04"
     },
     "13282": {
       "channel": "Powiat Kamieński",
@@ -262,17 +288,17 @@
       "updated": "2026-11-28"
     },
     "13299": {
-      "channel": "Darłowo",
-      "checked_ts": 1795909513.6198819,
+      "channel": "Powiat Sławieński",
+      "checked_ts": 1796371227.2948499,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13299",
       "media": "",
-      "page": "https://darlowo.tv-polska.eu/film/13299-darlowo",
+      "page": "https://powiatslawienski.tv-polska.eu/film/13299-darlowo",
       "published": "2009-01-01",
       "title": "Darłowo",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-04"
     },
     "13301": {
       "channel": "Powiat Kamieński",
@@ -379,17 +405,17 @@
       "updated": "2026-11-26"
     },
     "13326": {
-      "channel": "Goleniów",
-      "checked_ts": 1795984228.1213036,
+      "channel": "Powiat Goleniowski",
+      "checked_ts": 1796371010.6748788,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13326",
       "media": "",
-      "page": "https://goleniow.tv-polska.eu/film/13326-goleniow",
+      "page": "https://powiatgoleniowski.tv-polska.eu/film/13326-goleniow",
       "published": "2009-01-01",
       "title": "Goleniów",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-04"
     },
     "13330": {
       "channel": "Powiat Kamieński",
@@ -574,17 +600,17 @@
       "updated": "2026-11-29"
     },
     "13350": {
-      "channel": "Goleniów",
-      "checked_ts": 1795984225.7193985,
+      "channel": "Powiat Goleniowski",
+      "checked_ts": 1796371009.4722311,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13350",
       "media": "",
-      "page": "https://goleniow.tv-polska.eu/film/13350-okno-na-swiat",
+      "page": "https://powiatgoleniowski.tv-polska.eu/film/13350-okno-na-swiat",
       "published": "2009-01-01",
       "title": "Okno na świat",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-04"
     },
     "13351": {
       "channel": "Lębork",
@@ -614,7 +640,7 @@
     },
     "13355": {
       "channel": "Powiat Sławieński",
-      "checked_ts": 1795711976.4126325,
+      "checked_ts": 1796371224.889974,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13355",
@@ -623,7 +649,7 @@
       "published": "2002-01-01",
       "title": "Powiat Sławieński - 2002r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13356": {
       "channel": "Poznań",
@@ -1654,7 +1680,7 @@
     },
     "13526": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1795657846.8721638,
+      "checked_ts": 1796371022.675893,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13526",
@@ -1663,7 +1689,7 @@
       "published": "2010-01-01",
       "title": "Promenada nie tylko gwiazd",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13527": {
       "channel": "Nowogard",
@@ -1901,7 +1927,7 @@
     },
     "13564": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1795657845.6716142,
+      "checked_ts": 1796371021.4903839,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13564",
@@ -1910,7 +1936,7 @@
       "published": "2011-01-01",
       "title": "Cień morenowego wzgórza",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13568": {
       "channel": "ZWIK Szczecin",
@@ -1927,7 +1953,7 @@
     },
     "13571": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1795657844.4701028,
+      "checked_ts": 1796371020.274688,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13571",
@@ -1936,7 +1962,7 @@
       "published": "2011-01-01",
       "title": "Międzyzdrojskie plaże",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13574": {
       "channel": "Międzyzdroje",
@@ -1979,7 +2005,7 @@
     },
     "13585": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1795657843.2716892,
+      "checked_ts": 1796371019.076224,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13585",
@@ -1988,7 +2014,7 @@
       "published": "2011-01-01",
       "title": "Przebudowa promenady. Etap I",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13588": {
       "channel": "Resko",
@@ -2109,7 +2135,7 @@
     },
     "13609": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1795657832.341246,
+      "checked_ts": 1796371007.0741017,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13609",
@@ -2118,11 +2144,11 @@
       "published": "2012-01-01",
       "title": "Widzieńsko",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13611": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1795657831.158116,
+      "checked_ts": 1796371005.8744667,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13611",
@@ -2131,11 +2157,11 @@
       "published": "2012-01-01",
       "title": "Kanał Królewski",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13613": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1795657829.9418623,
+      "checked_ts": 1796371004.6883152,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13613",
@@ -2144,11 +2170,11 @@
       "published": "2012-01-01",
       "title": "Gmina Stepnica o każdej porze roku",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13614": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1795657842.074943,
+      "checked_ts": 1796371017.8747835,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13614",
@@ -2157,7 +2183,7 @@
       "published": "2012-01-01",
       "title": "Promenada",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13617": {
       "channel": "Manowo",
@@ -2394,17 +2420,17 @@
       "updated": "2026-11-27"
     },
     "13671": {
-      "channel": "Złocieniec",
-      "checked_ts": 1795829582.9174337,
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370998.6718643,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13671",
       "media": "",
-      "page": "https://zlocieniec.tv-polska.eu/film/13671-spot-reklamowy---gmina-zlocieniec--",
+      "page": "https://powiatdrawski.tv-polska.eu/film/13671-spot-reklamowy---gmina-zlocieniec--",
       "published": "2013-01-01",
       "title": "Spot reklamowy \\\"Gmina Złocieniec\\\"",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-04"
     },
     "13672": {
       "channel": "Powiat Stargardzki",
@@ -2421,7 +2447,7 @@
     },
     "13677": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1795657828.7444458,
+      "checked_ts": 1796371003.4746065,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13677",
@@ -2430,7 +2456,7 @@
       "published": "2013-01-01",
       "title": "Na wodach Zalewu Szczecińskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13683": {
       "channel": "Resko",
@@ -2525,7 +2551,7 @@
     },
     "13692": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1795657840.8720803,
+      "checked_ts": 1796371016.675835,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13692",
@@ -2534,7 +2560,7 @@
       "published": "2013-01-01",
       "title": "Marina w Wapnicy",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "13694": {
       "channel": "Nowe Warpno",
@@ -3149,7 +3175,7 @@
     },
     "19591": {
       "channel": "Powiat Sławieński",
-      "checked_ts": 1795711977.6101062,
+      "checked_ts": 1796371226.107945,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "19591",
@@ -3158,7 +3184,7 @@
       "published": "2001-01-01",
       "title": "Marek Stachowicz",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "19592": {
       "channel": "Koszalin",
@@ -3344,7 +3370,7 @@
     },
     "19616": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1795657827.5406501,
+      "checked_ts": 1796371002.2736888,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19616",
@@ -3353,7 +3379,7 @@
       "published": "2013-01-01",
       "title": "Pożegnanie żaglowców Tall Ship Races 2013",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "19617": {
       "channel": "Powiat Stargardzki",
@@ -3448,7 +3474,7 @@
     },
     "216871": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1795657839.6699688,
+      "checked_ts": 1796371015.475082,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "216871",
@@ -3457,7 +3483,7 @@
       "published": "2015-01-01",
       "title": "Trzcinowe żniwa",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "217513": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -3837,17 +3863,17 @@
       "updated": "2026-11-28"
     },
     "300822": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1795829526.1552134,
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370995.0738268,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "300822",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/300822-czaplinek",
+      "page": "https://powiatdrawski.tv-polska.eu/film/300822-czaplinek",
       "published": "2015-01-01",
       "title": "Czaplinek",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-04"
     },
     "300824": {
       "channel": "Zapiski Łazęgi",
@@ -3926,6 +3952,19 @@
       "title": "Las utracony - Las odzyskany",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "31926": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370997.4867053,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "31926",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/31926-wiosna",
+      "published": "2014-01-01",
+      "title": "Wiosna",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "326099": {
       "channel": "Szczecin z drona",
@@ -4123,17 +4162,17 @@
       "updated": "2026-11-27"
     },
     "404029": {
-      "channel": "Agrofirma Witkowo",
-      "checked_ts": 1795609798.0344148,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1796371239.3499382,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "404029",
-      "media": "https://film.alfatv.pl/~tv/backup_vimeo/354353304.mp4",
-      "page": "https://witkowo.tv-polska.eu/film/404029-spoldzielcza-agrofirma-witkowo",
+      "media": "",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/404029-spoldzielcza-agrofirma-witkowo",
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-04"
     },
     "405640": {
       "channel": "Cewice",
@@ -4149,17 +4188,17 @@
       "updated": "2026-11-28"
     },
     "405711": {
-      "channel": "Agrofirma Witkowo",
-      "checked_ts": 1795609797.2357917,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1796371238.1618648,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "405711",
-      "media": "https://film.alfatv.pl/~tv/backup_vimeo/354308863.mp4",
-      "page": "https://witkowo.tv-polska.eu/film/405711-agrofirma-witkowo-cooperative--english-",
+      "media": "",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/405711-agrofirma-witkowo-cooperative--english-",
       "published": "2016-01-01",
       "title": "Agrofirma Witkowo Cooperative (English)",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-04"
     },
     "406300": {
       "channel": "Trzcińsko-Zdrój",
@@ -4175,30 +4214,30 @@
       "updated": "2026-11-28"
     },
     "406647": {
-      "channel": "Agrofirma Witkowo",
-      "checked_ts": 1795879898.0354526,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1796371236.9495714,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "406647",
       "media": "",
-      "page": "https://witkowo.tv-polska.eu/film/406647-spoldzielcza-agrofirma-witkowo--deutsch-version-",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/406647-spoldzielcza-agrofirma-witkowo--deutsch-version-",
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo (Deutsch Version)",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-04"
     },
     "410196": {
-      "channel": "Agrofirma Witkowo",
-      "checked_ts": 1795879896.7856941,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1796371235.6971672,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "410196",
       "media": "",
-      "page": "https://witkowo.tv-polska.eu/film/410196-spoldzielcza-agrofirma-witkowo---dozynki-2016",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/410196-spoldzielcza-agrofirma-witkowo---dozynki-2016",
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo - Dożynki 2016",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-04"
     },
     "411132": {
       "channel": "Szczecin z drona",
@@ -4331,17 +4370,17 @@
       "updated": "2026-11-29"
     },
     "428376": {
-      "channel": "Agrofirma Witkowo",
-      "checked_ts": 1795879895.5844483,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1796371234.4981742,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "428376",
       "media": "",
-      "page": "https://witkowo.tv-polska.eu/film/428376-powodz-w-agrofirmie-witkowo-2017",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/428376-powodz-w-agrofirmie-witkowo-2017",
       "published": "2017-01-01",
       "title": "Powódź w Agrofirmie Witkowo 2017",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-04"
     },
     "430956": {
       "channel": "Polska z drona",
@@ -4552,43 +4591,43 @@
       "updated": "2026-12-03"
     },
     "431268": {
-      "channel": "Polska z drona",
-      "checked_ts": 1795657650.633852,
+      "channel": "Pomorze Zachodnie z drona",
+      "checked_ts": 1796370899.8765054,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "431268",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/431268-wolin-z-drona",
+      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/431268-wolin-z-drona",
       "published": "2017-01-01",
       "title": "Wolin z drona",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "431297": {
-      "channel": "Polska z drona",
-      "checked_ts": 1795657649.4879146,
+      "channel": "Pomorze Zachodnie z drona",
+      "checked_ts": 1796370898.7263618,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "431297",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/431297-gmina-karnice-z-drona---solectwo-czaplin-wielki",
+      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/431297-gmina-karnice-z-drona---solectwo-czaplin-wielki",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Czaplin Wielki",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "431655": {
-      "channel": "Polska z drona",
-      "checked_ts": 1795657648.231957,
+      "channel": "Pomorze Zachodnie z drona",
+      "checked_ts": 1796370897.469527,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "431655",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/431655-gmina-drawno-z-drona---solectwo-barnimie",
+      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/431655-gmina-drawno-z-drona---solectwo-barnimie",
       "published": "2016-01-01",
       "title": "Gmina Drawno z drona - Sołectwo Barnimie",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "431657": {
       "channel": "Polska z drona",
@@ -4708,30 +4747,30 @@
       "updated": "2026-11-26"
     },
     "431744": {
-      "channel": "Gmina Stargard",
-      "checked_ts": 1795937346.4171107,
+      "channel": "Pomorze Zachodnie z drona",
+      "checked_ts": 1796370892.8185887,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "431744",
       "media": "",
-      "page": "https://gminastargard.tv-polska.eu/film/431744-zabytki-stargardu-z-komentarzem-lektorskim",
+      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/431744-zabytki-stargardu-z-komentarzem-lektorskim",
       "published": "2017-01-01",
       "title": "Zabytki Stargardu z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-04"
     },
     "431749": {
-      "channel": "Gmina Stargard",
-      "checked_ts": 1795937343.8142908,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1796371233.296568,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "431749",
       "media": "",
-      "page": "https://gminastargard.tv-polska.eu/film/431749-pezino-z-drona",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/431749-pezino-z-drona",
       "published": "2017-01-01",
       "title": "Pęzino z drona",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-04"
     },
     "432135": {
       "channel": "Karnice",
@@ -5320,7 +5359,7 @@
     },
     "457182": {
       "channel": "Pomorze Zachodnie z drona",
-      "checked_ts": 1795657720.3281705,
+      "checked_ts": 1796370895.0698195,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "457182",
@@ -5329,7 +5368,7 @@
       "published": "2019-01-01",
       "title": "Powiat Szczecinecki",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "457329": {
       "channel": "Janowiec Wielkopolski",
@@ -5462,17 +5501,17 @@
       "updated": "2026-11-28"
     },
     "463799": {
-      "channel": "Gorzów Wlkp.",
-      "checked_ts": 1795984266.7388349,
+      "channel": "Pomorze Zachodnie z drona",
+      "checked_ts": 1796370893.9223068,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "10 Lubuskie",
+      "group": "12 Kanały tematyczne i inne",
       "id": "463799",
       "media": "",
-      "page": "https://gorzow.tv-polska.eu/film/463799-s3-od-swiebodzina-do-szczecina",
+      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/463799-s3-od-swiebodzina-do-szczecina",
       "published": "2019-01-01",
       "title": "S3 od Świebodzina do Szczecina",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-04"
     },
     "465199": {
       "channel": "Szczecin",
@@ -6022,7 +6061,7 @@
     },
     "495656": {
       "channel": "Poświętne",
-      "checked_ts": 1795657726.3254552,
+      "checked_ts": 1796370903.4694803,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "495656",
@@ -6031,7 +6070,7 @@
       "published": "2020-01-01",
       "title": "XVI Sesja Rady Gminy Poświętne VIII Kadencji z dnia 11 sierpień 2020 zoom",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "495817": {
       "channel": "Miasto Turek",
@@ -7114,7 +7153,7 @@
     },
     "520862": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657870.873524,
+      "checked_ts": 1796371029.2734697,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "520862",
@@ -7123,7 +7162,7 @@
       "published": "2022-01-01",
       "title": "Zespół Szkół w Żychlinie",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "521016": {
       "channel": "Resko",
@@ -7153,7 +7192,7 @@
     },
     "521646": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657792.3292847,
+      "checked_ts": 1796370969.8703575,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "521646",
@@ -7162,7 +7201,7 @@
       "published": "2010-01-01",
       "title": "Stanisław Cybula",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "521703": {
       "channel": "Choszczno",
@@ -8763,6 +8802,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "531795": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370993.8779294,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "531795",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/531795-lvi-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "LVI sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "531842": {
       "channel": "Gniewino",
       "checked_ts": 1795984179.7610154,
@@ -9244,6 +9296,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "533472": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370992.6711712,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "533472",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/533472-lvii-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "LVII sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "533489": {
       "channel": "Choszczno",
       "checked_ts": 1795610763.9945226,
@@ -9360,6 +9425,19 @@
       "title": "XLII Sesja Rady Gminy Osiek",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "533601": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370990.2712,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "533601",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/533601-lviii-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "LVIII sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "533609": {
       "channel": "Rewal",
@@ -9529,6 +9607,19 @@
       "title": "XLIII Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "534205": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371190.098776,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "534205",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/534205-lxi-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2023-01-01",
+      "title": "LXI Sesja Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "534258": {
       "channel": "Nowe Warpno",
@@ -9894,6 +9985,32 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "534869": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370989.0781684,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "534869",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/534869-lix-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "LIX sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "534880": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371125.2924001,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "534880",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/534880-xlv-2023-sesja-rady-powiatu---07-06-2023",
+      "published": "2023-06-07",
+      "title": "XLV/2023 Sesja Rady Powiatu - 07.06.2023",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "534922": {
       "channel": "Piątek",
       "checked_ts": 1796282200.1737006,
@@ -9906,6 +10023,45 @@
       "title": "LIV sesja Rady Miejskiej w Piątku",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "534933": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370987.8732297,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "534933",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/534933-nadzwyczajna-lx-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "Nadzwyczajna LX sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "535049": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371124.0846813,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535049",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/535049-xlvi-2023-sesja-rady-powiatu---15-06-2023",
+      "published": "2023-06-15",
+      "title": "XLVI/2023 Sesja Rady Powiatu - 15.06.2023",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "535192": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371122.8843584,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535192",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/535192-xlvii-2023-sesja-rady-powiatu---21-06-2023",
+      "published": "2023-01-01",
+      "title": "XLVII/2023 Sesja Rady Powiatu - 21-06-2023",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "535204": {
       "channel": "Dziwnów",
@@ -10114,6 +10270,19 @@
       "title": "Sesja Rady Gminy Karnice 29.06.2023",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "535632": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370986.6741595,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "535632",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/535632-lxi-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "LXI sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "535667": {
       "channel": "Brusy",
@@ -10426,6 +10595,45 @@
       "title": "XLV sesja VIII kadencji",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "536589": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371188.8953538,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "536589",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/536589-lxii-nadzwyczajna-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2023-01-01",
+      "title": "LXII Nadzwyczajna Sesja Rady Powiatu W Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "536591": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371187.6996703,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "536591",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/536591-lxiii-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2023-01-01",
+      "title": "LXIII Sesja Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "536593": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371186.4938433,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "536593",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/536593-lxiv-nadzwyczajna-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2023-01-01",
+      "title": "LXIV Nadzwyczajna Sesja Rady Powiatu W Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "536612": {
       "channel": "Osina",
@@ -10843,6 +11051,45 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "537113": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370985.4705317,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "537113",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/537113-nadzwyczajna-lxii-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "Nadzwyczajna LXII sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "537114": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370984.272501,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "537114",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/537114-nadzwyczajna-lxiii-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "Nadzwyczajna LXIII sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "537117": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370983.0717828,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "537117",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/537117-lxiv-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "LXIV sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "537121": {
       "channel": "Maszewo",
       "checked_ts": 1796090669.7340555,
@@ -10921,6 +11168,45 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "537304": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371060.4761026,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "537304",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/537304-lxiii-sesja-rady-powiatu-kutnowskiego",
+      "published": "2023-01-01",
+      "title": "LXIII sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "537306": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371059.2754607,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "537306",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/537306-lxiv-sesja-rady-powiatu-kutnowskiego",
+      "published": "2023-01-01",
+      "title": "LXIV sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "537307": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371058.0749636,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "537307",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/537307-lxv-sesja-rady-powiatu-kutnowskiego",
+      "published": "2023-01-01",
+      "title": "LXV sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "537316": {
       "channel": "Gorzkowice",
       "checked_ts": 1795984263.0628786,
@@ -10972,6 +11258,19 @@
       "title": "XXXV Sesja Rady Miejskiej w Stepnicy z dnia 28.09.2023 r. w kadencji 2018 - 2023",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "537361": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371121.6937006,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "537361",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/537361-xlviii-2023-sesja-rady-powiatu---28-09-2023",
+      "published": "2023-01-01",
+      "title": "XLVIII/2023 Sesja Rady Powiatu - 28-09-2023",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "537382": {
       "channel": "Manowo",
@@ -11259,6 +11558,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "537685": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371185.298892,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "537685",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/537685-lxv-nadzwyczajna-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2023-01-01",
+      "title": "LXV Nadzwyczajna Sesja Rady Powiatu W Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "537809": {
       "channel": "Pełczyce",
       "checked_ts": 1796282159.3879356,
@@ -11271,6 +11583,19 @@
       "title": "XXXVI Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "537854": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371184.094451,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "537854",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/537854-lxvi-sesja-rady-powiatu-w-mysliborzu-",
+      "published": "2023-01-01",
+      "title": "LXVI Sesja Rady Powiatu w Myśliborzu.",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "537930": {
       "channel": "Lębork",
@@ -11297,6 +11622,19 @@
       "title": "XXXVII sesja Rady Powiatu w Żninie - 20.10.2023 r.",
       "tourism": false,
       "updated": "2026-11-26"
+    },
+    "537994": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371056.8748221,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "537994",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/537994-lxvi-sesja-rady-powiatu-kutnowskiego",
+      "published": "2023-01-01",
+      "title": "LXVI sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "537997": {
       "channel": "Miasto Leżajsk",
@@ -11623,6 +11961,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "538332": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371092.8867476,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "538332",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/538332-lxiii-sesja-rady-powiatu",
+      "published": "2023-01-01",
+      "title": "LXIII Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "538334": {
       "channel": "Łabiszyn",
       "checked_ts": 1796090479.4310126,
@@ -11649,6 +12000,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "538358": {
+      "channel": "Powiat Drawski",
+      "checked_ts": 1796370981.8717823,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "538358",
+      "media": "",
+      "page": "https://powiatdrawski.tv-polska.eu/film/538358-lxv-sesja-rady-powiatu-drawskiego",
+      "published": "2023-01-01",
+      "title": "LXV sesja Rady Powiatu Drawskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "538359": {
       "channel": "Powiat Drawski",
       "checked_ts": 1795657823.532044,
@@ -11674,6 +12038,19 @@
       "title": "LIII sesja Rady Miejskiej w Mogilnie",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "538371": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371120.4878674,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "538371",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/538371-xlix-2023-nadzwyczajna-sesja-rady-powiatu---2023-11-09",
+      "published": "2023-01-01",
+      "title": "XLIX/2023 Nadzwyczajna Sesja Rady Powiatu - 2023.11.09",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "538372": {
       "channel": "Dolice",
@@ -11739,6 +12116,110 @@
       "title": "LVIII Sesja Rady Miejskiej w Lęborku (09.11.2023)",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "538520": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371055.6736193,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538520",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/538520-lxvii-sesja-rady-powiatu-kutnowskiego",
+      "published": "2023-01-01",
+      "title": "LXVII sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "538561": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370934.6723795,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538561",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/538561-liii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-19-czerwiec-2023-r--cz--i",
+      "published": "2023-01-01",
+      "title": "LIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 19 czerwiec 2023 r. cz. I",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "538562": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370933.4708605,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538562",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/538562-liii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-19-czerwiec-2023-r--cz--ii",
+      "published": "2023-01-01",
+      "title": "LIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 19 czerwiec 2023 r. cz. II",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "538563": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370932.2722323,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538563",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/538563-liii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-19-czerwiec-2023-r--cz--iii",
+      "published": "2023-01-01",
+      "title": "LIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 19 czerwiec 2023 r. cz. III",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "538564": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370931.0717578,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538564",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/538564-liv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-17-lipiec-2023-r--",
+      "published": "2023-01-01",
+      "title": "LIV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 17 lipiec 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "538565": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370929.8723702,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538565",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/538565-lv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-11-wrzesnia-2023-r-",
+      "published": "2023-01-01",
+      "title": "LV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 11 września 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "538566": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370928.669389,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538566",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/538566-lvi-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-30-pazdziernik-2023-r--cz--i",
+      "published": "2023-01-01",
+      "title": "LVI Sesja Rady Gminy Poświętne VIII Kadencji z dnia 30 październik 2023 r. cz. I",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "538568": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370927.4694426,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538568",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/538568-lvi-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-30-pazdziernik-2023-r--cz--ii",
+      "published": "2023-01-01",
+      "title": "LVI Sesja Rady Gminy Poświętne VIII Kadencji z dnia 30 październik 2023 r. cz. II",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "538581": {
       "channel": "Międzychód",
@@ -11909,6 +12390,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "538838": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371119.2865999,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "538838",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/538838-l-2023-sesja-rady-powiatu---28-11-2023",
+      "published": "2023-11-28",
+      "title": "L/2023 Sesja Rady Powiatu - 28.11.2023",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "538843": {
       "channel": "Łanięta",
       "checked_ts": 1795612334.3393037,
@@ -11947,6 +12441,19 @@
       "title": "LIV sesja Rady Miejskiej w Mogilnie",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "538884": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371054.472829,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "538884",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/538884-lxviii-sesja-rady-powiatu-kutnowskiego",
+      "published": "2023-01-01",
+      "title": "LXVIII sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "538886": {
       "channel": "Stepnica",
@@ -12116,6 +12623,19 @@
       "title": "LVIII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "538978": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371091.684087,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "538978",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/538978-lxiv-sesja-rady-powiatu",
+      "published": "2023-01-01",
+      "title": "LXIV Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "539039": {
       "channel": "Brusy",
@@ -12390,6 +12910,32 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "539352": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371182.8938851,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "539352",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/539352-lxvii-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2023-01-01",
+      "title": "LXVII Sesja Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "539353": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371181.7013292,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "539353",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/539353-lxviii-nadzwyczajna-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2023-01-01",
+      "title": "LXVIII Nadzwyczajna Sesja Rady Powiatu W Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "539403": {
       "channel": "Międzychód",
       "checked_ts": 1796178297.276766,
@@ -12650,6 +13196,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "539586": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371090.4845865,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "539586",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/539586-lxv-sesja-rady-powiatu",
+      "published": "2023-01-01",
+      "title": "LXV Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "539591": {
       "channel": "Łanięta",
       "checked_ts": 1795612331.9384568,
@@ -12728,6 +13287,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "539617": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371118.0977068,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "539617",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/539617-li-2023-sesja-rady-powiatu---28-12-2023",
+      "published": "2023-12-28",
+      "title": "LI/2023 Sesja Rady Powiatu - 28.12.2023",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "539623": {
       "channel": "Choszczno",
       "checked_ts": 1795909309.283527,
@@ -12766,6 +13338,19 @@
       "title": "LII sesja VIII kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "539637": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371053.2834616,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539637",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/539637-lxix-sesja-rady-powiatu-kutnowskiego",
+      "published": "2023-01-01",
+      "title": "LXIX sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "539643": {
       "channel": "Boleszkowice",
@@ -13027,6 +13612,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "539846": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370967.0736244,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "539846",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/539846-lxix-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "LXIX Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "539856": {
       "channel": "Miasto Turek",
       "checked_ts": 1796178170.2414048,
@@ -13052,6 +13650,58 @@
       "title": "LXXII Sesja Rady Gminy Rewal - 23.11.2023r.",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "539892": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370926.274103,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539892",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/539892-lvii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-20-listopada-2023-r-",
+      "published": "2024-01-01",
+      "title": "LVII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 20 listopada 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "539893": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370923.868816,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539893",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/539893-lviii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-27-listopada-2023-r-",
+      "published": "2024-01-01",
+      "title": "LVIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 27 listopada 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "539894": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370922.682497,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539894",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/539894-lix-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-18-grudnia-2023-r--cz--i",
+      "published": "2024-01-01",
+      "title": "LIX Sesja Rady Gminy Poświętne VIII Kadencji z dnia 18 grudnia 2023 r. cz. I",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "539895": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370921.4737694,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539895",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/539895-lix-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-18-grudnia-2023-r--cz--ii",
+      "published": "2024-01-01",
+      "title": "LIX Sesja Rady Gminy Poświętne VIII Kadencji z dnia 18 grudnia 2023 r. cz. II",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "539899": {
       "channel": "Dziwnów",
@@ -13104,6 +13754,19 @@
       "title": "XLIV Sesja Rady Gminy Rymań z dnia 12 stycznia 2024 roku",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "539990": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370965.8758605,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "539990",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/539990-lxx-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "LXX Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "539991": {
       "channel": "Manowo",
@@ -13300,6 +13963,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "540231": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371116.8883624,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540231",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/540231-lii-2024-sesja-rady-powiatu---25-01-2024",
+      "published": "2024-01-25",
+      "title": "LII/2024 Sesja Rady Powiatu - 25.01.2024",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "540232": {
       "channel": "Dolice",
       "checked_ts": 1795937119.8434277,
@@ -13338,6 +14014,19 @@
       "title": "Sesja LIV Rady Miejskiej w Choszcznie",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "540255": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371089.285799,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "540255",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/540255-lxvi-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "LXVI Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "540277": {
       "channel": "Łanięta",
@@ -13468,6 +14157,19 @@
       "title": "LX Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "540387": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371052.0784805,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540387",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/540387-lxx-sesja-rady-powiatu-kutnowskiego",
+      "published": "2024-01-01",
+      "title": "LXX sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "540392": {
       "channel": "Gmina Miejska Szczytno",
@@ -13807,6 +14509,32 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "540677": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371179.294459,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "540677",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/540677-lxix-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2024-01-01",
+      "title": "LXIX Sesja Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "540678": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371178.0925376,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "540678",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/540678-lxx-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2024-01-01",
+      "title": "LXX Sesja Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "540686": {
       "channel": "Deszczno",
       "checked_ts": 1795937037.3339052,
@@ -14028,6 +14756,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "541022": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371114.493764,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "541022",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/541022-liii-2024-sesja-rady-powiatu-malborskiego-29-02-2024",
+      "published": "2024-01-01",
+      "title": "LIII/2024 Sesja Rady Powiatu Malborskiego 29-02-2024",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "541040": {
       "channel": "Marianowo",
       "checked_ts": 1796090626.1099806,
@@ -14157,6 +14898,19 @@
       "title": "LXI Sesja Rady Gminy Czarnocin (Kadencja 2018-2023)",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "541137": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371222.495948,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541137",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/541137-lxxii-sesja-rady-powiatu-nowosolskiego-vi-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXII sesja Rady Powiatu Nowosolskiego VI kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "541139": {
       "channel": "Łabiszyn",
@@ -14301,6 +15055,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "541192": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371088.0855832,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541192",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/541192-lxvii-sesja-rady-powiatu-",
+      "published": "2024-01-01",
+      "title": "LXVII Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "541213": {
       "channel": "Kępice",
       "checked_ts": 1796026766.3019989,
@@ -14326,6 +15093,19 @@
       "title": "LX Sesja Rady Gminy Gorzkowice kadencji 2018 - 2023",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "541333": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370964.6756556,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "541333",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/541333-lxxi-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "LXXI Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "541339": {
       "channel": "Żnin",
@@ -14457,6 +15237,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "541533": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370963.4743104,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "541533",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/541533-lxxii-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "LXXII Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "541560": {
       "channel": "Studzienice",
       "checked_ts": 1795797728.4433627,
@@ -14522,6 +15315,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "541622": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371221.2941587,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541622",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/541622-lxxiii-sesja-rady-powiatu-nowosolskiego-vi-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXIII sesja Rady Powiatu Nowosolskiego VI kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "541653": {
       "channel": "Bielice",
       "checked_ts": 1795880080.447519,
@@ -14560,6 +15366,19 @@
       "title": "LXXI Zwyczajna Sesja Rady Gminy Deszczno 25.03.2024r. (2018-2023)",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "541680": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371049.6750934,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "541680",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/541680-lxxii-sesja-rady-powiatu-kutnowskiego",
+      "published": "2024-01-01",
+      "title": "LXXII sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "541696": {
       "channel": "Marianowo",
@@ -14717,6 +15536,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "541786": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371086.8820086,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541786",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/541786-lxviii-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "LXVIII Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "541787": {
       "channel": "Dobra Gmina",
       "checked_ts": 1795937078.9682643,
@@ -14781,6 +15613,19 @@
       "title": "L Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "541813": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370962.272613,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "541813",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/541813-lxxiii-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "LXXIII Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "541815": {
       "channel": "Kamień Pomorski",
@@ -14872,6 +15717,19 @@
       "title": "XXXVIII sesja Rady Gminy w Połajewie odbyta dnia 28 marca 2024 r.",
       "tourism": false,
       "updated": "2026-11-26"
+    },
+    "541855": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371176.8936217,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "541855",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/541855-lxxi-sesja-rady-powiatu-w-mysliborzu",
+      "published": "2024-01-01",
+      "title": "LXXI Sesja Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "541879": {
       "channel": "Olszyna",
@@ -15120,6 +15978,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "542210": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371113.285369,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542210",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/542210-liv-2024-sesja-rady-powiatu-malborskiego-18-04-2024",
+      "published": "2024-04-18",
+      "title": "LIV/2024 Sesja Rady Powiatu Malborskiego 18.04.2024",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "542216": {
       "channel": "Osina",
       "checked_ts": 1796282124.5669835,
@@ -15132,6 +16003,19 @@
       "title": "XLV Sesja Rady Gmina Osina",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "542225": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371085.6826684,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542225",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/542225-lxix-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "LXIX Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "542232": {
       "channel": "Iłów",
@@ -15223,6 +16107,19 @@
       "title": "XLVIII Sesja",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "542368": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371220.0980096,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542368",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/542368-lxxiv-sesja-rady-powiatu-nowosolskiego-vi-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXIV sesja Rady Powiatu Nowosolskiego VI kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "542376": {
       "channel": "Kępice",
@@ -15380,6 +16277,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "542489": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370961.0739934,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542489",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/542489-lxxiv-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "LXXIV Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "542495": {
       "channel": "alfaTV",
       "checked_ts": 1795879915.984471,
@@ -15470,6 +16380,19 @@
       "title": "I Sesja 9 kadencji Rady Gminy Łanięta, powiat kutnowski - 06.05.2024 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "542563": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371112.0981426,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542563",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/542563-i-2024-sesja-rady-powiatu-malborskiego-06-05-2024",
+      "published": "2024-01-01",
+      "title": "I/2024 Sesja Rady Powiatu Malborskiego 06-05-2024",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "542564": {
       "channel": "Rymań",
@@ -15588,6 +16511,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "542584": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371084.4948337,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542584",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/542584-i-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "I Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "542585": {
       "channel": "Kobylanka",
       "checked_ts": 1795611961.2517946,
@@ -15652,6 +16588,19 @@
       "title": "I Sesja IX Kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "542599": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371048.4767778,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "542599",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/542599-i-sesja-rady-powiatu-kutnowskiego",
+      "published": "2024-01-01",
+      "title": "I Sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "542605": {
       "channel": "Jaktorów",
@@ -16082,6 +17031,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "542774": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370959.8732996,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542774",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/542774-i-sesja-vii-kadencji-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "I sesja VII kadencji Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "542778": {
       "channel": "Jednorożec",
       "checked_ts": 1795984501.7378926,
@@ -16211,6 +17173,19 @@
       "title": "II zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "542811": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371082.0842385,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542811",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/542811-ii-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "II Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "542825": {
       "channel": "Ilowo Osada",
@@ -16354,6 +17329,32 @@
       "title": "I sesja Rady Gminy Marianowo w dniu 7 maja 2024 r.",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "542899": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371110.8905895,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542899",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/542899-ii-2024-sesja-rady-powiatu-malborskiego-16-05-2024",
+      "published": "2024-01-01",
+      "title": "II/2024 Sesja Rady Powiatu Malborskiego 16-05-2024",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "542900": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370958.672391,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542900",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/542900-ii-sesja-vii-kadencji-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "II sesja VII kadencji Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "542902": {
       "channel": "Karnice",
@@ -16615,6 +17616,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "543027": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371047.274523,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543027",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/543027-ii-sesja-rady-powiatu-kutnowskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "II Sesja Rady Powiatu Kutnowskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "543048": {
       "channel": "Dobra Gmina",
       "checked_ts": 1795937076.5654292,
@@ -16744,6 +17758,32 @@
       "title": "III Sesja Rady Gminy Jaktorów - 24 maja 2024 r. godzina 13:00",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "543144": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371218.9023783,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "543144",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/543144-i-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "I sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "543145": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371217.6917288,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "543145",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/543145-ii-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "II sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "543172": {
       "channel": "Boleszkowice",
@@ -17161,6 +18201,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "543309": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371175.6993923,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "543309",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/543309-i-sesja-rady-powiatu-w-mysliborzu-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "I Sesja Rady Powiatu w Myśliborzu VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "543314": {
       "channel": "Połajewo",
       "checked_ts": 1795657677.0869305,
@@ -17356,6 +18409,32 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "543395": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370956.2720575,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "543395",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/543395-iii-sesja-vii-kadencji-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "III sesja VII kadencji Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "543399": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371174.5130832,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "543399",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/543399-ii-nadzwyczajna-sesja-vii-kadencji-rady-powiatu-w-mysliborzu",
+      "published": "2024-01-01",
+      "title": "II Nadzwyczajna Sesja VII Kadencji Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "543417": {
       "channel": "Miasto Leżajsk",
       "checked_ts": 1796178125.7619822,
@@ -17394,6 +18473,19 @@
       "title": "LXXVIII Sesja Rady Gminy Rewal - 25.04.2024r.",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "543487": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370955.0766177,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "543487",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/543487-iv-sesja-vii-kadencji-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "IV sesja VII kadencji Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "543493": {
       "channel": "Brusy",
@@ -17642,6 +18734,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "543687": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371173.2953396,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "543687",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/543687-iii-nadzwyczajna-sesja-vii-kadencji-rady-powiatu-w-mysliborzu",
+      "published": "2024-01-01",
+      "title": "III Nadzwyczajna Sesja VII Kadencji Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "543714": {
       "channel": "Banie",
       "checked_ts": 1795879973.588587,
@@ -17654,6 +18759,19 @@
       "title": "II sesja Rady Gminy Banie",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "543717": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371080.88471,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "543717",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/543717-iii-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "III Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "543727": {
       "channel": "Przelewice",
@@ -17836,6 +18954,19 @@
       "title": "III Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "543913": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371109.721808,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "543913",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/543913-iii-2024-sesja-rady-powiatu-malborskiego-20-06-2024",
+      "published": "2024-06-20",
+      "title": "III/2024 Sesja Rady Powiatu Malborskiego 20.06.2024",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "543928": {
       "channel": "Kamień Pomorski",
@@ -18201,6 +19332,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "544023": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371046.074336,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "544023",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/544023-iii-sesja-rady-powiatu-kutnowskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "III Sesja Rady Powiatu Kutnowskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "544026": {
       "channel": "Powiat Żniński",
       "checked_ts": 1795712062.8188338,
@@ -18213,6 +19357,19 @@
       "title": "II sesja Rady Powiatu w Żninie - 26.06.2024 r.",
       "tourism": false,
       "updated": "2026-11-26"
+    },
+    "544027": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371172.103446,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "544027",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/544027-iv-nadzwyczajna-sesja-vii-kadencji-rady-powiatu-w-mysliborzu",
+      "published": "2024-01-01",
+      "title": "IV Nadzwyczajna Sesja VII Kadencji Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "544032": {
       "channel": "Mogilno",
@@ -18252,6 +19409,19 @@
       "title": "III Sesja 9 kadencji Rady Gminy Łanięta,  powiat kutnowski - 28.06.2024 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "544045": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370953.874157,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "544045",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/544045-v-sesja-vii-kadencji-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "V sesja VII kadencji Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "544049": {
       "channel": "Mielno",
@@ -18473,6 +19643,32 @@
       "title": "Sesja nr IV Rady Gminy Cisna z dnia 20.06.2024",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "544152": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371216.4925427,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544152",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/544152-iii-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "III sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "544153": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371215.2959108,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544153",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/544153-iv-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "IV sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "544162": {
       "channel": "Krzynowłoga Mała",
@@ -18734,6 +19930,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "544366": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371044.872204,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "544366",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/544366-iv-sesja-rady-powiatu-kutnowskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "IV Sesja Rady Powiatu Kutnowskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "544368": {
       "channel": "Kępice",
       "checked_ts": 1796026760.301936,
@@ -18746,6 +19955,19 @@
       "title": "III sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "544374": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371108.4886057,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "544374",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/544374-iv-2024-nadzwyczajna-sesja-rady-powiatu-malborskiego-12-07-2024",
+      "published": "2024-07-12",
+      "title": "IV/2024 nadzwyczajna Sesja Rady Powiatu Malborskiego 12.07.2024",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "544375": {
       "channel": "Stare Czarnowo",
@@ -19280,6 +20502,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "544971": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371079.6864715,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544971",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/544971-iv-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "IV Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "544985": {
       "channel": "Suchań",
       "checked_ts": 1795797763.5220697,
@@ -19331,6 +20566,19 @@
       "title": "Sesja nr V Rady Gminy Cisna z dnia 07.08.2024",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "545082": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371078.4823902,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545082",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/545082-v-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "V Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "545134": {
       "channel": "Trzcińsko-Zdrój",
@@ -19566,6 +20814,45 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "545288": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371214.0979095,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545288",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/545288-v-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "V sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "545289": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371211.709677,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545289",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/545289-vi-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "VI sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "545290": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371210.4922302,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545290",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/545290-vii-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "VII sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "545292": {
       "channel": "Karnice",
       "checked_ts": 1795611866.4544415,
@@ -19617,6 +20904,19 @@
       "title": "IV sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "545350": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370952.6753073,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "545350",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/545350-vi-sesja-vii-kadencji-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "VI sesja VII kadencji Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "545372": {
       "channel": "Krzynowłoga Mała",
@@ -19877,6 +21177,19 @@
       "title": "IX Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "545738": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371107.3064072,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "545738",
+      "media": "",
+      "page": "https://powiatmalbork.tv-polska.eu/film/545738-v-2024-sesja-rady-powiatu-malborskiego-2024-09-18",
+      "published": "2024-01-01",
+      "title": "V/2024 Sesja Rady Powiatu Malborskiego 2024.09.18",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "545795": {
       "channel": "Olszyna",
@@ -20203,6 +21516,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "545896": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371077.285394,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545896",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/545896-vi-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "VI Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "545899": {
       "channel": "Dobra Gmina",
       "checked_ts": 1795937072.9656112,
@@ -20267,6 +21593,32 @@
       "title": "IV sesja Rady Powiatu w Żninie - 23.09.2024 r.",
       "tourism": false,
       "updated": "2026-11-26"
+    },
+    "545921": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371043.6893547,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "545921",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/545921-v-sesja-rady-powiatu-kutnowskiego",
+      "published": "2024-01-01",
+      "title": "V Sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "545922": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371042.4826024,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "545922",
+      "media": "",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/545922-vi-sesja-rady-powiatu-kutnowskiego",
+      "published": "2024-01-01",
+      "title": "VI Sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "545932": {
       "channel": "Stepnica",
@@ -20725,7 +22077,7 @@
     },
     "546070": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657902.090864,
+      "checked_ts": 1796371041.27299,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "546070",
@@ -20734,7 +22086,20 @@
       "published": "2024-01-01",
       "title": "VII Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
+    },
+    "546082": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370951.470856,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "546082",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/546082-vii-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "VII Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "546099": {
       "channel": "Żukowo",
@@ -20970,6 +22335,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "546333": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371209.291971,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546333",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/546333-viii-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "VIII sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "546348": {
       "channel": "Czarnocin",
       "checked_ts": 1795909464.7244365,
@@ -21050,7 +22428,7 @@
     },
     "546442": {
       "channel": "Powiat Malborski",
-      "checked_ts": 1795657966.8935065,
+      "checked_ts": 1796371106.089901,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "546442",
@@ -21059,7 +22437,7 @@
       "published": "2024-10-16",
       "title": "VI/2024 Sesja Rady Powiatu Malborskiego 2024-10-16",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "546448": {
       "channel": "Ilowo Osada",
@@ -21126,6 +22504,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "546455": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371157.6872065,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "546455",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/546455-viii-sesja-rady-powiatu-miedzychodzkiego--16-10-2024-",
+      "published": "2024-10-16",
+      "title": "VIII Sesja Rady Powiatu Międzychodzkiego (16.10.2024)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "546531": {
       "channel": "Strzelce",
       "checked_ts": 1795797704.4309502,
@@ -21138,6 +22529,19 @@
       "title": "Gmina Strzelce –III nadzwyczajna Sesja IX kadencji Rady Gminy Strzelce powiat kutnowski 14.06.2024r.",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "546534": {
+      "channel": "Powiat Myśliborski",
+      "checked_ts": 1796371170.8970394,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "546534",
+      "media": "",
+      "page": "https://powiatmysliborski.tv-polska.eu/film/546534-v-sesja-vii-kadencji-rady-powiatu-w-mysliborzu",
+      "published": "2024-01-01",
+      "title": "V Sesja VII Kadencji Rady Powiatu w Myśliborzu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "546538": {
       "channel": "Strzelce",
@@ -21164,6 +22568,71 @@
       "title": "VIII Sesja Rady Gminy Gorzkowice kadencji 2024 - 2029",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "546563": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370920.2717297,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "546563",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/546563--lx-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-12-lutego-2024-r-",
+      "published": "2024-01-01",
+      "title": "LX Sesja Rady Gminy Poświętne VIII Kadencji z dnia 12 lutego 2024 r.",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "546565": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370919.0716228,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "546565",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/546565-lxi-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-11-marca-2024-r-",
+      "published": "2024-01-01",
+      "title": "LXI Sesja Rady Gminy Poświętne VIII Kadencji z dnia 11 marca 2024 r.",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "546571": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370917.8688054,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "546571",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/546571-lxii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-25-marca-2024-r-",
+      "published": "2024-01-01",
+      "title": "LXII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 25 marca 2024 r.",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "546573": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370916.6725307,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "546573",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/546573-lxiii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-22-kwietnia-2024-r-",
+      "published": "2024-01-01",
+      "title": "LXIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 22 kwietnia 2024 r.",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "546582": {
+      "channel": "Poświętne",
+      "checked_ts": 1796370915.468656,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "546582",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/546582-i-sesja-rady-gminy-poswietne-ix-kadencji-z-dnia-6-maja-2024-r--cz--i",
+      "published": "2024-01-01",
+      "title": "I Sesja Rady Gminy Poświętne IX Kadencji z dnia 6 maja 2024 r. cz. I",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "546583": {
       "channel": "Poświętne",
@@ -21581,6 +23050,19 @@
       "tourism": false,
       "updated": "2026-11-26"
     },
+    "546802": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371076.0822167,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546802",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/546802-vii-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "VII Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "546810": {
       "channel": "Wicko",
       "checked_ts": 1795829432.2794018,
@@ -21776,6 +23258,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "546877": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371208.092905,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546877",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/546877-ix-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2024-01-01",
+      "title": "IX sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "546879": {
       "channel": "Recz",
       "checked_ts": 1795743881.202338,
@@ -21801,6 +23296,19 @@
       "title": "VI Sesja Rady Gminy Osina",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "546889": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370950.2729933,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "546889",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/546889-viii-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "VIII Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "546891": {
       "channel": "Jastarnia",
@@ -22100,6 +23608,19 @@
       "title": "9 SESJA RADY MIASTA I GMINY KIERNOZIA 15-11-2024",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "547210": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371074.8854647,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "547210",
+      "media": "",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/547210-viii-sesja-rady-powiatu",
+      "published": "2024-01-01",
+      "title": "VIII Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "547214": {
       "channel": "Piątek",
@@ -22712,6 +24233,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "547511": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371156.4898205,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "547511",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/547511-ix-sesja-rady-powiatu-miedzychodzkiego--28-11-2024-",
+      "published": "2024-11-28",
+      "title": "IX Sesja Rady Powiatu Międzychodzkiego (28.11.2024)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "547513": {
       "channel": "Suchań",
       "checked_ts": 1795797759.9456668,
@@ -22841,6 +24375,19 @@
       "title": "Sesja Nr VI/2024 Rady Miejskiej w Mieszkowicach - Kadencja IX",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "547557": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370949.0716803,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "547557",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/547557-ix-sesja-rady-powiatu-czluchowskiego",
+      "published": "2024-01-01",
+      "title": "IX Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "547561": {
       "channel": "Krzynowłoga Mała",
@@ -23075,6 +24622,19 @@
       "title": "VIII Sesja Rady Gminy Jaktorów - 5-12-2024, godz. 13 00",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "547687": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371155.3024337,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "547687",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/547687-ix-sesja-rady-powiatu-miedzychodzkiego--05-12-2024-",
+      "published": "2024-12-05",
+      "title": "IX Sesja Rady Powiatu Międzychodzkiego (05.12.2024)",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "547721": {
       "channel": "Iłów",
@@ -23752,6 +25312,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "548024": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371154.0873601,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "548024",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/548024-x-sesja-rady-powiatu-miedzychodzkiego--19-12-2024-",
+      "published": "2024-12-19",
+      "title": "X Sesja Rady Powiatu Międzychodzkiego (19.12.2024)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "548025": {
       "channel": "Myślibórz",
       "checked_ts": 1796178391.1523101,
@@ -24183,7 +25756,7 @@
     },
     "548183": {
       "channel": "Powiat Łódzki Wschodni",
-      "checked_ts": 1795657934.481914,
+      "checked_ts": 1796371073.68263,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "548183",
@@ -24192,7 +25765,7 @@
       "published": "2024-01-01",
       "title": "IX Sesja Rady Powiatu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "548184": {
       "channel": "Dynów",
@@ -24456,7 +26029,7 @@
     },
     "548270": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1795657789.9363847,
+      "checked_ts": 1796370947.8723168,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "548270",
@@ -24465,7 +26038,7 @@
       "published": "2025-01-01",
       "title": "X Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "548288": {
       "channel": "Boleszkowice",
@@ -24635,6 +26208,45 @@
       "title": "Gmina Strzelce – VI Sesja IX kadencji Rady Gminy Strzelce powiat kutnowski 23.08.2024r.",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "548393": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371206.8973079,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "548393",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/548393-x-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2025-01-01",
+      "title": "X sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "548398": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371205.6945822,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "548398",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/548398-xi-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2025-01-01",
+      "title": "XI sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
+    "548400": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371204.4979372,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "548400",
+      "media": "",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/548400-xii-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2025-01-01",
+      "title": "XII sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "548409": {
       "channel": "Powiat Kutnowski",
@@ -25585,6 +27197,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "549009": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371152.8908393,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "549009",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/549009-xi-sesja-rady-powiatu-miedzychodzkiego--06-02-2025-",
+      "published": "2025-02-06",
+      "title": "XI Sesja Rady Powiatu Międzychodzkiego (06.02.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "549010": {
       "channel": "Trzcińsko-Zdrój",
       "checked_ts": 1795829308.7533553,
@@ -26183,6 +27808,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "549454": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371151.6834047,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "549454",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/549454-xii-sesja-rady-powiatu-miedzychodzkiego--27-02-2025-",
+      "published": "2025-02-27",
+      "title": "XII Sesja Rady Powiatu Międzychodzkiego (27.02.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "549456": {
       "channel": "Bierzwnik",
       "checked_ts": 1795610611.5748813,
@@ -26510,7 +28148,7 @@
     },
     "549598": {
       "channel": "Powiat Nowosolski",
-      "checked_ts": 1795711974.0104818,
+      "checked_ts": 1796371203.2973564,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "549598",
@@ -26519,7 +28157,7 @@
       "published": "2025-01-01",
       "title": "XIII sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "549599": {
       "channel": "Powiat Nowosolski",
@@ -27157,6 +28795,19 @@
       "title": "VI Sesja Rady Miejskiej w Stepnicy w kadencji 2024-2029",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "550052": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371150.5015194,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "550052",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/550052-xiii-sesja-rady-powiatu-miedzychodzkiego--27-03-2025-",
+      "published": "2025-03-27",
+      "title": "XIII Sesja Rady Powiatu Międzychodzkiego (27.03.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "550054": {
       "channel": "Barwice",
@@ -28106,6 +29757,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2025.04.24",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "550707": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371149.284612,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "550707",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/550707-xiv-sesja-rady-powiatu-miedzychodzkiego--24-04-2025-",
+      "published": "2025-04-24",
+      "title": "XIV Sesja Rady Powiatu Międzychodzkiego (24.04.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "550709": {
       "channel": "Powiat Nowosolski",
@@ -29953,6 +31617,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "551789": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371146.8823864,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "551789",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/551789-xv-nadzwyczajna-sesja-rady-powiatu-miedzychodzkiego--10-06-2025-",
+      "published": "2025-06-10",
+      "title": "XV nadzwyczajna sesja Rady Powiatu Międzychodzkiego (10.06.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "551790": {
       "channel": "Węgorzyno",
       "checked_ts": 1795829392.5431204,
@@ -30837,6 +32514,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "552192": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371145.6960874,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "552192",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/552192-xvi-sesja-rady-powiatu-miedzychodzkiego--24-06-2025-",
+      "published": "2025-06-24",
+      "title": "XVI Sesja Rady Powiatu Międzychodzkiego (24.06.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "552199": {
       "channel": "Karnice",
       "checked_ts": 1796026717.095382,
@@ -30956,7 +32646,7 @@
     },
     "552246": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657801.935886,
+      "checked_ts": 1796370979.4724054,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552246",
@@ -30965,7 +32655,7 @@
       "published": "2024-01-01",
       "title": "VIII Uroczysta sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "552247": {
       "channel": "Powiat Myśliborski",
@@ -30995,7 +32685,7 @@
     },
     "552249": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657800.7348738,
+      "checked_ts": 1796370978.2715216,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552249",
@@ -31004,11 +32694,11 @@
       "published": "2024-01-01",
       "title": "IX sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "552252": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657799.5296826,
+      "checked_ts": 1796370977.072897,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552252",
@@ -31017,11 +32707,11 @@
       "published": "2025-01-01",
       "title": "X sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "552253": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657798.3294108,
+      "checked_ts": 1796370975.8698568,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552253",
@@ -31030,11 +32720,11 @@
       "published": "2024-01-01",
       "title": "XI sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "552254": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657797.1309018,
+      "checked_ts": 1796370974.670448,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552254",
@@ -31043,11 +32733,11 @@
       "published": "2025-01-01",
       "title": "XII sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "552256": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657795.9302616,
+      "checked_ts": 1796370973.4825099,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552256",
@@ -31056,7 +32746,7 @@
       "published": "2025-01-01",
       "title": "XIII sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "552258": {
       "channel": "Międzychód",
@@ -31073,7 +32763,7 @@
     },
     "552259": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657794.7303052,
+      "checked_ts": 1796370972.2725692,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552259",
@@ -31082,7 +32772,7 @@
       "published": "2025-01-01",
       "title": "XIV sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "552261": {
       "channel": "Gmina Miejska Szczytno",
@@ -31099,7 +32789,7 @@
     },
     "552262": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1795657793.529991,
+      "checked_ts": 1796370971.0793226,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552262",
@@ -31108,7 +32798,7 @@
       "published": "2025-01-01",
       "title": "XV sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "552264": {
       "channel": "Mogilno",
@@ -32266,6 +33956,19 @@
       "title": "XVII Sesja Rady Miejskiej w Przasnyszu 28.07.2025 r.",
       "tourism": false,
       "updated": "2026-11-26"
+    },
+    "552889": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371144.4819846,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "552889",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/552889-xvii-nadzwyczajna-sesja-rady-powiatu-miedzychodzkiego--30-07-2025-",
+      "published": "2025-07-30",
+      "title": "XVII Nadzwyczajna Sesja Rady Powiatu Międzychodzkiego (30.07.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "552906": {
       "channel": "Nowe Warpno",
@@ -33839,6 +35542,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2025.09.18",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "553924": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371143.292263,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "553924",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/553924-xviii-sesja-rady-powiatu-miedzychodzkiego--18-09-2025-",
+      "published": "2025-09-18",
+      "title": "XVIII Sesja Rady Powiatu Międzychodzkiego (18.09.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "553953": {
       "channel": "Żnin",
@@ -36336,6 +38052,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "555078": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371142.086582,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "555078",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/555078-xix-sesja-rady-powiatu-miedzychodzkiego--06-11-2025-",
+      "published": "2025-11-06",
+      "title": "XIX Sesja Rady Powiatu Międzychodzkiego (06.11.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "555080": {
       "channel": "Barwice",
       "checked_ts": 1795610522.7616372,
@@ -37272,6 +39001,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "555524": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371140.8860657,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "555524",
+      "media": "",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/555524-xx-sesja-rady-powiatu-miedzychodzkiego--27-11-2025-",
+      "published": "2025-11-27",
+      "title": "XX Sesja Rady Powiatu Międzychodzkiego (27.11.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "555526": {
       "channel": "Siemyśl",
       "checked_ts": 1795744139.2208834,
@@ -37846,7 +39588,7 @@
     },
     "555709": {
       "channel": "Powiat Myśliborski",
-      "checked_ts": 1795711920.0050027,
+      "checked_ts": 1796371168.4936838,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "555709",
@@ -37855,7 +39597,7 @@
       "published": "2025-01-01",
       "title": "XXI Sesja VII Kadencji Rady Powiatu w Myśliborzu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "555710": {
       "channel": "Powiat Szczecinecki",
@@ -38337,6 +40079,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2025.12.18",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "556037": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371139.696021,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "556037",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1147829315.mp4",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/556037-xxi-sesja-rady-powiatu-miedzychodzkiego--18-12-2025-",
+      "published": "2025-12-18",
+      "title": "XXI Sesja Rady Powiatu Międzychodzkiego (18.12.2025)",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "556046": {
       "channel": "Złocieniec",
@@ -40145,6 +41900,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "556857": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371138.4956636,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "556857",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1159890955.mp4",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/556857-xxii-sesja-rady-powiatu-miedzychodzkiego--29-01-2026-",
+      "published": "2026-01-29",
+      "title": "XXII sesja Rady Powiatu Międzychodzkiego (29.01.2026)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "556858": {
       "channel": "Barwice",
       "checked_ts": 1795610516.7610517,
@@ -41200,7 +42968,7 @@
     },
     "557359": {
       "channel": "Powiat Myśliborski",
-      "checked_ts": 1795711918.8183708,
+      "checked_ts": 1796371167.3049824,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557359",
@@ -41209,7 +42977,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja VII Kadencji Rady Powiatu w Myśliborzu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "557360": {
       "channel": "Dygowo",
@@ -41317,7 +43085,7 @@
     },
     "557398": {
       "channel": "Powiat Myśliborski",
-      "checked_ts": 1795711917.6142147,
+      "checked_ts": 1796371166.109314,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557398",
@@ -41326,7 +43094,7 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja VII Kadencji Rady Powiatu w Myśliborzu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "557403": {
       "channel": "Pomorskie",
@@ -42017,6 +43785,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "557576": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371136.0925212,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "557576",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1170967300.mp4",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/557576-xxiii-sesja-rady-powiatu-miedzychodzkiego--05-03-2026-",
+      "published": "2026-03-05",
+      "title": "XXIII sesja Rady Powiatu Międzychodzkiego (05.03.2026)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "557631": {
       "channel": "Warnice",
       "checked_ts": 1795829352.660279,
@@ -42253,7 +44034,7 @@
     },
     "557829": {
       "channel": "Powiat Malborski",
-      "checked_ts": 1795657944.0973942,
+      "checked_ts": 1796371103.6951487,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "557829",
@@ -42262,7 +44043,7 @@
       "published": "2026-01-01",
       "title": "XXIII/2026 nadzwyczajna Sesja Rady Powiatu Malborskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "557835": {
       "channel": "Przelewice",
@@ -42758,6 +44539,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "558046": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371134.8946488,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "558046",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1177586977.mp4",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/558046-xxiv-sesja-rady-powiatu-miedzychodzkiego--26-03-2026-",
+      "published": "2026-03-26",
+      "title": "XXIV sesja Rady Powiatu Międzychodzkiego (26.03.2026)",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "558048": {
       "channel": "Sobótka",
       "checked_ts": 1795797537.3957412,
@@ -42864,7 +44658,7 @@
     },
     "558083": {
       "channel": "Powiat Nowosolski",
-      "checked_ts": 1795711951.2164237,
+      "checked_ts": 1796371200.907436,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "558083",
@@ -42873,7 +44667,7 @@
       "published": "2026-01-01",
       "title": "XXX sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "558085": {
       "channel": "Pomorskie",
@@ -43202,7 +44996,7 @@
     },
     "558145": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657879.2835917,
+      "checked_ts": 1796371038.8881211,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "558145",
@@ -43211,7 +45005,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "558148": {
       "channel": "Kępice",
@@ -43241,7 +45035,7 @@
     },
     "558155": {
       "channel": "Powiat Malborski",
-      "checked_ts": 1795657942.93142,
+      "checked_ts": 1796371102.5097296,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "558155",
@@ -43250,7 +45044,7 @@
       "published": "2026-01-01",
       "title": "XXIV/2026 sesja Rady Powiatu Malborskiego 31-03-2026",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "558159": {
       "channel": "Pomorskie",
@@ -43475,7 +45269,7 @@
     },
     "558349": {
       "channel": "Powiat Myśliborski",
-      "checked_ts": 1795711916.427307,
+      "checked_ts": 1796371164.9016116,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558349",
@@ -43484,7 +45278,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja VII Kadencji Rady Powiatu w Myśliborzu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "558394": {
       "channel": "Ilowo Osada",
@@ -43761,7 +45555,7 @@
     },
     "558550": {
       "channel": "Powiat Nowosolski",
-      "checked_ts": 1795711950.022124,
+      "checked_ts": 1796371199.7139513,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "558550",
@@ -43770,7 +45564,7 @@
       "published": "2026-01-01",
       "title": "XXXI sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "558570": {
       "channel": "Osina",
@@ -43940,6 +45734,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2026.04.23",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "558640": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371133.691587,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "558640",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1186121062.mp4",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/558640-xxv-sesja-rady-powiatu-miedzychodzkiego--23-04-2026-",
+      "published": "2026-04-23",
+      "title": "XXV sesja Rady Powiatu Międzychodzkiego (23.04.2026)",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "558644": {
       "channel": "Stare Czarnowo",
@@ -44255,7 +46062,7 @@
     },
     "558756": {
       "channel": "Powiat Malborski",
-      "checked_ts": 1795657941.708288,
+      "checked_ts": 1796371101.3019252,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "558756",
@@ -44264,7 +46071,7 @@
       "published": "2026-04-28",
       "title": "XXV/2026 Sesja Rady Powiatu Malborskiego 2026-04-28",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "558760": {
       "channel": "Dziwnów",
@@ -44450,7 +46257,7 @@
     },
     "558824": {
       "channel": "Powiat Łódzki Wschodni",
-      "checked_ts": 1795657911.685614,
+      "checked_ts": 1796371071.2860303,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "558824",
@@ -44459,7 +46266,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Powiatu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "558832": {
       "channel": "Jednorożec",
@@ -44736,7 +46543,7 @@
     },
     "559006": {
       "channel": "Powiat Nowosolski",
-      "checked_ts": 1795711948.819705,
+      "checked_ts": 1796371198.4973297,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559006",
@@ -44745,7 +46552,7 @@
       "published": "2026-01-01",
       "title": "XXXII sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "559035": {
       "channel": "Miasto Leżajsk",
@@ -44970,7 +46777,7 @@
     },
     "559202": {
       "channel": "Powiat Międzychodzki",
-      "checked_ts": 1795657972.8920553,
+      "checked_ts": 1796371132.488636,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559202",
@@ -44979,7 +46786,7 @@
       "published": "2026-05-21",
       "title": "XXVI sesja Rady Powiatu Międzychodzkiego (21.05.2026)",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "559208": {
       "channel": "Manowo",
@@ -45477,7 +47284,7 @@
     },
     "559396": {
       "channel": "Powiat Łódzki Wschodni",
-      "checked_ts": 1795657910.4853907,
+      "checked_ts": 1796371070.0887926,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559396",
@@ -45486,7 +47293,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Powiatu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "559399": {
       "channel": "Szczecinek Gmina",
@@ -45529,7 +47336,7 @@
     },
     "559408": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657878.0964785,
+      "checked_ts": 1796371037.6930242,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559408",
@@ -45538,7 +47345,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "559412": {
       "channel": "Wicko",
@@ -45594,7 +47401,7 @@
     },
     "559435": {
       "channel": "Powiat Myśliborski",
-      "checked_ts": 1795711915.2144756,
+      "checked_ts": 1796371163.7029433,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559435",
@@ -45603,7 +47410,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja VII Kadencji Rady Powiatu w Myśliborzu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "559436": {
       "channel": "Puck Gmina",
@@ -45737,7 +47544,7 @@
     },
     "559465": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1795657767.1407576,
+      "checked_ts": 1796370945.491974,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559465",
@@ -45746,7 +47553,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "559470": {
       "channel": "Łęki Szlacheckie",
@@ -46504,7 +48311,7 @@
     },
     "559818": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657876.8828592,
+      "checked_ts": 1796371036.482974,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559818",
@@ -46513,7 +48320,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "559826": {
       "channel": "Lewin Kłodzki",
@@ -46621,7 +48428,7 @@
     },
     "559912": {
       "channel": "Powiat Malborski",
-      "checked_ts": 1795657940.514242,
+      "checked_ts": 1796371100.1114032,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "559912",
@@ -46630,7 +48437,7 @@
       "published": "2026-06-22",
       "title": "XXVI/2026 Sesja Rady Powiatu 2026-06-22",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "559922": {
       "channel": "Warnice",
@@ -46972,7 +48779,7 @@
     },
     "560029": {
       "channel": "Powiat Łódzki Wschodni",
-      "checked_ts": 1795657909.28818,
+      "checked_ts": 1796371068.9062424,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560029",
@@ -46981,7 +48788,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Powiatu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560030": {
       "channel": "Puck Miasto",
@@ -47011,7 +48818,7 @@
     },
     "560035": {
       "channel": "Powiat Międzychodzki",
-      "checked_ts": 1795657971.6946726,
+      "checked_ts": 1796371131.291776,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560035",
@@ -47020,7 +48827,7 @@
       "published": "2026-06-25",
       "title": "XXVII sesja Rady Powiatu Międzychodzkiego (25.06.2026)",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560039": {
       "channel": "Przasnysz Gmina",
@@ -47141,7 +48948,7 @@
     },
     "560074": {
       "channel": "Powiat Myśliborski",
-      "checked_ts": 1795711914.0157483,
+      "checked_ts": 1796371162.50508,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560074",
@@ -47150,7 +48957,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja VII Kadencji Rady Powiatu w Myśliborzu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560076": {
       "channel": "Czarne",
@@ -47414,7 +49221,7 @@
     },
     "560152": {
       "channel": "Powiat Nowosolski",
-      "checked_ts": 1795711947.6217768,
+      "checked_ts": 1796371197.300726,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560152",
@@ -47423,7 +49230,7 @@
       "published": "2026-01-01",
       "title": "XXXIV sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560155": {
       "channel": "Rzeczenica",
@@ -47596,7 +49403,7 @@
     },
     "560208": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1795657765.9367235,
+      "checked_ts": 1796370944.2804894,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560208",
@@ -47605,7 +49412,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560211": {
       "channel": "Miasto Turek",
@@ -47869,7 +49676,7 @@
     },
     "560343": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1795657764.7387147,
+      "checked_ts": 1796370943.0778732,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560343",
@@ -47878,7 +49685,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560347": {
       "channel": "Gmina Miejska Szczytno",
@@ -48376,7 +50183,7 @@
     },
     "560590": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657875.6816757,
+      "checked_ts": 1796371035.282761,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560590",
@@ -48385,7 +50192,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560596": {
       "channel": "Suchań",
@@ -48441,7 +50248,7 @@
     },
     "560627": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1795657763.5409513,
+      "checked_ts": 1796370941.8875778,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560627",
@@ -48450,7 +50257,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560645": {
       "channel": "Węgorzyno",
@@ -48584,7 +50391,7 @@
     },
     "560685": {
       "channel": "Powiat Malborski",
-      "checked_ts": 1795657939.2999394,
+      "checked_ts": 1796371098.8944929,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "560685",
@@ -48593,7 +50400,7 @@
       "published": "2026-07-30",
       "title": "XXVII/2026 nadzwyczajna sesja Rady Powiatu Malborskiego 2026-07-30",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560691": {
       "channel": "Drawno",
@@ -48649,7 +50456,7 @@
     },
     "560705": {
       "channel": "Powiat Łódzki Wschodni",
-      "checked_ts": 1795657908.084929,
+      "checked_ts": 1796371067.6879778,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560705",
@@ -48658,7 +50465,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Powiatu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560711": {
       "channel": "Krokowa",
@@ -49117,7 +50924,7 @@
     },
     "560949": {
       "channel": "Poświętne",
-      "checked_ts": 1795657735.9240844,
+      "checked_ts": 1796370913.069009,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560949",
@@ -49126,11 +50933,11 @@
       "published": "2025-01-01",
       "title": "XIV Sesja Rady Gminy Poświętne IX Kadencji z dnia 26 sierpnia 2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560950": {
       "channel": "Poświętne",
-      "checked_ts": 1795657734.7251668,
+      "checked_ts": 1796370911.8732524,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560950",
@@ -49139,11 +50946,11 @@
       "published": "2025-01-01",
       "title": "XV Sesja Rady Gminy Poświętne IX Kadencji z dnia 20 października 2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560951": {
       "channel": "Poświętne",
-      "checked_ts": 1795657733.5252562,
+      "checked_ts": 1796370910.6697137,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560951",
@@ -49152,11 +50959,11 @@
       "published": "2025-01-01",
       "title": "XVI Sesja Rady Gminy Poświętne IX Kadencji z dnia 28 listopada 2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560952": {
       "channel": "Poświętne",
-      "checked_ts": 1795657732.3384926,
+      "checked_ts": 1796370909.4722774,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560952",
@@ -49165,11 +50972,11 @@
       "published": "2025-01-01",
       "title": "XVII Sesja Rady Gminy Poświętne IX Kadencji z dnia 29 grudnia 2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560953": {
       "channel": "Poświętne",
-      "checked_ts": 1795657731.1329257,
+      "checked_ts": 1796370908.277096,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560953",
@@ -49178,7 +50985,7 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Gminy Poświętne IX Kadencji z dnia 23 lutego 2026 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560954": {
       "channel": "Ilowo Osada",
@@ -49195,7 +51002,7 @@
     },
     "560958": {
       "channel": "Poświętne",
-      "checked_ts": 1795657729.9330597,
+      "checked_ts": 1796370907.0768812,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560958",
@@ -49204,11 +51011,11 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Gminy Poświętne IX Kadencji z dnia 23 marca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560960": {
       "channel": "Poświętne",
-      "checked_ts": 1795657728.7314496,
+      "checked_ts": 1796370905.8772302,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560960",
@@ -49217,7 +51024,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Gminy Poświętne IX Kadencji z dnia 1 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560963": {
       "channel": "Szczecinek Gmina",
@@ -49234,7 +51041,7 @@
     },
     "560964": {
       "channel": "Poświętne",
-      "checked_ts": 1795657727.5318146,
+      "checked_ts": 1796370904.6772478,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560964",
@@ -49243,7 +51050,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Poświętne IX Kadencji z dnia 29 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "560965": {
       "channel": "Czarnocin",
@@ -49312,7 +51119,7 @@
     },
     "561038": {
       "channel": "Powiat Malborski",
-      "checked_ts": 1795657938.1057994,
+      "checked_ts": 1796371097.6918652,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "561038",
@@ -49321,7 +51128,7 @@
       "published": "2026-08-21",
       "title": "XXVIII/2026 nadzwyczajna sesja Rady Powiatu Malborskiego 2026-08-21",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561039": {
       "channel": "Międzychód",
@@ -49559,7 +51366,7 @@
     },
     "561113": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657874.482727,
+      "checked_ts": 1796371034.094901,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561113",
@@ -49568,7 +51375,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561118": {
       "channel": "Złocieniec",
@@ -49767,7 +51574,7 @@
     },
     "561164": {
       "channel": "Powiat Nowosolski",
-      "checked_ts": 1795711946.4243393,
+      "checked_ts": 1796371196.10004,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561164",
@@ -49776,11 +51583,11 @@
       "published": "2026-01-01",
       "title": "XXXV sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561169": {
       "channel": "Powiat Łódzki Wschodni",
-      "checked_ts": 1795657906.885586,
+      "checked_ts": 1796371066.4872189,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561169",
@@ -49789,7 +51596,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Powiatu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561173": {
       "channel": "Kępice",
@@ -49897,7 +51704,7 @@
     },
     "561205": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1795657762.336662,
+      "checked_ts": 1796370940.6838405,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561205",
@@ -49906,7 +51713,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561207": {
       "channel": "Miasto Leżajsk",
@@ -50573,7 +52380,7 @@
     },
     "561544": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657873.2810524,
+      "checked_ts": 1796371032.8792698,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561544",
@@ -50582,7 +52389,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561567": {
       "channel": "Rzeczenica",
@@ -50703,7 +52510,7 @@
     },
     "561603": {
       "channel": "Powiat Międzychodzki",
-      "checked_ts": 1795657970.4918768,
+      "checked_ts": 1796371130.09241,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561603",
@@ -50712,7 +52519,7 @@
       "published": "2026-09-24",
       "title": "XXVIII sesja Rady Powiatu Międzychodzkiego (24.09.2026)",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561605": {
       "channel": "Międzyzdroje",
@@ -50781,7 +52588,7 @@
     },
     "561620": {
       "channel": "Powiat Łódzki Wschodni",
-      "checked_ts": 1795657905.6850371,
+      "checked_ts": 1796371065.28722,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561620",
@@ -50790,7 +52597,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Powiatu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561630": {
       "channel": "Przelewice",
@@ -50885,7 +52692,7 @@
     },
     "561646": {
       "channel": "Powiat Myśliborski",
-      "checked_ts": 1795711912.8175244,
+      "checked_ts": 1796371161.3036625,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561646",
@@ -50894,7 +52701,7 @@
       "published": "2026-01-01",
       "title": "XXVII SESJA VII KADENCJI RADY POWIATU W MYŚLIBORZU",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561647": {
       "channel": "Przasnysz",
@@ -51067,7 +52874,7 @@
     },
     "561693": {
       "channel": "Powiat Nowosolski",
-      "checked_ts": 1795711945.2197173,
+      "checked_ts": 1796371194.8995833,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561693",
@@ -51076,7 +52883,7 @@
       "published": "2026-01-01",
       "title": "XXXVI sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561696": {
       "channel": "Boleszkowice",
@@ -51119,7 +52926,7 @@
     },
     "561701": {
       "channel": "Powiat Malborski",
-      "checked_ts": 1795657936.9058218,
+      "checked_ts": 1796371096.500024,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561701",
@@ -51128,7 +52935,7 @@
       "published": "2026-01-01",
       "title": "XXIX-2026 sesja Rady Powiatu Malborskiego 29-09-2026",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561702": {
       "channel": "Kutno Gmina",
@@ -51626,7 +53433,7 @@
     },
     "561767": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1795657761.1529357,
+      "checked_ts": 1796370939.478585,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561767",
@@ -51635,7 +53442,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561785": {
       "channel": "Iłów",
@@ -51925,7 +53732,7 @@
     },
     "561992": {
       "channel": "Powiat Międzychodzki",
-      "checked_ts": 1795657969.2913105,
+      "checked_ts": 1796371128.8916185,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561992",
@@ -51934,7 +53741,7 @@
       "published": "2026-10-15",
       "title": "XXIX sesja Rady Powiatu Międzychodzkiego (15.10.2026)",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "561998": {
       "channel": "Pomorskie",
@@ -52159,7 +53966,7 @@
     },
     "562083": {
       "channel": "Powiat Łódzki Wschodni",
-      "checked_ts": 1795657904.4896994,
+      "checked_ts": 1796371064.0856938,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562083",
@@ -52168,7 +53975,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Powiatu",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "562086": {
       "channel": "Rąbino",
@@ -52913,7 +54720,7 @@
     },
     "562154": {
       "channel": "Powiat Nowosolski",
-      "checked_ts": 1795711944.0159965,
+      "checked_ts": 1796371193.6991422,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562154",
@@ -52922,7 +54729,7 @@
       "published": "2026-01-01",
       "title": "XXXVII sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "562157": {
       "channel": "Lewin Kłodzki",
@@ -53043,7 +54850,7 @@
     },
     "562172": {
       "channel": "Powiat Kutnowski",
-      "checked_ts": 1795657872.0821967,
+      "checked_ts": 1796371031.680705,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562172",
@@ -53052,7 +54859,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "562173": {
       "channel": "Przelewice",
@@ -53394,7 +55201,7 @@
     },
     "562217": {
       "channel": "Powiat Myśliborski",
-      "checked_ts": 1795711911.6188855,
+      "checked_ts": 1796371160.101218,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562217",
@@ -53403,7 +55210,7 @@
       "published": "2026-01-01",
       "title": "XXVIII SESJA VII KADENCJI RADY POWIATU W MYŚLIBORZU",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "562220": {
       "channel": "Janowiec Wielkopolski",
@@ -53849,7 +55656,7 @@
     },
     "562285": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1795657759.936977,
+      "checked_ts": 1796370938.2795646,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562285",
@@ -53858,7 +55665,7 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     },
     "562287": {
       "channel": "Dynów",
@@ -54757,6 +56564,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "562396": {
+      "channel": "Powiat Malborski",
+      "checked_ts": 1796371095.3333757,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "562396",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1250308400.mp4",
+      "page": "https://powiatmalbork.tv-polska.eu/film/562396-xxx-2026-sesja-rady-powiatu-malborskiego---26-11-2026",
+      "published": "2026-11-26",
+      "title": "XXX/2026 sesja Rady Powiatu Malborskiego - 26.11.2026",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "562397": {
       "channel": "Dobra Gmina",
       "checked_ts": 1795937062.174429,
@@ -54782,6 +56602,19 @@
       "title": "XXXII Sesja Rady Miejskiej w Międzyzdrojach IX kadencji - 26.11.2026 r.",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "562403": {
+      "channel": "Powiat Międzychodzki",
+      "checked_ts": 1796371127.70683,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "562403",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1250408539.mp4",
+      "page": "https://powiatmiedzychodzki.tv-polska.eu/film/562403-xxx-sesja-rady-powiatu-miedzychodzkiego--26-11-2026-",
+      "published": "2026-11-26",
+      "title": "XXX sesja Rady Powiatu Międzychodzkiego (26.11.2026)",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "562404": {
       "channel": "Barwice",
@@ -54822,6 +56655,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "562410": {
+      "channel": "Powiat Łódzki Wschodni",
+      "checked_ts": 1796371062.8864393,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "562410",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1250530086.mp4",
+      "page": "https://lodzkiwschodni.tv-polska.eu/film/562410-xxxiii-sesja-rady-powiatu",
+      "published": "2026-01-01",
+      "title": "XXXIII Sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "562411": {
       "channel": "Maszewo",
       "checked_ts": 1796090643.335735,
@@ -54847,6 +56693,19 @@
       "title": "XXXII zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "562413": {
+      "channel": "Powiat Nowosolski",
+      "checked_ts": 1796371192.5000305,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "562413",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1250537774.mp4",
+      "page": "https://powiatnowosolski.tv-polska.eu/film/562413-xxxviii-sesja-rady-powiatu-nowosolskiego-vii-kadencji",
+      "published": "2026-01-01",
+      "title": "XXXVIII sesja Rady Powiatu Nowosolskiego VII kadencji",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "562414": {
       "channel": "Krokowa",
@@ -55030,6 +56889,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "562450": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1796370937.0796542,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "562450",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251585014.mp4",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/562450-xxxiv-sesja-rady-powiatu-czluchowskiego",
+      "published": "2026-01-01",
+      "title": "XXXIV Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
+    },
     "562452": {
       "channel": "Mieszkowice",
       "checked_ts": 1796178209.4463668,
@@ -55055,6 +56927,19 @@
       "title": "XXXIV sesja Rady Miejskiej w Mogilnie",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "562468": {
+      "channel": "Powiat Kutnowski",
+      "checked_ts": 1796371030.4811683,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "562468",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251978333.mp4",
+      "page": "https://powiatkutnowski.tv-polska.eu/film/562468-xxxi-sesja-rady-powiatu-kutnowskiego",
+      "published": "2026-01-01",
+      "title": "XXXI Sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-04"
     },
     "67476": {
       "channel": "Agrofirma Witkowo",
@@ -55084,7 +56969,7 @@
     },
     "96127": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1795657826.350958,
+      "checked_ts": 1796371001.0732338,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "96127",
@@ -55093,10 +56978,10 @@
       "published": "2014-01-01",
       "title": "Miasto Stepnica",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-04"
     }
   },
-  "last_run": "2026-12-03T07:18:59.408021+00:00",
+  "last_run": "2026-12-04T08:00:39.349954+00:00",
   "page_cursors": {
     "alfatv": 5,
     "banie": 4,
@@ -55185,7 +57070,7 @@
     "lewinklodzki": 6,
     "lipiany": 2,
     "lodz": 2,
-    "lodzkiwschodni": 4,
+    "lodzkiwschodni": 6,
     "manowo": 6,
     "marianowo": 6,
     "maszewo": 6,
@@ -55216,15 +57101,16 @@
     "pomorskie": 6,
     "pomorskiezdrona": 2,
     "pomorzezachodnie": 4,
-    "pomorzezachodniezdrona": 4,
-    "powiatczluchowski": 4,
-    "powiatdrawski": 4,
-    "powiatgoleniowski": 4,
-    "powiatkamienski": 4,
-    "powiatkutnowski": 4,
-    "powiatmalbork": 4,
-    "powiatmysliborski": 4,
-    "powiatnowosolski": 4,
+    "pomorzezachodniezdrona": 6,
+    "powiatczluchowski": 6,
+    "powiatdrawski": 6,
+    "powiatgoleniowski": 2,
+    "powiatkamienski": 2,
+    "powiatkutnowski": 6,
+    "powiatmalbork": 6,
+    "powiatmiedzychodzki": 4,
+    "powiatmysliborski": 6,
+    "powiatnowosolski": 6,
     "powiatslawienski": 2,
     "powiatstargardzki": 4,
     "powiatszczecinecki": 4,
@@ -55265,7 +57151,7 @@
     "trzcinskozdroj": 4,
     "trzebiatow": 2,
     "ugjoniec": 2,
-    "ugposwietne": 4,
+    "ugposwietne": 6,
     "umnowemiasto": 4,
     "walcz": 2,
     "warminskomazurskiezdrona": 2,
