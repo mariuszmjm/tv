@@ -1,5 +1,5 @@
 {
-  "cursor": 142,
+  "cursor": 156,
   "items": {
     "119232": {
       "channel": "Powiat Drawski",
@@ -132,17 +132,17 @@
       "updated": "2026-11-27"
     },
     "13262": {
-      "channel": "Dolice",
-      "checked_ts": 1795937094.6372576,
+      "channel": "Sieja",
+      "checked_ts": 1796456728.1042717,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13262",
       "media": "",
-      "page": "https://dolice.tv-polska.eu/film/13262-krepcewo",
+      "page": "https://sieja.tv-polska.eu/film/13262-krepcewo",
       "published": "2009-01-01",
       "title": "Krępcewo",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-05"
     },
     "13263": {
       "channel": "Kalisz Pomorski",
@@ -367,7 +367,7 @@
     },
     "13313": {
       "channel": "Sieja",
-      "checked_ts": 1795744091.2334259,
+      "checked_ts": 1796456726.9082632,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13313",
@@ -376,7 +376,7 @@
       "published": "2009-01-01",
       "title": "Berlinka",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "13322": {
       "channel": "Police",
@@ -522,17 +522,17 @@
       "updated": "2026-11-27"
     },
     "13341": {
-      "channel": "Kobylanka",
-      "checked_ts": 1796026812.1788146,
+      "channel": "Sieja",
+      "checked_ts": 1796456725.7117903,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13341",
       "media": "",
-      "page": "https://kobylanka.tv-polska.eu/film/13341-zaproszenie-do-gminy-kobylanka",
+      "page": "https://sieja.tv-polska.eu/film/13341-zaproszenie-do-gminy-kobylanka",
       "published": "2008-01-01",
       "title": "Zaproszenie do Gminy Kobylanka",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-05"
     },
     "13344": {
       "channel": "Dębno",
@@ -548,17 +548,17 @@
       "updated": "2026-11-29"
     },
     "13345": {
-      "channel": "Kobylanka",
-      "checked_ts": 1796026836.1783404,
+      "channel": "Sieja",
+      "checked_ts": 1796456724.5080616,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13345",
       "media": "",
-      "page": "https://kobylanka.tv-polska.eu/film/13345-gmina-kobylanka",
+      "page": "https://sieja.tv-polska.eu/film/13345-gmina-kobylanka",
       "published": "2008-01-01",
       "title": "Gmina Kobylanka",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-05"
     },
     "13346": {
       "channel": "Gorzów Wlkp.",
@@ -575,7 +575,7 @@
     },
     "13348": {
       "channel": "Sieja",
-      "checked_ts": 1795744088.818316,
+      "checked_ts": 1796456723.3066761,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13348",
@@ -584,7 +584,7 @@
       "published": "1993-01-01",
       "title": "Iński Park Krajobrazowy - 1993r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "13349": {
       "channel": "Dębno",
@@ -626,17 +626,17 @@
       "updated": "2026-12-01"
     },
     "13352": {
-      "channel": "Kobylanka",
-      "checked_ts": 1796026810.9767156,
+      "channel": "Sieja",
+      "checked_ts": 1796456722.105624,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13352",
       "media": "",
-      "page": "https://kobylanka.tv-polska.eu/film/13352-otwarcie-promenady-miedwie",
+      "page": "https://sieja.tv-polska.eu/film/13352-otwarcie-promenady-miedwie",
       "published": "2007-01-01",
       "title": "Otwarcie promenady Miedwie",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-05"
     },
     "13355": {
       "channel": "Powiat Sławieński",
@@ -663,6 +663,19 @@
       "title": "Poznań - 1992r.",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "13359": {
+      "channel": "Słupsk",
+      "checked_ts": 1796456840.0607705,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "13359",
+      "media": "",
+      "page": "https://slupsk.tv-polska.eu/film/13359-slupsk---1994r-",
+      "published": "1994-01-01",
+      "title": "Słupsk - 1994r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "13360": {
       "channel": "Poznań",
@@ -1184,6 +1197,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "13420": {
+      "channel": "Słupsk",
+      "checked_ts": 1796456838.9166362,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "13420",
+      "media": "",
+      "page": "https://slupsk.tv-polska.eu/film/13420-filmowa-panorama-biznesu-woj--slupskiego---1994r-",
+      "published": "1994-01-01",
+      "title": "Filmowa panorama biznesu woj. Słupskiego - 1994r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "13426": {
       "channel": "Dobra Gmina",
       "checked_ts": 1795937060.9669147,
@@ -1391,6 +1417,45 @@
       "title": "Amica Wronki - 1995r.",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "13464": {
+      "channel": "Słupsk",
+      "checked_ts": 1796456837.6612785,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "13464",
+      "media": "",
+      "page": "https://slupsk.tv-polska.eu/film/13464-alka-slupsk---1994r-",
+      "published": "1994-01-01",
+      "title": "Alka Słupsk - 1994r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "13466": {
+      "channel": "Słupsk",
+      "checked_ts": 1796456836.4611247,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "13466",
+      "media": "",
+      "page": "https://slupsk.tv-polska.eu/film/13466-inwest-projekt-slupsk---1994r-",
+      "published": "1994-01-01",
+      "title": "Inwest Projekt Słupsk - 1994r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "13467": {
+      "channel": "Słupsk",
+      "checked_ts": 1796456835.260761,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "13467",
+      "media": "",
+      "page": "https://slupsk.tv-polska.eu/film/13467-scania-kapena---1996r-",
+      "published": "1996-01-01",
+      "title": "Scania Kapena - 1996r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "13469": {
       "channel": "Powiat Stargardzki",
@@ -1719,7 +1784,7 @@
     },
     "13529": {
       "channel": "Słupsk",
-      "checked_ts": 1795744194.4294333,
+      "checked_ts": 1796456834.0613534,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "13529",
@@ -1728,7 +1793,7 @@
       "published": "2010-01-01",
       "title": "Scania Production Słupsk S.A.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "13533": {
       "channel": "Choszczno",
@@ -2408,7 +2473,7 @@
     },
     "13670": {
       "channel": "Sieja",
-      "checked_ts": 1795744081.6151428,
+      "checked_ts": 1796456711.3056054,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13670",
@@ -2417,7 +2482,7 @@
       "published": "2013-01-01",
       "title": "Marianowska historia Męki Pańskiej",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "13671": {
       "channel": "Powiat Drawski",
@@ -2433,17 +2498,17 @@
       "updated": "2026-12-04"
     },
     "13672": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1795711987.214796,
+      "channel": "Sieja",
+      "checked_ts": 1796456719.7085104,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13672",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/13672-dolice",
+      "page": "https://sieja.tv-polska.eu/film/13672-dolice",
       "published": "2013-01-01",
       "title": "Dolice",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-05"
     },
     "13677": {
       "channel": "Powiat Goleniowski",
@@ -2473,7 +2538,7 @@
     },
     "13684": {
       "channel": "Sieja",
-      "checked_ts": 1795744084.0734577,
+      "checked_ts": 1796456718.5574162,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13684",
@@ -2482,24 +2547,24 @@
       "published": "2013-01-01",
       "title": "Gmina Warnice",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "13685": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1795711986.0143976,
+      "channel": "Sieja",
+      "checked_ts": 1796456717.3066602,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13685",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/13685-stare-mlyny",
+      "page": "https://sieja.tv-polska.eu/film/13685-stare-mlyny",
       "published": "2013-01-01",
       "title": "Stare młyny",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-05"
     },
     "13686": {
       "channel": "Sieja",
-      "checked_ts": 1795744082.8174787,
+      "checked_ts": 1796456714.9102921,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13686",
@@ -2508,20 +2573,20 @@
       "published": "2013-01-01",
       "title": "Węgorzyno",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "13688": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1795711984.8131256,
+      "channel": "Sieja",
+      "checked_ts": 1796456716.1052952,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13688",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/13688-nieznane-jeziora",
+      "page": "https://sieja.tv-polska.eu/film/13688-nieznane-jeziora",
       "published": "2013-01-01",
       "title": "Nieznane jeziora",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-05"
     },
     "13690": {
       "channel": "Powiat Szczecinecki",
@@ -2576,17 +2641,17 @@
       "updated": "2026-12-03"
     },
     "13697": {
-      "channel": "Gmina Stargard",
-      "checked_ts": 1795611349.555882,
+      "channel": "Sieja",
+      "checked_ts": 1796456712.5068595,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13697",
-      "media": "https://film.alfatv.pl/~tv/backup_vimeo/357079668.mp4",
-      "page": "https://gminastargard.tv-polska.eu/film/13697-z-biegiem-krapieli",
+      "media": "",
+      "page": "https://sieja.tv-polska.eu/film/13697-z-biegiem-krapieli",
       "published": "2013-01-01",
       "title": "Z biegiem Krąpieli",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-05"
     },
     "13698": {
       "channel": "Powiat Szczecinecki",
@@ -3382,17 +3447,17 @@
       "updated": "2026-12-04"
     },
     "19617": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1795711982.4136713,
+      "channel": "Sieja",
+      "checked_ts": 1796456713.7050214,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "19617",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/19617-sieja-i-kolezenstwo",
+      "page": "https://sieja.tv-polska.eu/film/19617-sieja-i-kolezenstwo",
       "published": "2013-01-01",
       "title": "Sieja i koleżeństwo",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-05"
     },
     "19620": {
       "channel": "Na Rzecz Wybrzeża",
@@ -6100,7 +6165,7 @@
     },
     "497238": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797490.286938,
+      "checked_ts": 1796456845.1388047,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "497238",
@@ -6109,7 +6174,7 @@
       "published": "2020-01-01",
       "title": "Rada Gminy Smodzino - Sesja 2020.10.14",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "497691": {
       "channel": "Czarna Dąbrowka",
@@ -6774,6 +6839,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "514725": {
+      "channel": "Rymań",
+      "checked_ts": 1796456670.151217,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "514725",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/514725-xxv-sesja-rady-gminy-ryman-z-dnia-28-pazdziernika-2021-roku",
+      "published": "2021-01-01",
+      "title": "XXV Sesja Rady Gminy Rymań z dnia 28 października 2021 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "515323": {
       "channel": "Połajewo",
       "checked_ts": 1796282295.0046828,
@@ -6813,6 +6891,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "515992": {
+      "channel": "Rymań",
+      "checked_ts": 1796456668.9455662,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "515992",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/515992-xxvi-sesja-rady-gminy-ryman-z-dnia-25-listopada-2021-roku",
+      "published": "2021-01-01",
+      "title": "XXVI Sesja Rady Gminy Rymań z dnia 25 listopada 2021 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "516134": {
       "channel": "Powiat Żniński",
       "checked_ts": 1796417361.6457686,
@@ -6851,6 +6942,19 @@
       "title": "Sesja XX Rady Gminy w Połajewie",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "517081": {
+      "channel": "Rymań",
+      "checked_ts": 1796456667.7632644,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "517081",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/517081-xxvii-sesja-rady-gminy-ryman-z-dnia-21-grudnia-2021-roku",
+      "published": "2021-01-01",
+      "title": "XXVII Sesja Rady Gminy Rymań z dnia 21 grudnia 2021 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "517189": {
       "channel": "Resko",
@@ -7177,6 +7281,19 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "520710": {
+      "channel": "Rymań",
+      "checked_ts": 1796456666.548984,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "520710",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/520710-xxviii-sesja-rady-gminy-ryman-z-dnia-28-marca-2022-roku",
+      "published": "2022-01-01",
+      "title": "XXVIII Sesja Rady Gminy Rymań z dnia 28 marca 2022 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "520724": {
       "channel": "Cewice",
       "checked_ts": 1795909267.0203693,
@@ -7254,6 +7371,19 @@
       "title": "XXXIII Sesja Rady Gminy Osiek",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "521625": {
+      "channel": "Rymań",
+      "checked_ts": 1796456665.3490827,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "521625",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/521625-xxix-nadzwyczajna-sesja-rady-gminy-ryman-z-dnia-21-kwietnia-2022-roku",
+      "published": "2022-01-01",
+      "title": "XXIX nadzwyczajna Sesja Rady Gminy Rymań z dnia 21 kwietnia 2022 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "521646": {
       "channel": "Powiat Drawski",
@@ -7579,6 +7709,19 @@
       "title": "XX Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "524071": {
+      "channel": "Rymań",
+      "checked_ts": 1796456664.1511333,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "524071",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/524071-xxx-sesja-rady-gminy-ryman-z-dnia-27-czerwca-2022-roku",
+      "published": "2022-01-01",
+      "title": "XXX Sesja Rady Gminy Rymań z dnia 27 czerwca 2022 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "524132": {
       "channel": "Osiek Gmina",
@@ -7944,6 +8087,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "527204": {
+      "channel": "Rymań",
+      "checked_ts": 1796456662.9489067,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "527204",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/527204-xxxi-sesja-rady-gminy-ryman-z-dnia-29-wrzesnia-2022-roku",
+      "published": "2022-01-01",
+      "title": "XXXI Sesja Rady Gminy Rymań z dnia 29 września 2022 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "527240": {
       "channel": "Karnice",
       "checked_ts": 1796026736.3004537,
@@ -8164,6 +8320,19 @@
       "title": "XXLI Sesja Rady Gminy Boleszkowice w dniu 30 czerwca 2022 r.",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "528443": {
+      "channel": "Rymań",
+      "checked_ts": 1796456661.747978,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "528443",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/528443-xxxii-sesja-rady-gminy-ryman-z-dnia-03-listopada-2022-roku",
+      "published": "2022-01-01",
+      "title": "XXXII Sesja Rady Gminy Rymań z dnia 03 listopada 2022 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "528445": {
       "channel": "Boleszkowice",
@@ -8503,6 +8672,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "529704": {
+      "channel": "Rymań",
+      "checked_ts": 1796456659.3453588,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "529704",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/529704-xxxiii-sesja-rady-gminy-ryman-z-dnia-05-grudnia-2022-roku",
+      "published": "2022-01-01",
+      "title": "XXXIII Sesja Rady Gminy Rymań z dnia 05 grudnia 2022 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "529816": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796282004.5624723,
@@ -8567,6 +8749,19 @@
       "title": "Sesja Rady Gminy Karnice 19-12-2022",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "530233": {
+      "channel": "Rymań",
+      "checked_ts": 1796456658.1505034,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "530233",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/530233-xxxiv-sesja-rady-gminy-ryman-z-dnia-19-grudnia-2022-roku",
+      "published": "2022-01-01",
+      "title": "XXXIV Sesja Rady Gminy Rymań z dnia 19 grudnia 2022 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "530253": {
       "channel": "Łanięta",
@@ -8827,6 +9022,19 @@
       "title": "XXXI Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "531173": {
+      "channel": "Rymań",
+      "checked_ts": 1796456656.9488182,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "531173",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/531173-xxxv-sesja-rady-gminy-ryman-z-dnia-24-stycznia-2023-roku",
+      "published": "2023-01-01",
+      "title": "XXXV Sesja Rady Gminy Rymań z dnia 24 stycznia 2023 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "531307": {
       "channel": "Łabiszyn",
@@ -9165,6 +9373,19 @@
       "title": "XLII Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "532634": {
+      "channel": "Rymań",
+      "checked_ts": 1796456655.7487512,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "532634",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/532634-xxxvi-sesja-rady-gminy-ryman-z-dnia-16-marca-2023-roku",
+      "published": "2023-01-01",
+      "title": "XXXVI Sesja Rady Gminy Rymań z dnia 16 marca 2023 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "532736": {
       "channel": "Cewice",
@@ -9920,6 +10141,19 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "534394": {
+      "channel": "Rymań",
+      "checked_ts": 1796456654.5620372,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "534394",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/534394-xxxvii-sesja-rady-gminy-ryman-z-dnia-22-maja-2023-roku",
+      "published": "2023-01-01",
+      "title": "XXXVII Sesja Rady Gminy Rymań z dnia 22 maja 2023 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "534411": {
       "channel": "Recz",
       "checked_ts": 1796417614.9720232,
@@ -9958,6 +10192,19 @@
       "title": "XLV SESJA RADY GMINY W KIERNOZI 24-05-2023",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "534456": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456827.7172618,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "534456",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/534456-transmisja-lvii-sesji-rady-gminy-skape",
+      "published": "2023-01-01",
+      "title": "Transmisja LVII Sesji Rady Gminy Skąpe",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "534510": {
       "channel": "Kamień Pomorski",
@@ -10258,6 +10505,32 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "534972": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456604.9663568,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "534972",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/534972-xliii-sesja-rady-gminy-reczno-dn--13-06-2023-r-",
+      "published": "2023-06-13",
+      "title": "XLIII Sesja Rady Gminy Ręczno dn. 13.06.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "535041": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456826.5007453,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "535041",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/535041-transmisja-lviii-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "Transmisja LVIII posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "535049": {
       "channel": "Powiat Malborski",
       "checked_ts": 1796371124.0846813,
@@ -10349,6 +10622,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "535294": {
+      "channel": "Rymań",
+      "checked_ts": 1796456653.3450856,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "535294",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/535294-xxxviii-sesja-rady-gminy-ryman-z-dnia-22-czerwca-2023-roku",
+      "published": "2023-01-01",
+      "title": "XXXVIII Sesja Rady Gminy Rymań z dnia 22 czerwca 2023 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "535300": {
       "channel": "Osina",
       "checked_ts": 1796282137.7722929,
@@ -10400,6 +10686,19 @@
       "title": "XLIX Sesja Rady Miejskiej w Dobrej",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "535407": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456603.7724276,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "535407",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/535407-xliv-sesja-rady-gminy-reczno-dn--27-06-2023-r-",
+      "published": "2023-06-27",
+      "title": "XLIV Sesja Rady Gminy Ręczno dn. 27.06.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "535416": {
       "channel": "Kiernozia",
@@ -10479,6 +10778,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "535544": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456795.0407317,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "535544",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/535544-sesja-rady-gminy-siemysl-2023-06-29",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2023.06.29",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "535556": {
       "channel": "Połajewo",
       "checked_ts": 1796282276.9848332,
@@ -10518,6 +10830,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "535620": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456637.6779978,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "535620",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/535620-liii--sesja-rady-gminy-rogowo-z-dnia-29-06-2023-r-",
+      "published": "2023-06-29",
+      "title": "LIII  Sesja Rady Gminy Rogowo z dnia 29.06.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "535632": {
       "channel": "Powiat Drawski",
       "checked_ts": 1796370986.6741595,
@@ -10543,6 +10868,19 @@
       "title": "XLIV sesja VIII kadencji",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "535727": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456825.3018608,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "535727",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/535727-transmisja-lix-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "Transmisja LIX posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "535740": {
       "channel": "Rąbino",
@@ -10674,6 +11012,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "536054": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456602.5650992,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "536054",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/536054-xlv-sesja-rady-gminy-reczno-dn--25-07-2023-r-",
+      "published": "2023-07-25",
+      "title": "XLV Sesja Rady Gminy Ręczno dn. 25.07.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "536055": {
       "channel": "Osiek Gmina",
       "checked_ts": 1796282088.562345,
@@ -10739,6 +11090,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "536125": {
+      "channel": "Rymań",
+      "checked_ts": 1796456652.1469855,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "536125",
+      "media": "",
+      "page": "https://ryman.tv-polska.eu/film/536125-xxxix-sesja-rady-gminy-ryman-z-dnia-28-lipca-2023-roku",
+      "published": "2023-01-01",
+      "title": "XXXIX Sesja Rady Gminy Rymań z dnia 28 lipca 2023 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "536154": {
       "channel": "Łanięta",
       "checked_ts": 1795612339.137608,
@@ -10751,6 +11115,19 @@
       "title": "LXII Sesja Rady Gminy Łanięta, powiat kutnowski - 31.07.2023 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "536240": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456793.844727,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "536240",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/536240-sesja-rady-gminy-siemysl-2023-08-03",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2023.08.03",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "536304": {
       "channel": "Dygowo",
@@ -10790,6 +11167,19 @@
       "title": "L Sesja Rady Gminy Gniewino",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "536333": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456824.102439,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "536333",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/536333-transmisja-lx-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "Transmisja LX posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "536364": {
       "channel": "Manowo",
@@ -10973,6 +11363,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "536685": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456792.6428564,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "536685",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/536685-sesja-rady-gminy-siemysl-2023-08-29",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2023.08.29",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "536688": {
       "channel": "Międzychód",
       "checked_ts": 1796178302.081371,
@@ -11050,6 +11453,19 @@
       "title": "Nadzwyczajna sesja Rady Gminy 30.08.2023",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "536722": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456822.8986084,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "536722",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/536722-transmisja-lxi-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "Transmisja LXI posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "536745": {
       "channel": "Kamień Krajeński",
@@ -11207,6 +11623,19 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "536847": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456762.1990836,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "536847",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/536847-liv-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LIV sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "536905": {
       "channel": "Gniewoszów",
       "checked_ts": 1795984223.32515,
@@ -11274,7 +11703,7 @@
     },
     "536954": {
       "channel": "Rymań",
-      "checked_ts": 1795744040.8159451,
+      "checked_ts": 1796456650.945246,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "536954",
@@ -11283,7 +11712,7 @@
       "published": "2023-01-01",
       "title": "XL Sesja Rady Gminy Rymań z dnia 08 września 2023 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "536982": {
       "channel": "Lewin Kłodzki",
@@ -11297,6 +11726,19 @@
       "title": "LV Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "537016": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456636.4760966,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "537016",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/537016-liv--sesja-rady-gminy-rogowo-z-dnia-12-09-2023",
+      "published": "2023-09-12",
+      "title": "LIV  Sesja Rady Gminy Rogowo z dnia 12.09.2023",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "537017": {
       "channel": "Lębork",
@@ -11376,6 +11818,32 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "537119": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456876.3556664,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "537119",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/537119-sesja-rady-gminy-smoldzino--2023-06-27",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino -2023.06.27",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "537120": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456875.1353254,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "537120",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/537120-sesja-rady-gminy-smoldzino--2023-09-07",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2023.09.07",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "537121": {
       "channel": "Maszewo",
       "checked_ts": 1796090669.7340555,
@@ -11414,6 +11882,19 @@
       "title": "LI Sesja Rady Miejskiej w Dobrej",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "537211": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456601.3657799,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "537211",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/537211-xlvi-sesja-rady-gminy-reczno-dn--19-09-2023-r-",
+      "published": "2023-09-19",
+      "title": "XLVI Sesja Rady Gminy Ręczno dn. 19.09.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "537227": {
       "channel": "Choszczno",
@@ -11518,6 +11999,19 @@
       "title": "LV Sesja Rady Gminy Gorzkowice",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "537330": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456791.4394507,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "537330",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/537330-sesja-rady-gminy-siemysl-2023-09-27",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2023.09.27",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "537336": {
       "channel": "Gniewino",
@@ -11700,6 +12194,19 @@
       "title": "LXIV Sesja Rady Gminy Łanięta, powiat kutnowski - 26.09.2023 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "537424": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456760.9968302,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "537424",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/537424-lv-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LV sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "537441": {
       "channel": "Bielice",
@@ -12000,6 +12507,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "538012": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456821.703563,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "538012",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/538012-transmisja-lxii-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023-",
+      "published": "2023-01-01",
+      "title": "Transmisja LXII posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "538044": {
       "channel": "Manowo",
       "checked_ts": 1796090601.846017,
@@ -12104,6 +12624,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "538126": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456635.2805593,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "538126",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/538126-lv-sesja-rady-gminy-rogowo-z-dnia-30-10-2023-r-",
+      "published": "2023-10-30",
+      "title": "LV Sesja Rady Gminy Rogowo z dnia 30.10.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "538137": {
       "channel": "Osina",
       "checked_ts": 1796282134.1700606,
@@ -12142,6 +12675,19 @@
       "title": "XLI Nadzwyczajna Sesja Rady Gminy Osina cz.2",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "538141": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456790.2420754,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "538141",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/538141-sesja-rady-gminy-siemysl-2023-10-30",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2023.10.30",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "538145": {
       "channel": "Czerwin",
@@ -12364,6 +12910,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "538342": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456600.1678185,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "538342",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/538342-xlvii-sesja-rady-gminy-reczno-dn--08-11-2023-r-",
+      "published": "2023-11-08",
+      "title": "XLVII Sesja Rady Gminy Ręczno dn. 08.11.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "538358": {
       "channel": "Powiat Drawski",
       "checked_ts": 1796370981.8717823,
@@ -12441,6 +13000,19 @@
       "title": "LIII.2023 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "538380": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456759.794871,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "538380",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/538380-lvi-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LVI sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "538407": {
       "channel": "Lewin Kłodzki",
@@ -12793,6 +13365,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "538857": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456758.5929708,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "538857",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/538857-lvii-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LVII sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "538868": {
       "channel": "Przasnysz",
       "checked_ts": 1796417400.1092963,
@@ -12845,6 +13430,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "538885": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456634.0723307,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "538885",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/538885-lvi-sesja-rady-gminy-rogowo-z-dnia-29-11-2023-r-",
+      "published": "2023-11-29",
+      "title": "LVI Sesja Rady Gminy Rogowo z dnia 29.11.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "538886": {
       "channel": "Stepnica",
       "checked_ts": 1795797665.9223127,
@@ -12870,6 +13468,19 @@
       "title": "LIV.2023 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "538903": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456820.5016112,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "538903",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/538903-transmisja-lxiii-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "Transmisja LXIII posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "538905": {
       "channel": "Kamień Krajeński",
@@ -13026,6 +13637,19 @@
       "title": "LXIV Sesja Rady Powiatu",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "539006": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456789.0415576,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "539006",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/539006-sesja-rady-gminy-siemysl-2023-12-04",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2023.12.04",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "539039": {
       "channel": "Brusy",
@@ -13224,7 +13848,7 @@
     },
     "539248": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744049.2167983,
+      "checked_ts": 1796456678.6244512,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "539248",
@@ -13233,7 +13857,7 @@
       "published": "2023-01-01",
       "title": "Promocja książki  „Gmina Rzeczenica 1990 - 2020 fakty – wydarzenia – ludzie”,  autorstwa Hanny i Lecha Zwolińskich.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "539249": {
       "channel": "Dziwnów",
@@ -13286,6 +13910,19 @@
       "title": "Sesja Rady Gminy Karnice 14.12.2023",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "539314": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456787.8408537,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "539314",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/539314-sesja-rady-gminy-siemysl-2023-12-15",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2023.12.15",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "539334": {
       "channel": "Przelewice",
@@ -13365,6 +14002,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "539362": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456819.3048515,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "539362",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/539362-transmisja-lxiv-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "Transmisja LXIV posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "539369": {
       "channel": "Przasnysz",
       "checked_ts": 1796417398.9132748,
@@ -13430,6 +14080,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "539425": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456632.8738477,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "539425",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/539425-lvii-sesja-rady-gminy-rogowo-z-dnia-20-12-2023r-",
+      "published": "2023-01-01",
+      "title": "LVII Sesja Rady Gminy Rogowo z dnia 20.12.2023r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "539428": {
       "channel": "Myślibórz",
       "checked_ts": 1795614975.9889736,
@@ -13494,6 +14157,19 @@
       "title": "XLVIII Sesja Rady Gminy Osiek",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "539499": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456757.3939588,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "539499",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/539499-lviii-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LVIII sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "539505": {
       "channel": "Miasto Leżajsk",
@@ -13638,6 +14314,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "539579": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456598.968878,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "539579",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/539579-xlviii-sesja-rady-gminy-reczno-dn--21-12-2023-r-",
+      "published": "2023-12-21",
+      "title": "XLVIII Sesja Rady Gminy Ręczno dn. 21.12.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "539586": {
       "channel": "Powiat Łódzki Wschodni",
       "checked_ts": 1796371090.4845865,
@@ -13689,6 +14378,32 @@
       "title": "XLIV Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "539601": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456873.9374688,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "539601",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/539601-sesja-rady-gminy-smoldzino--2023-11-23",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2023.11.23",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "539602": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456872.739099,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "539602",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/539602-sesja-rady-gminy-smoldzino--2023-10-26",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2023.10.26",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "539603": {
       "channel": "Połajewo",
@@ -14210,6 +14925,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "539974": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456786.6419492,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "539974",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/539974-sesja-rady-gminy-siemysl-2024-01-12",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.01.12",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "539983": {
       "channel": "Rymań",
       "checked_ts": 1795744036.0126274,
@@ -14509,6 +15237,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "540268": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456816.9024825,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "540268",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/540268-transmisja-lxv-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2024-01-01",
+      "title": "Transmisja LXV posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "540277": {
       "channel": "Łanięta",
       "checked_ts": 1795612330.735559,
@@ -14639,6 +15380,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "540366": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456756.1953967,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "540366",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/540366-lix-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LIX sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "540382": {
       "channel": "Lewin Kłodzki",
       "checked_ts": 1796090419.3465967,
@@ -14703,6 +15457,19 @@
       "title": "Gmina Barcin | Tutaj jestem, tutaj żyję | ODC.2",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "540423": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456597.7675164,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "540423",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/540423-xlix-sesja-rady-gminy-reczno-dn--01-02-2024-r-",
+      "published": "2024-02-01",
+      "title": "XLIX Sesja Rady Gminy Ręczno dn. 01.02.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "540435": {
       "channel": "Deszczno",
@@ -15198,6 +15965,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "540903": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456631.6743724,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "540903",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/540903-lviii-sesja-rady-gminy-rogowo-z-dnia-30-01-2024-r-",
+      "published": "2024-01-30",
+      "title": "LVIII Sesja Rady Gminy Rogowo z dnia 30.01.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "540905": {
       "channel": "Powiat Żniński",
       "checked_ts": 1795712066.4303737,
@@ -15223,6 +16003,19 @@
       "title": "LX Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "540966": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456596.5642219,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "540966",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/540966-l-sesja-rady-gminy-reczno-dn--28-02-2024-r-",
+      "published": "2024-02-28",
+      "title": "L Sesja Rady Gminy Ręczno dn. 28.02.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "540969": {
       "channel": "Przelewice",
@@ -15289,6 +16082,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "541023": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456784.2389452,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541023",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/541023-sesja-rady-gminy-siemysl-2024-02-29",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.02.29",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "541040": {
       "channel": "Marianowo",
       "checked_ts": 1796090626.1099806,
@@ -15354,6 +16160,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "541075": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456815.6990774,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "541075",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/541075-transmisja-lxvi-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2024-01-01",
+      "title": "Transmisja LXVI posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "541080": {
       "channel": "Mielno",
       "checked_ts": 1796178200.4596078,
@@ -15405,6 +16224,19 @@
       "title": "LXX Sesja Rady Gminy Kobylanka – 29.02.2024",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "541122": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456630.4768798,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541122",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/541122-lix-sesja-rady-gminy-rogowo-z-dnia-27-02-2024r-",
+      "published": "2024-01-01",
+      "title": "LIX Sesja Rady Gminy Rogowo z dnia 27.02.2024r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "541127": {
       "channel": "Krzynowłoga Mała",
@@ -15483,6 +16315,19 @@
       "title": "LXI Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "541143": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456754.9910755,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "541143",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/541143-lx-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LX sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "541158": {
       "channel": "Zwierzyn",
@@ -15679,6 +16524,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "541346": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456814.505597,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "541346",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/541346-transmisja-lxvii-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2024-01-01",
+      "title": "Transmisja LXVII posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "541398": {
       "channel": "Gmina Miejska Szczytno",
       "checked_ts": 1795937332.5083451,
@@ -15861,6 +16719,19 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "541606": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456783.0415053,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541606",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/541606-sesja-rady-gminy-siemysl-2024-03-22",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.03.22",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "541620": {
       "channel": "Kiernozia",
       "checked_ts": 1796026795.1020904,
@@ -15964,6 +16835,19 @@
       "title": "Sesja Rady Miejskiej Turku  26 luty 2024 część 1",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "541705": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456629.2965066,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541705",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/541705-lx-sesja-rady-gminy-rogowo-z-dnia-26-03-2024-r-",
+      "published": "2024-03-26",
+      "title": "LX Sesja Rady Gminy Rogowo z dnia 26.03.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "541707": {
       "channel": "Kamień Krajeński",
@@ -16160,6 +17044,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "541795": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456594.1634424,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541795",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/541795-li-sesja-rady-gminy-reczno-dn--26-03-2024-r-",
+      "published": "2024-03-26",
+      "title": "LI Sesja Rady Gminy Ręczno dn. 26.03.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "541797": {
       "channel": "Nowe Miasto Lubawskie",
       "checked_ts": 1795615022.7943535,
@@ -16224,6 +17121,19 @@
       "title": "LVI sesja Rady Miejskiej w Kamieniu Pomorskim",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "541822": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456781.8396277,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "541822",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/541822-sesja-rady-gminy-siemysl-2024-03-29",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.03.29",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "541823": {
       "channel": "Osina",
@@ -16355,6 +17265,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "541889": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456813.29911,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "541889",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/541889-transmisja-lxviii-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
+      "published": "2024-01-01",
+      "title": "Transmisja LXVIII posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "541907": {
       "channel": "Jastarnia",
       "checked_ts": 1795984474.134174,
@@ -16367,6 +17290,19 @@
       "title": "LXXIV nadzywczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "541935": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456753.7946663,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "541935",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/541935-lxi-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXI sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "541955": {
       "channel": "Osiek Gmina",
@@ -16667,6 +17603,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "542290": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456751.3940225,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "542290",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/542290-lxii-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXII sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "542292": {
       "channel": "Międzychód",
       "checked_ts": 1796178294.8759642,
@@ -16732,6 +17681,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "542349": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456626.8782313,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542349",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/542349-lxi-sesja-rady-gminy-rogowo-z-dnia-25-04-2024r--zwolana-w-trybie-nadzwyczajnym-",
+      "published": "2024-01-01",
+      "title": "LXI Sesja Rady Gminy Rogowo z dnia 25.04.2024r (zwołana w trybie nadzwyczajnym)",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "542352": {
       "channel": "Studzienice",
       "checked_ts": 1795797727.2279966,
@@ -16770,6 +17732,84 @@
       "title": "LXXIV sesja Rady Powiatu Nowosolskiego VI kadencji",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "542370": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456871.535118,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542370",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/542370-sesja-rady-gminy-smoldzino--2023-10-26",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2023.10.26",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "542371": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456870.3370981,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542371",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/542371-sesja-rady-gminy-smoldzino--2023-11-23",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2023.11.23",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "542372": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456869.1373243,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542372",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/542372-sesja-rady-gminy-smoldzino--2023-12-28",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2023.12.28",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "542373": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456867.9351437,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542373",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/542373-sesja-rady-gminy-smoldzino--2024-01-25",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2024.01.25",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "542374": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456865.5373855,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542374",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/542374-sesja-rady-gminy-smoldzino--2024-02-19",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2024.02.19",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "542375": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456864.3338826,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542375",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/542375-sesja-rady-gminy-smoldzino--2024-03-28",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2024.03.28",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "542376": {
       "channel": "Kępice",
@@ -16992,6 +18032,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "542538": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456750.1902475,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "542538",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/542538-lxiii-nadzwyczajna-sesja-rady-gminy-siekierczyn-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXIII nadzwyczajna sesja Rady Gminy Siekierczyn VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "542539": {
       "channel": "Przasnysz",
       "checked_ts": 1796417394.123311,
@@ -17044,6 +18097,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "542550": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456812.0992684,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "542550",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/542550-transmisja-i-posiedzenia-rady-gminy-skape-w-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "Transmisja I posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "542554": {
       "channel": "Gorzkowice",
       "checked_ts": 1795984255.8639112,
@@ -17057,6 +18123,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "542555": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456625.6751988,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542555",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/542555-i-sesja-rady-gminy-rogowo-z-dnia-06-05-2024-r-",
+      "published": "2024-05-06",
+      "title": "I Sesja Rady Gminy Rogowo z dnia 06.05.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "542557": {
       "channel": "Ilowo Osada",
       "checked_ts": 1795984317.493576,
@@ -17069,6 +18148,19 @@
       "title": "I Sesja Rady Gminy Iłowo-Osada z dnia 06.05.2024",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "542558": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456780.642199,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542558",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/542558-sesja-rady-gminy-siemysl-2024-05-06",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.05.06",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "542561": {
       "channel": "Łanięta",
@@ -17304,6 +18396,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "542595": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456592.9673948,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542595",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/542595-i-sesja-rady-gminy-reczno-dn--06-05-2024-r-",
+      "published": "2024-05-06",
+      "title": "I Sesja Rady Gminy Ręczno dn. 06.05.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "542599": {
       "channel": "Powiat Kutnowski",
       "checked_ts": 1796371048.4767778,
@@ -17524,6 +18629,19 @@
       "title": "I Sesja Rady Miejskiej w Miastku 07.05.2024",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "542642": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456748.993604,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "542642",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/542642-i-sesja-rady-gminy-siekierczyn-ix-kadencji",
+      "published": "2024-01-01",
+      "title": "I sesja Rady Gminy Siekierczyn IX kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "542643": {
       "channel": "Dolice",
@@ -17746,6 +18864,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "542759": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456779.439401,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542759",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/542759-sesja-rady-gminy-siemysl-2024-05-13",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.05.13",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "542763": {
       "channel": "Osina",
       "checked_ts": 1796282123.370908,
@@ -17928,6 +19059,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "542820": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456624.475535,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "542820",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/542820-ii-sesja-rady-gminy-rogowo-z-dnia-14-05-2024-r--",
+      "published": "2024-05-14",
+      "title": "II Sesja Rady Gminy Rogowo z dnia 14.05.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "542825": {
       "channel": "Ilowo Osada",
       "checked_ts": 1795984316.2915752,
@@ -18070,6 +19214,19 @@
       "title": "II Sesja Rady Miejskiej w Miastku 17.05.2024",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "542896": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456810.8973167,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "542896",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/542896-transmisja-ii-posiedzenia-rady-gminy-skape-w-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "Transmisja II posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "542897": {
       "channel": "Marianowo",
@@ -18422,6 +19579,32 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "543054": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456708.6298687,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "543054",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/543054-ii-sesja-rady-gminy-rzeczenica---22-maja-2024-roku",
+      "published": "2024-01-01",
+      "title": "II Sesja Rady Gminy Rzeczenica - 22 maja 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "543055": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456747.7909522,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "543055",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/543055-ii-sesja-rady-gminy-siekierczyn-ix-kadencji",
+      "published": "2024-01-01",
+      "title": "II sesja Rady Gminy Siekierczyn IX kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "543062": {
       "channel": "Powiat Szczecinecki",
       "checked_ts": 1796417330.0651429,
@@ -18577,6 +19760,19 @@
       "title": "II sesja Rady Powiatu Nowosolskiego VII kadencji",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "543150": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456809.6983633,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "543150",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/543150-transmisja-iii-posiedzenia-rady-gminy-skape-w-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "Transmisja III posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "543172": {
       "channel": "Boleszkowice",
@@ -19111,6 +20307,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "543359": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456908.7388136,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "543359",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/543359-2--sesja-rady-miejskiej-w-sobotce-kadencji-2024-2029-w-dniu-03-czerwca-2024-roku",
+      "published": "2024-01-01",
+      "title": "2. Sesja Rady Miejskiej w Sobótce kadencji 2024-2029 w dniu 03 czerwca 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "543360": {
       "channel": "Powiat Szczecinecki",
       "checked_ts": 1796417328.8619344,
@@ -19280,6 +20489,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "543463": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456623.2731566,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "543463",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/543463-iii-sesja-rady-gminy-rogowo-z-dnia-28-05-2024r-",
+      "published": "2024-01-01",
+      "title": "III Sesja Rady Gminy Rogowo z dnia 28.05.2024r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "543469": {
       "channel": "Rewal",
       "checked_ts": 1795743913.6073403,
@@ -19357,6 +20579,19 @@
       "title": "III Sesja Rady Gminy Dygowo z dnia 7 czerwca 2024 roku",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "543570": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456746.5949328,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "543570",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/543570-iii-nadzwyczajna-sesja-rady-gminy-siekierczyn-ix-kadencji",
+      "published": "2024-01-01",
+      "title": "III nadzwyczajna sesja Rady Gminy Siekierczyn IX kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "543581": {
       "channel": "Iłów",
@@ -19761,6 +20996,32 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "543823": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456707.4405324,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "543823",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/543823-iii-sesja-rady-gminy-rzeczenica---19-czerwca-2024-roku",
+      "published": "2024-01-01",
+      "title": "III Sesja Rady Gminy Rzeczenica - 19 czerwca 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "543845": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456778.2456245,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "543845",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/543845-sesja-rady-gminy-siemysl-2024-06-20",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.06.20",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "543848": {
       "channel": "Miastko",
       "checked_ts": 1796090702.1370542,
@@ -20112,6 +21373,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "543999": {
+      "channel": "Skąpe",
+      "checked_ts": 1796456808.5039473,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "543999",
+      "media": "",
+      "page": "https://skape.tv-polska.eu/film/543999-transmisja-iv-posiedzenia-rady-gminy-skape-w-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "Transmisja IV posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "544000": {
       "channel": "Dobra Gmina",
       "checked_ts": 1795937075.366028,
@@ -20358,6 +21632,19 @@
       "title": "III sesja IX kadencji",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "544067": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456706.2277193,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544067",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/544067-iv-sesja-rady-gminy-rzeczenica---26-czerwca-2024-roku",
+      "published": "2024-01-01",
+      "title": "IV Sesja Rady Gminy Rzeczenica - 26 czerwca 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "544073": {
       "channel": "Boleszkowice",
@@ -20619,6 +21906,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "544158": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456705.0272024,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544158",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/544158-50-lecie-osp-pienieznica---29-czerwca-2024-r-",
+      "published": "2024-01-01",
+      "title": "50-lecie OSP Pieniężnica - 29 czerwca 2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "544162": {
       "channel": "Krzynowłoga Mała",
       "checked_ts": 1796026966.6466181,
@@ -20722,6 +22022,32 @@
       "title": "IV Sesja Rady Miejskiej w Olszynie - IX kadencja nadzwyczajna",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "544257": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456907.5458422,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "544257",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/544257-3--sesja-rady-miejskiej-w-sobotce-w-dniu-27-czerwca-2024-roku",
+      "published": "2024-01-01",
+      "title": "3. sesja Rady Miejskiej w Sobótce w dniu 27 czerwca 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "544258": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456622.0734782,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544258",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/544258-iv-sesja-rady-gminy-rogowo-z-dnia-28-06-2024r--",
+      "published": "2024-01-01",
+      "title": "IV Sesja Rady Gminy Rogowo z dnia 28.06.2024r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "544261": {
       "channel": "Międzychód",
@@ -20996,6 +22322,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "544409": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456591.7644622,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544409",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/544409-ii-sesja-rady-gminy-reczno-dn--26-06-2024-r-",
+      "published": "2024-06-26",
+      "title": "II Sesja Rady Gminy Ręczno dn. 26.06.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "544437": {
       "channel": "Krokowa",
       "checked_ts": 1796026945.9085245,
@@ -21243,6 +22582,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "544637": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456703.8264167,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544637",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/544637-v-sesja-rady-gminy-rzeczenica---24-lipca-2024-roku",
+      "published": "2024-01-01",
+      "title": "V Sesja Rady Gminy Rzeczenica - 24 lipca 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "544663": {
       "channel": "Miastko",
       "checked_ts": 1796090700.9313838,
@@ -21269,6 +22621,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "544706": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456906.3384829,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "544706",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/544706-4--sesja-rady-miejskiej-w-sobotce-w-dniu-27-czerwca-2024-roku--cz--1-z-2-",
+      "published": "2024-01-01",
+      "title": "4. sesja Rady Miejskiej w Sobótce w dniu 27 czerwca 2024 roku (cz. 1 z 2)",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "544710": {
       "channel": "Miasto Leżajsk",
       "checked_ts": 1796178123.3632483,
@@ -21294,6 +22659,19 @@
       "title": "V Sesja Rady Miejskiej w Leżajsku - nadzwyczajna (29.07.2024)",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "544715": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456745.3912206,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "544715",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/544715-iv-sesja-rady-gminy-siekierczyn-ix-kadencji",
+      "published": "2024-01-01",
+      "title": "IV sesja Rady Gminy Siekierczyn IX kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "544726": {
       "channel": "Gniewoszów",
@@ -21464,6 +22842,32 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "544871": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456905.1391253,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "544871",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/544871-4--sesja-rady-miejskiej-w-sobotce-w-dniu-27-czerwca-2024-roku--cz--2-z-2-",
+      "published": "2024-01-01",
+      "title": "4. sesja Rady Miejskiej w Sobótce w dniu 27 czerwca 2024 roku (cz. 2 z 2)",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "544880": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456590.5674424,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "544880",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/544880-iii-sesja-rady-gminy-reczno-dn--07-08-2024-r-",
+      "published": "2024-08-07",
+      "title": "III Sesja Rady Gminy Ręczno dn. 07.08.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "544896": {
       "channel": "Ilowo Osada",
       "checked_ts": 1795984309.103941,
@@ -21554,6 +22958,19 @@
       "title": "Sesja Nr VII Rady Miejskiej w Dziwnowie",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "545072": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456702.640372,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545072",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/545072-vi-sesja-rady-gminy-rzeczenica---21-sierpnia-2024-roku",
+      "published": "2024-01-01",
+      "title": "VI Sesja Rady Gminy Rzeczenica - 21 sierpnia 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "545077": {
       "channel": "Cisna",
@@ -21802,6 +23219,19 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "545260": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456589.364369,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545260",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/545260-iv-nadzwyczajna-sesja-rady-gminy-reczno-dn--30-08-2024-r-",
+      "published": "2024-08-30",
+      "title": "IV Nadzwyczajna Sesja Rady Gminy Ręczno dn. 30.08.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "545267": {
       "channel": "Barwice",
       "checked_ts": 1795880033.5990605,
@@ -21892,6 +23322,19 @@
       "title": "Sesja Rady Gminy Karnice 30.08.2024",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "545309": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456777.0385559,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545309",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/545309-sesja-rady-gminy-siemysl-2024-08-30",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.08.30",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "545313": {
       "channel": "Puck Gmina",
@@ -22038,7 +23481,7 @@
     },
     "545413": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744048.0167732,
+      "checked_ts": 1796456677.4254282,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "545413",
@@ -22047,7 +23490,7 @@
       "published": "2024-01-01",
       "title": "\"Wspomnienia z Przeszłości\" -  Absolwenci Szkoły Podstawowej w Pieniężnicy, do rocznika 1970.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "545436": {
       "channel": "Banie",
@@ -22243,6 +23686,19 @@
       "title": "VI zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "545687": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456620.8742785,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545687",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/545687-v-sesja-rady-gminy-rogowo-z-dnia-17-09-2024r",
+      "published": "2024-01-01",
+      "title": "V Sesja Rady Gminy Rogowo z dnia 17.09.2024r",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "545699": {
       "channel": "Powiat Żniński",
@@ -22738,6 +24194,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "545923": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456903.9402955,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "545923",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/545923-nadzwyczajna-5--sesja-rady-miejskiej-w-sobotce-w-dniu-23-wrzesnia-2024-roku",
+      "published": "2024-01-01",
+      "title": "Nadzwyczajna 5. sesja Rady Miejskiej w Sobótce w dniu 23 września 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "545932": {
       "channel": "Stepnica",
       "checked_ts": 1795797658.72223,
@@ -22933,6 +24402,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "545980": {
+      "channel": "Siemyśl",
+      "checked_ts": 1796456775.8549275,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "545980",
+      "media": "",
+      "page": "https://siemysl.tv-polska.eu/film/545980-sesja-rady-gminy-siemysl-2024-09-26",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Siemyśl 2024.09.26",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "545986": {
       "channel": "Kobylanka",
       "checked_ts": 1796026816.978974,
@@ -23036,6 +24518,19 @@
       "title": "VII Sesja Rady Gminy z dnia 24.09.2024r.",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "546028": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456701.4284592,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546028",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/546028-vii-sesja-rady-gminy-rzeczenica---25-wrzesnia-2024-roku",
+      "published": "2024-01-01",
+      "title": "VII Sesja Rady Gminy Rzeczenica - 25 września 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "546030": {
       "channel": "Dygowo",
@@ -23193,6 +24688,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "546065": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456588.1669896,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546065",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/546065-v-sesja-rady-gminy-reczno-dn--30-09-2024-r-",
+      "published": "2024-09-30",
+      "title": "V Sesja Rady Gminy Ręczno dn. 30.09.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "546067": {
       "channel": "Marianowo",
       "checked_ts": 1795612473.5513105,
@@ -23218,6 +24726,32 @@
       "title": "VII Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "546073": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456902.7424078,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "546073",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/546073-6--sesja-rady-miejskiej-w-sobotce-w-dniu-30-wrzesnia-2024-roku",
+      "published": "2024-01-01",
+      "title": "6. sesja Rady Miejskiej w Sobótce w dniu 30 września 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "546080": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456744.1932776,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "546080",
+      "media": "",
+      "page": "https://siekierczyn.tv-polska.eu/film/546080-v-sesja-rady-gminy-siekierczyn-ix-kadencji",
+      "published": "2024-01-01",
+      "title": "V sesja Rady Gminy Siekierczyn IX kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "546082": {
       "channel": "Powiat Człuchowski",
@@ -23270,6 +24804,84 @@
       "title": "VI sesja Rady Miejskiej w Mogilnie",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "546131": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456863.1341288,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "546131",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/546131-sesja-rady-gminy-smoldzino--2023-10-26",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2023.10.26",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "546132": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456861.9314191,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "546132",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/546132-sesja-rady-gminy-smoldzino--2023-11-23",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2023.11.23",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "546133": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456860.7350252,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "546133",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/546133-sesja-rady-gminy-smoldzino-2023-12-28",
+      "published": "2023-01-01",
+      "title": "Sesja Rady Gminy Smołdzino 2023.12.28",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "546135": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456859.5334928,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "546135",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/546135-sesja-rady-gminy-smoldzino--2024-01-25",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2024.01.25",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "546136": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456858.3348083,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "546136",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/546136-sesja-rady-gminy-smoldzino--2024-02-19",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2024.02.19",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "546137": {
+      "channel": "Smołdzino",
+      "checked_ts": 1796456857.1323671,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "546137",
+      "media": "",
+      "page": "https://smoldzino.tv-polska.eu/film/546137-sesja-rady-gminy-smoldzino--2024-03-28",
+      "published": "2024-01-01",
+      "title": "Sesja Rady Gminy Smołdzino- 2024.03.28",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "546143": {
       "channel": "Smołdzino",
@@ -23374,6 +24986,19 @@
       "title": "IV Sesja Rady Gminy Studzienice - nadzwyczajna (kadencja 2024 -2029)",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "546177": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456619.6712387,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546177",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/546177-vi--zwolanie-w-trybie-nadzwyczajnym--sesja-rady-gminy-rogowo-z-dnia-03-10-2024r",
+      "published": "2024-01-01",
+      "title": "VI (zwołanie w trybie nadzwyczajnym) Sesja Rady Gminy Rogowo z dnia 03.10.2024r",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "546185": {
       "channel": "Powiat Kutnowski",
@@ -23481,7 +25106,7 @@
     },
     "546284": {
       "channel": "Siekierczyn",
-      "checked_ts": 1795744123.624982,
+      "checked_ts": 1796456742.988604,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "546284",
@@ -23490,7 +25115,7 @@
       "published": "2024-01-01",
       "title": "VI nadzwyczajna sesja Rady Gminy Siekierczyn IX kadencji",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "546289": {
       "channel": "Dziwnów",
@@ -24194,6 +25819,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "546770": {
+      "channel": "Rogowo pow. Źniński",
+      "checked_ts": 1796456618.4723878,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546770",
+      "media": "",
+      "page": "https://rogowopaluki.tv-polska.eu/film/546770-vii-sesja-rady-gminy-z-dnia-29-10-2024r-",
+      "published": "2024-01-01",
+      "title": "VII Sesja Rady Gminy z dnia 29.10.2024r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "546771": {
       "channel": "Dygowo",
       "checked_ts": 1795611195.4407418,
@@ -24402,6 +26040,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "546837": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456699.0254447,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546837",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/546837-viii-sesja-rady-gminy-rzeczenica---30-pazdziernika-2024-roku",
+      "published": "2024-01-01",
+      "title": "VIII Sesja Rady Gminy Rzeczenica - 30 października 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "546849": {
       "channel": "Kamień Krajeński",
       "checked_ts": 1795611807.6444433,
@@ -24571,6 +26222,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "546896": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456901.5389864,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "546896",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/546896-7--sesja-rady-miejskiej-w-sobotce-w-dniu-30-pazdziernika-2024-roku",
+      "published": "2024-01-01",
+      "title": "7. sesja Rady Miejskiej w Sobótce w dniu 30 października 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "546903": {
       "channel": "Żnin",
       "checked_ts": 1795879842.7421656,
@@ -24674,6 +26338,19 @@
       "title": "X nadzwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "546974": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456586.9653385,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "546974",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/546974-vi-sesja-rady-gminy-reczno-dn--06-11-2024-r-",
+      "published": "2024-11-06",
+      "title": "VI Sesja Rady Gminy Ręczno dn. 06.11.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "546980": {
       "channel": "Żukowo",
@@ -25351,6 +27028,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "547457": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456697.8300898,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "547457",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/547457-ix-sesja-rady-gminy-rzeczenica---27-listopada-2024-roku",
+      "published": "2024-01-01",
+      "title": "IX Sesja Rady Gminy Rzeczenica - 27 listopada 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "547462": {
       "channel": "Kamień Krajeński",
       "checked_ts": 1795611806.4471695,
@@ -25597,6 +27287,19 @@
       "title": "Gmina Barcin | VIII sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "547520": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456900.3397913,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "547520",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/547520-8--sesja-rady-miejskiej-w-sobotce-w-dniu-28-11-2024",
+      "published": "2024-11-28",
+      "title": "8. sesja Rady Miejskiej w Sobótce w dniu 28.11.2024",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "547529": {
       "channel": "Wicko",
@@ -25936,6 +27639,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "547691": {
+      "channel": "Ręczno",
+      "checked_ts": 1796456585.7666814,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "547691",
+      "media": "",
+      "page": "https://reczno.tv-polska.eu/film/547691-vii-sesja-rady-gminy-reczno-dn--04-12-2024-r-",
+      "published": "2024-12-04",
+      "title": "VII Sesja Rady Gminy Ręczno dn. 04.12.2024 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "547721": {
       "channel": "Iłów",
       "checked_ts": 1795984333.2298641,
@@ -26130,6 +27846,19 @@
       "title": "VI sesja Rady Miejskiej w Żninie",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "547892": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456897.9528089,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "547892",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/547892-nadzwyczajna-9--sesja-rady-miejskiej-w-sobotce-w-dniu-10-12-2024",
+      "published": "2024-12-10",
+      "title": "Nadzwyczajna 9. sesja Rady Miejskiej w Sobótce w dniu 10.12.2024",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "547894": {
       "channel": "Węgorzyno",
@@ -26416,6 +28145,19 @@
       "title": "2024-12-18 - VII sesja Rady Miejskiej w Reczu",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "547968": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456696.6273274,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "547968",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/547968-x-sesja-rady-gminy-rzeczenica---18-grudnia-2024-roku",
+      "published": "2024-01-01",
+      "title": "X Sesja Rady Gminy Rzeczenica - 18 grudnia 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "547970": {
       "channel": "Dynów",
@@ -27288,6 +29030,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "548226": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456695.427304,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "548226",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/548226-xi-sesja-rady-gminy-rzeczenica---30-grudnia-2024-roku",
+      "published": "2024-01-01",
+      "title": "XI Sesja Rady Gminy Rzeczenica - 30 grudnia 2024 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "548227": {
       "channel": "Osina",
       "checked_ts": 1795615165.8223658,
@@ -27443,6 +29198,19 @@
       "title": "X Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "548285": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456896.742043,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "548285",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/548285--10--sesja-rady-miejskiej-w-sobotce-w-dniu-30-12-2024",
+      "published": "2024-12-30",
+      "title": "10. sesja Rady Miejskiej w Sobótce w dniu 30.12.2024",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "548288": {
       "channel": "Boleszkowice",
@@ -28250,6 +30018,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "548832": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456694.2266614,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "548832",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/548832-xii-sesja-rady-gminy-rzeczenica---29-stycznia-2025-roku",
+      "published": "2025-01-01",
+      "title": "XII Sesja Rady Gminy Rzeczenica - 29 stycznia 2025 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "548833": {
       "channel": "Dobra Gmina",
       "checked_ts": 1795611079.029271,
@@ -28444,6 +30225,19 @@
       "title": "Sesja Nr VIII/2025 Rady Miejskiej w Mieszkowicach - Kadencja IX",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "548903": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456895.5370114,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "548903",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/548903-11--sesja-rady-miejskiej-w-sobotce-w-dniu-30-01-2025",
+      "published": "2025-01-30",
+      "title": "11. sesja Rady Miejskiej w Sobótce w dniu 30.01.2025",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "548909": {
       "channel": "Bierzwnik",
@@ -28900,6 +30694,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "549080": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456693.029094,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "549080",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/549080-xiii-sesja-rady-gminy-rzeczenica---10-lutego-2025-roku",
+      "published": "2025-01-01",
+      "title": "XIII Sesja Rady Gminy Rzeczenica - 10 lutego 2025 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "549085": {
       "channel": "Deszczno",
       "checked_ts": 1795611032.2296247,
@@ -29238,6 +31045,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "549431": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456691.8322985,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "549431",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/549431-xiv-sesja-rady-gminy-rzeczenica---26-lutego-2025-roku",
+      "published": "2025-01-01",
+      "title": "XIV Sesja Rady Gminy Rzeczenica - 26 lutego 2025 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "549433": {
       "channel": "Jednorożec",
       "checked_ts": 1795611759.639276,
@@ -29562,6 +31382,19 @@
       "title": "XIII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "549530": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456894.3395438,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "549530",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/549530-12--sesja-rady-miejskiej-w-sobotce-w-dniu-27-02-2025",
+      "published": "2025-02-27",
+      "title": "12. sesja Rady Miejskiej w Sobótce w dniu 27.02.2025",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "549538": {
       "channel": "Marianowo",
@@ -30486,6 +32319,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "550063": {
+      "channel": "Rzeczenica",
+      "checked_ts": 1796456690.6260746,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "550063",
+      "media": "",
+      "page": "https://rzeczenica.tv-polska.eu/film/550063-xv-sesja-rady-gminy-rzeczenica---26-marca-2025-roku",
+      "published": "2025-01-01",
+      "title": "XV Sesja Rady Gminy Rzeczenica - 26 marca 2025 roku",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "550064": {
       "channel": "Mogilno",
       "checked_ts": 1795614935.1975143,
@@ -30524,6 +32370,19 @@
       "title": "XIII Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "550070": {
+      "channel": "Sokolniki",
+      "checked_ts": 1796456924.4025826,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "550070",
+      "media": "",
+      "page": "https://sokolniki.tv-polska.eu/film/550070-nagranie-z-ix-sesji-rady-gminy-sokolniki",
+      "published": "2025-01-01",
+      "title": "Nagranie z IX Sesji Rady Gminy Sokolniki",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "550072": {
       "channel": "Gorzkowice",
@@ -30680,6 +32539,19 @@
       "title": "XVI Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "550110": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456893.137205,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "550110",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/550110-13--sesja-rady-miejskiej-w-sobotce-w-dniu-27-03-2025",
+      "published": "2025-03-27",
+      "title": "13. sesja Rady Miejskiej w Sobótce w dniu 27.03.2025",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "550112": {
       "channel": "Marianowo",
@@ -31825,9 +33697,22 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "550920": {
+      "channel": "Sokolniki",
+      "checked_ts": 1796456923.2000182,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "550920",
+      "media": "",
+      "page": "https://sokolniki.tv-polska.eu/film/550920-nagranie-z-x-sesji-rady-gminy-sokolniki---czesc-1",
+      "published": "2025-01-01",
+      "title": "Nagranie z X Sesji Rady Gminy Sokolniki - część 1",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "550921": {
       "channel": "Sokolniki",
-      "checked_ts": 1795797587.1333532,
+      "checked_ts": 1796456921.9988441,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "550921",
@@ -31836,7 +33721,20 @@
       "published": "2025-01-01",
       "title": "Nagranie z X Sesji Rady Gminy Sokolniki - część 2",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
+    },
+    "550922": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456891.9375775,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "550922",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/550922-14--sesja-rady-miejskiej-w-sobotce-w-dniu-25-04-2025",
+      "published": "2025-04-25",
+      "title": "14. sesja Rady Miejskiej w Sobótce w dniu 25.04.2025",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "550948": {
       "channel": "Warnice",
@@ -32097,6 +33995,19 @@
       "title": "VIII Sesja IX Kadedencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "551107": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456890.7383907,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "551107",
+      "media": "",
+      "page": "https://sobotka.tv-polska.eu/film/551107-nadzwyczajna-15--sesja-rady-miejskiej-w-sobotce-w-dniu-12-05-2025",
+      "published": "2025-05-12",
+      "title": "Nadzwyczajna 15. sesja Rady Miejskiej w Sobótce w dniu 12.05.2025",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "551117": {
       "channel": "Lębork",
@@ -32880,7 +34791,7 @@
     },
     "551528": {
       "channel": "Sobótka",
-      "checked_ts": 1795797554.1686006,
+      "checked_ts": 1796456889.5381596,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "551528",
@@ -32889,7 +34800,7 @@
       "published": "2025-05-29",
       "title": "16. sesja Rady Miejskiej w Sobótce w dniu 29.05.2025 (cz. 1.)",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "551529": {
       "channel": "Sobótka",
@@ -37781,7 +39692,7 @@
     },
     "554165": {
       "channel": "Rymań",
-      "checked_ts": 1795744018.011218,
+      "checked_ts": 1796456648.5500126,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "554165",
@@ -37790,7 +39701,7 @@
       "published": "2025-01-01",
       "title": "XII Sesja Rady Gminy Rymań z dnia 29 września 2025 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "554166": {
       "channel": "Ręczno",
@@ -40849,7 +42760,7 @@
     },
     "555542": {
       "channel": "Rymań",
-      "checked_ts": 1795744016.8131344,
+      "checked_ts": 1796456647.3475435,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "555542",
@@ -40858,7 +42769,7 @@
       "published": "2025-01-01",
       "title": "XIII Sesja Rady Gminy Rymań z dnia 27 listopada 2025 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "555543": {
       "channel": "Siekierczyn",
@@ -42019,7 +43930,7 @@
     },
     "556079": {
       "channel": "Rymań",
-      "checked_ts": 1795744015.6110716,
+      "checked_ts": 1796456646.1457818,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "556079",
@@ -42028,7 +43939,7 @@
       "published": "2025-01-01",
       "title": "XIV Sesja Rady Gminy Rymań z dnia 19 grudnia 2025 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "556084": {
       "channel": "Janowiec Wielkopolski",
@@ -44372,7 +46283,7 @@
     },
     "557161": {
       "channel": "Rymań",
-      "checked_ts": 1795744014.4204412,
+      "checked_ts": 1796456644.957913,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "557161",
@@ -44381,7 +46292,7 @@
       "published": "2026-01-01",
       "title": "XV Sesja Rady Gminy Rymań z dnia 12 lutego 2026 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "557178": {
       "channel": "Cisna",
@@ -44957,7 +46868,7 @@
     },
     "557417": {
       "channel": "Siemyśl",
-      "checked_ts": 1795744134.4319642,
+      "checked_ts": 1796456773.4492753,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "557417",
@@ -44966,7 +46877,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2026.02.26",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "557418": {
       "channel": "Złocieniec",
@@ -45594,7 +47505,7 @@
     },
     "557573": {
       "channel": "Skąpe",
-      "checked_ts": 1795744166.839175,
+      "checked_ts": 1796456806.1115103,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "557573",
@@ -45603,7 +47514,7 @@
       "published": "2026-01-01",
       "title": "Transmisja XXII posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "557576": {
       "channel": "Powiat Międzychodzki",
@@ -46075,7 +47986,7 @@
     },
     "557982": {
       "channel": "Rymań",
-      "checked_ts": 1795744013.2316542,
+      "checked_ts": 1796456643.7569354,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "557982",
@@ -46084,7 +47995,7 @@
       "published": "2026-01-01",
       "title": "XVI Sesja Rady Gminy Rymań z dnia 24 marca 2026 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "557984": {
       "channel": "Janowiec Wielkopolski",
@@ -46205,7 +48116,7 @@
     },
     "558013": {
       "channel": "Ręczno",
-      "checked_ts": 1795743954.4155095,
+      "checked_ts": 1796456583.378734,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558013",
@@ -46214,7 +48125,7 @@
       "published": "2026-03-25",
       "title": "XXIV Sesja Rady Gminy Ręczno dn. 25.03.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "558014": {
       "channel": "Janowiec Wielkopolski",
@@ -46348,7 +48259,7 @@
     },
     "558044": {
       "channel": "Siemyśl",
-      "checked_ts": 1795744133.228619,
+      "checked_ts": 1796456772.2512121,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "558044",
@@ -46357,7 +48268,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2026.03.26",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "558046": {
       "channel": "Powiat Międzychodzki",
@@ -46790,7 +48701,7 @@
     },
     "558133": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744046.8417203,
+      "checked_ts": 1796456676.2354064,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "558133",
@@ -46799,7 +48710,7 @@
       "published": "2026-01-01",
       "title": "650 - lecie lokacji miejscowości Rzeczenica, Gwieździn, Olszanowo - 25 marca 2026 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "558144": {
       "channel": "Władysławowo",
@@ -47557,7 +49468,7 @@
     },
     "558639": {
       "channel": "Siemyśl",
-      "checked_ts": 1795744132.0300126,
+      "checked_ts": 1796456771.0505211,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "558639",
@@ -47566,7 +49477,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2026.04.23",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "558640": {
       "channel": "Powiat Międzychodzki",
@@ -47921,7 +49832,7 @@
     },
     "558762": {
       "channel": "Siekierczyn",
-      "checked_ts": 1795744100.8268056,
+      "checked_ts": 1796456740.6005518,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "558762",
@@ -47930,7 +49841,7 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Gminy Siekierczyn IX kadencji",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "558775": {
       "channel": "Drawno",
@@ -47973,7 +49884,7 @@
     },
     "558781": {
       "channel": "Ręczno",
-      "checked_ts": 1795743953.211362,
+      "checked_ts": 1796456582.174775,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558781",
@@ -47982,7 +49893,7 @@
       "published": "2026-04-29",
       "title": "XXV Sesja Rady Gminy Ręczno dn. 29.04.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "558784": {
       "channel": "Krokowa",
@@ -47999,7 +49910,7 @@
     },
     "558785": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744058.8263755,
+      "checked_ts": 1796456688.2386034,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "558785",
@@ -48008,7 +49919,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Rzeczenica - 29 kwietnia 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "558790": {
       "channel": "Gmina Miejska Szczytno",
@@ -48558,7 +50469,7 @@
     },
     "559141": {
       "channel": "Skąpe",
-      "checked_ts": 1795744165.6393034,
+      "checked_ts": 1796456804.9141655,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "559141",
@@ -48567,7 +50478,7 @@
       "published": "2026-01-01",
       "title": "Transmisja XXIII posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559160": {
       "channel": "Przasnysz Gmina",
@@ -48610,7 +50521,7 @@
     },
     "559201": {
       "channel": "Sokolniki",
-      "checked_ts": 1795797564.3356774,
+      "checked_ts": 1796456919.621336,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559201",
@@ -48619,7 +50530,7 @@
       "published": "2026-01-01",
       "title": "Nagranie z XXIV nadzwyczajnej Sesji Rady Gminy Sokolniki",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559202": {
       "channel": "Powiat Międzychodzki",
@@ -48779,7 +50690,7 @@
     },
     "559298": {
       "channel": "Rogowo pow. Źniński",
-      "checked_ts": 1795743986.8205197,
+      "checked_ts": 1796456616.088087,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559298",
@@ -48788,7 +50699,7 @@
       "published": "2026-05-26",
       "title": "XXIV Sesja Rady Gminy Rogowo z dnia 26.05.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559305": {
       "channel": "Mogilno",
@@ -48896,7 +50807,7 @@
     },
     "559354": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744057.62936,
+      "checked_ts": 1796456687.0379117,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559354",
@@ -48905,7 +50816,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy Rzeczenica - 27 maja 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559355": {
       "channel": "Czarne",
@@ -49026,7 +50937,7 @@
     },
     "559379": {
       "channel": "Ręczno",
-      "checked_ts": 1795743952.0110118,
+      "checked_ts": 1796456580.9759648,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559379",
@@ -49035,7 +50946,7 @@
       "published": "2026-05-27",
       "title": "XXVI Sesja Rady Gminy Ręczno dn. 27.05.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559381": {
       "channel": "Połajewo",
@@ -49117,7 +51028,7 @@
     },
     "559393": {
       "channel": "Sokolniki",
-      "checked_ts": 1795797563.1531093,
+      "checked_ts": 1796456918.4122875,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559393",
@@ -49126,7 +51037,7 @@
       "published": "2026-01-01",
       "title": "Nagranie z XXV  Sesji Rady Gminy Sokolniki",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559396": {
       "channel": "Powiat Łódzki Wschodni",
@@ -49533,7 +51444,7 @@
     },
     "559524": {
       "channel": "Skąpe",
-      "checked_ts": 1795744164.43601,
+      "checked_ts": 1796456803.7144375,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "559524",
@@ -49542,7 +51453,7 @@
       "published": "2026-01-01",
       "title": "Transmisja XXIV posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559534": {
       "channel": "Jaktorów",
@@ -49676,7 +51587,7 @@
     },
     "559669": {
       "channel": "Rogowo pow. Źniński",
-      "checked_ts": 1795743985.6185367,
+      "checked_ts": 1796456614.883561,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559669",
@@ -49685,11 +51596,11 @@
       "published": "2026-06-12",
       "title": "XXV (zwołana w trybie nadzwyczajnym) Sesja Rady Gminy Rogowo z dnia 12.06.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559673": {
       "channel": "Siekierczyn",
-      "checked_ts": 1795744099.6297157,
+      "checked_ts": 1796456739.4140065,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559673",
@@ -49698,7 +51609,7 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Gminy Siekierczyn IX kadencji",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559674": {
       "channel": "Janowiec Wielkopolski",
@@ -50118,7 +52029,7 @@
     },
     "559813": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744056.4269965,
+      "checked_ts": 1796456685.8406641,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559813",
@@ -50127,11 +52038,11 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Gminy Rzeczenica - 17 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559814": {
       "channel": "Ręczno",
-      "checked_ts": 1795743950.8276885,
+      "checked_ts": 1796456579.7840047,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559814",
@@ -50140,7 +52051,7 @@
       "published": "2026-06-17",
       "title": "XXVII Sesja Rady Gminy Ręczno dn. 17.06.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559816": {
       "channel": "Dziwnów",
@@ -50365,7 +52276,7 @@
     },
     "559949": {
       "channel": "Rymań",
-      "checked_ts": 1795744012.019192,
+      "checked_ts": 1796456642.5568821,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559949",
@@ -50374,7 +52285,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Gminy Rymań z dnia 23 czerwca 2026 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559958": {
       "channel": "Powiat Szczecinecki",
@@ -50443,7 +52354,7 @@
     },
     "559986": {
       "channel": "Rogowo pow. Źniński",
-      "checked_ts": 1795743984.417539,
+      "checked_ts": 1796456613.6850255,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559986",
@@ -50452,7 +52363,7 @@
       "published": "2026-06-23",
       "title": "XXVI Sesja Rady Gminy Rogowo z dnia 23.06.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559988": {
       "channel": "Jednorożec",
@@ -50495,7 +52406,7 @@
     },
     "559995": {
       "channel": "Sobótka",
-      "checked_ts": 1795797531.3847394,
+      "checked_ts": 1796456887.1541567,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559995",
@@ -50504,7 +52415,7 @@
       "published": "2026-06-24",
       "title": "32. sesja Rady Miejskiej w Sobótce w dniu 24.06.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "559997": {
       "channel": "Pomorskie",
@@ -50703,7 +52614,7 @@
     },
     "560046": {
       "channel": "Siemyśl",
-      "checked_ts": 1795744130.8302205,
+      "checked_ts": 1796456769.8524258,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560046",
@@ -50712,7 +52623,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2026.06.25",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560057": {
       "channel": "Mieszkowice",
@@ -50859,7 +52770,7 @@
     },
     "560108": {
       "channel": "Sokolniki",
-      "checked_ts": 1795797561.9352386,
+      "checked_ts": 1796456917.213041,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560108",
@@ -50868,7 +52779,7 @@
       "published": "2026-01-01",
       "title": "Nagranie z XXVI  Sesji Rady Gminy Sokolniki",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560109": {
       "channel": "Lębork",
@@ -51080,7 +52991,7 @@
     },
     "560155": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744055.226087,
+      "checked_ts": 1796456684.6372943,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560155",
@@ -51089,7 +53000,7 @@
       "published": "2026-01-01",
       "title": "XXXIV Sesja Rady Gminy Rzeczenica - 1 lipca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560158": {
       "channel": "Mogilno",
@@ -51119,7 +53030,7 @@
     },
     "560167": {
       "channel": "Siekierczyn",
-      "checked_ts": 1795744098.4272373,
+      "checked_ts": 1796456738.2007158,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "560167",
@@ -51128,7 +53039,7 @@
       "published": "2026-01-01",
       "title": "XXV nadzwyczajna sesja Rady Gminy Siekierczyn IX kadencji",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560172": {
       "channel": "Wicko",
@@ -51158,7 +53069,7 @@
     },
     "560183": {
       "channel": "Sobótka",
-      "checked_ts": 1795797530.183427,
+      "checked_ts": 1796456885.9645548,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "560183",
@@ -51167,7 +53078,7 @@
       "published": "2026-06-30",
       "title": "Nadzwyczajna 33. sesja Rady Miejskiej w Sobótce z dnia 30.06.2026",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560184": {
       "channel": "Janowiec Wielkopolski",
@@ -51561,7 +53472,7 @@
     },
     "560398": {
       "channel": "Ręczno",
-      "checked_ts": 1795743949.6191285,
+      "checked_ts": 1796456578.5766287,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "560398",
@@ -51570,11 +53481,11 @@
       "published": "2026-07-15",
       "title": "XXVIII Sesja Rady Gminy Ręczno dn. 15.07.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560400": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744054.0273712,
+      "checked_ts": 1796456683.4377944,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560400",
@@ -51583,7 +53494,7 @@
       "published": "2026-01-01",
       "title": "XXXV Sesja Rady Gminy Rzeczenica - 15 lipca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560408": {
       "channel": "Szczecinek Gmina",
@@ -51795,7 +53706,7 @@
     },
     "560515": {
       "channel": "Rogowo pow. Źniński",
-      "checked_ts": 1795743983.2178562,
+      "checked_ts": 1796456612.481466,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560515",
@@ -51804,7 +53715,7 @@
       "published": "2026-01-01",
       "title": "XXVII (zwołana w trybie nadzwyczajnym) Sesja Rady Gminy Rogowo z dnia 21 lipca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560530": {
       "channel": "Powiat Żniński",
@@ -51886,7 +53797,7 @@
     },
     "560552": {
       "channel": "Sobótka",
-      "checked_ts": 1795797528.986104,
+      "checked_ts": 1796456884.7483778,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "560552",
@@ -51895,7 +53806,7 @@
       "published": "2026-07-22",
       "title": "34. sesja Rady Miejskiej w Sobótce z dnia 22.07.2026",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560553": {
       "channel": "Nowe Miasto Lubawskie",
@@ -51912,7 +53823,7 @@
     },
     "560556": {
       "channel": "Sokolniki",
-      "checked_ts": 1795797560.7277727,
+      "checked_ts": 1796456916.009367,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560556",
@@ -51921,7 +53832,7 @@
       "published": "2026-01-01",
       "title": "Nagranie z XXVII nadzwyczajnej Sesji Rady Gminy Sokolniki",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560558": {
       "channel": "Powiat Szczecinecki",
@@ -52328,7 +54239,7 @@
     },
     "560712": {
       "channel": "Skąpe",
-      "checked_ts": 1795744163.2338793,
+      "checked_ts": 1796456802.5087028,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "560712",
@@ -52337,7 +54248,7 @@
       "published": "2026-01-01",
       "title": "Transmisja XXIV posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560713": {
       "channel": "Pomorze Zachodnie",
@@ -52354,7 +54265,7 @@
     },
     "560714": {
       "channel": "Skąpe",
-      "checked_ts": 1795744162.0516508,
+      "checked_ts": 1796456801.32646,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "560714",
@@ -52363,7 +54274,7 @@
       "published": "2026-01-01",
       "title": "Transmisja XXVI posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "560717": {
       "channel": "Międzyzdroje",
@@ -53030,7 +54941,7 @@
     },
     "561042": {
       "channel": "Skąpe",
-      "checked_ts": 1795744160.8349392,
+      "checked_ts": 1796456800.1091769,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "561042",
@@ -53039,7 +54950,7 @@
       "published": "2026-01-01",
       "title": "Transmisja XXVII posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561047": {
       "channel": "Puck Gmina",
@@ -53069,7 +54980,7 @@
     },
     "561051": {
       "channel": "Siekierczyn",
-      "checked_ts": 1795744097.2255218,
+      "checked_ts": 1796456736.9983916,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561051",
@@ -53078,7 +54989,7 @@
       "published": "2026-01-01",
       "title": "XXVI sesja Rady Gminy Siekierczyn IX kadencji",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561054": {
       "channel": "Recz",
@@ -53095,7 +55006,7 @@
     },
     "561057": {
       "channel": "Sobótka",
-      "checked_ts": 1795797527.7859268,
+      "checked_ts": 1796456883.5508847,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561057",
@@ -53104,7 +55015,7 @@
       "published": "2026-08-24",
       "title": "35. sesja Rady Miejskiej w Sobótce w dniu 24.08.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561058": {
       "channel": "Kamień Pomorski",
@@ -53407,7 +55318,7 @@
     },
     "561156": {
       "channel": "Siemyśl",
-      "checked_ts": 1795744129.6284547,
+      "checked_ts": 1796456768.6484919,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561156",
@@ -53416,7 +55327,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2026.08.28",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561158": {
       "channel": "Mieszkowice",
@@ -53485,7 +55396,7 @@
     },
     "561177": {
       "channel": "Ręczno",
-      "checked_ts": 1795743948.4142144,
+      "checked_ts": 1796456577.3789573,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561177",
@@ -53494,7 +55405,7 @@
       "published": "2026-08-31",
       "title": "XXIX Sesja Rady Gminy Ręczno dn. 31.08.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561185": {
       "channel": "Węgorzyno",
@@ -53524,7 +55435,7 @@
     },
     "561194": {
       "channel": "Siekierczyn",
-      "checked_ts": 1795744096.0275009,
+      "checked_ts": 1796456735.7989726,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561194",
@@ -53533,7 +55444,7 @@
       "published": "2026-01-01",
       "title": "XXVII sesja Rady Gminy Siekierczyn IX kadencji",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561197": {
       "channel": "Iłów",
@@ -54252,7 +56163,7 @@
     },
     "561567": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744052.827524,
+      "checked_ts": 1796456682.2383635,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561567",
@@ -54261,7 +56172,7 @@
       "published": "2026-01-01",
       "title": "XXXVI Sesja Rady Gminy Rzeczenica - 23 września 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561569": {
       "channel": "Krokowa",
@@ -54291,7 +56202,7 @@
     },
     "561577": {
       "channel": "Sokolniki",
-      "checked_ts": 1795797559.5472434,
+      "checked_ts": 1796456914.8114958,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561577",
@@ -54300,11 +56211,11 @@
       "published": "2026-01-01",
       "title": "Nagranie z XXVIII Sesji Rady Gminy Sokolniki",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561579": {
       "channel": "Sokolniki",
-      "checked_ts": 1795797558.3299594,
+      "checked_ts": 1796456913.6134026,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561579",
@@ -54313,7 +56224,7 @@
       "published": "2026-01-01",
       "title": "Nagranie z XXIX Sesji Rady Gminy Sokolniki",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561592": {
       "channel": "Stare Czarnowo",
@@ -54356,7 +56267,7 @@
     },
     "561600": {
       "channel": "Siemyśl",
-      "checked_ts": 1795744128.434198,
+      "checked_ts": 1796456767.4480293,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561600",
@@ -54365,7 +56276,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2026.09.24",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561603": {
       "channel": "Powiat Międzychodzki",
@@ -54473,7 +56384,7 @@
     },
     "561631": {
       "channel": "Sobótka",
-      "checked_ts": 1795797526.5770192,
+      "checked_ts": 1796456882.3561609,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561631",
@@ -54482,7 +56393,7 @@
       "published": "2026-09-25",
       "title": "36. sesja Rady Miejskiej w Sobótce z dnia 25.09.2026",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561634": {
       "channel": "Bierzwnik",
@@ -54694,7 +56605,7 @@
     },
     "561687": {
       "channel": "Rogowo pow. Źniński",
-      "checked_ts": 1795743982.0174997,
+      "checked_ts": 1796456611.2827353,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561687",
@@ -54703,7 +56614,7 @@
       "published": "2026-09-28",
       "title": "XXVIII Sesja Rady Gminy Rogowo z dnia 28.09.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561690": {
       "channel": "Barcin",
@@ -54720,7 +56631,7 @@
     },
     "561692": {
       "channel": "Skąpe",
-      "checked_ts": 1795744159.6352627,
+      "checked_ts": 1796456798.905513,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "561692",
@@ -54729,7 +56640,7 @@
       "published": "2026-01-01",
       "title": "Transmisja XXVIII posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561693": {
       "channel": "Powiat Nowosolski",
@@ -55084,7 +56995,7 @@
     },
     "561734": {
       "channel": "Ręczno",
-      "checked_ts": 1795743947.2119625,
+      "checked_ts": 1796456576.177734,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561734",
@@ -55093,7 +57004,7 @@
       "published": "2026-09-30",
       "title": "XXX Sesja Rady Gminy Ręczno dn. 30.09.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561737": {
       "channel": "Dobra Gmina",
@@ -55136,7 +57047,7 @@
     },
     "561741": {
       "channel": "Siekierczyn",
-      "checked_ts": 1795744094.8280315,
+      "checked_ts": 1796456734.6007116,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561741",
@@ -55145,7 +57056,7 @@
       "published": "2026-01-01",
       "title": "XXVIII sesja Rady Gminy Siekierczyn IX kadencji",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561744": {
       "channel": "Barwice",
@@ -55162,7 +57073,7 @@
     },
     "561745": {
       "channel": "Rymań",
-      "checked_ts": 1795744010.8205383,
+      "checked_ts": 1796456641.3585877,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561745",
@@ -55171,7 +57082,7 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Gminy Rymań z dnia 30 września 2026 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561747": {
       "channel": "Strzelce",
@@ -55409,7 +57320,7 @@
     },
     "561837": {
       "channel": "Rogowo pow. Źniński",
-      "checked_ts": 1795743980.8198442,
+      "checked_ts": 1796456610.0847108,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561837",
@@ -55418,7 +57329,7 @@
       "published": "2026-01-01",
       "title": "XXIX (zwołana w trybie nadzwyczajnym) Sesja Rady Gminy Rogowo z dnia 7 października 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "561839": {
       "channel": "Władysławowo",
@@ -55617,7 +57528,7 @@
     },
     "562010": {
       "channel": "Sobótka",
-      "checked_ts": 1795797525.3916,
+      "checked_ts": 1796456881.1471734,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562010",
@@ -55626,7 +57537,7 @@
       "published": "2026-10-14",
       "title": "37. sesja Rady Miejskiej w Sobótce z dnia 14.10.2026",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562011": {
       "channel": "Łęki Szlacheckie",
@@ -56241,7 +58152,7 @@
     },
     "562127": {
       "channel": "Siemyśl",
-      "checked_ts": 1795744127.2298255,
+      "checked_ts": 1796456766.2490463,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562127",
@@ -56250,11 +58161,11 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2026.10.29",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562128": {
       "channel": "Sokolniki",
-      "checked_ts": 1795797557.1402247,
+      "checked_ts": 1796456912.4117951,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562128",
@@ -56263,11 +58174,11 @@
       "published": "2026-01-01",
       "title": "Nagranie z XXX Sesji Rady Gminy Sokolniki",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562129": {
       "channel": "Sobótka",
-      "checked_ts": 1795797524.1919713,
+      "checked_ts": 1796456879.961542,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562129",
@@ -56276,7 +58187,7 @@
       "published": "2026-01-01",
       "title": "38. sesja Rady Miejskiej w Sobótce",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562130": {
       "channel": "Kępice",
@@ -56319,7 +58230,7 @@
     },
     "562133": {
       "channel": "Siekierczyn",
-      "checked_ts": 1795744093.6260507,
+      "checked_ts": 1796456733.3980558,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562133",
@@ -56328,11 +58239,11 @@
       "published": "2026-01-01",
       "title": "XXIX sesja Rady Gminy Siekierczyn IX kadencji",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562134": {
       "channel": "Skąpe",
-      "checked_ts": 1795744158.4356441,
+      "checked_ts": 1796456797.7099078,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "562134",
@@ -56341,7 +58252,7 @@
       "published": "2026-01-01",
       "title": "Transmisja XXIX posiedzenia Rady Gminy Skąpe w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562135": {
       "channel": "Manowo",
@@ -56436,7 +58347,7 @@
     },
     "562142": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744051.6231518,
+      "checked_ts": 1796456681.0352712,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562142",
@@ -56445,7 +58356,7 @@
       "published": "2026-01-01",
       "title": "XXXVII Sesja Rady Gminy Rzeczenica - 28 października 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562143": {
       "channel": "Władysławowo",
@@ -57138,7 +59049,7 @@
     },
     "562241": {
       "channel": "Rogowo pow. Źniński",
-      "checked_ts": 1795743979.617344,
+      "checked_ts": 1796456608.8826282,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562241",
@@ -57147,7 +59058,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Rogowo z dnia 29 października 2026 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562243": {
       "channel": "Ilowo Osada",
@@ -57398,7 +59309,7 @@
     },
     "562275": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797499.9009416,
+      "checked_ts": 1796456854.7343519,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562275",
@@ -57407,11 +59318,11 @@
       "published": "2025-01-01",
       "title": "XVII Sesja Rady Gminy Smołdzino- 2025.12.18",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562276": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797498.71276,
+      "checked_ts": 1796456853.5542235,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562276",
@@ -57420,11 +59331,11 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Gminy Smołdzino- 2026.01.15",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562277": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797497.5071623,
+      "checked_ts": 1796456852.353125,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562277",
@@ -57433,11 +59344,11 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Gminy Smołdzino- 2026.03.26",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562278": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797496.30216,
+      "checked_ts": 1796456851.1430647,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562278",
@@ -57446,11 +59357,11 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Gminy Smołdzino- 2026.04.23",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562279": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797495.1088903,
+      "checked_ts": 1796456849.9622154,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562279",
@@ -57459,11 +59370,11 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Smołdzino- 2026.06.23",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562280": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797493.9041357,
+      "checked_ts": 1796456848.7463458,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562280",
@@ -57472,11 +59383,11 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Gminy Smołdzino- 2026.06.23",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562281": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797492.7148597,
+      "checked_ts": 1796456847.5426788,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562281",
@@ -57485,11 +59396,11 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Gminy Smołdzino- 2026.09.24",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562282": {
       "channel": "Smołdzino",
-      "checked_ts": 1795797491.514209,
+      "checked_ts": 1796456846.3447602,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562282",
@@ -57498,7 +59409,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Gminy Smołdzino- 2026.10.27",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562284": {
       "channel": "Żnin",
@@ -58178,7 +60089,7 @@
     },
     "562369": {
       "channel": "Rogowo pow. Źniński",
-      "checked_ts": 1795743978.4175196,
+      "checked_ts": 1796456607.683058,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562369",
@@ -58187,7 +60098,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Rogowo z dnia 24 listopada 2026 roku",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562372": {
       "channel": "Jadów",
@@ -58308,7 +60219,7 @@
     },
     "562386": {
       "channel": "Ręczno",
-      "checked_ts": 1795743946.0134668,
+      "checked_ts": 1796456574.9791837,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562386",
@@ -58317,7 +60228,7 @@
       "published": "2026-11-25",
       "title": "XXXI Sesja Rady Gminy Ręczno dn. 25.11.2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562387": {
       "channel": "Iłów",
@@ -58334,7 +60245,7 @@
     },
     "562388": {
       "channel": "Rzeczenica",
-      "checked_ts": 1795744050.42773,
+      "checked_ts": 1796456679.849586,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562388",
@@ -58343,7 +60254,7 @@
       "published": "2026-01-01",
       "title": "XXXVIII Sesja Rady Gminy Rzeczenica - 25 listopada 2026 r.",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562389": {
       "channel": "Recz",
@@ -58490,7 +60401,7 @@
     },
     "562405": {
       "channel": "Siemyśl",
-      "checked_ts": 1795744126.0273898,
+      "checked_ts": 1796456765.0487285,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562405",
@@ -58499,7 +60410,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2026.11.26",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-05"
     },
     "562406": {
       "channel": "Puck Miasto",
@@ -58683,6 +60594,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "562423": {
+      "channel": "Sokolniki",
+      "checked_ts": 1796456911.2086809,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "562423",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1250609042.mp4",
+      "page": "https://sokolniki.tv-polska.eu/film/562423-nagranie-z-xxxi-sesji-rady-gminy-sokolniki",
+      "published": "2026-01-01",
+      "title": "Nagranie z XXXI Sesji Rady Gminy Sokolniki",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "562426": {
       "channel": "Kamień Pomorski",
       "checked_ts": 1796026675.1041903,
@@ -58708,6 +60632,32 @@
       "title": "XXXI Sesja Rady Gminy Dolice",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "562432": {
+      "channel": "Siekierczyn",
+      "checked_ts": 1796456732.1987395,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "562432",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251203527.mp4",
+      "page": "https://siekierczyn.tv-polska.eu/film/562432-xxx-sesja-rady-gminy-siekierczyn-ix-kadencji",
+      "published": "2026-01-01",
+      "title": "XXX sesja Rady Gminy Siekierczyn IX kadencji",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
+    "562433": {
+      "channel": "Sobótka",
+      "checked_ts": 1796456878.7582636,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "562433",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251207781.mp4",
+      "page": "https://sobotka.tv-polska.eu/film/562433-39--sesja-rady-miejskiej-w-sobotce-w-dniu-27-listopada-2026-r-",
+      "published": "2026-01-01",
+      "title": "39. sesja Rady Miejskiej w Sobótce w dniu 27 listopada 2026 r.",
+      "tourism": false,
+      "updated": "2026-12-05"
     },
     "562435": {
       "channel": "Marianowo",
@@ -58813,6 +60763,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "562451": {
+      "channel": "Rymań",
+      "checked_ts": 1796456640.1566374,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "562451",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251598887.mp4",
+      "page": "https://ryman.tv-polska.eu/film/562451-xix-sesja-rady-gminy-ryman-z-dnia-30-listopada-2026-roku-",
+      "published": "2026-01-01",
+      "title": "XIX Sesja Rady Gminy Rymań z dnia 30 listopada 2026 roku.",
+      "tourism": false,
+      "updated": "2026-12-05"
+    },
     "562452": {
       "channel": "Mieszkowice",
       "checked_ts": 1796178209.4463668,
@@ -58905,7 +60868,7 @@
       "updated": "2026-12-04"
     }
   },
-  "last_run": "2026-12-04T20:54:02.042992+00:00",
+  "last_run": "2026-12-05T07:48:44.402597+00:00",
   "page_cursors": {
     "alfatv": 5,
     "banie": 4,
@@ -59045,21 +61008,22 @@
     "pyrzyce": 2,
     "rabino": 4,
     "recz": 6,
-    "reczno": 4,
+    "reczno": 6,
     "resko": 2,
     "rewal": 4,
-    "rogowopaluki": 4,
-    "ryman": 4,
+    "rogowopaluki": 6,
+    "ryman": 6,
     "rypin": 2,
-    "rzeczenica": 4,
-    "sieja": 4,
-    "siekierczyn": 4,
-    "siemysl": 4,
-    "skape": 4,
+    "rzeczenica": 6,
+    "sieja": 2,
+    "siekierczyn": 6,
+    "siemysl": 6,
+    "skape": 6,
     "slaskie": 2,
     "slawno": 2,
-    "smoldzino": 4,
-    "sobotka": 4,
+    "slupsk": 2,
+    "smoldzino": 6,
+    "sobotka": 6,
     "sokolniki": 4,
     "stareczarnowo": 4,
     "stargard": 2,

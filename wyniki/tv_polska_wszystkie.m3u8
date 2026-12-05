@@ -1,6 +1,6 @@
 ﻿#EXTM3U
 # TV-Polska.eu - prywatny katalog linkow; filmy pozostaja na serwerach nadawcow
-# Aktualizacja: 2026-12-04T20:54:02.129653+00:00
+# Aktualizacja: 2026-12-05T07:48:44.494328+00:00
 #EXTINF:-1 group-title="01 Pomorze Zachodnie - wybrzeże",Międzyzdroje | XXXII Sesja Rady Miejskiej w Międzyzdrojach IX kadencji - 26.11.2026 r.
 https://film.alfatv.pl/~tv/backup_vimeo/1250343258.mp4
 #EXTINF:-1 group-title="01 Pomorze Zachodnie - wybrzeże",Mielno | XXXV Sesja Rady Miejskiej Mielna 19.11.2026
@@ -417,8 +417,6 @@ https://film.alfatv.pl/~tv/backup_vimeo/1174671007.mp4
 https://film.alfatv.pl/~tv/backup_vimeo/1150281949.mp4
 #EXTINF:-1 group-title="02 Pomorze Zachodnie - Szczecin i okolice",Maszewo | Sesja nr XX Rady Miejskiej w Maszewie - 17.12.2025 r.
 https://film.alfatv.pl/~tv/backup_vimeo/1150018549.mp4
-#EXTINF:-1 group-title="02 Pomorze Zachodnie - Szczecin i okolice",Trzcińsko-Zdrój | XVI - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 04.12.2025 r.
-https://film.alfatv.pl/~tv/backup_vimeo/1174669503.mp4
 #EXTINF:-1 group-title="03 Pomorze Zachodnie - pojezierza",Manowo | XXVII Sesja Rady Gminy Manowo -  2026-10-30 -  godz. 9:00
 https://film.alfatv.pl/~tv/backup_vimeo/1241240193.mp4
 #EXTINF:-1 group-title="03 Pomorze Zachodnie - pojezierza",Węgorzyno | XXV Sesja Rady Miejskiej w Węgorzynie - 29.10.2026 r.
@@ -1621,6 +1619,8 @@ https://film.alfatv.pl/~tv/backup_vimeo/1212301188.mp4
 https://film.alfatv.pl/~tv/backup_vimeo/1229820601.mp4
 #EXTINF:-1 group-title="07 Mazowsze i Łódzkie",Sokolniki | Nagranie z XXX Sesji Rady Gminy Sokolniki
 https://film.alfatv.pl/~tv/backup_vimeo/1241187013.mp4
+#EXTINF:-1 group-title="07 Mazowsze i Łódzkie",Sokolniki | Nagranie z XXXI Sesji Rady Gminy Sokolniki
+https://film.alfatv.pl/~tv/backup_vimeo/1250609042.mp4
 #EXTINF:-1 group-title="07 Mazowsze i Łódzkie",Zelów | IX sesja Rady Miejskiej w Zelowie
 https://film.alfatv.pl/~tv/backup_vimeo/1243381737.mp4
 #EXTINF:-1 group-title="07 Mazowsze i Łódzkie",Zelów | VI sesja nadzwyczajna Rady Miejskiej w Zelowie
@@ -1789,8 +1789,12 @@ https://film.alfatv.pl/~tv/backup_vimeo/1220764528.mp4
 https://film.alfatv.pl/~tv/backup_vimeo/1222916144.mp4
 #EXTINF:-1 group-title="08 Dolny Śląsk i Opolskie",Siekierczyn | XXVIII sesja Rady Gminy Siekierczyn IX kadencji
 https://film.alfatv.pl/~tv/backup_vimeo/1231916808.mp4
+#EXTINF:-1 group-title="08 Dolny Śląsk i Opolskie",Siekierczyn | XXX sesja Rady Gminy Siekierczyn IX kadencji
+https://film.alfatv.pl/~tv/backup_vimeo/1251203527.mp4
 #EXTINF:-1 group-title="08 Dolny Śląsk i Opolskie",Sobótka | 38. sesja Rady Miejskiej w Sobótce
 https://film.alfatv.pl/~tv/backup_vimeo/1241197566.mp4
+#EXTINF:-1 group-title="08 Dolny Śląsk i Opolskie",Sobótka | 39. sesja Rady Miejskiej w Sobótce w dniu 27 listopada 2026 r.
+https://film.alfatv.pl/~tv/backup_vimeo/1251207781.mp4
 #EXTINF:-1 group-title="08 Dolny Śląsk i Opolskie",Sobótka | 24. sesja Rady Miejskiej w Sobótce z dnia 30.12.2025
 https://film.alfatv.pl/~tv/backup_vimeo/1150958424.mp4
 #EXTINF:-1 group-title="08 Dolny Śląsk i Opolskie",Międzybórz | XXVI Sesja Rady MIejskiej w Międzyborzu 17.12.2025 r.
@@ -2279,6 +2283,8 @@ https://film.alfatv.pl/~tv/backup_vimeo/1211617688.mp4
 https://film.alfatv.pl/~tv/backup_vimeo/1245376626.mp4
 #EXTINF:-1 group-title="12 Kanały tematyczne i inne",Rogowo pow. Źniński | XXXI Sesja Rady Gminy Rogowo z dnia 24 listopada 2026 roku
 https://film.alfatv.pl/~tv/backup_vimeo/1249653022.mp4
+#EXTINF:-1 group-title="12 Kanały tematyczne i inne",Rymań | XIX Sesja Rady Gminy Rymań z dnia 30 listopada 2026 roku.
+https://film.alfatv.pl/~tv/backup_vimeo/1251598887.mp4
 #EXTINF:-1 group-title="12 Kanały tematyczne i inne",Rymań | XV Sesja Rady Gminy Rymań z dnia 12 lutego 2026 roku
 https://film.alfatv.pl/~tv/backup_vimeo/1165293212.mp4
 #EXTINF:-1 group-title="12 Kanały tematyczne i inne",Rymań | XVI Sesja Rady Gminy Rymań z dnia 24 marca 2026 roku
@@ -2353,5 +2359,3 @@ https://film.alfatv.pl/~tv/backup_vimeo/1147566842.mp4
 https://film.alfatv.pl/~tv/backup_vimeo/1185214894.mp4
 #EXTINF:-1 group-title="12 Kanały tematyczne i inne",Powiat Szczecinecki | 2025-12-16 - sesja Rady Powiatu w Szczecinku
 https://film.alfatv.pl/~tv/backup_vimeo/1147223002.mp4
-#EXTINF:-1 group-title="12 Kanały tematyczne i inne",Powiat Szczecinecki | 2025-12-04 - sesja Rady Powiatu w Szczecinku
-https://film.alfatv.pl/~tv/backup_vimeo/1143446369.mp4
