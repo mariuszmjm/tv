@@ -1,5 +1,5 @@
 {
-  "cursor": 29,
+  "cursor": 44,
   "items": {
     "119232": {
       "channel": "Powiat Drawski",
@@ -497,7 +497,7 @@
     },
     "13331": {
       "channel": "Drawsko Pomorskie",
-      "checked_ts": 1795937169.4843912,
+      "checked_ts": 1796695172.1083758,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13331",
@@ -506,7 +506,7 @@
       "published": "2009-01-01",
       "title": "Drawsko Pomorskie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13332": {
       "channel": "Gryfino",
@@ -1303,7 +1303,7 @@
     },
     "13426": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937060.9669147,
+      "checked_ts": 1796695064.6870077,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13426",
@@ -1312,11 +1312,11 @@
       "published": "2001-01-01",
       "title": "Dobra",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13435": {
       "channel": "Farmutil",
-      "checked_ts": 1795937293.7557979,
+      "checked_ts": 1796695296.6554646,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13435",
@@ -1325,7 +1325,7 @@
       "published": "1993-01-01",
       "title": "X-lecie Farmutilu H.S.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13436": {
       "channel": "Połczyn Zdrój",
@@ -1602,7 +1602,7 @@
     },
     "13474": {
       "channel": "Gmina Słupsk",
-      "checked_ts": 1795937337.5238333,
+      "checked_ts": 1796695340.2106476,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "13474",
@@ -1611,7 +1611,7 @@
       "published": "1996-01-01",
       "title": "Famarol - Słupsk - 1996r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13476": {
       "channel": "Świnoujście",
@@ -1667,7 +1667,7 @@
     },
     "13481": {
       "channel": "Farmutil",
-      "checked_ts": 1795937292.554102,
+      "checked_ts": 1796695295.4491315,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13481",
@@ -1676,7 +1676,7 @@
       "published": "2005-01-01",
       "title": "Zakłady Utylizacyjne Farmutil",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13487": {
       "channel": "Trzebiatów",
@@ -2005,7 +2005,7 @@
     },
     "13553": {
       "channel": "Farmutil",
-      "checked_ts": 1795937291.35436,
+      "checked_ts": 1796695294.250777,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13553",
@@ -2014,11 +2014,11 @@
       "published": "2001-01-01",
       "title": "Farmutil HS 2001",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13554": {
       "channel": "Farmutil",
-      "checked_ts": 1795937290.1516242,
+      "checked_ts": 1796695293.0487082,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13554",
@@ -2027,11 +2027,11 @@
       "published": "2002-01-01",
       "title": "Insefarm",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13555": {
       "channel": "Farmutil",
-      "checked_ts": 1795937288.95436,
+      "checked_ts": 1796695291.8486118,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13555",
@@ -2040,11 +2040,11 @@
       "published": "2005-01-01",
       "title": "ZD Koziegłowy",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13556": {
       "channel": "Farmutil",
-      "checked_ts": 1795937287.754364,
+      "checked_ts": 1796695290.6492455,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13556",
@@ -2053,11 +2053,11 @@
       "published": "1993-01-01",
       "title": "Farmutil HS 1993",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13557": {
       "channel": "Farmutil",
-      "checked_ts": 1795937286.554865,
+      "checked_ts": 1796695289.4501526,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13557",
@@ -2066,11 +2066,11 @@
       "published": "2007-01-01",
       "title": "Zakłady Mięsne Łmeat Łuków",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13558": {
       "channel": "Farmutil",
-      "checked_ts": 1795937284.1550975,
+      "checked_ts": 1796695287.070736,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13558",
@@ -2079,11 +2079,11 @@
       "published": "1997-01-01",
       "title": "Farmutil Holding HS 1997",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13559": {
       "channel": "Farmutil",
-      "checked_ts": 1795937282.9518807,
+      "checked_ts": 1796695285.8483367,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13559",
@@ -2092,11 +2092,11 @@
       "published": "2002-01-01",
       "title": "Insefarm - otwarcie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13560": {
       "channel": "Farmutil",
-      "checked_ts": 1795937281.7536116,
+      "checked_ts": 1796695284.6461782,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13560",
@@ -2105,7 +2105,7 @@
       "published": "2005-01-01",
       "title": "Farmutil Holding HS 2005",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13561": {
       "channel": "Recz",
@@ -2525,16 +2525,16 @@
     },
     "13641": {
       "channel": "Gmina Stargard",
-      "checked_ts": 1795611351.9697971,
+      "checked_ts": 1796695359.6707768,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13641",
-      "media": "https://film.alfatv.pl/~tv/backup_vimeo/357191989.mp4",
+      "media": "",
       "page": "https://gminastargard.tv-polska.eu/film/13641-nieco-na-polnoc-od-stargardu",
       "published": "2012-01-01",
       "title": "Nieco na północ od Stargardu",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-08"
     },
     "13651": {
       "channel": "Agrofirma Witkowo",
@@ -2564,20 +2564,20 @@
     },
     "13655": {
       "channel": "Gmina Stargard",
-      "checked_ts": 1795611350.7528946,
+      "checked_ts": 1796695358.5017304,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13655",
-      "media": "https://film.alfatv.pl/~tv/backup_vimeo/357167267.mp4",
+      "media": "",
       "page": "https://gminastargard.tv-polska.eu/film/13655-paciorki-rozanca",
       "published": "2013-01-01",
       "title": "Paciorki różańca",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-08"
     },
     "13658": {
       "channel": "Drawno",
-      "checked_ts": 1795937135.8111186,
+      "checked_ts": 1796695138.5165823,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13658",
@@ -2586,11 +2586,11 @@
       "published": "2013-01-01",
       "title": "Kiedy historia była codziennością. \\\"Drawno wczoraj i dziś\\\" - okolice na starej pocztówce i fotografii.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13660": {
       "channel": "Drawno",
-      "checked_ts": 1795937129.7944398,
+      "checked_ts": 1796695132.5171394,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13660",
@@ -2599,7 +2599,7 @@
       "published": "2013-01-01",
       "title": "700 lat nad Drawą",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "13661": {
       "channel": "Pyrzyce",
@@ -2850,7 +2850,7 @@
     },
     "138861": {
       "channel": "Drawno",
-      "checked_ts": 1795937132.193367,
+      "checked_ts": 1796695134.918049,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "138861",
@@ -2859,7 +2859,7 @@
       "published": "2014-01-01",
       "title": "Letnie Drawno widziane okiem drona",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "140275": {
       "channel": "Zapiski Łazęgi",
@@ -3474,7 +3474,7 @@
     },
     "19594": {
       "channel": "Farmutil",
-      "checked_ts": 1795937294.9526753,
+      "checked_ts": 1796695297.8484402,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "19594",
@@ -3483,7 +3483,7 @@
       "published": "2001-01-01",
       "title": "Henryk Stokłosa",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "19595": {
       "channel": "Agrofirma Witkowo",
@@ -4383,17 +4383,17 @@
       "updated": "2026-12-02"
     },
     "387396": {
-      "channel": "Polska z drona",
-      "checked_ts": 1796282241.1396768,
+      "channel": "Drawno",
+      "checked_ts": 1796695136.3163538,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "387396",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/387396-gmina-drawno-z-drona-z-komentarzem-lektorskim",
+      "page": "https://drawno.tv-polska.eu/film/387396-gmina-drawno-z-drona-z-komentarzem-lektorskim",
       "published": "2017-01-01",
       "title": "Gmina Drawno z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     "388912": {
       "channel": "Dębno",
@@ -4461,17 +4461,17 @@
       "updated": "2026-12-05"
     },
     "404029": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1796371239.3499382,
+      "channel": "Gmina Stargard",
+      "checked_ts": 1796695356.1143823,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "404029",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/404029-spoldzielcza-agrofirma-witkowo",
+      "page": "https://gminastargard.tv-polska.eu/film/404029-spoldzielcza-agrofirma-witkowo",
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-08"
     },
     "405640": {
       "channel": "Cewice",
@@ -4487,17 +4487,17 @@
       "updated": "2026-12-07"
     },
     "405711": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1796371238.1618648,
+      "channel": "Gmina Stargard",
+      "checked_ts": 1796695354.9149892,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "405711",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/405711-agrofirma-witkowo-cooperative--english-",
+      "page": "https://gminastargard.tv-polska.eu/film/405711-agrofirma-witkowo-cooperative--english-",
       "published": "2016-01-01",
       "title": "Agrofirma Witkowo Cooperative (English)",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-08"
     },
     "406300": {
       "channel": "Trzcińsko-Zdrój",
@@ -4513,30 +4513,30 @@
       "updated": "2026-12-05"
     },
     "406647": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1796371236.9495714,
+      "channel": "Gmina Stargard",
+      "checked_ts": 1796695353.7260826,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "406647",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/406647-spoldzielcza-agrofirma-witkowo--deutsch-version-",
+      "page": "https://gminastargard.tv-polska.eu/film/406647-spoldzielcza-agrofirma-witkowo--deutsch-version-",
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo (Deutsch Version)",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-08"
     },
     "410196": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1796371235.6971672,
+      "channel": "Gmina Stargard",
+      "checked_ts": 1796695352.4723587,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "410196",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/410196-spoldzielcza-agrofirma-witkowo---dozynki-2016",
+      "page": "https://gminastargard.tv-polska.eu/film/410196-spoldzielcza-agrofirma-witkowo---dozynki-2016",
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo - Dożynki 2016",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-08"
     },
     "411132": {
       "channel": "Szczecin z drona",
@@ -4631,7 +4631,7 @@
     },
     "424422": {
       "channel": "Drawno",
-      "checked_ts": 1795937131.0489016,
+      "checked_ts": 1796695133.7616618,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "424422",
@@ -4640,7 +4640,7 @@
       "published": "2017-01-01",
       "title": "Sołectwa Gminy Drawno z drona",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "425614": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -4657,7 +4657,7 @@
     },
     "426707": {
       "channel": "Drawno",
-      "checked_ts": 1795937134.594879,
+      "checked_ts": 1796695137.318718,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "426707",
@@ -4666,20 +4666,20 @@
       "published": "2017-01-01",
       "title": "Los Pani Bogdany Winnickiej- Sybiraczki z Drawna",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "428376": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1796371234.4981742,
+      "channel": "Gmina Stargard",
+      "checked_ts": 1796695351.2722085,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "428376",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/428376-powodz-w-agrofirmie-witkowo-2017",
+      "page": "https://gminastargard.tv-polska.eu/film/428376-powodz-w-agrofirmie-witkowo-2017",
       "published": "2017-01-01",
       "title": "Powódź w Agrofirmie Witkowo 2017",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-08"
     },
     "430956": {
       "channel": "Polska z drona",
@@ -5046,30 +5046,30 @@
       "updated": "2026-11-26"
     },
     "431744": {
-      "channel": "Pomorze Zachodnie z drona",
-      "checked_ts": 1796370892.8185887,
+      "channel": "Gmina Stargard",
+      "checked_ts": 1796695349.0669987,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "431744",
       "media": "",
-      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/431744-zabytki-stargardu-z-komentarzem-lektorskim",
+      "page": "https://gminastargard.tv-polska.eu/film/431744-zabytki-stargardu-z-komentarzem-lektorskim",
       "published": "2017-01-01",
       "title": "Zabytki Stargardu z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-08"
     },
     "431749": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1796371233.296568,
+      "channel": "Gmina Stargard",
+      "checked_ts": 1796695346.4732747,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "431749",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/431749-pezino-z-drona",
+      "page": "https://gminastargard.tv-polska.eu/film/431749-pezino-z-drona",
       "published": "2017-01-01",
       "title": "Pęzino z drona",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-08"
     },
     "432135": {
       "channel": "Karnice",
@@ -5658,7 +5658,7 @@
     },
     "449663": {
       "channel": "Farmutil",
-      "checked_ts": 1795937280.5519068,
+      "checked_ts": 1796695283.4486983,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "449663",
@@ -5667,11 +5667,11 @@
       "published": "1997-01-01",
       "title": "Farmutil Holding HS 1997 English Ver.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "449664": {
       "channel": "Farmutil",
-      "checked_ts": 1795937279.3678665,
+      "checked_ts": 1796695282.2466319,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "449664",
@@ -5680,11 +5680,11 @@
       "published": "1993-01-01",
       "title": "Farmutil HS 1993 English ver.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "449666": {
       "channel": "Farmutil",
-      "checked_ts": 1795937276.951271,
+      "checked_ts": 1796695279.8500903,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "449666",
@@ -5693,11 +5693,11 @@
       "published": "2001-01-01",
       "title": "Farmutil HS 2001 English ver.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "449668": {
       "channel": "Farmutil",
-      "checked_ts": 1795937275.7526348,
+      "checked_ts": 1796695278.647169,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "449668",
@@ -5706,11 +5706,11 @@
       "published": "2005-01-01",
       "title": "Farmutil Holding HS 2005 English ver.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "449669": {
       "channel": "Farmutil",
-      "checked_ts": 1795937278.1516132,
+      "checked_ts": 1796695281.0478992,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "449669",
@@ -5719,7 +5719,7 @@
       "published": "2007-01-01",
       "title": "Zakłady Mięsne Łmeat Łuków English ver.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "449886": {
       "channel": "Rewal",
@@ -6164,17 +6164,17 @@
       "updated": "2026-12-05"
     },
     "467608": {
-      "channel": "Polska z drona",
-      "checked_ts": 1796282235.0359669,
+      "channel": "Gmina Słupsk",
+      "checked_ts": 1796695341.4524534,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "04 Pomorskie i Żuławy",
       "id": "467608",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/467608-slupsk-z-drona",
+      "page": "https://gminaslupsk.tv-polska.eu/film/467608-slupsk-z-drona",
       "published": "2019-01-01",
       "title": "Słupsk z drona",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     "467974": {
       "channel": "Czarna Dąbrowka",
@@ -6308,7 +6308,7 @@
     },
     "470707": {
       "channel": "Gmina Stargard",
-      "checked_ts": 1795937345.0091329,
+      "checked_ts": 1796695347.6694543,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "470707",
@@ -6317,7 +6317,7 @@
       "published": "2019-01-01",
       "title": "Dożynki Gminne - Strachocin 2019",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "470725": {
       "channel": "Powiat Szczecinecki",
@@ -6997,7 +6997,7 @@
     },
     "499017": {
       "channel": "Gmina Drawsko",
-      "checked_ts": 1795937298.697574,
+      "checked_ts": 1796695301.450821,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "499017",
@@ -7006,7 +7006,7 @@
       "published": "2020-01-01",
       "title": "XXIII sesja Rady Gminy Drawsko",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "499142": {
       "channel": "Łanięta",
@@ -7192,7 +7192,7 @@
     },
     "501058": {
       "channel": "Gmina Drawsko",
-      "checked_ts": 1795937299.8975503,
+      "checked_ts": 1796695302.6560903,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "501058",
@@ -7201,7 +7201,7 @@
       "published": "2020-12-30",
       "title": "XXV sesja Rady Gminy Drawsko - 30.12.2020 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "501750": {
       "channel": "Choszczno",
@@ -7452,7 +7452,7 @@
     },
     "505841": {
       "channel": "Drawno",
-      "checked_ts": 1795937136.9924126,
+      "checked_ts": 1796695139.7174215,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "505841",
@@ -7461,7 +7461,7 @@
       "published": "2021-01-01",
       "title": "Drawno - bezpiecznie z naturą",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "506518": {
       "channel": "Boleszkowice",
@@ -7853,6 +7853,32 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "514110": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695419.7093103,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "514110",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/514110-xxviii-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2021-11-23",
+      "title": "XXVIII Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "514173": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695206.92098,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "514173",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/514173-xxv-sesja-rady-gminy-z-dnia-7-pazdziernika-2021-roku-",
+      "published": "2021-01-01",
+      "title": "XXV Sesja Rady Gminy z dnia 7 października 2021 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "514478": {
       "channel": "Tomaszów Mazowiecki",
       "checked_ts": 1795829264.7256734,
@@ -7983,6 +8009,32 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "514732": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695205.7210693,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "514732",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/514732-xxvi-sesja-rady-gminy-z-dnia-27-pazdziernika-2021-roku-",
+      "published": "2021-01-01",
+      "title": "XXVI Sesja Rady Gminy z dnia 27 października 2021 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "515292": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695204.5218108,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "515292",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/515292-xxvii-sesja-rady-gminy-z-dnia-9-listopada-2021-roku-",
+      "published": "2021-01-01",
+      "title": "XXVII Sesja Rady Gminy z dnia 9 listopada 2021 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "515323": {
       "channel": "Połajewo",
       "checked_ts": 1796282295.0046828,
@@ -8008,6 +8060,19 @@
       "title": "Bal Seniora 60 +",
       "tourism": false,
       "updated": "2026-12-02"
+    },
+    "515707": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695203.3199515,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "515707",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/515707-xxviii-sesja-rady-gminy-dygowo-z-dnia-18-listopada-2021-roku-",
+      "published": "2021-01-01",
+      "title": "XXVIII Sesja Rady Gminy Dygowo z dnia 18 listopada 2021 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "515851": {
       "channel": "Stepnica",
@@ -8112,6 +8177,19 @@
       "title": "Sesja XX Rady Gminy w Połajewie",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "516962": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695202.1230826,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "516962",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/516962-xxix-sesja-rady-gminy-dygowo-z-dnia-17-grudnia-2021-roku-",
+      "published": "2021-01-01",
+      "title": "XXIX Sesja Rady Gminy Dygowo z dnia 17 grudnia 2021 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "516982": {
       "channel": "Stepnica",
@@ -8269,6 +8347,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "518091": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695095.8888912,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "518091",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/518091-xxxii-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XXXII Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "518482": {
       "channel": "Cewice",
       "checked_ts": 1795909269.4186068,
@@ -8399,6 +8490,19 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "519329": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695094.7076464,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "519329",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/519329-xxxiii-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XXXIII Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "519379": {
       "channel": "Bielice",
       "checked_ts": 1796589202.8262885,
@@ -8411,6 +8515,19 @@
       "title": "XXVI Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "519477": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695200.9211402,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "519477",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/519477-xxx-sesja-rady-gminy-dygowo-z-dnia-23-lutego-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXX Sesja Rady Gminy Dygowo z dnia 23 lutego 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "519547": {
       "channel": "Resko",
@@ -8529,6 +8646,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "520583": {
+      "channel": "Dolice",
+      "checked_ts": 1796695128.5081072,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "520583",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/520583-xxxviii-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XXXVIII Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "520699": {
       "channel": "Stepnica",
       "checked_ts": 1796502516.0353405,
@@ -8607,6 +8737,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "520810": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695093.4887056,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "520810",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/520810-xxxiv-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XXXIV Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "520862": {
       "channel": "Powiat Kutnowski",
       "checked_ts": 1796371029.2734697,
@@ -8633,6 +8776,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "521013": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695276.0622585,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "521013",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/521013-sesja-nr-xliii-rady-miejskiej-w-dziwnowie",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XLIII Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "521016": {
       "channel": "Resko",
       "checked_ts": 1796417630.747751,
@@ -8646,6 +8802,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "521293": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695199.7186322,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "521293",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/521293-xxxi-sesja-rady-gminy-dygowo-z-dnia-7-kwietnia-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXI Sesja Rady Gminy Dygowo z dnia 7 kwietnia 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "521440": {
       "channel": "Osiek Gmina",
       "checked_ts": 1796282102.9609666,
@@ -8658,6 +8827,19 @@
       "title": "XXXIII Sesja Rady Gminy Osiek",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "521611": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695092.2900038,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "521611",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/521611-xxxv-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XXXV Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "521625": {
       "channel": "Rymań",
@@ -8749,6 +8931,19 @@
       "title": "XXXIII Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "521917": {
+      "channel": "Dolice",
+      "checked_ts": 1796695127.309982,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "521917",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/521917-xxxix-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XXXIX Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "522347": {
       "channel": "Połajewo",
@@ -8919,6 +9114,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "522911": {
+      "channel": "Dolice",
+      "checked_ts": 1796695126.107104,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "522911",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/522911-xl-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XL Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "522937": {
       "channel": "Łanięta",
       "checked_ts": 1796090527.4427924,
@@ -8931,6 +9139,19 @@
       "title": "XLVII Sesja Rady Gminy Łanięta, powiat kutnowski - 30.05.2022 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "522980": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695274.8654048,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "522980",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/522980-sesja-nr-xliv-rady-miejskiej-w-dziwnowie",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XLIV Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "523015": {
       "channel": "Bielice",
@@ -8958,6 +9179,32 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "523729": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695273.6633563,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "523729",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/523729-sesja-nr-xlv-rady-miejskiej-w-dziwnowie",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XLV Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "523730": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695272.4627283,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "523730",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/523730-sesja-nr-xlvi-rady-miejskiej-w-dziwnowie",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XLVI Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "523737": {
       "channel": "Brusy",
       "checked_ts": 1796630669.4010427,
@@ -8983,6 +9230,19 @@
       "title": "Wieści z Zaborów 15 kwietnia 2022 r.",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "523744": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695198.5206833,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "523744",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/523744-xxxii-sesja-rady-gminy-dygowo-z-dnia-15-czerwca-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXII Sesja Rady Gminy Dygowo z dnia 15 czerwca 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "523745": {
       "channel": "Brusy",
@@ -9061,6 +9321,19 @@
       "title": "XXVI Sesja Rady Miejskiej w Stepnicy w kadencji 2018-2023 z dnia 21.06.2022 r.",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "523816": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695091.0890062,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "523816",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/523816-xxxvi-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XXXVI Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "523841": {
       "channel": "Nowe Warpno",
@@ -9166,6 +9439,19 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "524273": {
+      "channel": "Dolice",
+      "checked_ts": 1796695124.9092975,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "524273",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/524273-xli-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XLI Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "524301": {
       "channel": "Powiat Żniński",
       "checked_ts": 1796417356.8547366,
@@ -9178,6 +9464,19 @@
       "title": "XXVII sesja Rady Powiatu w Żninie - 10.06.2022 r.",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "524438": {
+      "channel": "Dolice",
+      "checked_ts": 1796695123.706212,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "524438",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/524438-xlii-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XLII Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "524523": {
       "channel": "Czerwin",
@@ -9231,6 +9530,110 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "524657": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695418.5120592,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524657",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/524657-xxix-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2021-12-22",
+      "title": "XXIX Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "524659": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695417.309173,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524659",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/524659-xxx-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2021-12-28",
+      "title": "XXX Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "524660": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695414.9110498,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524660",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/524660-xxxi-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2022-01-27",
+      "title": "XXXI Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "524661": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695413.708276,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524661",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/524661-xxxii-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2022-02-25",
+      "title": "XXXII Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "524663": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695412.5083573,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524663",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/524663-xxxiii-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2022-03-30",
+      "title": "XXXIII Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "524664": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695411.309966,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524664",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/524664-xxxiv-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2022-04-28",
+      "title": "XXXIV Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "524665": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695410.1084135,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524665",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/524665-xxxv-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2022-05-20",
+      "title": "XXXV Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "524667": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695408.9102514,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524667",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/524667-xxxvi-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2022-06-29",
+      "title": "XXXVI Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "524685": {
       "channel": "Brusy",
       "checked_ts": 1796630664.6083689,
@@ -9243,6 +9646,32 @@
       "title": "XXXIV sesja VIII kadencji",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "524838": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695089.888364,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "524838",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/524838-xxxvii-nadzwyczajna-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XXXVII Nadzwyczajna Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "524974": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695196.120015,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "524974",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/524974-xxxiii-sesja-rady-gminy-dygowo-z-dnia-15-lipca-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXIII Sesja Rady Gminy Dygowo z dnia 15 lipca 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "525103": {
       "channel": "Karnice",
@@ -9283,6 +9712,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "525235": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695271.264594,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "525235",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/525235-sesja-nr-xlvii-rady-miejskiej-w-dziwnowie",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XLVII Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "525307": {
       "channel": "Cewice",
       "checked_ts": 1795909265.8190248,
@@ -9309,6 +9751,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "525323": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695088.687783,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "525323",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/525323-xxxviii-nadzwyczajna-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XXXVIII Nadzwyczajna Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "525339": {
       "channel": "Cewice",
       "checked_ts": 1795909263.4192243,
@@ -9321,6 +9776,32 @@
       "title": "XXXVIII Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "525365": {
+      "channel": "Dolice",
+      "checked_ts": 1796695122.5110168,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "525365",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/525365-xliii-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XLIII Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "525371": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695194.9166093,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "525371",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/525371-xxxiv-sesja-rady-gminy-dygowo-z-dnia-2-sierpnia-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXIV Sesja Rady Gminy Dygowo z dnia 2 sierpnia 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "525558": {
       "channel": "Połajewo",
@@ -9399,6 +9880,19 @@
       "title": "Sesja Rady Gminy Karnice 30.08.2022",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "526058": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695087.4889927,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "526058",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/526058-xxxix-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XXXIX Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "526211": {
       "channel": "Czerwin",
@@ -9608,6 +10102,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "527191": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695085.0894992,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "527191",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/527191-xl-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XL Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "527193": {
       "channel": "Myślibórz",
       "checked_ts": 1796178411.5555212,
@@ -9660,6 +10167,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "527252": {
+      "channel": "Dolice",
+      "checked_ts": 1796695121.3067172,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "527252",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/527252-xliv-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XLIV Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "527271": {
       "channel": "Połajewo",
       "checked_ts": 1796282284.1846566,
@@ -9686,9 +10206,35 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "527295": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695193.7190688,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "527295",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/527295-xxxv-sesja-rady-gminy-dygowo-z-dnia-29-wrzesnia-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXV Sesja Rady Gminy Dygowo z dnia 29 września 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "527469": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695407.7075303,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "527469",
+      "media": "",
+      "page": "https://gniewino.tv-polska.eu/film/527469-xxxvii-sesja-rady-gminy-gniewino-kadencji-2018-2023",
+      "published": "2022-07-29",
+      "title": "XXXVII Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "527470": {
       "channel": "Gniewino",
-      "checked_ts": 1795984188.16318,
+      "checked_ts": 1796695406.5288534,
       "date_source": "data opisana",
       "group": "04 Pomorskie i Żuławy",
       "id": "527470",
@@ -9697,7 +10243,7 @@
       "published": "2022-08-31",
       "title": "XXXVIII Sesja Rady Gminy Gniewino Kadencji 2018-2023",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "527471": {
       "channel": "Gniewino",
@@ -9777,6 +10323,32 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "527650": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695270.0628088,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "527650",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/527650-sesja-nr-xlviii-rady-miejskiej-w-dziwnowie",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XLVIII Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "527697": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695083.8877943,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "527697",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/527697-xli-nadzwyczajna-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XLI Nadzwyczajna Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "527720": {
       "channel": "Studzienice",
       "checked_ts": 1796502582.0291176,
@@ -9802,6 +10374,19 @@
       "title": "LII Sesja Rady Gminy Łanięta, powiat kutnowski - 17.10.2022 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "528004": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695268.8648524,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "528004",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/528004-sesja-nr-xlix-rady-miejskiej-w-dziwnowie",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XLIX Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "528055": {
       "channel": "Kępice",
@@ -9867,6 +10452,19 @@
       "title": "LIII Sesja Rady Gminy Łanięta, powiat kutnowski - 28.10.2022 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "528270": {
+      "channel": "Dolice",
+      "checked_ts": 1796695120.1134286,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "528270",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/528270-xlv-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XLV Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "528297": {
       "channel": "Bielice",
@@ -10024,6 +10622,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "528655": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695082.6893408,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "528655",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/528655-xlii-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XLII Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "528731": {
       "channel": "Kiernozia",
       "checked_ts": 1796026807.1269593,
@@ -10037,6 +10648,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "528751": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695192.5184083,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "528751",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/528751-xxxvi-sesja-rady-gminy-dygowo-z-dnia-27-pazdziernika-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXVI Sesja Rady Gminy Dygowo z dnia 27 października 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "528768": {
       "channel": "Deszczno",
       "checked_ts": 1796630990.6633022,
@@ -10049,6 +10673,19 @@
       "title": "LI Nadzwyczajna Sesja Rady Gminy Deszczno 10.11.2022r. (2018-2023)",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "528869": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695267.6639197,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "528869",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/528869-sesja-nr-l-rady-miejskiej-w-dziwnowie",
+      "published": "2022-01-01",
+      "title": "Sesja Nr L Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "528979": {
       "channel": "Studzienice",
@@ -10127,6 +10764,19 @@
       "title": "XXXVIII Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "529242": {
+      "channel": "Dolice",
+      "checked_ts": 1796695117.7279835,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "529242",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/529242-xlvi-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XLVI Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "529247": {
       "channel": "Karnice",
@@ -10323,6 +10973,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "529452": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695191.3198886,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "529452",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/529452-xxxvii-sesja-rady-gminy-dygowo-z-dnia-29-listopada-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXVII Sesja Rady Gminy Dygowo z dnia 29 listopada 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "529454": {
       "channel": "Połajewo",
       "checked_ts": 1796282282.9917517,
@@ -10413,6 +11076,19 @@
       "title": "XLII Sesja Rady Gminy Gniewino Kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "529554": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695081.4897916,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "529554",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/529554-xliii-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XLIII Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "529561": {
       "channel": "Studzienice",
@@ -10622,6 +11298,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "530237": {
+      "channel": "Dolice",
+      "checked_ts": 1796695116.5059338,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "530237",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/530237-xlvii-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XLVII Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "530253": {
       "channel": "Łanięta",
       "checked_ts": 1796090516.6376505,
@@ -10647,6 +11336,19 @@
       "title": "XL Sesja Rady Gminy Osiek",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "530292": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695190.1177561,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "530292",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/530292-xxxviii-sesja-rady-gminy-dygowo-z-dnia-16-grudnia-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXVIII Sesja Rady Gminy Dygowo z dnia 16 grudnia 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "530350": {
       "channel": "Suchań",
@@ -10712,6 +11414,32 @@
       "title": "XXXVIII sesja VIII kadencji",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "530494": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695080.2874498,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "530494",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/530494-xliv-sesja-rady-miejskiej-w-dobrej",
+      "published": "2022-01-01",
+      "title": "XLIV Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "530496": {
+      "channel": "Dolice",
+      "checked_ts": 1796695115.306566,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "530496",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/530496-xlviii-sesja-rady-gminy-dolice",
+      "published": "2022-01-01",
+      "title": "XLVIII Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "530507": {
       "channel": "Powiat Żniński",
@@ -10856,6 +11584,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "530592": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695337.455088,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "530592",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/530592-liv-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2022-01-01",
+      "title": "LIV Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "530598": {
       "channel": "Stare Czarnowo",
       "checked_ts": 1796502469.2184985,
@@ -10869,6 +11610,45 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "530609": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695265.2646072,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "530609",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/530609-sesja-nr-li-rady-miejskiej-w-dziwnowie",
+      "published": "2023-01-01",
+      "title": "Sesja Nr LI Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "530612": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695264.0642443,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "530612",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/530612-sesja-nr-lii-rady-miejskiej-w-dziwnowie",
+      "published": "2023-01-01",
+      "title": "Sesja Nr LII Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "530613": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695262.8619142,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "530613",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/530613-sesja-nr-liii-rady-miejskiej-w-dziwnowie",
+      "published": "2023-01-01",
+      "title": "Sesja Nr LIII Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "530632": {
       "channel": "Widuchowa",
       "checked_ts": 1796542241.9949884,
@@ -10881,6 +11661,19 @@
       "title": "Sesja Nr XLV/2022 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "530644": {
+      "channel": "Gniew",
+      "checked_ts": 1796695392.942269,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "530644",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/530644-lvi-sesja-rady-miejskiej-w-gniewie-z-dnia-28-grudnia-2022-r-",
+      "published": "2022-01-01",
+      "title": "LVI sesja Rady Miejskiej w Gniewie z dnia 28 grudnia 2022 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "530651": {
       "channel": "Łabiszyn",
@@ -11077,6 +11870,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "531121": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695261.6637917,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "531121",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/531121-sesja-nr-liv-rady-miejskiej-w-dziwnowie",
+      "published": "2023-01-01",
+      "title": "Sesja Nr LIV Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "531138": {
       "channel": "Pełczyce",
       "checked_ts": 1796282166.5688486,
@@ -11116,6 +11922,32 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "531226": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695079.0894635,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "531226",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/531226-xlv-sesja-rady-miejskiej-w-dobrej",
+      "published": "2023-01-01",
+      "title": "XLV Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "531298": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695188.9200275,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "531298",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/531298-xxxix-sesja-rady-gminy-dygowo-z-dnia-26-stycznia-2023-roku-",
+      "published": "2023-01-01",
+      "title": "XXXIX Sesja Rady Gminy Dygowo z dnia 26 stycznia 2023 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "531307": {
       "channel": "Łabiszyn",
       "checked_ts": 1796090485.4330604,
@@ -11154,6 +11986,19 @@
       "title": "LVII Sesja Rady Gminy Łanięta, powiat kutnowski - 30.01.2023 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "531327": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695336.2539012,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "531327",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/531327-lv-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LV Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "531331": {
       "channel": "Recz",
@@ -11324,6 +12169,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "531543": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695260.46174,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "531543",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/531543-sesja-nr-lv-rady-miejskiej-w-dziwnowie",
+      "published": "2023-01-01",
+      "title": "Sesja Nr LV Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "531553": {
       "channel": "Węgorzyno",
       "checked_ts": 1796542171.1886847,
@@ -11480,6 +12338,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "532015": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695077.887487,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "532015",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/532015-xlvi-sesja-rady-miejskiej-w-dobrej",
+      "published": "2023-01-01",
+      "title": "XLVI Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "532016": {
       "channel": "Cisna",
       "checked_ts": 1796630793.7717218,
@@ -11584,6 +12455,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "532179": {
+      "channel": "Dolice",
+      "checked_ts": 1796695114.1069279,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "532179",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/532179-l-sesja-rady-gminy-dolice",
+      "published": "2023-01-01",
+      "title": "L Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "532181": {
       "channel": "Kobylanka",
       "checked_ts": 1796026834.9836047,
@@ -11649,6 +12533,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "532201": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695335.083204,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "532201",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/532201-lvi-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LVI Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "532237": {
       "channel": "Piątek",
       "checked_ts": 1796282203.778164,
@@ -11713,6 +12610,19 @@
       "title": "Sesja nr LVI Rady Gminy Cisna z dnia 28.02.2023",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "532469": {
+      "channel": "Dygowo",
+      "checked_ts": 1796695187.7177207,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "532469",
+      "media": "",
+      "page": "https://dygowo.tv-polska.eu/film/532469-xl-sesja-rady-gminy-dygowo-z-dnia-9-marca-2023-roku-",
+      "published": "2023-01-01",
+      "title": "XL Sesja Rady Gminy Dygowo z dnia 9 marca 2023 roku.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "532487": {
       "channel": "Kiernozia",
@@ -11935,6 +12845,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "532995": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695259.2801464,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "532995",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/532995-sesja-nr-lvi-rady-miejskiej-w-dziwnowie",
+      "published": "2023-01-01",
+      "title": "Sesja Nr LVI Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "533006": {
       "channel": "Karnice",
       "checked_ts": 1796026727.8948522,
@@ -12025,6 +12948,32 @@
       "title": "XXXVII Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "533078": {
+      "channel": "Dobra Gmina",
+      "checked_ts": 1796695076.6903093,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "533078",
+      "media": "",
+      "page": "https://dobragmina.tv-polska.eu/film/533078-xlvii-sesja-rady-miejskiej-w-dobrej",
+      "published": "2023-01-01",
+      "title": "XLVII Sesja Rady Miejskiej w Dobrej",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "533079": {
+      "channel": "Dolice",
+      "checked_ts": 1796695112.9071944,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "533079",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/533079-li-sesja-rady-gminy-dolice",
+      "published": "2023-01-01",
+      "title": "LI Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "533099": {
       "channel": "Gniewino",
@@ -12156,6 +13105,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "533330": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695333.8538797,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "533330",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/533330-lvii-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LVII Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "533331": {
       "channel": "Dygowo",
       "checked_ts": 1795937204.2837694,
@@ -12286,6 +13248,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "533481": {
+      "channel": "Gniew",
+      "checked_ts": 1796695391.7383027,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "533481",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/533481-lvii-nadzwyczajna-sesja-rady-miejskiej-w-gniewie-z-dnia-4-stycznia-2023-r-",
+      "published": "2023-01-01",
+      "title": "LVII nadzwyczajna sesja Rady Miejskiej w Gniewie z dnia 4 stycznia 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "533489": {
       "channel": "Choszczno",
       "checked_ts": 1795610763.9945226,
@@ -12298,6 +13273,32 @@
       "title": "Sesja XLVIII Rady Miejskiej w Choszcznie",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "533504": {
+      "channel": "Gniew",
+      "checked_ts": 1796695390.5456262,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "533504",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/533504-lix-sesja-rady-miejskiej-w-gniewie-z-dnia-22-lutego-2023-r--",
+      "published": "2023-01-01",
+      "title": "LIX sesja Rady Miejskiej w Gniewie z dnia 22 lutego 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "533505": {
+      "channel": "Gniew",
+      "checked_ts": 1796695389.3428025,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "533505",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/533505-lx-sesja-rady-miejskiej-w-gniewie-z-dnia-3-marca-2023-r-",
+      "published": "2023-01-01",
+      "title": "LX sesja Rady Miejskiej w Gniewie z dnia 3 marca 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "533519": {
       "channel": "Tomaszów Mazowiecki",
@@ -12376,6 +13377,19 @@
       "title": "LVI Sesja Rady Gminy Rewal - 17.11.2022r.",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "533566": {
+      "channel": "Gniew",
+      "checked_ts": 1796695388.141976,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "533566",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/533566-lxi-sesja-rady-miejskiej-w-gniewie-z-dnia-29-marca-2023-r-",
+      "published": "2023-01-01",
+      "title": "LXI sesja Rady Miejskiej w Gniewie z dnia 29 marca 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "533582": {
       "channel": "Rewal",
@@ -12520,6 +13534,32 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "533869": {
+      "channel": "Dolice",
+      "checked_ts": 1796695111.70669,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "533869",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/533869-lii-sesja-rady-gminy-dolice",
+      "published": "2023-01-01",
+      "title": "LII Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "533879": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695332.6572208,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "533879",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/533879-lviii-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LVIII Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "533880": {
       "channel": "Suchań",
       "checked_ts": 1796502615.6371245,
@@ -12532,6 +13572,19 @@
       "title": "XXXIII Sesja Rady Miejskiej w Suchaniu - 2023-04-24",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "533999": {
+      "channel": "Gniew",
+      "checked_ts": 1796695386.9395192,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "533999",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/533999-lviii-sesja-rady-miejskiej-w-gniewie-z-dnia-25-stycznia-2023-r-",
+      "published": "2023-01-01",
+      "title": "LVIII sesja Rady Miejskiej w Gniewie z dnia 25 stycznia 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "534019": {
       "channel": "Tomaszów Mazowiecki",
@@ -12662,6 +13715,19 @@
       "title": "LVII Sesja Rady Gminy 26.01.2023",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "534098": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695258.0623643,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "534098",
+      "media": "",
+      "page": "https://dziwnow.tv-polska.eu/film/534098-sesja-nr-lvii-rady-miejskiej-w-dziwnowie",
+      "published": "2023-01-01",
+      "title": "Sesja Nr LVII Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "534129": {
       "channel": "Strzelce",
@@ -12949,6 +14015,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "534561": {
+      "channel": "Dolice",
+      "checked_ts": 1796695110.5061426,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "534561",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/534561-liii-sesja-rady-gminy-dolice",
+      "published": "2023-01-01",
+      "title": "LIII Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "534567": {
       "channel": "Stare Czarnowo",
       "checked_ts": 1796502465.6217344,
@@ -13182,6 +14261,19 @@
       "title": "Gmina Barcin | LVII sesja Rady Miejskiej w Barcinie",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "534649": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695331.4563982,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "534649",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/534649-lix-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LIX Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "534651": {
       "channel": "Karnice",
@@ -13417,6 +14509,32 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "535091": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695330.2548997,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "535091",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/535091-lx-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LX Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "535151": {
+      "channel": "Gniew",
+      "checked_ts": 1796695385.7404099,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535151",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/535151-lxii-sesja-rady-miejskiej-w-gniewie-z-dnia-26-kwietnia-2023-r-",
+      "published": "2023-01-01",
+      "title": "LXII sesja Rady Miejskiej w Gniewie z dnia 26 kwietnia 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "535182": {
       "channel": "Deszczno",
       "checked_ts": 1796630978.6688921,
@@ -13443,9 +14561,22 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "535202": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695329.0538044,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "535202",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/535202-lxi-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LXI Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "535204": {
       "channel": "Dziwnów",
-      "checked_ts": 1795937273.2673457,
+      "checked_ts": 1796695256.8610048,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "535204",
@@ -13454,7 +14585,7 @@
       "published": "2023-01-01",
       "title": "Sesja Nr LVIII Rady Miejskiej w Dziwnowie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "535217": {
       "channel": "Dziwnów",
@@ -13521,6 +14652,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "535297": {
+      "channel": "Dolice",
+      "checked_ts": 1796695109.3071294,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "535297",
+      "media": "",
+      "page": "https://dolice.tv-polska.eu/film/535297-liv-sesja-rady-gminy-dolice",
+      "published": "2023-01-01",
+      "title": "LIV Sesja Rady Gminy Dolice",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "535300": {
       "channel": "Osina",
       "checked_ts": 1796282137.7722929,
@@ -13533,6 +14677,19 @@
       "title": "XXXVII Sesja Rady Gminy Osina",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "535315": {
+      "channel": "Gniew",
+      "checked_ts": 1796695384.5402455,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535315",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/535315-lxiii-sesja-rady-miejskiej-w-gniewie-z-dnia-31-maja-2023-r-",
+      "published": "2023-01-01",
+      "title": "LXIII sesja Rady Miejskiej w Gniewie z dnia 31 maja 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "535353": {
       "channel": "Zwierzyn",
@@ -14171,6 +15328,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "536010": {
+      "channel": "Gniew",
+      "checked_ts": 1796695382.1422107,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "536010",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/536010-lxiv-sesja-rady-miejskiej-w-gniewie-z-dnia-28-czerwca-2023-r-",
+      "published": "2023-01-01",
+      "title": "LXIV sesja Rady Miejskiej w Gniewie z dnia 28 czerwca 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "536038": {
       "channel": "Dziwnów",
       "checked_ts": 1795937270.8677127,
@@ -14326,6 +15496,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2023.08.03",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "536267": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695326.652735,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "536267",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/536267-lxii-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LXII Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "536278": {
       "channel": "Banie",
@@ -14950,6 +16133,19 @@
       "title": "XLV Sesja Rady Gminy Osiek",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "536802": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695325.4556963,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "536802",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/536802-lxiii-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LXIII Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "536803": {
       "channel": "Marianowo",
@@ -15705,6 +16901,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "537443": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695324.2529635,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "537443",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/537443-lxiv-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LXIV Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "537445": {
       "channel": "Barcin",
       "checked_ts": 1796589106.820481,
@@ -16017,6 +17226,32 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "537859": {
+      "channel": "Dynów",
+      "checked_ts": 1796695239.679893,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "537859",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/537859-lii-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "LII Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "537893": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695323.054045,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "537893",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/537893-lxv-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LXV Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "537918": {
       "channel": "Studzienice",
       "checked_ts": 1796502568.8264859,
@@ -16224,6 +17459,19 @@
       "title": "Sesja Nr LV/2023 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "538062": {
+      "channel": "Dynów",
+      "checked_ts": 1796695238.480458,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "538062",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/538062-liii-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "LIII Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "538064": {
       "channel": "Połajewo",
@@ -16458,6 +17706,19 @@
       "title": "LVI Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "538177": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695321.8530533,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "538177",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/538177-lxvi-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LXVI Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "538181": {
       "channel": "Miasto Leżajsk",
@@ -17174,6 +18435,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "538804": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695320.6546466,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "538804",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/538804-lxvii-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LXVII Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "538807": {
       "channel": "Barcin",
       "checked_ts": 1796589105.6175334,
@@ -17642,6 +18916,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "539010": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695319.453578,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "539010",
+      "media": "",
+      "page": "https://miastoszczytno.tv-polska.eu/film/539010-lxviii-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2023-01-01",
+      "title": "LXVIII Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "539039": {
       "channel": "Brusy",
       "checked_ts": 1795909228.3771317,
@@ -17967,6 +19254,32 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "539296": {
+      "channel": "Dynów",
+      "checked_ts": 1796695237.2785952,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "539296",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/539296-liv-nadzwyczajna-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "LIV Nadzwyczajna Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "539297": {
+      "channel": "Dynów",
+      "checked_ts": 1796695236.0785282,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "539297",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/539297-lv-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "LV Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "539298": {
       "channel": "Karnice",
       "checked_ts": 1796026719.4987092,
@@ -17979,6 +19292,19 @@
       "title": "Sesja Rady Gminy Karnice 14.12.2023",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "539299": {
+      "channel": "Dynów",
+      "checked_ts": 1796695234.899385,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "539299",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/539299-lvi-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2023-01-01",
+      "title": "LVI Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "539303": {
       "channel": "Czarnocin",
@@ -18710,7 +20036,7 @@
     },
     "539575": {
       "channel": "Gmina Miejska Szczytno",
-      "checked_ts": 1795937334.9075558,
+      "checked_ts": 1796695318.2530596,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "539575",
@@ -18719,7 +20045,7 @@
       "published": "2023-01-01",
       "title": "LXIX Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "539579": {
       "channel": "Ręczno",
@@ -19435,6 +20761,19 @@
       "title": "LIX Sesja Rady Gminy Poświętne VIII Kadencji z dnia 18 grudnia 2023 r. cz. II",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "539896": {
+      "channel": "Dynów",
+      "checked_ts": 1796695233.6781752,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "539896",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/539896-lvii-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2024-01-01",
+      "title": "LVII Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "539899": {
       "channel": "Dziwnów",
@@ -22504,6 +23843,58 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "542131": {
+      "channel": "Gniew",
+      "checked_ts": 1796695380.9390845,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542131",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/542131-lxv-sesja-rady-miejskiej-w-gniewie-z-dnia-30-sierpnia-2023-r-",
+      "published": "2023-01-01",
+      "title": "LXV sesja Rady Miejskiej w Gniewie z dnia 30 sierpnia 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "542138": {
+      "channel": "Gniew",
+      "checked_ts": 1796695379.7419827,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542138",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/542138-lxvi-sesja-rady-miejskiej-w-gniewie-z-dnia-25-wrzesnia-2023-r-",
+      "published": "2023-01-01",
+      "title": "LXVI sesja Rady Miejskiej w Gniewie z dnia 25 września 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "542139": {
+      "channel": "Gniew",
+      "checked_ts": 1796695378.5398448,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542139",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/542139-lxvii-sesja-rady-miejskiej-w-gniewie-z-dnia-25-pazdziernika-2023-r-",
+      "published": "2023-01-01",
+      "title": "LXVII sesja Rady Miejskiej w Gniewie z dnia 25 października 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "542142": {
+      "channel": "Gniew",
+      "checked_ts": 1796695377.3412573,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542142",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/542142-lxviii-sesja-rady-miejskiej-w-gniewie-z-dnia-29-listopada-2023-r-",
+      "published": "2024-01-01",
+      "title": "LXVIII sesja Rady Miejskiej w Gniewie z dnia 29 listopada 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "542144": {
       "channel": "Dziwnów",
       "checked_ts": 1795937262.4713893,
@@ -22517,9 +23908,35 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "542146": {
+      "channel": "Gniew",
+      "checked_ts": 1796695376.13965,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542146",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/542146-lxix-sesja-rady-miejskiej-w-gniewie-z-dnia-27-grudnia-2023-r-",
+      "published": "2023-01-01",
+      "title": "LXIX sesja Rady Miejskiej w Gniewie z dnia 27 grudnia 2023 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "542151": {
+      "channel": "Gniew",
+      "checked_ts": 1796695374.941228,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542151",
+      "media": "",
+      "page": "https://gniew.tv-polska.eu/film/542151-lxx-sesja-rady-miejskiej-w-gniewie-z-dnia-31-stycznia-2024-r-",
+      "published": "2024-01-01",
+      "title": "LXX sesja Rady Miejskiej w Gniewie z dnia 31 stycznia 2024 r.",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "542153": {
       "channel": "Gniew",
-      "checked_ts": 1795937372.7690837,
+      "checked_ts": 1796695373.7387605,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "542153",
@@ -22528,7 +23945,7 @@
       "published": "2024-01-01",
       "title": "LXXI sesja Rady Miejskiej w Gniewie z dnia 28 lutego 2024 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "542154": {
       "channel": "Gniew",
@@ -23713,6 +25130,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "542625": {
+      "channel": "Dynów",
+      "checked_ts": 1796695232.4794104,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "542625",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/542625-lviii-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2024-01-01",
+      "title": "LVIII Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "542626": {
       "channel": "Czerwin",
       "checked_ts": 1795909498.4396293,
@@ -23726,6 +25156,32 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "542627": {
+      "channel": "Dynów",
+      "checked_ts": 1796695231.281771,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "542627",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/542627-lix-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2024-01-01",
+      "title": "LIX Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "542628": {
+      "channel": "Dynów",
+      "checked_ts": 1796695228.8782444,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "542628",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/542628-lx-sesja-rady-miasta-dynow-viii-kadencji-2018-2023",
+      "published": "2024-01-01",
+      "title": "LX Sesja Rady Miasta Dynów VIII kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "542629": {
       "channel": "Deszczno",
       "checked_ts": 1795937032.5318027,
@@ -23738,6 +25194,19 @@
       "title": "I Inauguracyjna Sesja Rady Gminy Deszczno 06.05.2024r. (2024-2029)",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "542630": {
+      "channel": "Dynów",
+      "checked_ts": 1796695227.6806278,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "542630",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/542630-i-sesja-rady-miasta-dynow-ix-kadencji-2024-2029-",
+      "published": "2024-01-01",
+      "title": "I Sesja Rady Miasta Dynów IX kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "542631": {
       "channel": "Pełczyce",
@@ -26313,6 +27782,32 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "543783": {
+      "channel": "Dynów",
+      "checked_ts": 1796695226.4782565,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "543783",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/543783-ii-sesja-rady-miasta-dynow-ix-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "II Sesja Rady Miasta Dynów IX kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "543784": {
+      "channel": "Dynów",
+      "checked_ts": 1796695225.290115,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "543784",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/543784-iii-nadzwyczajna-sesja-rady-miasta-dynow-ix-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "III Nadzwyczajna Sesja Rady Miasta Dynów IX kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "543798": {
       "channel": "Węgorzyno",
       "checked_ts": 1795829403.322524,
@@ -27690,6 +29185,19 @@
       "title": "III Sesja Rady Gminy Osina",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "544313": {
+      "channel": "Dynów",
+      "checked_ts": 1796695224.077201,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "544313",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/544313-iv--sesja-rady-miasta-dynow-ix-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "IV  Sesja Rady Miasta Dynów IX kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "544319": {
       "channel": "Łabiszyn",
@@ -29133,6 +30641,19 @@
       "title": "\"Wspomnienia z Przeszłości\" -  Absolwenci Szkoły Podstawowej w Pieniężnicy, do rocznika 1970.",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "545414": {
+      "channel": "Dynów",
+      "checked_ts": 1796695222.8780644,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "545414",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/545414---v-sesja-rady-miasta-dynow-ix-kadencji-2024-2029-",
+      "published": "2024-01-01",
+      "title": "V Sesja Rady Miasta Dynów IX kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "545436": {
       "channel": "Banie",
@@ -30928,6 +32449,32 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "546423": {
+      "channel": "Dynów",
+      "checked_ts": 1796695221.6768138,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "546423",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/546423-vi--sesja-rady-miasta-dynow-ix-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "VI  Sesja Rady Miasta Dynów IX kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "546424": {
+      "channel": "Dynów",
+      "checked_ts": 1796695220.4773138,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "546424",
+      "media": "",
+      "page": "https://dynow.tv-polska.eu/film/546424-vii--sesja-rady-miasta-dynow-ix-kadencji-2024-2029",
+      "published": "2024-01-01",
+      "title": "VII  Sesja Rady Miasta Dynów IX kadencji 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "546434": {
       "channel": "Miasto Turek",
       "checked_ts": 1796178154.634874,
@@ -32098,6 +33645,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "546969": {
+      "channel": "Drawno",
+      "checked_ts": 1796695169.720413,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "546969",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/546969--i-otwarte-zawody-spiningowe-o-puchar-burmistrza-drawna---27-10-2024",
+      "published": "2024-10-27",
+      "title": "I otwarte zawody spiningowe o Puchar Burmistrza Drawna - 27.10.2024",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "546974": {
       "channel": "Ręczno",
       "checked_ts": 1796456586.9653385,
@@ -32579,6 +34139,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "547337": {
+      "channel": "Drawno",
+      "checked_ts": 1796695168.5186775,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "547337",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/547337-11-listopada-w-drawnie",
+      "published": "2024-01-01",
+      "title": "11 Listopada w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "547348": {
       "channel": "Miastko",
       "checked_ts": 1796090694.937328,
@@ -32851,6 +34424,19 @@
       "title": "VIII zwyczajna Sesja Rady Gminy Zwierzyn (kadencja 2024-2029)",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "547475": {
+      "channel": "Drawno",
+      "checked_ts": 1796695167.32032,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "547475",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/547475-viii-sesja-rady-miejskiej-w-drawnie",
+      "published": "2024-01-01",
+      "title": "VIII sesja Rady Miejskiej w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "547481": {
       "channel": "Kępice",
@@ -33657,6 +35243,19 @@
       "title": "Nadzwyczajna Sesja Rady Miejskiej Władysławowa w dniu 06.12.2024r.",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "547856": {
+      "channel": "Drawno",
+      "checked_ts": 1796695166.1185644,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "547856",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/547856-x-sesja-rady-miejskiej-w-drawnie",
+      "published": "2024-01-01",
+      "title": "X sesja Rady Miejskiej w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "547879": {
       "channel": "Czarne",
@@ -34646,6 +36245,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "548140": {
+      "channel": "Drawno",
+      "checked_ts": 1796695164.9191823,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "548140",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/548140-iii-jarmark-bozonarodzeniowy-w-drawnie",
+      "published": "2024-01-01",
+      "title": "III Jarmark Bożonarodzeniowy w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "548145": {
       "channel": "Warnice",
       "checked_ts": 1795829369.447576,
@@ -34684,6 +36296,19 @@
       "title": "VII Sesja Rady Miejskiej w Lęborku, kadencja 2024 - 2029 (20.12.2024 r.)",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "548150": {
+      "channel": "Drawno",
+      "checked_ts": 1796695163.7202878,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "548150",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/548150-xi-sesja-rady-miejskiej-w-drawnie",
+      "published": "2024-01-01",
+      "title": "XI sesja Rady Miejskiej w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "548153": {
       "channel": "Jednorożec",
@@ -35712,6 +37337,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "548778": {
+      "channel": "Drawno",
+      "checked_ts": 1796695162.5409398,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "548778",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/548778-xii-sesja-rady-miejskiej-w-drawnie",
+      "published": "2025-01-01",
+      "title": "XII Sesja Rady Miejskiej w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "548786": {
       "channel": "Wicko",
       "checked_ts": 1795829428.6472712,
@@ -36271,6 +37909,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "548983": {
+      "channel": "Drawno",
+      "checked_ts": 1796695161.3185804,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "548983",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/548983-33-final-wielkiej-orkiestry-swiatecznej-pomocy-w-drawnie-",
+      "published": "2025-01-01",
+      "title": "33 finał Wielkiej Orkiestry Świątecznej Pomocy w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "548986": {
       "channel": "Iłów",
       "checked_ts": 1795984330.8226547,
@@ -36674,6 +38325,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "549207": {
+      "channel": "Drawno",
+      "checked_ts": 1796695158.9181774,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "549207",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/549207-uroczyste-obchody-dnia-osadnika-i-kombatanta-w-drawnie-cz--1",
+      "published": "2025-01-01",
+      "title": "Uroczyste Obchody Dnia Osadnika i Kombatanta w Drawnie cz. 1",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "549227": {
       "channel": "Kamień Krajeński",
       "checked_ts": 1795611804.0421877,
@@ -36738,6 +38402,19 @@
       "title": "XII Nadzywczajna Sesja Rady Gminy Deszczno 17.02.2025r. (2024-2029)",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "549239": {
+      "channel": "Drawno",
+      "checked_ts": 1796695157.72203,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "549239",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/549239-dzialania-i-odkrycia-w-kosciele-parafialnym-w-drawnie",
+      "published": "2025-01-01",
+      "title": "Działania i odkrycia w kościele parafialnym w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "549254": {
       "channel": "Czarnocin",
@@ -37376,6 +39053,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "549551": {
+      "channel": "Drawno",
+      "checked_ts": 1796695156.5188746,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "549551",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/549551-xiii-sesja-rady-miejskiej-w-drawnie",
+      "published": "2025-01-01",
+      "title": "XIII sesja Rady Miejskiej w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "549554": {
       "channel": "Dygowo",
       "checked_ts": 1795611190.639976,
@@ -37843,6 +39533,19 @@
       "title": "XV Sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
       "updated": "2026-11-26"
+    },
+    "549879": {
+      "channel": "Drawno",
+      "checked_ts": 1796695155.3190656,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "549879",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/549879-zakonczenie-sezonu-morsowego-w-dominikowie",
+      "published": "2025-01-01",
+      "title": "Zakończenie sezonu morsowego w Dominikowie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "549895": {
       "channel": "Powiat Malborski",
@@ -39560,6 +41263,32 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "550806": {
+      "channel": "Drawno",
+      "checked_ts": 1796695154.1176805,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "550806",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/550806-charytatywny-jarmark-wielkanocny",
+      "published": "2025-01-01",
+      "title": "Charytatywny Jarmark Wielkanocny",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
+    "550808": {
+      "channel": "Drawno",
+      "checked_ts": 1796695152.918969,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "550808",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/550808-uroczyste-przekazanie-wozu-strazackiego-dla-osp-brzeziny",
+      "published": "2025-01-01",
+      "title": "Uroczyste Przekazanie Wozu Strażackiego dla OSP Brzeziny",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "550809": {
       "channel": "Bierzwnik",
       "checked_ts": 1795610607.9721127,
@@ -39949,6 +41678,19 @@
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 30.04.2025r. cześć 2",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "551016": {
+      "channel": "Drawno",
+      "checked_ts": 1796695151.7170615,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "551016",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/551016-xv-sesja-rady-miejskiej-w-drawnie-",
+      "published": "2025-01-01",
+      "title": "XV sesja Rady Miejskiej w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "551023": {
       "channel": "Powiat Malborski",
@@ -40963,6 +42705,19 @@
       "title": "XIV Sesja Rady Gminy Jaktorów - 29-05-2025",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "551552": {
+      "channel": "Drawno",
+      "checked_ts": 1796695150.5197086,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "551552",
+      "media": "",
+      "page": "https://drawno.tv-polska.eu/film/551552-xvii-sesja-rady-miejskiej-w-drawnie",
+      "published": "2025-01-01",
+      "title": "XVII sesja Rady Miejskiej w Drawnie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "551553": {
       "channel": "Drawno",
@@ -52913,7 +54668,7 @@
     },
     "557360": {
       "channel": "Dygowo",
-      "checked_ts": 1795937182.6934893,
+      "checked_ts": 1796695185.3252752,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "557360",
@@ -52922,7 +54677,7 @@
       "published": "2026-01-01",
       "title": "XXIII Nadzwyczajna Sesja Rady Gminy Dygowo z dnia 19 lutego 2026 roku",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "557362": {
       "channel": "Przasnysz",
@@ -53043,7 +54798,7 @@
     },
     "557404": {
       "channel": "Dziwnów",
-      "checked_ts": 1795937250.4784708,
+      "checked_ts": 1796695254.4699426,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "557404",
@@ -53052,7 +54807,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXIV Rady Miejskiej w Dziwnowie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "557406": {
       "channel": "Powiat Żniński",
@@ -54018,7 +55773,7 @@
     },
     "557842": {
       "channel": "Dygowo",
-      "checked_ts": 1795937181.4940891,
+      "checked_ts": 1796695184.148141,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "557842",
@@ -54027,7 +55782,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Gminy Dygowo z dnia 04 marca 2026 roku",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "557843": {
       "channel": "Kiernozia",
@@ -54174,7 +55929,7 @@
     },
     "557957": {
       "channel": "Dynów",
-      "checked_ts": 1795937215.2855077,
+      "checked_ts": 1796695218.085242,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "557957",
@@ -54183,7 +55938,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Miasta Dynów IX kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "557961": {
       "channel": "Ilowo Osada",
@@ -54278,7 +56033,7 @@
     },
     "558007": {
       "channel": "Dziwnów",
-      "checked_ts": 1795937249.2755778,
+      "checked_ts": 1796695253.2675207,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "558007",
@@ -54287,7 +56042,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXV Rady Miejskiej w Dziwnowie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "558008": {
       "channel": "Zwierzyn",
@@ -54434,7 +56189,7 @@
     },
     "558028": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937070.5744727,
+      "checked_ts": 1796695074.294248,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558028",
@@ -54443,7 +56198,7 @@
       "published": "2026-01-01",
       "title": "XXII sesja Rady Miejskiej w Dobrej",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "558029": {
       "channel": "Olszyna",
@@ -55045,7 +56800,7 @@
     },
     "558175": {
       "channel": "Dygowo",
-      "checked_ts": 1795937180.2921467,
+      "checked_ts": 1796695182.9271038,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "558175",
@@ -55054,7 +56809,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady gminy Dygowo z dnia 26 marca  2026 roku",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "558188": {
       "channel": "Przasnysz",
@@ -56046,7 +57801,7 @@
     },
     "558760": {
       "channel": "Dziwnów",
-      "checked_ts": 1795937248.0775082,
+      "checked_ts": 1796695252.0709033,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "558760",
@@ -56055,7 +57810,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXVI Rady Miejskiej w Dziwnowie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "558762": {
       "channel": "Siekierczyn",
@@ -56085,7 +57840,7 @@
     },
     "558776": {
       "channel": "Gniewino",
-      "checked_ts": 1795984165.3681436,
+      "checked_ts": 1796695404.1175053,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "558776",
@@ -56094,7 +57849,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Gniewino",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "558777": {
       "channel": "Drawno",
@@ -56332,7 +58087,7 @@
     },
     "558871": {
       "channel": "Dolice",
-      "checked_ts": 1795937104.2548926,
+      "checked_ts": 1796695106.9136658,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "558871",
@@ -56341,7 +58096,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Gminy Dolice",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "558894": {
       "channel": "Czerwin",
@@ -56449,7 +58204,7 @@
     },
     "558938": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937069.3787093,
+      "checked_ts": 1796695073.0956445,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558938",
@@ -56458,7 +58213,7 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Miejskiej w Dobrej",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "558944": {
       "channel": "Banie",
@@ -56566,7 +58321,7 @@
     },
     "559049": {
       "channel": "Dygowo",
-      "checked_ts": 1795937179.1095881,
+      "checked_ts": 1796695181.7259293,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559049",
@@ -56575,7 +58330,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Gminy Dygowo z dnia 27 kwietnia 2026 roku",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559065": {
       "channel": "Miastko",
@@ -56852,7 +58607,7 @@
     },
     "559268": {
       "channel": "Dziwnów",
-      "checked_ts": 1795937246.8760521,
+      "checked_ts": 1796695250.8692968,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559268",
@@ -56861,7 +58616,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXVII Rady Miejskiej w Dziwnowie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559274": {
       "channel": "Cisna",
@@ -56943,7 +58698,7 @@
     },
     "559316": {
       "channel": "Gniewino",
-      "checked_ts": 1795984164.1668859,
+      "checked_ts": 1796695402.9182296,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559316",
@@ -56952,7 +58707,7 @@
       "published": "2026-01-01",
       "title": "XXXI Uroczysta Sesja Rady Gminy Gniewino",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559317": {
       "channel": "Międzyzdroje",
@@ -56969,7 +58724,7 @@
     },
     "559318": {
       "channel": "Gniewino",
-      "checked_ts": 1795984162.9728897,
+      "checked_ts": 1796695401.7156415,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559318",
@@ -56978,11 +58733,11 @@
       "published": "2026-01-01",
       "title": "XXXII Nadzwyczajna Sesja Rady Gminy Gniewino",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559334": {
       "channel": "Dolice",
-      "checked_ts": 1795937103.0528467,
+      "checked_ts": 1796695105.7136052,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559334",
@@ -56991,7 +58746,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Gminy Dolice",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559341": {
       "channel": "Zwierzyn",
@@ -57411,7 +59166,7 @@
     },
     "559441": {
       "channel": "Gmina Miejska Szczytno",
-      "checked_ts": 1795937312.116627,
+      "checked_ts": 1796695315.8634055,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "559441",
@@ -57420,7 +59175,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559444": {
       "channel": "Marianowo",
@@ -57580,7 +59335,7 @@
     },
     "559489": {
       "channel": "Gmina Miejska Szczytno",
-      "checked_ts": 1795937310.9173005,
+      "checked_ts": 1796695314.6597445,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "559489",
@@ -57589,7 +59344,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559495": {
       "channel": "Mieszkowice",
@@ -57697,7 +59452,7 @@
     },
     "559535": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937068.179936,
+      "checked_ts": 1796695071.8983433,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559535",
@@ -57706,7 +59461,7 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Miejskiej w Dobrej",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559559": {
       "channel": "Złocieniec",
@@ -57788,7 +59543,7 @@
     },
     "559658": {
       "channel": "Gniewino",
-      "checked_ts": 1795984161.7689354,
+      "checked_ts": 1796695400.5182042,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559658",
@@ -57797,7 +59552,7 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Gminy Gniewino",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559665": {
       "channel": "Ilowo Osada",
@@ -58217,7 +59972,7 @@
     },
     "559797": {
       "channel": "Dynów",
-      "checked_ts": 1795937214.087917,
+      "checked_ts": 1796695216.8830872,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "559797",
@@ -58226,11 +59981,11 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Miasta Dynów IX kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559799": {
       "channel": "Dynów",
-      "checked_ts": 1795937212.8863626,
+      "checked_ts": 1796695215.6859386,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "559799",
@@ -58239,11 +59994,11 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Miasta Dynów IX kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559800": {
       "channel": "Dynów",
-      "checked_ts": 1795937211.6844487,
+      "checked_ts": 1796695214.4853315,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "559800",
@@ -58252,7 +60007,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Miasta Dynów IX kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559813": {
       "channel": "Rzeczenica",
@@ -58282,7 +60037,7 @@
     },
     "559816": {
       "channel": "Dziwnów",
-      "checked_ts": 1795937245.6785762,
+      "checked_ts": 1796695249.6674073,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559816",
@@ -58291,7 +60046,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXVIII Rady Miejskiej w Dziwnowie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559818": {
       "channel": "Powiat Kutnowski",
@@ -58620,7 +60375,7 @@
     },
     "559993": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937066.9747617,
+      "checked_ts": 1796695070.6935723,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559993",
@@ -58629,7 +60384,7 @@
       "published": "2026-01-01",
       "title": "XXV sesja Rady Miejskiej w Dobrej",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "559995": {
       "channel": "Sobótka",
@@ -58789,7 +60544,7 @@
     },
     "560034": {
       "channel": "Dolice",
-      "checked_ts": 1795937101.8522828,
+      "checked_ts": 1796695104.5155518,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560034",
@@ -58798,7 +60553,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Gminy Dolice",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560035": {
       "channel": "Powiat Międzychodzki",
@@ -59673,7 +61428,7 @@
     },
     "560347": {
       "channel": "Gmina Miejska Szczytno",
-      "checked_ts": 1795937309.7206037,
+      "checked_ts": 1796695313.4602544,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "560347",
@@ -59682,7 +61437,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560373": {
       "channel": "Międzyzdroje",
@@ -59920,7 +61675,7 @@
     },
     "560511": {
       "channel": "Gniewino",
-      "checked_ts": 1795984160.5658774,
+      "checked_ts": 1796695399.316172,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560511",
@@ -59929,7 +61684,7 @@
       "published": "2026-01-01",
       "title": "XXXIV Sesja Rady Gminy Gniewino",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560515": {
       "channel": "Rogowo pow. Źniński",
@@ -59959,7 +61714,7 @@
     },
     "560533": {
       "channel": "Gniew",
-      "checked_ts": 1795937359.579741,
+      "checked_ts": 1796695371.347196,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560533",
@@ -59968,11 +61723,11 @@
       "published": "2026-01-01",
       "title": "XXII sesja Rady Miejskiej w Gniewie z 29 kwietnia 2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560536": {
       "channel": "Gniew",
-      "checked_ts": 1795937358.3770602,
+      "checked_ts": 1796695370.150188,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560536",
@@ -59981,11 +61736,11 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Miejskiej w Gniewie z 27 maja 2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560538": {
       "channel": "Gniew",
-      "checked_ts": 1795937357.1794806,
+      "checked_ts": 1796695368.9496088,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560538",
@@ -59994,11 +61749,11 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Miejskiej w Gniewie z 23 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560539": {
       "channel": "Gniew",
-      "checked_ts": 1795937355.9775193,
+      "checked_ts": 1796695367.7449646,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560539",
@@ -60007,7 +61762,7 @@
       "published": "2026-01-01",
       "title": "XXV nadzwyczajna sesja Rady Miejskiej w Gniewie z 8 lipca 2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560547": {
       "channel": "Miasto Turek",
@@ -60076,7 +61831,7 @@
     },
     "560560": {
       "channel": "Dygowo",
-      "checked_ts": 1795937177.894556,
+      "checked_ts": 1796695180.5275362,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "560560",
@@ -60085,7 +61840,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy Dygowo z dnia 12 czerwca 2026 roku",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560563": {
       "channel": "Gorzkowice",
@@ -60219,7 +61974,7 @@
     },
     "560626": {
       "channel": "Gmina Miejska Szczytno",
-      "checked_ts": 1795937308.5175567,
+      "checked_ts": 1796695312.2595391,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "560626",
@@ -60228,7 +61983,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560627": {
       "channel": "Powiat Człuchowski",
@@ -60349,7 +62104,7 @@
     },
     "560677": {
       "channel": "Dolice",
-      "checked_ts": 1795937100.6612291,
+      "checked_ts": 1796695103.3129458,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560677",
@@ -60358,7 +62113,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy Dolice",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560679": {
       "channel": "Krzynowłoga Mała",
@@ -60414,7 +62169,7 @@
     },
     "560694": {
       "channel": "Drawno",
-      "checked_ts": 1795937145.4125898,
+      "checked_ts": 1796695148.1265078,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560694",
@@ -60423,20 +62178,20 @@
       "published": "2026-01-01",
       "title": "Dzień Dziecka w Drawnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "560696": {
-      "channel": "Pomorze Zachodnie",
-      "checked_ts": 1796282339.4079258,
+      "channel": "Drawno",
+      "checked_ts": 1796695146.9259622,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560696",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1214499340.mp4",
-      "page": "https://pomorzezachodnie.tv-polska.eu/film/560696-lato-nad-drawa",
+      "page": "https://drawno.tv-polska.eu/film/560696-lato-nad-drawa",
       "published": "2026-01-01",
       "title": "Lato nad Drawą",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     "560705": {
       "channel": "Powiat Łódzki Wschodni",
@@ -60478,17 +62233,17 @@
       "updated": "2026-12-05"
     },
     "560713": {
-      "channel": "Pomorze Zachodnie",
-      "checked_ts": 1796282338.2237368,
+      "channel": "Drawno",
+      "checked_ts": 1796695145.7274287,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560713",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1214501435.mp4",
-      "page": "https://pomorzezachodnie.tv-polska.eu/film/560713-jubileusz-xv-lecia-dzialalnosci-drawienskiego-uniwersytetu-trzeciego-wieku",
+      "page": "https://drawno.tv-polska.eu/film/560713-jubileusz-xv-lecia-dzialalnosci-drawienskiego-uniwersytetu-trzeciego-wieku",
       "published": "2026-01-01",
       "title": "Jubileusz XV lecia działalności Drawieńskiego Uniwersytetu Trzeciego Wieku",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     "560714": {
       "channel": "Skąpe",
@@ -61285,7 +63040,7 @@
     },
     "561093": {
       "channel": "Dziwnów",
-      "checked_ts": 1795937244.4914472,
+      "checked_ts": 1796695248.472286,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561093",
@@ -61294,7 +63049,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXIX Rady Miejskiej w Dziwnowie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561102": {
       "channel": "Zwierzyn",
@@ -61428,7 +63183,7 @@
     },
     "561129": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937065.7755914,
+      "checked_ts": 1796695069.5057788,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561129",
@@ -61437,7 +63192,7 @@
       "published": "2026-01-01",
       "title": "XXVI sesja Rady Miejskiej w Dobrej",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561134": {
       "channel": "Puck Miasto",
@@ -61518,17 +63273,17 @@
       "updated": "2026-11-29"
     },
     "561150": {
-      "channel": "Pomorze Zachodnie",
-      "checked_ts": 1796282337.008915,
+      "channel": "Drawno",
+      "checked_ts": 1796695144.5296824,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561150",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1222052113.mp4",
-      "page": "https://pomorzezachodnie.tv-polska.eu/film/561150-regaty-zeglarskie-w-drawnie",
+      "page": "https://drawno.tv-polska.eu/film/561150-regaty-zeglarskie-w-drawnie",
       "published": "2026-01-01",
       "title": "Regaty żeglarskie w Drawnie",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     "561154": {
       "channel": "Stepnica",
@@ -61779,7 +63534,7 @@
     },
     "561234": {
       "channel": "Gniewino",
-      "checked_ts": 1795984159.3677874,
+      "checked_ts": 1796695398.1162574,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561234",
@@ -61788,7 +63543,7 @@
       "published": "2026-01-01",
       "title": "XXXV Sesja Rady Gminy Gniewino",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561235": {
       "channel": "Recz",
@@ -61844,7 +63599,7 @@
     },
     "561261": {
       "channel": "Dygowo",
-      "checked_ts": 1795937176.6929495,
+      "checked_ts": 1796695179.3280876,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561261",
@@ -61853,7 +63608,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy Dygowo z dnia 28 sierpnia 2026 roku",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561262": {
       "channel": "Bielice",
@@ -61935,7 +63690,7 @@
     },
     "561323": {
       "channel": "Dolice",
-      "checked_ts": 1795937099.452211,
+      "checked_ts": 1796695102.1132562,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561323",
@@ -61944,7 +63699,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy Dolice",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561327": {
       "channel": "Janowiec Wielkopolski",
@@ -62052,7 +63807,7 @@
     },
     "561377": {
       "channel": "Dygowo",
-      "checked_ts": 1795937175.4928555,
+      "checked_ts": 1796695178.1245556,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561377",
@@ -62061,7 +63816,7 @@
       "published": "2026-01-01",
       "title": "XXX Nadzwyczajna Sesja Rady Gminy Dygowo z dnia 11 września 2026 roku",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561386": {
       "channel": "Żnin",
@@ -62117,7 +63872,7 @@
     },
     "561407": {
       "channel": "Dolice",
-      "checked_ts": 1795937098.2497284,
+      "checked_ts": 1796695100.913795,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561407",
@@ -62126,7 +63881,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy Dolice",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561409": {
       "channel": "Olszyna",
@@ -62195,7 +63950,7 @@
     },
     "561450": {
       "channel": "Dynów",
-      "checked_ts": 1795937210.4879932,
+      "checked_ts": 1796695213.2882223,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "561450",
@@ -62204,11 +63959,11 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Miasta Dynów IX kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561451": {
       "channel": "Dynów",
-      "checked_ts": 1795937209.2866025,
+      "checked_ts": 1796695212.0838568,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "561451",
@@ -62217,11 +63972,11 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Miasta Dynów IX kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561453": {
       "channel": "Dynów",
-      "checked_ts": 1795937208.0858772,
+      "checked_ts": 1796695210.907442,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "561453",
@@ -62230,7 +63985,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Miasta Dynów IX kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561475": {
       "channel": "Miastko",
@@ -62273,7 +64028,7 @@
     },
     "561490": {
       "channel": "Gmina Miejska Szczytno",
-      "checked_ts": 1795937307.3186116,
+      "checked_ts": 1796695311.059707,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "561490",
@@ -62282,7 +64037,7 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561499": {
       "channel": "Iłów",
@@ -62728,7 +64483,7 @@
     },
     "561652": {
       "channel": "Drawno",
-      "checked_ts": 1795937140.611063,
+      "checked_ts": 1796695143.3248374,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561652",
@@ -62737,7 +64492,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Miejskiej w Drawnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561653": {
       "channel": "Czarne",
@@ -63235,7 +64990,7 @@
     },
     "561737": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937064.593956,
+      "checked_ts": 1796695068.2972806,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561737",
@@ -63244,7 +64999,7 @@
       "published": "2026-01-01",
       "title": "XXVII sesja Rady Miejskiej w Dobrej",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561738": {
       "channel": "Recz",
@@ -63378,7 +65133,7 @@
     },
     "561755": {
       "channel": "Drawno",
-      "checked_ts": 1795937139.4096446,
+      "checked_ts": 1796695142.124457,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561755",
@@ -63387,7 +65142,7 @@
       "published": "2026-01-01",
       "title": "XXXII sesja Rady Miejskiej w Drawnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561760": {
       "channel": "Puck Miasto",
@@ -63612,7 +65367,7 @@
     },
     "561861": {
       "channel": "Gniewino",
-      "checked_ts": 1795984158.1770697,
+      "checked_ts": 1796695396.9157765,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561861",
@@ -63621,7 +65376,7 @@
       "published": "2026-01-01",
       "title": "XXXVI Sesja Rady Gminy Gniewino",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561865": {
       "channel": "Warnice",
@@ -63716,7 +65471,7 @@
     },
     "561968": {
       "channel": "Dziwnów",
-      "checked_ts": 1795937243.278181,
+      "checked_ts": 1796695247.2691152,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561968",
@@ -63725,7 +65480,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXX Rady Miejskiej w Dziwnowie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "561992": {
       "channel": "Powiat Międzychodzki",
@@ -64028,7 +65783,7 @@
     },
     "562095": {
       "channel": "Dolice",
-      "checked_ts": 1795937097.0536706,
+      "checked_ts": 1796695099.7131557,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562095",
@@ -64037,7 +65792,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Dolice",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562096": {
       "channel": "Czarne",
@@ -64093,7 +65848,7 @@
     },
     "562102": {
       "channel": "Gniew",
-      "checked_ts": 1795937354.7763426,
+      "checked_ts": 1796695366.5457726,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562102",
@@ -64102,7 +65857,7 @@
       "published": "2026-09-14",
       "title": "XXVII nadzwyczajna sesja Rady Miejskiej w Gniewie IX kadencji z dnia 14.09.2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562103": {
       "channel": "Mogilno",
@@ -64119,7 +65874,7 @@
     },
     "562104": {
       "channel": "Gniew",
-      "checked_ts": 1795937353.576751,
+      "checked_ts": 1796695365.346221,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562104",
@@ -64128,11 +65883,11 @@
       "published": "2026-09-29",
       "title": "XXVIII sesja Rady Miejskiej w Gniewie IX kadencji z dnia 29.09.2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562106": {
       "channel": "Gniew",
-      "checked_ts": 1795937352.3963704,
+      "checked_ts": 1796695364.1482604,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562106",
@@ -64141,11 +65896,11 @@
       "published": "2026-08-31",
       "title": "XXVI sesja Rady Miejskiej w Gniewie IX kadencji z dnia 31.08.2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562107": {
       "channel": "Gniew",
-      "checked_ts": 1795937351.1777196,
+      "checked_ts": 1796695362.9463158,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562107",
@@ -64154,7 +65909,7 @@
       "published": "2026-08-31",
       "title": "XXVI sesja Rady Miejskiej w Gniewie IX kadencji z dnia 31.08.2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562109": {
       "channel": "Kępice",
@@ -64314,7 +66069,7 @@
     },
     "562122": {
       "channel": "Gmina Miejska Szczytno",
-      "checked_ts": 1795937306.1173265,
+      "checked_ts": 1796695309.8814487,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "562122",
@@ -64323,7 +66078,7 @@
       "published": "2026-01-01",
       "title": "XXXIV Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562123": {
       "channel": "Węgorzyno",
@@ -64366,7 +66121,7 @@
     },
     "562126": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937063.3769426,
+      "checked_ts": 1796695067.0935853,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562126",
@@ -64375,7 +66130,7 @@
       "published": "2026-01-01",
       "title": "XXVIII sesja Rady Miejskiej w Dobrej",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562127": {
       "channel": "Siemyśl",
@@ -64522,7 +66277,7 @@
     },
     "562138": {
       "channel": "Dygowo",
-      "checked_ts": 1795937174.2920299,
+      "checked_ts": 1796695176.9253347,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "562138",
@@ -64531,7 +66286,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Dygowo 27 października 2026 r.",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562139": {
       "channel": "Gniewoszów",
@@ -65809,7 +67564,7 @@
     },
     "562287": {
       "channel": "Dynów",
-      "checked_ts": 1795937206.8876252,
+      "checked_ts": 1796695209.6846988,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "562287",
@@ -65818,7 +67573,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Miasta Dynów IX kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562289": {
       "channel": "Kiernozia",
@@ -66251,7 +68006,7 @@
     },
     "562328": {
       "channel": "Drawno",
-      "checked_ts": 1795937138.2071571,
+      "checked_ts": 1796695140.9462068,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562328",
@@ -66260,7 +68015,7 @@
       "published": "2026-01-01",
       "title": "XXXIII sesja Rady Miejskiej w Drawnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562329": {
       "channel": "Pełczyce",
@@ -66393,17 +68148,17 @@
       "updated": "2026-11-29"
     },
     "562343": {
-      "channel": "Pomorze Zachodnie",
-      "checked_ts": 1796282335.8104398,
+      "channel": "Drawno",
+      "checked_ts": 1796695131.325558,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562343",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1248697555.mp4",
-      "page": "https://pomorzezachodnie.tv-polska.eu/film/562343-55-lecie-kola-pzw-w-drawnie",
+      "page": "https://drawno.tv-polska.eu/film/562343-55-lecie-kola-pzw-w-drawnie",
       "published": "2026-01-01",
       "title": "55 lecie koła PZW w Drawnie",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     "562349": {
       "channel": "Jadów",
@@ -66420,7 +68175,7 @@
     },
     "562350": {
       "channel": "Gmina Miejska Szczytno",
-      "checked_ts": 1795937304.9163613,
+      "checked_ts": 1796695308.6605012,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "562350",
@@ -66429,7 +68184,7 @@
       "published": "2026-01-01",
       "title": "XXXV Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562352": {
       "channel": "Przasnysz Gmina",
@@ -66810,7 +68565,7 @@
     },
     "562397": {
       "channel": "Dobra Gmina",
-      "checked_ts": 1795937062.174429,
+      "checked_ts": 1796695065.8961773,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562397",
@@ -66819,7 +68574,7 @@
       "published": "2026-01-01",
       "title": "XXIX sesja Rady Miejskiej w Dobrej",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562400": {
       "channel": "Międzyzdroje",
@@ -67083,7 +68838,7 @@
     },
     "562427": {
       "channel": "Dolice",
-      "checked_ts": 1795937095.850268,
+      "checked_ts": 1796695098.5122995,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562427",
@@ -67092,7 +68847,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Dolice",
       "tourism": false,
-      "updated": "2026-11-29"
+      "updated": "2026-12-08"
     },
     "562428": {
       "channel": "Suchań",
@@ -67106,6 +68861,19 @@
       "title": "XXVII Sesja Rady Miejskiej w Suchaniu - 2026-11-26",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "562430": {
+      "channel": "Gniewino",
+      "checked_ts": 1796695395.7156963,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "562430",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251197317.mp4",
+      "page": "https://gniewino.tv-polska.eu/film/562430-xxxvii-sesja-rady-gminy-gniewino",
+      "published": "2026-01-01",
+      "title": "XXXVII Sesja Rady Gminy Gniewino",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "562431": {
       "channel": "Bielice",
@@ -67171,6 +68939,19 @@
       "title": "XXVIII sesja Rady Gminy Marianowo w dniu 27 listopada 2026 r.",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "562437": {
+      "channel": "Dziwnów",
+      "checked_ts": 1796695246.0701177,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "562437",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251250771.mp4",
+      "page": "https://dziwnow.tv-polska.eu/film/562437-sesja-nr-xxxi-rady-miejskiej-w-dziwnowie",
+      "published": "2026-01-01",
+      "title": "Sesja Nr XXXI Rady Miejskiej w Dziwnowie",
+      "tourism": false,
+      "updated": "2026-12-08"
     },
     "562438": {
       "channel": "Pomorskie",
@@ -67471,6 +69252,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "562496": {
+      "channel": "Gmina Miejska Szczytno",
+      "checked_ts": 1796695307.4577715,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "562496",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1253196413.mp4",
+      "page": "https://miastoszczytno.tv-polska.eu/film/562496-xxxvi-sesja-rady-miejskiej-w-szczytnie",
+      "published": "2026-01-01",
+      "title": "XXXVI Sesja Rady Miejskiej w Szczytnie",
+      "tourism": false,
+      "updated": "2026-12-08"
+    },
     "56302": {
       "channel": "Zapiski Łazęgi",
       "checked_ts": 1796542333.200549,
@@ -67524,7 +69318,7 @@
       "updated": "2026-12-04"
     }
   },
-  "last_run": "2026-12-07T08:09:59.731318+00:00",
+  "last_run": "2026-12-08T02:03:39.709323+00:00",
   "page_cursors": {
     "alfatv": 7,
     "banie": 6,
@@ -67552,14 +69346,14 @@
     "debewielkie": 2,
     "debno": 2,
     "deszczno": 8,
-    "dobragmina": 6,
-    "dolice": 6,
-    "drawno": 6,
+    "dobragmina": 8,
+    "dolice": 8,
+    "drawno": 8,
     "drawskopomorskie": 2,
-    "dygowo": 6,
-    "dynow": 4,
+    "dygowo": 8,
+    "dynow": 6,
     "dzielniceszczecina": 2,
-    "dziwnow": 6,
+    "dziwnow": 8,
     "farmutil": 2,
     "filmowepanoramysferycznezdrona": 2,
     "gminacisna": 8,
@@ -67571,11 +69365,11 @@
     "gminaprzasnysz": 6,
     "gminapuck": 6,
     "gminaslupsk": 2,
-    "gminastargard": 2,
+    "gminastargard": 4,
     "gminaszczecinek": 6,
     "gminawolin": 2,
-    "gniew": 5,
-    "gniewino": 6,
+    "gniew": 7,
+    "gniewino": 7,
     "gniewoszow": 6,
     "goleniow": 2,
     "gorzkowice": 6,
@@ -67620,7 +69414,7 @@
     "miastko": 5,
     "miastolezajsk": 6,
     "miastopuck": 6,
-    "miastoszczytno": 6,
+    "miastoszczytno": 8,
     "miastoturek": 6,
     "miedzyborz": 6,
     "miedzychod": 6,
