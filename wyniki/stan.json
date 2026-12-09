@@ -1,5 +1,5 @@
 {
-  "cursor": 60,
+  "cursor": 76,
   "items": {
     "119232": {
       "channel": "Powiat Drawski",
@@ -418,17 +418,17 @@
       "updated": "2026-12-05"
     },
     "13322": {
-      "channel": "Police",
-      "checked_ts": 1796282221.8031561,
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815219.2840636,
       "date_source": "brak daty",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13322",
       "media": "",
-      "page": "https://police.tv-polska.eu/film/13322-klasztor-w-jasienicy",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/13322-klasztor-w-jasienicy",
       "published": "",
       "title": "Klasztor w Jasienicy",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-09"
     },
     "13323": {
       "channel": "Powiat Kamieński",
@@ -600,17 +600,30 @@
       "updated": "2026-11-27"
     },
     "13341": {
-      "channel": "Sieja",
-      "checked_ts": 1796456725.7117903,
+      "channel": "Kobylanka",
+      "checked_ts": 1796815128.449035,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13341",
       "media": "",
-      "page": "https://sieja.tv-polska.eu/film/13341-zaproszenie-do-gminy-kobylanka",
+      "page": "https://kobylanka.tv-polska.eu/film/13341-zaproszenie-do-gminy-kobylanka",
       "published": "2008-01-01",
       "title": "Zaproszenie do Gminy Kobylanka",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-09"
+    },
+    "13343": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815218.0689156,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "13343",
+      "media": "",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/13343-chwarszczany",
+      "published": "2007-01-01",
+      "title": "Chwarszczany",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "13344": {
       "channel": "Dębno",
@@ -626,17 +639,17 @@
       "updated": "2026-11-29"
     },
     "13345": {
-      "channel": "Sieja",
-      "checked_ts": 1796456724.5080616,
+      "channel": "Kobylanka",
+      "checked_ts": 1796815141.6586645,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13345",
       "media": "",
-      "page": "https://sieja.tv-polska.eu/film/13345-gmina-kobylanka",
+      "page": "https://kobylanka.tv-polska.eu/film/13345-gmina-kobylanka",
       "published": "2008-01-01",
       "title": "Gmina Kobylanka",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-09"
     },
     "13346": {
       "channel": "Gorzów Wlkp.",
@@ -704,17 +717,17 @@
       "updated": "2026-12-01"
     },
     "13352": {
-      "channel": "Sieja",
-      "checked_ts": 1796456722.105624,
+      "channel": "Kobylanka",
+      "checked_ts": 1796815127.2705615,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13352",
       "media": "",
-      "page": "https://sieja.tv-polska.eu/film/13352-otwarcie-promenady-miedwie",
+      "page": "https://kobylanka.tv-polska.eu/film/13352-otwarcie-promenady-miedwie",
       "published": "2007-01-01",
       "title": "Otwarcie promenady Miedwie",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-09"
     },
     "13355": {
       "channel": "Powiat Sławieński",
@@ -782,17 +795,17 @@
       "updated": "2026-12-05"
     },
     "13362": {
-      "channel": "Włocławek",
-      "checked_ts": 1796542310.3994353,
+      "channel": "Kujawsko-Pomorskie",
+      "checked_ts": 1796815286.8878152,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13362",
       "media": "",
-      "page": "https://wloclawek.tv-polska.eu/film/13362-w-samym-sercu-polski----wloclawskie---1993r-",
+      "page": "https://kujawsko-pomorskie.tv-polska.eu/film/13362-w-samym-sercu-polski----wloclawskie---1993r-",
       "published": "1993-01-01",
       "title": "W samym sercu Polski... Włocławskie - 1993r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-09"
     },
     "13364": {
       "channel": "Banie",
@@ -887,7 +900,7 @@
     },
     "13372": {
       "channel": "Kołobrzeg",
-      "checked_ts": 1796026874.579883,
+      "checked_ts": 1796815181.705976,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13372",
@@ -896,7 +909,7 @@
       "published": "2004-01-01",
       "title": "Kołobrzeg - 2004r.",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "13373": {
       "channel": "Łódź",
@@ -1147,7 +1160,7 @@
     },
     "13398": {
       "channel": "Kępice",
-      "checked_ts": 1796026742.29839,
+      "checked_ts": 1796815059.9449012,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "13398",
@@ -1156,7 +1169,7 @@
       "published": "1994-01-01",
       "title": "Kegar - Kępice - 1994r.",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "13399": {
       "channel": "Świnoujście",
@@ -1186,7 +1199,7 @@
     },
     "13401": {
       "channel": "Koszalin",
-      "checked_ts": 1796026880.8662975,
+      "checked_ts": 1796815187.96689,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13401",
@@ -1195,7 +1208,7 @@
       "published": "1994-01-01",
       "title": "Koszalińskie - panorama biznesu -1994r.",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "13402": {
       "channel": "Trzcińsko-Zdrój",
@@ -1406,17 +1419,17 @@
       "updated": "2026-12-05"
     },
     "13445": {
-      "channel": "Włocławek",
-      "checked_ts": 1796542309.1952624,
+      "channel": "Kujawsko-Pomorskie",
+      "checked_ts": 1796815288.0980835,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13445",
       "media": "",
-      "page": "https://wloclawek.tv-polska.eu/film/13445-panorama-biznesu-woj--wloclawskiego---1994r-",
+      "page": "https://kujawsko-pomorskie.tv-polska.eu/film/13445-panorama-biznesu-woj--wloclawskiego---1994r-",
       "published": "1994-01-01",
       "title": "Panorama biznesu woj. Włocławskiego - 1994r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-09"
     },
     "13446": {
       "channel": "Chojna",
@@ -1614,17 +1627,17 @@
       "updated": "2026-12-08"
     },
     "13476": {
-      "channel": "Świnoujście",
-      "checked_ts": 1796502705.8828278,
+      "channel": "Kołobrzeg",
+      "checked_ts": 1796815179.28925,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13476",
       "media": "",
-      "page": "https://swinoujscie.tv-polska.eu/film/13476-polska-zegluga-baltycka---1997r-",
+      "page": "https://kolobrzeg.tv-polska.eu/film/13476-polska-zegluga-baltycka---1997r-",
       "published": "1997-01-01",
       "title": "Polska Żegluga Bałtycka - 1997r.",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-09"
     },
     "13478": {
       "channel": "Gryfino",
@@ -2252,7 +2265,7 @@
     },
     "13589": {
       "channel": "Lasy",
-      "checked_ts": 1796090390.535625,
+      "checked_ts": 1796815331.7251976,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13589",
@@ -2261,11 +2274,11 @@
       "published": "2011-01-01",
       "title": "Groźny czerwony kur",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "13590": {
       "channel": "Lasy",
-      "checked_ts": 1796090389.342064,
+      "checked_ts": 1796815330.534745,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13590",
@@ -2274,7 +2287,7 @@
       "published": "2011-01-01",
       "title": "Bezpieczniej cieszmy się lasem",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "13594": {
       "channel": "Stepnica",
@@ -2303,17 +2316,17 @@
       "updated": "2026-12-02"
     },
     "13600": {
-      "channel": "Trzebiatów",
-      "checked_ts": 1796542082.3813334,
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815216.8748417,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13600",
       "media": "",
-      "page": "https://trzebiatow.tv-polska.eu/film/13600-cztery-koscioly",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/13600-cztery-koscioly",
       "published": "2012-01-01",
       "title": "Cztery kościoły",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-09"
     },
     "13601": {
       "channel": "Pyrzyce",
@@ -2615,30 +2628,30 @@
       "updated": "2026-12-04"
     },
     "13665": {
-      "channel": "Sieja",
-      "checked_ts": 1795744086.416251,
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815215.6686413,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13665",
       "media": "",
-      "page": "https://sieja.tv-polska.eu/film/13665-wokol-klasztoru",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/13665-wokol-klasztoru",
       "published": "2013-01-01",
       "title": "Wokół klasztoru",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-09"
     },
     "13670": {
-      "channel": "Sieja",
-      "checked_ts": 1796456711.3056054,
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815214.4773235,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13670",
       "media": "",
-      "page": "https://sieja.tv-polska.eu/film/13670-marianowska-historia-meki-panskiej",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/13670-marianowska-historia-meki-panskiej",
       "published": "2013-01-01",
       "title": "Marianowska historia Męki Pańskiej",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-09"
     },
     "13671": {
       "channel": "Powiat Drawski",
@@ -2848,6 +2861,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "137080": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815210.8758442,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "137080",
+      "media": "",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/137080-kaplica-templariuszy-w-rurce",
+      "published": "2001-01-01",
+      "title": "Kaplica Templariuszy w Rurce",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "138861": {
       "channel": "Drawno",
       "checked_ts": 1796695134.918049,
@@ -2860,6 +2886,19 @@
       "title": "Letnie Drawno widziane okiem drona",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "140258": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815209.6771717,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "140258",
+      "media": "",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/140258-kosciol-templariuszy-w-chwarszczanach",
+      "published": "2002-01-01",
+      "title": "Kościół Templariuszy w Chwarszczanach",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "140275": {
       "channel": "Zapiski Łazęgi",
@@ -2874,18 +2913,57 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
-    "143371": {
-      "channel": "Nowogard",
-      "checked_ts": 1796282024.9590383,
+    "140309": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815208.4668229,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "140309",
+      "media": "",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/140309-kosciol-pw--chrystusa-krola--w-dolicach",
+      "published": "2002-01-01",
+      "title": "Kościół pw. Chrystusa Króla  w Dolicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "143371": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815207.2849352,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
       "id": "143371",
       "media": "",
-      "page": "https://nowogard.tv-polska.eu/film/143371-kosciol-pw--wniebowziecia-najswietszej-maryji-panny-w-nowogardzie",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/143371-kosciol-pw--wniebowziecia-najswietszej-maryji-panny-w-nowogardzie",
       "published": "2000-01-01",
       "title": "Kościół pw. Wniebowzięcia Najświętszej Maryji Panny w Nowogardzie",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-09"
+    },
+    "143379": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815206.0834122,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "143379",
+      "media": "",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/143379-kosciol-pw-najswietszego-serca-pana-jezusa-w-lobzie",
+      "published": "2000-01-01",
+      "title": "Kościół pw.Najświętszego Serca Pana Jezusa w Łobzie",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "143381": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815204.8713646,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "143381",
+      "media": "",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/143381-kosciol-pw--sw--piotra-i-pawla-w-debnie",
+      "published": "2000-01-01",
+      "title": "Kościół pw. św. Piotra i Pawła w Dębnie",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "144042": {
       "channel": "Choszczno",
@@ -2899,6 +2977,19 @@
       "title": "Otwarcie wyremontowanej biblioteki w Choszcznie",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "147790": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815203.6811774,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "147790",
+      "media": "",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/147790-kosciol-pw--narodzenia-najswietszej-maryji-panny-w-gryfinie",
+      "published": "2000-01-01",
+      "title": "Kościół pw. Narodzenia Najświętszej Maryji Panny w Gryfinie",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "147792": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -3370,7 +3461,7 @@
     },
     "195611": {
       "channel": "Kołobrzeg",
-      "checked_ts": 1796026873.3799345,
+      "checked_ts": 1796815180.4765682,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "195611",
@@ -3379,7 +3470,7 @@
       "published": "2014-01-01",
       "title": "Kontrasty Kołobrzegu",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "19587": {
       "channel": "Rewal",
@@ -3448,7 +3539,7 @@
     },
     "19592": {
       "channel": "Koszalin",
-      "checked_ts": 1796026879.6661649,
+      "checked_ts": 1796815186.7395816,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "19592",
@@ -3457,7 +3548,7 @@
       "published": "2001-01-01",
       "title": "Ryszard Ulicki",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "19593": {
       "channel": "Dębno",
@@ -3500,7 +3591,7 @@
     },
     "19596": {
       "channel": "Kołobrzeg",
-      "checked_ts": 1796026870.9835484,
+      "checked_ts": 1796815178.0757961,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "19596",
@@ -3509,7 +3600,7 @@
       "published": "2001-01-01",
       "title": "Bogdan Błaszczyk",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "19597": {
       "channel": "Gryfino",
@@ -3720,17 +3811,17 @@
       "updated": "2026-12-06"
     },
     "19930": {
-      "channel": "Pyrzyce",
-      "checked_ts": 1796417540.0260522,
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1796815212.0790741,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "19930",
       "media": "",
-      "page": "https://pyrzyce.tv-polska.eu/film/19930-sanktuarium-w-brzesku",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/19930-sanktuarium-w-brzesku",
       "published": "2014-01-01",
       "title": "Sanktuarium w Brzesku",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-09"
     },
     "20894": {
       "channel": "Zapiski Łazęgi",
@@ -3773,7 +3864,7 @@
     },
     "217513": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796026894.3029008,
+      "checked_ts": 1796815201.2591503,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "217513",
@@ -3782,11 +3873,11 @@
       "published": "2001-01-01",
       "title": "Kościół Gwiazdy Morza w Świnoujściu",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "218156": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796026893.10348,
+      "checked_ts": 1796815200.084203,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "218156",
@@ -3795,11 +3886,11 @@
       "published": "2001-01-01",
       "title": "Kościół Mariacki w Trzebiatowie",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "218161": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796026891.902224,
+      "checked_ts": 1796815198.8698332,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "218161",
@@ -3808,7 +3899,7 @@
       "published": "2001-01-01",
       "title": "Kościół Wiary i polskości (kościół św. Krzyża) w Myśliborzu",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "231489": {
       "channel": "Zapiski Łazęgi",
@@ -3838,7 +3929,7 @@
     },
     "235383": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796026890.7015154,
+      "checked_ts": 1796815197.7182653,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "235383",
@@ -3847,11 +3938,11 @@
       "published": "2002-01-01",
       "title": "Kołobrzeska Bazylika cz I",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "235384": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796026889.50221,
+      "checked_ts": 1796815196.4806345,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "235384",
@@ -3860,11 +3951,11 @@
       "published": "2002-01-01",
       "title": "Kołobrzeska Bazylika cz II",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "235387": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796026888.3015177,
+      "checked_ts": 1796815195.2798414,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "235387",
@@ -3873,11 +3964,11 @@
       "published": "2002-01-01",
       "title": "Kołobrzeska Bazylika cz III",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "235389": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796026885.8998919,
+      "checked_ts": 1796815192.8792915,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "235389",
@@ -3886,7 +3977,7 @@
       "published": "2002-01-01",
       "title": "Zachowane Piękno - Kościół w Jarszewie",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "239239": {
       "channel": "Zapiski Łazęgi",
@@ -4227,17 +4318,17 @@
       "updated": "2026-12-05"
     },
     "31911": {
-      "channel": "Śląskie",
-      "checked_ts": 1796502692.6939042,
+      "channel": "Kuźnia Raciborska",
+      "checked_ts": 1796815325.7365732,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "31911",
       "media": "",
-      "page": "https://slaskie.tv-polska.eu/film/31911-las-utracony---las-odzyskany",
+      "page": "https://kuzniaraciborska.tv-polska.eu/film/31911-las-utracony---las-odzyskany",
       "published": "2012-01-01",
       "title": "Las utracony - Las odzyskany",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-09"
     },
     "31926": {
       "channel": "Powiat Drawski",
@@ -4644,7 +4735,7 @@
     },
     "425614": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796026887.1013863,
+      "checked_ts": 1796815194.0756857,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "425614",
@@ -4653,7 +4744,7 @@
       "published": "2000-01-01",
       "title": "Sanktuarium Nadodrzańskiej Królowej Pokoju",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "426707": {
       "channel": "Drawno",
@@ -5073,7 +5164,7 @@
     },
     "432135": {
       "channel": "Karnice",
-      "checked_ts": 1796026707.522335,
+      "checked_ts": 1796815025.145506,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "432135",
@@ -5082,7 +5173,7 @@
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "432710": {
       "channel": "Polska z drona",
@@ -5099,7 +5190,7 @@
     },
     "433348": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026809.7890882,
+      "checked_ts": 1796815126.046398,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "433348",
@@ -5108,7 +5199,7 @@
       "published": "2017-01-01",
       "title": "Gmina Kobylanka z drona",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "433433": {
       "channel": "Pomorze Zachodnie z drona",
@@ -5775,7 +5866,7 @@
     },
     "454207": {
       "channel": "Kępice",
-      "checked_ts": 1796026741.1055079,
+      "checked_ts": 1796815058.7639406,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "454207",
@@ -5784,7 +5875,7 @@
       "published": "2017-01-01",
       "title": "Gmina Kepice",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "454328": {
       "channel": "Choszczno",
@@ -6748,6 +6839,32 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "492530": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815123.5966153,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "492530",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/492530-xvii-sesja-rady-gminy-w-kiernozi-24-06-2020",
+      "published": "2020-01-01",
+      "title": "XVII SESJA RADY GMINY W KIERNOZI 24-06-2020",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "492815": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815122.4154577,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "492815",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/492815-xviii-sesja-rady-gminy-w-kiernozi-22-07-2020",
+      "published": "2020-01-01",
+      "title": "XVIII SESJA RADY GMINY W KIERNOZI 22-07-2020",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "493169": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796282022.5611346,
@@ -6943,6 +7060,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "497694": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815121.1980977,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "497694",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/497694-xxi-sesja-rady-gminy-w-kiernozi-28-10-2020",
+      "published": "2020-01-01",
+      "title": "XXI SESJA RADY GMINY W KIERNOZI 28-10-2020",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "497874": {
       "channel": "Tomaszów Mazowiecki",
       "checked_ts": 1796502751.4911053,
@@ -7020,6 +7150,19 @@
       "title": "XXV Sesja Rady Gminy Łanięta, powiat kutnowski - 24.11.2020 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "499179": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815119.980242,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "499179",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/499179-xxii-sesja-rady-gminy-w-kiernozi-26-11-2020",
+      "published": "2020-01-01",
+      "title": "XXII SESJA RADY GMINY W KIERNOZI 26-11-2020",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "499215": {
       "channel": "Ilowo Osada",
@@ -7202,6 +7345,19 @@
       "title": "XXV sesja Rady Gminy Drawsko - 30.12.2020 r.",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "501206": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815118.7967231,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "501206",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/501206-xxiii-sesja-rady-gminy-w-kiernozi-30-12-2020",
+      "published": "2020-01-01",
+      "title": "XXIII SESJA RADY GMINY W KIERNOZI 30-12-2020",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "501750": {
       "channel": "Choszczno",
@@ -7515,6 +7671,58 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "507824": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815117.580908,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "507824",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/507824-xxv-sesja-rady-gminy-w-kiernozi-27-05-2021",
+      "published": "2021-01-01",
+      "title": "XXV SESJA RADY GMINY W KIERNOZI 27-05-2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "507855": {
+      "channel": "Karnice",
+      "checked_ts": 1796815056.3654377,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "507855",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/507855-sesja-rady-gminy-karnice-28-05-2021",
+      "published": "2021-05-28",
+      "title": "Sesja Rady Gminy Karnice 28.05.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "507856": {
+      "channel": "Karnice",
+      "checked_ts": 1796815055.1225457,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "507856",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/507856-sesja-rady-gminy-karnice-28-05-2021",
+      "published": "2021-05-28",
+      "title": "Sesja Rady Gminy Karnice 28.05.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "508325": {
+      "channel": "Karnice",
+      "checked_ts": 1796815053.928269,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508325",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/508325-sesja-rady-gminy-karnice-10-06-2021",
+      "published": "2021-06-10",
+      "title": "Sesja Rady Gminy Karnice 10.06.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "508965": {
       "channel": "Choszczno",
       "checked_ts": 1795909326.0851207,
@@ -7567,6 +7775,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "509721": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815116.394338,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "509721",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/509721-xxvi-sesja-rady-gminy-w-kiernozi-30-06-2021",
+      "published": "2021-01-01",
+      "title": "XXVI SESJA RADY GMINY W KIERNOZI 30-06-2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "509809": {
       "channel": "Boleszkowice",
       "checked_ts": 1796589271.2533908,
@@ -7605,6 +7826,19 @@
       "title": "Sesja XXVII Rady Miejskiej w Choszcznie",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "510629": {
+      "channel": "Karnice",
+      "checked_ts": 1796815052.731526,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "510629",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/510629-sesja-rady-gminy-karnice-22-07-2021",
+      "published": "2021-07-22",
+      "title": "Sesja Rady Gminy Karnice 22.07.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "510770": {
       "channel": "Stepnica",
@@ -7749,6 +7983,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "512957": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815115.195261,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "512957",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/512957-xxvii-sesja-rady-gminy-w-kiernozi-14-09-2021",
+      "published": "2021-01-01",
+      "title": "XXVII SESJA RADY GMINY W KIERNOZI 14-09-2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "513212": {
       "channel": "Piątek",
       "checked_ts": 1796282174.9702663,
@@ -7826,6 +8073,32 @@
       "title": "XXXII Sesja Rady Gminy Boleszkowice w dniu 22 września 2021 r.",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "513530": {
+      "channel": "Karnice",
+      "checked_ts": 1796815051.5443428,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "513530",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/513530-sesja-rady-gminy-karnice-30-09-2021",
+      "published": "2021-09-30",
+      "title": "Sesja Rady Gminy Karnice 30.09.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "513552": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815022.498843,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "513552",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/513552-xxix-sesja-rady-miejskiej-w-kamieniu-pomorskim",
+      "published": "2021-01-01",
+      "title": "XXIX sesja Rady Miejskiej w Kamieniu Pomorskim",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "513912": {
       "channel": "Choszczno",
@@ -7917,6 +8190,19 @@
       "title": "XXV Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "514618": {
+      "channel": "Karnice",
+      "checked_ts": 1796815050.3315637,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "514618",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/514618-sesja-rady-gminy-karnice-27-10-2021",
+      "published": "2021-10-27",
+      "title": "Sesja Rady Gminy Karnice 27.10.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "514622": {
       "channel": "Cewice",
@@ -8022,6 +8308,32 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "514785": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815021.286518,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "514785",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/514785-xxx-sesja-rady-miejskiej--2018-2023-",
+      "published": "2021-01-01",
+      "title": "XXX Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "514808": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815112.797804,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "514808",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/514808-xxviii-sesja-rady-gminy-w-kiernozi-28-10-2021",
+      "published": "2021-01-01",
+      "title": "XXVIII SESJA RADY GMINY W KIERNOZI 28-10-2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "514946": {
       "channel": "Gniewoszów",
       "checked_ts": 1796754047.6273267,
@@ -8113,6 +8425,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "515902": {
+      "channel": "Karnice",
+      "checked_ts": 1796815049.1334121,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "515902",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/515902-sesja-rady-gminy-karnice-25-11-2021",
+      "published": "2021-11-25",
+      "title": "Sesja Rady Gminy Karnice 25.11.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "515975": {
       "channel": "Boleszkowice",
       "checked_ts": 1796589262.8323057,
@@ -8125,6 +8450,19 @@
       "title": "XXXIII Sesja Rady Gminy Boleszkowice w dniu 27 października 2021 r.",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "515980": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815020.0863092,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "515980",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/515980-xxxi-sesja-rady-miejskiej--2018-2023-",
+      "published": "2021-01-01",
+      "title": "XXXI Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "515992": {
       "channel": "Rymań",
@@ -8191,6 +8529,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "516911": {
+      "channel": "Karnice",
+      "checked_ts": 1796815047.9354177,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "516911",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/516911-sesja-rady-gminy-karnice-17-12-2021",
+      "published": "2021-12-17",
+      "title": "Sesja Rady Gminy Karnice 17.12.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "516962": {
       "channel": "Dygowo",
       "checked_ts": 1796695202.1230826,
@@ -8229,6 +8580,19 @@
       "title": "XXVII Sesja Rady Gminy Rymań z dnia 21 grudnia 2021 roku",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "517128": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815018.8941336,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "517128",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/517128-xxxii-sesja-rady-miejskiej-w-kamieniu-pomorskim",
+      "published": "2021-01-01",
+      "title": "XXXII sesja Rady Miejskiej w Kamieniu Pomorskim",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "517189": {
       "channel": "Resko",
@@ -8295,6 +8659,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "517409": {
+      "channel": "Karnice",
+      "checked_ts": 1796815045.5309842,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "517409",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/517409-sesja-rady-gminy-karnice-30-12-2021",
+      "published": "2021-12-30",
+      "title": "Sesja Rady Gminy Karnice 30.12.2021",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "517455": {
       "channel": "Połajewo",
       "checked_ts": 1796282292.5826871,
@@ -8307,6 +8684,19 @@
       "title": "Sesja XXI Rady Gminy w Połajewie",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "517470": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815111.6078696,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "517470",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/517470-xxx-sesja-rady-gminy-w-kiernozi-30-12-2021",
+      "published": "2021-01-01",
+      "title": "XXX SESJA RADY GMINY W KIERNOZI 30-12-2021",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "517608": {
       "channel": "Powiat Żniński",
@@ -8399,6 +8789,32 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "518145": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815017.6870477,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "518145",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/518145-xxxiii-sesja-rady-miejskiej--2018-2023-",
+      "published": "2022-01-01",
+      "title": "XXXIII Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "518372": {
+      "channel": "Karnice",
+      "checked_ts": 1796815044.3323913,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "518372",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/518372-sesja-rady-gminy-karnice-27-01-2022",
+      "published": "2022-01-27",
+      "title": "Sesja Rady Gminy Karnice 27.01.2022",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "518482": {
       "channel": "Cewice",
       "checked_ts": 1795909269.4186068,
@@ -8437,6 +8853,19 @@
       "title": "XXXIV Sesja Rady Gminy Boleszkowice w dniu 24 listopada 2021 r.",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "518828": {
+      "channel": "Karnice",
+      "checked_ts": 1796815043.1372883,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "518828",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/518828-sesja-rady-gminy-karnice-10-02-2022",
+      "published": "2022-02-10",
+      "title": "Sesja Rady Gminy Karnice 10.02.2022",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "518833": {
       "channel": "Boleszkowice",
@@ -8581,6 +9010,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "519492": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815110.387597,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "519492",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/519492-xxxii-sesja-rady-gminy-w-kiernozi-23-02-2022",
+      "published": "2022-01-01",
+      "title": "XXXII SESJA RADY GMINY W KIERNOZI 23-02-2022",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "519547": {
       "channel": "Resko",
       "checked_ts": 1796417631.9514184,
@@ -8607,6 +9049,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "519653": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815016.4980872,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "519653",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/519653-xxxiv-sesja-rady-miejskiej--2018-2023-",
+      "published": "2022-01-01",
+      "title": "XXXIV Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "519661": {
       "channel": "Resko",
       "checked_ts": 1796417624.7522507,
@@ -8632,6 +9087,19 @@
       "title": "XXV sesja Rady Powiatu w Żninie - 25.02.2022 r.",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "519712": {
+      "channel": "Karnice",
+      "checked_ts": 1796815041.9284096,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "519712",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/519712-sesja-rady-gminy-karnice-03-03-2022",
+      "published": "2022-03-03",
+      "title": "Sesja Rady Gminy Karnice 03.03.2022",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "519729": {
       "channel": "Cewice",
@@ -8710,6 +9178,19 @@
       "title": "XXXVIII Sesja Rady Gminy Dolice",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "520619": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815015.2957604,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "520619",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/520619-xxxv-sesja-rady-miejskiej--2018-2023-",
+      "published": "2022-01-01",
+      "title": "XXXV Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "520699": {
       "channel": "Stepnica",
@@ -8815,6 +9296,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "520864": {
+      "channel": "Karnice",
+      "checked_ts": 1796815040.7505822,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "520864",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/520864-sesja-rady-gminy-karnice-31-03-2022",
+      "published": "2022-03-31",
+      "title": "Sesja Rady Gminy Karnice 31.03.2022",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "520865": {
       "channel": "Bielice",
       "checked_ts": 1796589201.6231258,
@@ -8827,6 +9321,32 @@
       "title": "XXVII Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "520889": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815109.1929133,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "520889",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/520889-xxxiii-sesja-rady-gminy-w-kiernozi-30-03-2022",
+      "published": "2022-01-01",
+      "title": "XXXIII SESJA RADY GMINY W KIERNOZI 30-03-2022",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "520995": {
+      "channel": "Kępice",
+      "checked_ts": 1796815091.1790957,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "520995",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/520995-xxxii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2022-01-01",
+      "title": "XXXII Sesja VIII Kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "521013": {
       "channel": "Dziwnów",
@@ -8879,6 +9399,19 @@
       "title": "XXXI Sesja Rady Gminy Dygowo z dnia 7 kwietnia 2022 roku.",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "521364": {
+      "channel": "Karnice",
+      "checked_ts": 1796815039.543805,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "521364",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/521364-sesja-rady-gminy-karnice-12-04-2022",
+      "published": "2022-04-12",
+      "title": "Sesja Rady Gminy Karnice 12.04.2022",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "521440": {
       "channel": "Osiek Gmina",
@@ -9179,6 +9712,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "522764": {
+      "channel": "Kępice",
+      "checked_ts": 1796815089.9358397,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "522764",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/522764-xxxiii-sesja-viii-kadencji-rady-miejskiej-w-kepicach-",
+      "published": "2022-01-01",
+      "title": "XXXIII sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "522792": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796282018.9617376,
@@ -9191,6 +9737,45 @@
       "title": "XVII Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "522844": {
+      "channel": "Karnice",
+      "checked_ts": 1796815038.3313973,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "522844",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/522844-sesja-rady-gminy-karnice-25-05-2022",
+      "published": "2022-05-25",
+      "title": "Sesja Rady Gminy Karnice 25.05.2022",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "522879": {
+      "channel": "Kępice",
+      "checked_ts": 1796815088.749674,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "522879",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/522879-xxxiv-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2022-01-01",
+      "title": "XXXIV sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "522900": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815014.0977414,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "522900",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/522900-xxxvi-sesja-rady-miejskiej-w-kamieniu-pomorskim",
+      "published": "2022-01-01",
+      "title": "XXXVI sesja Rady Miejskiej w Kamieniu Pomorskim",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "522911": {
       "channel": "Dolice",
@@ -9244,6 +9829,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "523338": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815175.265031,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "523338",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/523338-xl-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XL sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "523341": {
       "channel": "Brusy",
       "checked_ts": 1796630670.612811,
@@ -9256,6 +9854,19 @@
       "title": "Wieści z Zaborów 23 listopada 2021 r.",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "523714": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815174.0399508,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "523714",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/523714-xli-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLI sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "523729": {
       "channel": "Dziwnów",
@@ -9478,6 +10089,32 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "523972": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815011.6740346,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "523972",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/523972-xxxvii-sesja-rady-miejskiej-w-kamieniu-pomorskim",
+      "published": "2022-01-01",
+      "title": "XXXVII sesja Rady Miejskiej w Kamieniu Pomorskim",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "523996": {
+      "channel": "Kępice",
+      "checked_ts": 1796815087.5432236,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523996",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/523996-xxxv-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2022-01-01",
+      "title": "XXXV sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "524071": {
       "channel": "Rymań",
       "checked_ts": 1796456664.1511333,
@@ -9503,6 +10140,19 @@
       "title": "XXIX Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "524103": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815107.992611,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "524103",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/524103-xxxv-sesja-rady-gminy-w-kiernozi-28-06-2022",
+      "published": "2022-01-01",
+      "title": "XXXV SESJA RADY GMINY W KIERNOZI 28-06-2022",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "524132": {
       "channel": "Osiek Gmina",
@@ -9542,6 +10192,19 @@
       "title": "XLVIII Sesja Rady Gminy Łanięta, powiat kutnowski - 29.06.2022 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "524246": {
+      "channel": "Karnice",
+      "checked_ts": 1796815037.1310272,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "524246",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/524246-sesja-rady-gminy-karnice-30-06-2022",
+      "published": "2022-06-30",
+      "title": "Sesja Rady Gminy Karnice 30.06.2022",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "524273": {
       "channel": "Dolice",
@@ -9763,6 +10426,32 @@
       "title": "XXXVII Nadzwyczajna Sesja Rady Miejskiej w Dobrej",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "524840": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815172.8514,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "524840",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/524840-xlii-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLII sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "524841": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815171.6522932,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "524841",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/524841-xliii-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLIII sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "524973": {
       "channel": "Gniewoszów",
@@ -10037,6 +10726,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "526191": {
+      "channel": "Kępice",
+      "checked_ts": 1796815086.3415215,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "526191",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/526191-xxxvi-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2022-01-01",
+      "title": "XXXVI sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "526211": {
       "channel": "Czerwin",
       "checked_ts": 1796630919.25819,
@@ -10075,6 +10777,32 @@
       "title": "Narodowe czytanie 2022 - „Ballady i romanse” Adama Mickiewicza",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "526378": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815106.7860074,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526378",
+      "media": "",
+      "page": "https://kiernozia.tv-polska.eu/film/526378-xxxvii-sesja-rady-gminy-w-kiernozi-07-09-2022",
+      "published": "2022-01-01",
+      "title": "XXXVII SESJA RADY GMINY W KIERNOZI 07-09-2022",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "526530": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815010.4870315,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "526530",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/526530-xxxviii-sesja-rady-miejskiej-zwolana-na-wniosek-burmistrza-kamienia-pomorskiego",
+      "published": "2022-01-01",
+      "title": "XXXVIII sesja Rady Miejskiej zwołana na wniosek Burmistrza Kamienia Pomorskiego",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "526531": {
       "channel": "Studzienice",
@@ -10362,6 +11090,19 @@
       "tourism": false,
       "updated": "2026-12-01"
     },
+    "527274": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815009.2703595,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "527274",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/527274-xxxix-sesja-rady-miejskiej-w-kamieniu-pomorskim",
+      "published": "2022-01-01",
+      "title": "XXXIX sesja Rady Miejskiej w Kamieniu Pomorskim",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "527295": {
       "channel": "Dygowo",
       "checked_ts": 1796695193.7190688,
@@ -10426,6 +11167,19 @@
       "title": "XXXIX Sesja Rady Gminy Gniewino Kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "527472": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815008.1024635,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "527472",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/527472-lx-sesja-rady-miejskiej--2018-2023-",
+      "published": "2022-01-01",
+      "title": "LX Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "527473": {
       "channel": "Gniewino",
@@ -10557,9 +11311,35 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "528033": {
+      "channel": "Kępice",
+      "checked_ts": 1796815085.1460416,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "528033",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/528033-xxxvii-sesja-viii-kadencji-rady-miejskiej-w-kepicach-",
+      "published": "2022-01-01",
+      "title": "XXXVII sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "528052": {
+      "channel": "Kępice",
+      "checked_ts": 1796815083.9536889,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "528052",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/528052-xxxviii-sesja-viii-kadencji-rady-miejskiej-w-kepicach-",
+      "published": "2022-01-01",
+      "title": "XXXVIII sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "528055": {
       "channel": "Kępice",
-      "checked_ts": 1796026743.5013509,
+      "checked_ts": 1796815061.1332488,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "528055",
@@ -10568,7 +11348,7 @@
       "published": "2022-01-01",
       "title": "Przystań Wiedzy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "528158": {
       "channel": "Boleszkowice",
@@ -10647,6 +11427,19 @@
       "title": "XLV Sesja Rady Gminy Dolice",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "528272": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815006.8839014,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "528272",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/528272-lxi-sesja-rady-miejskiej--2018-2023-",
+      "published": "2022-01-01",
+      "title": "LXI Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "528297": {
       "channel": "Bielice",
@@ -10832,7 +11625,7 @@
     },
     "528731": {
       "channel": "Kiernozia",
-      "checked_ts": 1796026807.1269593,
+      "checked_ts": 1796815105.5893626,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "528731",
@@ -10841,7 +11634,7 @@
       "published": "2022-01-01",
       "title": "XXXIX SESJA RADY GMINY W KIERNOZI 09-11-2022",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "528751": {
       "channel": "Dygowo",
@@ -10868,6 +11661,45 @@
       "title": "LI Nadzwyczajna Sesja Rady Gminy Deszczno 10.11.2022r. (2018-2023)",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "528862": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815170.4510653,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "528862",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/528862-xlv-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLV Sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "528863": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815169.2551675,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "528863",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/528863-xliv-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLIV sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "528864": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815168.0566819,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "528864",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/528864-xlvi-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLVI sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "528869": {
       "channel": "Dziwnów",
@@ -11063,6 +11895,19 @@
       "title": "LIV Sesja Rady Gminy Łanięta, powiat kutnowski - 25.11.2022 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "529273": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815005.6689382,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "529273",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/529273-lxii-sesja-rady-miejskiej--2018-2023-",
+      "published": "2022-01-01",
+      "title": "LXII Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "529292": {
       "channel": "Myślibórz",
@@ -11519,6 +12364,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "530106": {
+      "channel": "Kępice",
+      "checked_ts": 1796815081.5410717,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "530106",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/530106-xxxix-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2022-01-01",
+      "title": "XXXIX sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "530162": {
       "channel": "Biały Bór",
       "checked_ts": 1796589172.8242602,
@@ -11701,6 +12559,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "530393": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815004.4877021,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "530393",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/530393-lxiii-sesja-rady-miejskiej--2018-2023-",
+      "published": "2022-01-01",
+      "title": "LXIII Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "530408": {
       "channel": "Gniewoszów",
       "checked_ts": 1796754030.8243713,
@@ -11713,6 +12584,32 @@
       "title": "XLIV sesja Rady Gminy",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "530415": {
+      "channel": "Kępice",
+      "checked_ts": 1796815080.3286173,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "530415",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/530415-xl-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2022-01-01",
+      "title": "XL sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "530421": {
+      "channel": "Kępice",
+      "checked_ts": 1796815079.1584103,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "530421",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/530421-xli-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2022-01-01",
+      "title": "XLI sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "530441": {
       "channel": "Bielice",
@@ -11779,6 +12676,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "530498": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815166.8510363,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "530498",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/530498-xlvii-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLVII sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "530499": {
       "channel": "Iłów",
       "checked_ts": 1796754173.7419689,
@@ -11791,6 +12701,32 @@
       "title": "LXIV Sesja Rady Gminy Iłów z dnia 29.12.2022r.",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "530501": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815164.4509697,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "530501",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/530501-xlviii-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLVIII sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "530503": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815163.2534027,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "530503",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/530503-xlix-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XLIX sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "530507": {
       "channel": "Powiat Żniński",
@@ -11924,7 +12860,7 @@
     },
     "530553": {
       "channel": "Kiernozia",
-      "checked_ts": 1796026805.9034872,
+      "checked_ts": 1796815104.409759,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "530553",
@@ -11933,7 +12869,7 @@
       "published": "2022-01-01",
       "title": "XLI SESJA RADY GMINY W KIERNOZI 30-12-2022",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "530572": {
       "channel": "Karnice",
@@ -12376,6 +13312,19 @@
       "title": "XLI Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "531313": {
+      "channel": "Kępice",
+      "checked_ts": 1796815077.95563,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531313",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/531313-xlii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2023-01-01",
+      "title": "XLII sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "531316": {
       "channel": "Barcin",
@@ -12832,6 +13781,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "532038": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1796815003.3111331,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "532038",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/532038-xliv-sesja-rady-miejskiej-w-kamieniu-pomorskim",
+      "published": "2023-01-01",
+      "title": "XLIV sesja Rady Miejskiej w Kamieniu Pomorskim",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "532043": {
       "channel": "Deszczno",
       "checked_ts": 1796630984.6646657,
@@ -12977,7 +13939,7 @@
     },
     "532181": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026834.9836047,
+      "checked_ts": 1796815140.4721625,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "532181",
@@ -12986,7 +13948,7 @@
       "published": "2023-02-23",
       "title": "LIX Sesja Rady Gminy Kobylanka - 23.02.2023",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "532189": {
       "channel": "Choszczno",
@@ -13559,6 +14521,19 @@
       "title": "LI Sesja Rady Gminy Dolice",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "533097": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815251.8470366,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "533097",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/533097-lxvi-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LXVI Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "533099": {
       "channel": "Gniewino",
@@ -14496,6 +15471,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "534217": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815250.6482959,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "534217",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/534217-lxvii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-05-11",
+      "title": "LXVII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "534253": {
       "channel": "Wicko",
       "checked_ts": 1796542201.192684,
@@ -15249,6 +16237,19 @@
       "title": "XLVI/2023 Sesja Rady Powiatu - 15.06.2023",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "535062": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815249.4590504,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535062",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/535062-lxviii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-06-15",
+      "title": "LXVIII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "535091": {
       "channel": "Gmina Miejska Szczytno",
@@ -16056,6 +17057,32 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "535864": {
+      "channel": "Kępice",
+      "checked_ts": 1796815076.7403448,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535864",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/535864-xliii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2023-01-01",
+      "title": "XLIII sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "535866": {
+      "channel": "Kępice",
+      "checked_ts": 1796815075.5431352,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535866",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/535866-xliv-sesja-viii-kadencji-rady-miejskiej-w-kepicach-",
+      "published": "2023-01-01",
+      "title": "XLIV sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "535879": {
       "channel": "Kamień Krajeński",
       "checked_ts": 1796026671.354318,
@@ -16082,9 +17109,113 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "535882": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815323.3668737,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535882",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535882-sesja-nr-57-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 57 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "535884": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815322.1697142,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535884",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535884-sesja-nr-58-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 58 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "535886": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815320.9432526,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535886",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535886-sesja-nr-59-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 59 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "535887": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815319.7485845,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535887",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535887-sesja-nr-60-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 60 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "535888": {
+      "channel": "Kępice",
+      "checked_ts": 1796815074.3565688,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535888",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/535888-xlv-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2023-01-01",
+      "title": "XLV sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "535889": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815318.554959,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535889",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535889-sesja-nr-61-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 61 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "535890": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815317.350744,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535890",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535890-sesja-nr-62-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 62 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "535893": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815316.1433477,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535893",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535893-sesja-nr-63-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 63 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "535896": {
       "channel": "Kępice",
-      "checked_ts": 1796026774.699663,
+      "checked_ts": 1796815073.1395144,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "535896",
@@ -16093,7 +17224,20 @@
       "published": "2023-01-01",
       "title": "XLVI sesja VIII kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
+    },
+    "535913": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815314.9525955,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535913",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535913-sesja-nr-64-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 64 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "535927": {
       "channel": "Dygowo",
@@ -16328,6 +17472,19 @@
       "title": "LXII Sesja Rady Gminy Łanięta, powiat kutnowski - 31.07.2023 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "536203": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1796815348.9059172,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "536203",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/536203-liv-sesja-rady-gminy-lewin-klodzki",
+      "published": "2023-01-01",
+      "title": "LIV Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "536222": {
       "channel": "Barcin",
@@ -16575,6 +17732,71 @@
       "title": "XL Nadzwyczajna Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "536421": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815162.052409,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "536421",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/536421-l-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2023-01-01",
+      "title": "L sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "536423": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815160.8510115,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "536423",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/536423-li-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2023-01-01",
+      "title": "LI sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "536426": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815159.6532393,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "536426",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/536426-lii-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2023-01-01",
+      "title": "LII sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "536429": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815158.449356,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "536429",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/536429-liii-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2023-01-01",
+      "title": "LIII sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "536437": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815157.2511988,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "536437",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/536437-liv-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2023-01-01",
+      "title": "LIV sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "536533": {
       "channel": "Gorzkowice",
@@ -16992,6 +18214,32 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "536772": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815248.2756116,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "536772",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/536772-lxix-nadzwyczajna-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LXIX Nadzwyczajna Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "536773": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815247.050558,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "536773",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/536773-lxx-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LXX Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "536779": {
       "channel": "Międzychód",
       "checked_ts": 1796178300.8767757,
@@ -17189,7 +18437,7 @@
     },
     "536982": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796090425.3485801,
+      "checked_ts": 1796815347.7075112,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "536982",
@@ -17198,7 +18446,7 @@
       "published": "2023-01-01",
       "title": "LV Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "537002": {
       "channel": "Widuchowa",
@@ -17927,6 +19175,19 @@
       "title": "XLI Sesja Rady Gminy Rymań z dnia 05 października 2023 roku",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "537581": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1796815156.0484014,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "537581",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/537581-lv-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2023-01-01",
+      "title": "LV sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "537589": {
       "channel": "Kocierzew Południowy",
@@ -19162,6 +20423,32 @@
       "title": "LXVII sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "538530": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815245.8597982,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "538530",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/538530-lxxi-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LXXI Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "538531": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815244.6475558,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "538531",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/538531-lxxii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LXXII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "538532": {
       "channel": "Wicko",
@@ -22413,6 +23700,45 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "540213": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815243.4718254,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540213",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/540213-lxxiii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LXXIII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540214": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815241.0569987,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540214",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/540214-lxxiv-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-01",
+      "title": "LXXIV Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540215": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815239.850386,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540215",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/540215-lxxv-nadzwyczajna-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXV Nadzwyczajna Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "540231": {
       "channel": "Powiat Malborski",
       "checked_ts": 1796371116.8883624,
@@ -22451,6 +23777,19 @@
       "title": "LVI Sesja Rady Miejskiej w Dobrej",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "540237": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815238.6573517,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540237",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/540237-lxxvi-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXVI Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "540241": {
       "channel": "Puck Miasto",
@@ -23310,6 +24649,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "540752": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815237.4555118,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540752",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/540752-lxxvii-nadzwyczajna-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXVII Nadzwyczajna Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "540790": {
       "channel": "Barwice",
       "checked_ts": 1796589141.6161013,
@@ -23505,6 +24857,45 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "540953": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815284.4328673,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540953",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540953-xxxvi-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XXXVI Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540961": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815283.2438803,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540961",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540961-xxxvii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XXXVII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540963": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815282.0381167,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540963",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540963-xxxviii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XXXVIII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "540966": {
       "channel": "Ręczno",
       "checked_ts": 1796456596.5642219,
@@ -23517,6 +24908,19 @@
       "title": "L Sesja Rady Gminy Ręczno dn. 28.02.2024 r.",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "540967": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815280.8427575,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540967",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540967-xxxix-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XXXIX Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "540969": {
       "channel": "Przelewice",
@@ -23531,6 +24935,97 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "540972": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815279.6294312,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540972",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540972-xl-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XL Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540975": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815278.421445,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540975",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540975-xli-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XLI Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540983": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815277.231552,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540983",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540983-xlii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XLII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540991": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815276.0402796,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540991",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540991-xliii-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XLIII Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540992": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815273.6289105,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540992",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540992-xliv-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XLIV Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540996": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815272.4303896,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540996",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540996-xlv-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XLV Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "540999": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815271.259113,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540999",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540999-xlvi-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XLVI Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "541003": {
       "channel": "Suchań",
       "checked_ts": 1796502589.2352903,
@@ -23544,6 +25039,58 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "541004": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815270.0238192,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "541004",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/541004-xlvii-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2023-01-01",
+      "title": "XLVII Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "541007": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815268.7867713,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "541007",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/541007-xlviii-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2023-01-01",
+      "title": "XLVIII Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "541009": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815267.636015,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "541009",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/541009-xlix-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2023-01-01",
+      "title": "XLIX Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "541010": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815266.441196,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "541010",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/541010-l-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2023-01-01",
+      "title": "L Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "541016": {
       "channel": "Trzcińsko-Zdrój",
       "checked_ts": 1796502786.2934825,
@@ -23556,6 +25103,19 @@
       "title": "LXIII - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 23.02.2024 r.",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "541017": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1796815265.2251656,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "541017",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/541017-li-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2024-01-01",
+      "title": "LI Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "541020": {
       "channel": "Dolice",
@@ -23660,6 +25220,19 @@
       "title": "LXXII zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "541050": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815236.2558203,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "541050",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/541050-lxxviii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXVIII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "541058": {
       "channel": "Warnice",
@@ -24375,6 +25948,19 @@
       "title": "XLV Sesja Rady Gminy Rymań z dnia 21 marca 2024 roku",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "541587": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815235.0611277,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "541587",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/541587-lxxix-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXIX Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "541599": {
       "channel": "Manowo",
@@ -25637,6 +27223,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "542357": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815233.8468864,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542357",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/542357-lxxx-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2024-01-01",
+      "title": "LXXX Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "542368": {
       "channel": "Powiat Nowosolski",
       "checked_ts": 1796371220.0980096,
@@ -26885,6 +28484,19 @@
       "tourism": false,
       "updated": "2026-11-25"
     },
+    "542712": {
+      "channel": "Krokowa",
+      "checked_ts": 1796815232.6543746,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "542712",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/542712-i-sesja-rady-gminy-krokowa-ix-kadencji",
+      "published": "2024-01-01",
+      "title": "I Sesja Rady Gminy Krokowa IX kadencji",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "542717": {
       "channel": "Warnice",
       "checked_ts": 1796542130.3831832,
@@ -28070,7 +29682,7 @@
     },
     "543203": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026821.7814796,
+      "checked_ts": 1796815138.0680158,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "543203",
@@ -28079,7 +29691,7 @@
       "published": "2024-05-23",
       "title": "II Sesja Rady Gminy 23.05.2024",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "543206": {
       "channel": "Rymań",
@@ -29212,6 +30824,71 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "543720": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815312.5790584,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543720",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/543720-sesja-nr-65-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 65 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "543722": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815311.3397028,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543722",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/543722-sesja-nr-66-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 66 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "543723": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815310.1534653,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543723",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/543723-sesja-nr-67-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 67 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "543725": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815308.964783,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543725",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/543725-sesja-nr-68-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 68 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "543726": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815307.7588246,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543726",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/543726-sesja-nr-69-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 69 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "543727": {
       "channel": "Przelewice",
       "checked_ts": 1796417437.7383404,
@@ -29224,6 +30901,45 @@
       "title": "VII SPOTKANIE Z WETERANAMI  \" SILNI W JEDNOŚCI Z BIAŁOCZERWONĄ. PATRIOTYZM WIDZIANY OCZAMI POKOLENIA BIAŁOCZERWONEJ\"",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "543741": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815306.5528417,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543741",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/543741-sesja-nr-70-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 70 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "543742": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815305.3526068,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543742",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/543742-sesja-nr-71-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 71 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
+    "543748": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1796815304.1485562,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "543748",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/543748-sesja-nr-72-rady-gminy-kutno",
+      "published": "2024-01-01",
+      "title": "Sesja nr 72 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "543749": {
       "channel": "Kutno Gmina",
@@ -29422,7 +31138,7 @@
     },
     "543854": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026820.5781124,
+      "checked_ts": 1796815136.8423567,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "543854",
@@ -29431,7 +31147,7 @@
       "published": "2024-06-20",
       "title": "III Sesja Rady Gminy 20.06.2024",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "543856": {
       "channel": "Puck Miasto",
@@ -30865,7 +32581,7 @@
     },
     "544388": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026819.380968,
+      "checked_ts": 1796815135.6379213,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "544388",
@@ -30874,7 +32590,7 @@
       "published": "2024-06-27",
       "title": "IV sesja Rady Gminy 27.06.2024",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "544389": {
       "channel": "Czarne",
@@ -31736,7 +33452,7 @@
     },
     "545186": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026818.1774192,
+      "checked_ts": 1796815134.4435055,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "545186",
@@ -31745,7 +33461,7 @@
       "published": "2024-08-27",
       "title": "Nadzwyczajna Sesja Rady Gminy – 27.08.2024",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "545189": {
       "channel": "Przasnysz",
@@ -33166,7 +34882,7 @@
     },
     "545986": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026816.978974,
+      "checked_ts": 1796815133.245117,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "545986",
@@ -33175,7 +34891,7 @@
       "published": "2024-09-26",
       "title": "VI sesja Rady Gminy – 26.09.2024",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "545988": {
       "channel": "Połajewo",
@@ -35116,7 +36832,7 @@
     },
     "546916": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026815.7809515,
+      "checked_ts": 1796815132.0501952,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "546916",
@@ -35125,7 +36841,7 @@
       "published": "2024-10-31",
       "title": "VII sesja Rady Gminy 31.10.2024",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "546922": {
       "channel": "Gniewoszów",
@@ -36507,7 +38223,7 @@
     },
     "547654": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026814.5783892,
+      "checked_ts": 1796815130.8443835,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "547654",
@@ -36516,7 +38232,7 @@
       "published": "2024-11-28",
       "title": "VIII sesja Rady Gminy - 28.11.2024",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "547663": {
       "channel": "Gniewoszów",
@@ -37690,7 +39406,7 @@
     },
     "548087": {
       "channel": "Kobylanka",
-      "checked_ts": 1796026813.3774548,
+      "checked_ts": 1796815129.6600404,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548087",
@@ -37699,7 +39415,7 @@
       "published": "2024-12-19",
       "title": "IX sesja Rady Gminy 19.12.2024",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "548088": {
       "channel": "Studzienice",
@@ -45828,7 +47544,7 @@
     },
     "552199": {
       "channel": "Karnice",
-      "checked_ts": 1796026717.095382,
+      "checked_ts": 1796815034.7393973,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "552199",
@@ -45837,7 +47553,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 30-06-2025",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "552203": {
       "channel": "Puck Gmina",
@@ -47466,7 +49182,7 @@
     },
     "553026": {
       "channel": "Karnice",
-      "checked_ts": 1796026715.8941264,
+      "checked_ts": 1796815033.5479784,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "553026",
@@ -47475,7 +49191,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 06-08-2025",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "553061": {
       "channel": "Międzyzdroje",
@@ -49715,7 +51431,7 @@
     },
     "554203": {
       "channel": "Karnice",
-      "checked_ts": 1796026714.6952884,
+      "checked_ts": 1796815032.3056905,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "554203",
@@ -49724,7 +51440,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 30-09-2025",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "554207": {
       "channel": "Sobótka",
@@ -50937,7 +52653,7 @@
     },
     "554859": {
       "channel": "Karnice",
-      "checked_ts": 1796026713.4940803,
+      "checked_ts": 1796815031.1389563,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "554859",
@@ -50946,7 +52662,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 30-10-2025",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "554860": {
       "channel": "Kamień Krajeński",
@@ -53121,7 +54837,7 @@
     },
     "555778": {
       "channel": "Karnice",
-      "checked_ts": 1796026712.2974951,
+      "checked_ts": 1796815029.9524312,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "555778",
@@ -53130,7 +54846,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 05-12-2025",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "555779": {
       "channel": "Lewin Kłodzki",
@@ -54408,7 +56124,7 @@
     },
     "556285": {
       "channel": "Karnice",
-      "checked_ts": 1796026711.0951989,
+      "checked_ts": 1796815028.723098,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556285",
@@ -54417,7 +56133,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 30-12-2025",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "556286": {
       "channel": "Osina",
@@ -55565,7 +57281,7 @@
     },
     "556925": {
       "channel": "Karnice",
-      "checked_ts": 1796026709.907698,
+      "checked_ts": 1796815027.5509582,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556925",
@@ -55574,7 +57290,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Karnice 02-02-2026",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "556926": {
       "channel": "Złocieniec",
@@ -55929,7 +57645,7 @@
     },
     "557108": {
       "channel": "Karnice",
-      "checked_ts": 1796026708.7155495,
+      "checked_ts": 1796815026.3405204,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557108",
@@ -55938,7 +57654,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Karnice 11-02-2026",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "557117": {
       "channel": "Ilowo Osada",
@@ -56020,7 +57736,7 @@
     },
     "557152": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796090402.5523205,
+      "checked_ts": 1796815345.3160203,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "557152",
@@ -56029,7 +57745,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "557158": {
       "channel": "Manowo",
@@ -56800,7 +58516,7 @@
     },
     "557452": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1796026683.5105608,
+      "checked_ts": 1796815000.8922808,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "557452",
@@ -56809,7 +58525,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "557453": {
       "channel": "Mieszkowice",
@@ -57645,7 +59361,7 @@
     },
     "557905": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1796026682.3235013,
+      "checked_ts": 1796814999.701134,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "557905",
@@ -57654,7 +59370,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "557913": {
       "channel": "Gniewino",
@@ -58646,7 +60362,7 @@
     },
     "558276": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796090401.3600814,
+      "checked_ts": 1796815344.1303241,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "558276",
@@ -58655,7 +60371,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "558283": {
       "channel": "Brusy",
@@ -59322,7 +61038,7 @@
     },
     "558669": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1796026681.1065776,
+      "checked_ts": 1796814998.4917848,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "558669",
@@ -59331,7 +61047,7 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "558674": {
       "channel": "Mieszkowice",
@@ -59517,7 +61233,7 @@
     },
     "558719": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796026959.4566264,
+      "checked_ts": 1796815262.8365164,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "558719",
@@ -59526,7 +61242,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "558734": {
       "channel": "Powiat Szczecinecki",
@@ -60362,7 +62078,7 @@
     },
     "559253": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796090400.1573534,
+      "checked_ts": 1796815342.9174292,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559253",
@@ -60371,7 +62087,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "559257": {
       "channel": "Żnin",
@@ -60882,7 +62598,7 @@
     },
     "559414": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1796026679.9036758,
+      "checked_ts": 1796814997.2562943,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559414",
@@ -60891,7 +62607,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "559415": {
       "channel": "Kiernozia",
@@ -61688,7 +63404,7 @@
     },
     "559770": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796026846.9924521,
+      "checked_ts": 1796815153.6585903,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559770",
@@ -61697,11 +63413,11 @@
       "published": "2026-01-01",
       "title": "XXI sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "559774": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796026845.7926733,
+      "checked_ts": 1796815152.450669,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559774",
@@ -61710,11 +63426,11 @@
       "published": "2026-01-01",
       "title": "XXII sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "559775": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796026844.5938098,
+      "checked_ts": 1796815151.2654705,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559775",
@@ -61723,11 +63439,11 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "559782": {
       "channel": "Krokowa",
-      "checked_ts": 1796026926.7175753,
+      "checked_ts": 1796815230.2651658,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559782",
@@ -61736,7 +63452,7 @@
       "published": "2026-01-01",
       "title": "XXXIV sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "559785": {
       "channel": "Przelewice",
@@ -61844,7 +63560,7 @@
     },
     "559826": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796090398.9536452,
+      "checked_ts": 1796815341.718421,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559826",
@@ -61853,7 +63569,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "559828": {
       "channel": "Szczecinek Gmina",
@@ -61870,7 +63586,7 @@
     },
     "559839": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1796026678.7018209,
+      "checked_ts": 1796814996.1087859,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559839",
@@ -61879,7 +63595,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "559842": {
       "channel": "Puck Miasto",
@@ -62013,7 +63729,7 @@
     },
     "559938": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796026958.2539964,
+      "checked_ts": 1796815261.6363401,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559938",
@@ -62022,11 +63738,11 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "559939": {
       "channel": "Kępice",
-      "checked_ts": 1796026751.9173546,
+      "checked_ts": 1796815070.7495267,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559939",
@@ -62035,7 +63751,7 @@
       "published": "2026-01-01",
       "title": "XXV sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "559949": {
       "channel": "Rymań",
@@ -62403,7 +64119,7 @@
     },
     "560058": {
       "channel": "Krokowa",
-      "checked_ts": 1796026925.520919,
+      "checked_ts": 1796815229.062261,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560058",
@@ -62412,7 +64128,7 @@
       "published": "2026-01-01",
       "title": "Nadzwyczajna XXXV sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560060": {
       "channel": "Gorzkowice",
@@ -62949,7 +64665,7 @@
     },
     "560218": {
       "channel": "Kępice",
-      "checked_ts": 1796026750.7116957,
+      "checked_ts": 1796815069.5491862,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560218",
@@ -62958,7 +64674,7 @@
       "published": "2026-01-01",
       "title": "XXVI sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560220": {
       "channel": "Suchań",
@@ -62975,7 +64691,7 @@
     },
     "560221": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796026957.0849254,
+      "checked_ts": 1796815260.4417355,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560221",
@@ -62984,7 +64700,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560235": {
       "channel": "Wielkopolskie",
@@ -63079,7 +64795,7 @@
     },
     "560302": {
       "channel": "Krokowa",
-      "checked_ts": 1796026924.3219848,
+      "checked_ts": 1796815227.8637383,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560302",
@@ -63088,7 +64804,7 @@
       "published": "2026-01-01",
       "title": "Nadzwyczajna XXXVI sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560305": {
       "channel": "Miastko",
@@ -63651,7 +65367,7 @@
     },
     "560567": {
       "channel": "Kiernozia",
-      "checked_ts": 1796026783.1148238,
+      "checked_ts": 1796815101.9943323,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560567",
@@ -63660,7 +65376,7 @@
       "published": "2026-01-01",
       "title": "32 SESJA RADY MIASTA I GMINY KIERNOZIA 22-07-2026",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560572": {
       "channel": "Miasto Leżajsk",
@@ -63898,7 +65614,7 @@
     },
     "560679": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796026955.8551452,
+      "checked_ts": 1796815259.2376413,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560679",
@@ -63907,7 +65623,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560685": {
       "channel": "Powiat Malborski",
@@ -63989,7 +65705,7 @@
     },
     "560711": {
       "channel": "Krokowa",
-      "checked_ts": 1796026923.1190238,
+      "checked_ts": 1796815226.6732283,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560711",
@@ -63998,7 +65714,7 @@
       "published": "2026-01-01",
       "title": "Nadzwyczajna XXXVII sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560712": {
       "channel": "Skąpe",
@@ -64223,7 +65939,7 @@
     },
     "560892": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796026954.6545706,
+      "checked_ts": 1796815258.0421405,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560892",
@@ -64232,11 +65948,11 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560923": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796026953.4591515,
+      "checked_ts": 1796815256.8221776,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560923",
@@ -64245,11 +65961,11 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560925": {
       "channel": "Kępice",
-      "checked_ts": 1796026749.51242,
+      "checked_ts": 1796815068.3509867,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560925",
@@ -64258,7 +65974,7 @@
       "published": "2026-01-01",
       "title": "XXVII sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "560929": {
       "channel": "Poświętne",
@@ -64782,7 +66498,7 @@
     },
     "561058": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1796026677.520073,
+      "checked_ts": 1796814994.8912992,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561058",
@@ -64791,7 +66507,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561064": {
       "channel": "Deszczno",
@@ -65133,7 +66849,7 @@
     },
     "561173": {
       "channel": "Kępice",
-      "checked_ts": 1796026748.314092,
+      "checked_ts": 1796815067.1647315,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561173",
@@ -65142,7 +66858,7 @@
       "published": "2026-01-01",
       "title": "XXVIII sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561174": {
       "channel": "Puck Gmina",
@@ -65367,7 +67083,7 @@
     },
     "561255": {
       "channel": "Krokowa",
-      "checked_ts": 1796026921.9212003,
+      "checked_ts": 1796815225.4691086,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561255",
@@ -65376,7 +67092,7 @@
       "published": "2026-01-01",
       "title": "XXXVIII Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561261": {
       "channel": "Dygowo",
@@ -65627,7 +67343,7 @@
     },
     "561403": {
       "channel": "Kiernozia",
-      "checked_ts": 1796026781.911858,
+      "checked_ts": 1796815100.798515,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561403",
@@ -65636,11 +67352,11 @@
       "published": "2026-01-01",
       "title": "33 SESJA RADY MIASTA I GMINY KIERNOZIA 13-08-2026",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561406": {
       "channel": "Kiernozia",
-      "checked_ts": 1796026780.7315993,
+      "checked_ts": 1796815099.589199,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561406",
@@ -65649,7 +67365,7 @@
       "published": "2026-01-01",
       "title": "34 SESJA RADY MIASTA I GMINY KIERNOZIA 27-08-2026",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561407": {
       "channel": "Dolice",
@@ -65679,7 +67395,7 @@
     },
     "561412": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796026952.2560937,
+      "checked_ts": 1796815255.6330533,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561412",
@@ -65688,7 +67404,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561421": {
       "channel": "Powiat Szczecinecki",
@@ -65796,7 +67512,7 @@
     },
     "561485": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796090397.7534537,
+      "checked_ts": 1796815340.5139596,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561485",
@@ -65805,7 +67521,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "561490": {
       "channel": "Gmina Miejska Szczytno",
@@ -65939,7 +67655,7 @@
     },
     "561569": {
       "channel": "Krokowa",
-      "checked_ts": 1796026920.7239833,
+      "checked_ts": 1796815224.282194,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561569",
@@ -65948,7 +67664,7 @@
       "published": "2026-01-01",
       "title": "XXXIX Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561572": {
       "channel": "Kamień Krajeński",
@@ -66628,7 +68344,7 @@
     },
     "561716": {
       "channel": "Kiernozia",
-      "checked_ts": 1796026779.513252,
+      "checked_ts": 1796815098.4101512,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561716",
@@ -66637,7 +68353,7 @@
       "published": "2026-01-01",
       "title": "35 SESJA RADY MIASTA I GMINY KIERNOZIA 27-08-2026",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561718": {
       "channel": "Kutno Gmina",
@@ -66706,7 +68422,7 @@
     },
     "561724": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796090360.5167713,
+      "checked_ts": 1796815301.7661326,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561724",
@@ -66715,11 +68431,11 @@
       "published": "2026-01-01",
       "title": "Sesja nr 30 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "561725": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796090359.3179855,
+      "checked_ts": 1796815300.5666368,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561725",
@@ -66728,11 +68444,11 @@
       "published": "2026-01-01",
       "title": "Sesja nr 31 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "561726": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796090358.1161656,
+      "checked_ts": 1796815299.3458612,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561726",
@@ -66741,7 +68457,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 32 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "561730": {
       "channel": "Czarnocin",
@@ -66797,7 +68513,7 @@
     },
     "561739": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796090396.546672,
+      "checked_ts": 1796815339.3060436,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561739",
@@ -66806,7 +68522,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "561741": {
       "channel": "Siekierczyn",
@@ -67135,7 +68851,7 @@
     },
     "561856": {
       "channel": "Kiernozia",
-      "checked_ts": 1796026778.311343,
+      "checked_ts": 1796815097.211273,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561856",
@@ -67144,7 +68860,7 @@
       "published": "2026-01-01",
       "title": "36 SESJA RADY MIASTA I GMINY KIERNOZIA 06.10.26",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561861": {
       "channel": "Gniewino",
@@ -67174,7 +68890,7 @@
     },
     "561866": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1796026676.3051064,
+      "checked_ts": 1796814993.7071493,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561866",
@@ -67183,7 +68899,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561867": {
       "channel": "Ilowo Osada",
@@ -67213,7 +68929,7 @@
     },
     "561904": {
       "channel": "Kępice",
-      "checked_ts": 1796026747.1140006,
+      "checked_ts": 1796815065.9443138,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561904",
@@ -67222,7 +68938,7 @@
       "published": "2026-01-01",
       "title": "XXIX sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "561919": {
       "channel": "Mielno",
@@ -67330,7 +69046,7 @@
     },
     "562018": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796090356.9237862,
+      "checked_ts": 1796815298.1388693,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562018",
@@ -67339,7 +69055,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 34 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "562028": {
       "channel": "Powiat Szczecinecki",
@@ -67356,7 +69072,7 @@
     },
     "562040": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796026843.3868062,
+      "checked_ts": 1796815150.0996072,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562040",
@@ -67365,11 +69081,11 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562041": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796026842.1904895,
+      "checked_ts": 1796815148.8358123,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562041",
@@ -67378,11 +69094,11 @@
       "published": "2026-01-01",
       "title": "XXV sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562042": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796026840.9892006,
+      "checked_ts": 1796815147.657439,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562042",
@@ -67391,11 +69107,11 @@
       "published": "2026-01-01",
       "title": "XXVI sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562044": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796026839.7873359,
+      "checked_ts": 1796815146.4808242,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562044",
@@ -67404,11 +69120,11 @@
       "published": "2026-01-01",
       "title": "XXVII sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562045": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796026838.5896802,
+      "checked_ts": 1796815145.2607605,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562045",
@@ -67417,11 +69133,11 @@
       "published": "2026-01-01",
       "title": "XXVIII sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562050": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796090355.7162774,
+      "checked_ts": 1796815296.9367406,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562050",
@@ -67430,7 +69146,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 33 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "562057": {
       "channel": "Brusy",
@@ -67694,7 +69410,7 @@
     },
     "562109": {
       "channel": "Kępice",
-      "checked_ts": 1796026745.9120364,
+      "checked_ts": 1796815064.7697453,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562109",
@@ -67703,7 +69419,7 @@
       "published": "2026-01-01",
       "title": "XXX sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562110": {
       "channel": "Czarnocin",
@@ -67824,7 +69540,7 @@
     },
     "562119": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796090354.5154266,
+      "checked_ts": 1796815295.7482135,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562119",
@@ -67833,11 +69549,11 @@
       "published": "2026-01-01",
       "title": "Sesja nr 35 Rady Gminy Kutno Część I",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "562121": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796090353.3160965,
+      "checked_ts": 1796815294.5589921,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562121",
@@ -67846,7 +69562,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 35 Rady Gminy Kutno Część II",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "562122": {
       "channel": "Gmina Miejska Szczytno",
@@ -67954,7 +69670,7 @@
     },
     "562130": {
       "channel": "Kępice",
-      "checked_ts": 1796026744.7113698,
+      "checked_ts": 1796815063.5545492,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562130",
@@ -67963,7 +69679,7 @@
       "published": "2026-01-01",
       "title": "XXXI sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562131": {
       "channel": "Puck Miasto",
@@ -67980,7 +69696,7 @@
     },
     "562132": {
       "channel": "Krokowa",
-      "checked_ts": 1796026919.5245974,
+      "checked_ts": 1796815223.0899522,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562132",
@@ -67989,7 +69705,7 @@
       "published": "2026-01-01",
       "title": "XL Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562133": {
       "channel": "Siekierczyn",
@@ -68266,7 +69982,7 @@
     },
     "562157": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796090395.3484073,
+      "checked_ts": 1796815338.1135309,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562157",
@@ -68275,7 +69991,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "562159": {
       "channel": "Międzyzdroje",
@@ -68292,7 +70008,7 @@
     },
     "562160": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796026951.0614126,
+      "checked_ts": 1796815254.437269,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562160",
@@ -68301,7 +70017,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562161": {
       "channel": "Maszewo",
@@ -69358,7 +71074,7 @@
     },
     "562289": {
       "channel": "Kiernozia",
-      "checked_ts": 1796026777.117861,
+      "checked_ts": 1796815095.9835284,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562289",
@@ -69367,7 +71083,7 @@
       "published": "2026-01-01",
       "title": "37 SESJA RADY MIASTA I GMINY KIERNOZIA 03.11.26",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562291": {
       "channel": "Dąbrowice",
@@ -70489,7 +72205,7 @@
     },
     "562414": {
       "channel": "Krokowa",
-      "checked_ts": 1796026918.3195574,
+      "checked_ts": 1796815221.8939,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562414",
@@ -70498,7 +72214,7 @@
       "published": "2026-01-01",
       "title": "XLI Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562415": {
       "channel": "Szczecinek Gmina",
@@ -70567,7 +72283,7 @@
     },
     "562421": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796090352.1172328,
+      "checked_ts": 1796815293.3462799,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562421",
@@ -70576,7 +72292,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 36 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-09"
     },
     "562422": {
       "channel": "Zelów",
@@ -70606,7 +72322,7 @@
     },
     "562426": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1796026675.1041903,
+      "checked_ts": 1796814992.5099986,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "562426",
@@ -70615,7 +72331,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     "562427": {
       "channel": "Dolice",
@@ -70748,17 +72464,17 @@
       "updated": "2026-12-08"
     },
     "562438": {
-      "channel": "Pomorskie",
-      "checked_ts": 1796282303.413415,
+      "channel": "Kępice",
+      "checked_ts": 1796815062.3376596,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562438",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251236260.mp4",
-      "page": "https://pomorskie.tv-polska.eu/film/562438-xxxii-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
+      "page": "https://kepice.tv-polska.eu/film/562438-xxxii-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
       "published": "2026-01-01",
       "title": "XXXII sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-09"
     },
     "562439": {
       "channel": "Przelewice",
@@ -70824,6 +72540,19 @@
       "title": "2026-11-30 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "562449": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1796815336.912942,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "562449",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1251582275.mp4",
+      "page": "https://lewinklodzki.tv-polska.eu/film/562449-xxxiii-sesja-rady-gminy-lewin-klodzki",
+      "published": "2026-01-01",
+      "title": "XXXIII Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-09"
     },
     "562450": {
       "channel": "Powiat Człuchowski",
@@ -71020,6 +72749,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "562480": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815094.793479,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "562480",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1252349345.mp4",
+      "page": "https://kiernozia.tv-polska.eu/film/562480-38-sesja-rady-miasta-i-gminy-kiernozia-30-11-26",
+      "published": "2026-01-01",
+      "title": "38 SESJA RADY MIASTA I GMINY KIERNOZIA 30.11.26",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "562481": {
       "channel": "Banie",
       "checked_ts": 1796589058.7842844,
@@ -71098,6 +72840,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "562519": {
+      "channel": "Kiernozia",
+      "checked_ts": 1796815093.6058073,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "562519",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1253600215.mp4",
+      "page": "https://kiernozia.tv-polska.eu/film/562519-39-sesja-rady-miasta-i-gminy-kiernozia-07-12-26",
+      "published": "2026-01-01",
+      "title": "39 SESJA RADY MIASTA I GMINY KIERNOZIA 07.12.26",
+      "tourism": false,
+      "updated": "2026-12-09"
+    },
     "56302": {
       "channel": "Zapiski Łazęgi",
       "checked_ts": 1796542333.200549,
@@ -71151,7 +72906,7 @@
       "updated": "2026-12-04"
     }
   },
-  "last_run": "2026-12-08T18:26:12.305405+00:00",
+  "last_run": "2026-12-09T11:22:28.905932+00:00",
   "page_cursors": {
     "alfatv": 7,
     "banie": 6,
@@ -71191,7 +72946,7 @@
     "filmowepanoramysferycznezdrona": 2,
     "gminacisna": 8,
     "gminadrawsko": 2,
-    "gminakutno": 6,
+    "gminakutno": 8,
     "gminamielno": 6,
     "gminaosiek": 6,
     "gminapiatek": 6,
@@ -71218,17 +72973,17 @@
     "kaczory": 2,
     "kaliszpomorski": 2,
     "kamienkrajenski": 6,
-    "kamienpomorski": 6,
-    "karnice": 6,
-    "kepice": 6,
-    "kiernozia": 6,
-    "kobylanka": 5,
-    "kocierzew": 6,
+    "kamienpomorski": 8,
+    "karnice": 8,
+    "kepice": 8,
+    "kiernozia": 8,
+    "kobylanka": 2,
+    "kocierzew": 8,
     "kolobrzeg": 2,
-    "kosciolypomorzazachodniego": 6,
+    "kosciolypomorzazachodniego": 8,
     "koszalin": 2,
-    "krokowa": 6,
-    "krzynowloga": 6,
+    "krokowa": 8,
+    "krzynowloga": 8,
     "kujawsko-pomorskie": 2,
     "kuzniaraciborska": 2,
     "labiszyn": 6,
