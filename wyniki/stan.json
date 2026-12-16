@@ -1,5 +1,5 @@
 {
-  "cursor": 2,
+  "cursor": 20,
   "items": {
     "119232": {
       "channel": "Złocieniec",
@@ -16,7 +16,7 @@
     },
     "126976": {
       "channel": "Biały Bór",
-      "checked_ts": 1796589174.0345776,
+      "checked_ts": 1797410047.1608317,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "126976",
@@ -25,7 +25,7 @@
       "published": "2014-01-01",
       "title": "Inwestycje i rozwój Powiatu Szczecineckiego 2010-2014",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "130726": {
       "channel": "Suchań",
@@ -198,7 +198,7 @@
     },
     "13272": {
       "channel": "Chojna",
-      "checked_ts": 1796630719.7774224,
+      "checked_ts": 1797410229.0498412,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13272",
@@ -207,7 +207,7 @@
       "published": "2008-01-01",
       "title": "Paradoks historii",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13273": {
       "channel": "Pełczyce",
@@ -312,6 +312,19 @@
       "title": "Program - Poprawa jakości wody w Szczecinie - 2008r.",
       "tourism": false,
       "updated": "2026-12-15"
+    },
+    "13298": {
+      "channel": "Choszczno",
+      "checked_ts": 1797410260.5982814,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13298",
+      "media": "",
+      "page": "https://choszczno.tv-polska.eu/film/13298-choszczno",
+      "published": "2009-01-01",
+      "title": "Choszczno",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "13299": {
       "channel": "Powiat Sławieński",
@@ -809,7 +822,7 @@
     },
     "13364": {
       "channel": "Banie",
-      "checked_ts": 1796589057.5791821,
+      "checked_ts": 1797409927.4812634,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13364",
@@ -818,11 +831,11 @@
       "published": "2009-01-01",
       "title": "Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "13365": {
       "channel": "Chojna",
-      "checked_ts": 1796630720.976814,
+      "checked_ts": 1797410230.2468083,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13365",
@@ -831,7 +844,7 @@
       "published": "2007-01-01",
       "title": "Chojna",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13366": {
       "channel": "Dębno",
@@ -874,7 +887,7 @@
     },
     "13370": {
       "channel": "Chodzież",
-      "checked_ts": 1796630714.7473252,
+      "checked_ts": 1797410223.8301718,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13370",
@@ -883,7 +896,7 @@
       "published": "1993-01-01",
       "title": "Chodzież - 1993r.",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13371": {
       "channel": "Powiat Goleniowski",
@@ -939,7 +952,7 @@
     },
     "13375": {
       "channel": "Ciechocinek",
-      "checked_ts": 1796630761.9840696,
+      "checked_ts": 1797410264.3953044,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13375",
@@ -948,7 +961,7 @@
       "published": "1993-01-01",
       "title": "Uzdrowisko Ciechocinek - 1993r.",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13376": {
       "channel": "Rewal",
@@ -989,6 +1002,19 @@
       "tourism": false,
       "updated": "2026-12-15"
     },
+    "13379": {
+      "channel": "Choszczno",
+      "checked_ts": 1797410259.403448,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13379",
+      "media": "",
+      "page": "https://choszczno.tv-polska.eu/film/13379-choszczno---2002r-",
+      "published": "2002-01-01",
+      "title": "Choszczno - 2002r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "13380": {
       "channel": "Gryfino",
       "checked_ts": 1796754106.289457,
@@ -1001,6 +1027,19 @@
       "title": "Gryfino wczoraj i dziś - 2003r.",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "13381": {
+      "channel": "Choszczno",
+      "checked_ts": 1797410258.1992605,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13381",
+      "media": "",
+      "page": "https://choszczno.tv-polska.eu/film/13381-inwestycje-w-choszcznie---2007r-",
+      "published": "2007-01-01",
+      "title": "Inwestycje w Choszcznie - 2007r.",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "13382": {
       "channel": "Powiat Kamieński",
@@ -1030,7 +1069,7 @@
     },
     "13384": {
       "channel": "Choszczno",
-      "checked_ts": 1796630734.2677488,
+      "checked_ts": 1797410243.8025825,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13384",
@@ -1039,7 +1078,7 @@
       "published": "2009-01-01",
       "title": "Działki w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13385": {
       "channel": "Gryfino",
@@ -1446,7 +1485,7 @@
     },
     "13446": {
       "channel": "Chojna",
-      "checked_ts": 1796630723.374045,
+      "checked_ts": 1797410232.649354,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13446",
@@ -1455,7 +1494,7 @@
       "published": "1993-01-01",
       "title": "Ziemia Chojeńska - 1993r.",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13447": {
       "channel": "Gryfino",
@@ -1472,7 +1511,7 @@
     },
     "13448": {
       "channel": "Chojna",
-      "checked_ts": 1796630722.1904404,
+      "checked_ts": 1797410231.4644024,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13448",
@@ -1481,11 +1520,11 @@
       "published": "1999-01-01",
       "title": "Chojna i okolice - 1999r.",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13451": {
       "channel": "alfaTV",
-      "checked_ts": 1796589055.17762,
+      "checked_ts": 1797409923.600626,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13451",
@@ -1494,7 +1533,7 @@
       "published": "2001-01-01",
       "title": "Konwent Przewodniczących Rad Powiatów Płoty - 2001r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "13453": {
       "channel": "Lębork",
@@ -1586,6 +1625,19 @@
       "title": "Scania Kapena - 1996r.",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "13468": {
+      "channel": "Choszczno",
+      "checked_ts": 1797410257.0162766,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13468",
+      "media": "",
+      "page": "https://choszczno.tv-polska.eu/film/13468-choszczno---2010r-",
+      "published": "2010-01-01",
+      "title": "Choszczno - 2010r.",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "13469": {
       "channel": "Stargard",
@@ -1821,6 +1873,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "13519": {
+      "channel": "Choszczno",
+      "checked_ts": 1797410255.8011067,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13519",
+      "media": "",
+      "page": "https://choszczno.tv-polska.eu/film/13519-20-lat-samorzadu-w-choszcznie---06-06-2010",
+      "published": "2010-06-06",
+      "title": "20 lat Samorządu w Choszcznie - 06.06.2010",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "13520": {
       "channel": "Powiat Kamieński",
       "checked_ts": 1797067920.090554,
@@ -1953,7 +2018,7 @@
     },
     "13533": {
       "channel": "Choszczno",
-      "checked_ts": 1796630733.0733542,
+      "checked_ts": 1797410242.6002629,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13533",
@@ -1962,7 +2027,7 @@
       "published": "2010-01-01",
       "title": "Choszczno - inwestycje i rozwój w latach  2006 - 2010",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13538": {
       "channel": "Nowogard",
@@ -2512,7 +2577,7 @@
     },
     "13625": {
       "channel": "Choszczno",
-      "checked_ts": 1796630730.665237,
+      "checked_ts": 1797410240.1999764,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13625",
@@ -2521,7 +2586,7 @@
       "published": "2012-01-01",
       "title": "Wokół jeziora Klukom",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "13630": {
       "channel": "Suchań",
@@ -2888,17 +2953,17 @@
       "updated": "2026-12-12"
     },
     "13691": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1796542342.8030334,
+      "channel": "Biały Bór",
+      "checked_ts": 1797410044.7504714,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13691",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/13691-bialy-bor",
+      "page": "https://bialybor.tv-polska.eu/film/13691-bialy-bor",
       "published": "2013-01-01",
       "title": "Biały Bór",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "13692": {
       "channel": "Powiat Kamieński",
@@ -3071,7 +3136,7 @@
     },
     "144042": {
       "channel": "Choszczno",
-      "checked_ts": 1796630728.2631147,
+      "checked_ts": 1797410237.796715,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "144042",
@@ -3080,7 +3145,7 @@
       "published": "2014-01-01",
       "title": "Otwarcie wyremontowanej biblioteki w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "147790": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -3214,7 +3279,7 @@
     },
     "155861": {
       "channel": "Choszczno",
-      "checked_ts": 1796630731.8668005,
+      "checked_ts": 1797410241.403787,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "155861",
@@ -3223,7 +3288,7 @@
       "published": "2014-01-01",
       "title": "Choszczeńskie refleksje",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "160254": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -3344,7 +3409,7 @@
     },
     "169473": {
       "channel": "Choszczno",
-      "checked_ts": 1796630729.465556,
+      "checked_ts": 1797410238.9975748,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "169473",
@@ -3353,7 +3418,7 @@
       "published": "2014-01-01",
       "title": "Ziemia Choszczeńska",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "173139": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -4241,7 +4306,7 @@
     },
     "267331": {
       "channel": "Cewice",
-      "checked_ts": 1796630678.474784,
+      "checked_ts": 1797410189.9557338,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "267331",
@@ -4250,7 +4315,7 @@
       "published": "2015-01-01",
       "title": "Spływ kajakowy rzeką Bukowiną (Gmina Cewice)",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "271757": {
       "channel": "Zapiski Łazęgi",
@@ -4280,7 +4345,7 @@
     },
     "273213": {
       "channel": "Cewice",
-      "checked_ts": 1796630679.674791,
+      "checked_ts": 1797410191.157487,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "273213",
@@ -4289,7 +4354,7 @@
       "published": "2015-01-01",
       "title": "Taczi Kaszëbë",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "273686": {
       "channel": "ZWIK Szczecin",
@@ -4306,7 +4371,7 @@
     },
     "281039": {
       "channel": "Barlinek",
-      "checked_ts": 1796589126.0761492,
+      "checked_ts": 1797409996.5942614,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "281039",
@@ -4315,7 +4380,7 @@
       "published": "2015-01-01",
       "title": "Barlinek – nie tylko Nordic Walking",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "281042": {
       "channel": "Zapiski Łazęgi",
@@ -4332,7 +4397,7 @@
     },
     "281063": {
       "channel": "Barlinek",
-      "checked_ts": 1796589124.8643243,
+      "checked_ts": 1797409995.3991303,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "281063",
@@ -4341,7 +4406,7 @@
       "published": "2015-01-01",
       "title": "Barlinek - zdjęcia z drona",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "284515": {
       "channel": "Agrofirma Witkowo",
@@ -4616,6 +4681,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "374171": {
+      "channel": "Cewice",
+      "checked_ts": 1797410221.156324,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "374171",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/374171-70-lecie-osp-cewice",
+      "published": "2016-01-01",
+      "title": "70 lecie OSP Cewice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "377110": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796942541.891974,
@@ -4733,9 +4811,35 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "405524": {
+      "channel": "Cewice",
+      "checked_ts": 1797410219.9638588,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "405524",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/405524-final---malej-miss-gminy-cewice-2016-",
+      "published": "2016-01-01",
+      "title": "Finał „Małej Miss Gminy Cewice 2016\"",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "405634": {
+      "channel": "Cewice",
+      "checked_ts": 1797410218.7631693,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "405634",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/405634----wieczor-seniora--",
+      "published": "2016-01-01",
+      "title": "„ Wieczór Seniora \"",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "405640": {
       "channel": "Cewice",
-      "checked_ts": 1796630680.8742352,
+      "checked_ts": 1797410192.3606634,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "405640",
@@ -4744,7 +4848,7 @@
       "published": "2016-01-01",
       "title": "Gmina Cewice - tu się dzieje",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "405711": {
       "channel": "Powiat Stargardzki",
@@ -4876,9 +4980,35 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "422719": {
+      "channel": "Cewice",
+      "checked_ts": 1797410217.558445,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "422719",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/422719-dzien-kobiet-w-domu-kultury-w-maszewie-2015-r-",
+      "published": "2015-01-01",
+      "title": "Dzień Kobiet w Domu Kultury w Maszewie 2015 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "422749": {
+      "channel": "Cewice",
+      "checked_ts": 1797410216.3610606,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "422749",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/422749-w-noc-bozego-narodzenia-",
+      "published": "2016-01-01",
+      "title": "W noc Bożego Narodzenia.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "422750": {
       "channel": "Cewice",
-      "checked_ts": 1796630677.2749283,
+      "checked_ts": 1797410188.7574608,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "422750",
@@ -4887,7 +5017,7 @@
       "published": "2017-01-01",
       "title": "Dzień Kobiet w Domu Kultury w Maszewie Lęborskim 2017 r.",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "424422": {
       "channel": "Drawno",
@@ -5593,7 +5723,7 @@
     },
     "438579": {
       "channel": "alfaTV",
-      "checked_ts": 1796589053.9758127,
+      "checked_ts": 1797409922.3989072,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "438579",
@@ -5602,11 +5732,11 @@
       "published": "2018-01-01",
       "title": "Prezentacja Systemu Rada - Przelewice",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "438755": {
       "channel": "alfaTV",
-      "checked_ts": 1796589052.797846,
+      "checked_ts": 1797409921.1973672,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "438755",
@@ -5615,11 +5745,11 @@
       "published": "2018-01-01",
       "title": "Prezentacja Systemu Rada - Choszczno",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "439114": {
       "channel": "alfaTV",
-      "checked_ts": 1796589051.5774477,
+      "checked_ts": 1797409920.009712,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "439114",
@@ -5628,7 +5758,7 @@
       "published": "2018-01-01",
       "title": "Prezentacja Systemu Rada - Chojna",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "440409": {
       "channel": "Szczecin",
@@ -5645,7 +5775,7 @@
     },
     "440474": {
       "channel": "alfaTV",
-      "checked_ts": 1796589050.3781478,
+      "checked_ts": 1797409918.7962904,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "440474",
@@ -5654,11 +5784,11 @@
       "published": "2018-01-01",
       "title": "Prezentacja Systemu Rada - Stargard",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "440559": {
       "channel": "alfaTV",
-      "checked_ts": 1796589049.1795769,
+      "checked_ts": 1797409917.599058,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "440559",
@@ -5667,7 +5797,7 @@
       "published": "2018-01-01",
       "title": "Prezentacja Systemu Rada - Kutno",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "440885": {
       "channel": "alfaTV",
@@ -6256,7 +6386,7 @@
     },
     "454908": {
       "channel": "Będzino",
-      "checked_ts": 1796589168.0170069,
+      "checked_ts": 1797410039.5957541,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "454908",
@@ -6265,7 +6395,7 @@
       "published": "2018-01-01",
       "title": "I Sesja Rady Gminy w Będzinie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "455064": {
       "channel": "Czarna Dąbrowka",
@@ -6279,6 +6409,58 @@
       "title": "I sesja Rady Gminy Czarna Dąbrówka",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "455212": {
+      "channel": "Cewice",
+      "checked_ts": 1797410215.15759,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "455212",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/455212-ii-sesja-rady-gminy-cewice-osmej-kadencji--czesc-1",
+      "published": "2018-01-01",
+      "title": "II sesja Rady Gminy Cewice ósmej kadencji, część 1",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "455213": {
+      "channel": "Cewice",
+      "checked_ts": 1797410212.7584662,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "455213",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/455213-ii-sesja-rady-gminy-cewice-osmej-kadencji--czesc-2",
+      "published": "2018-01-01",
+      "title": "II sesja Rady Gminy Cewice ósmej kadencji, część 2",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "455493": {
+      "channel": "Cewice",
+      "checked_ts": 1797410211.5571012,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "455493",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/455493-i-sesja-rady-gminy-cewice-osmej-kadencji--czesc-1",
+      "published": "2018-01-01",
+      "title": "I sesja Rady Gminy Cewice ósmej kadencji, część 1",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "455494": {
+      "channel": "Cewice",
+      "checked_ts": 1797410210.3594873,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "455494",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/455494-i-sesja-rady-gminy-cewice-osmej-kadencji--czesc-2",
+      "published": "2018-01-01",
+      "title": "I sesja Rady Gminy Cewice ósmej kadencji, część 2",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "455881": {
       "channel": "Szczecin",
@@ -6295,7 +6477,7 @@
     },
     "455882": {
       "channel": "alfaTV",
-      "checked_ts": 1796589027.5919495,
+      "checked_ts": 1797409906.7989132,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "455882",
@@ -6304,7 +6486,7 @@
       "published": "2018-01-01",
       "title": "Prezentacja Systemu Rada - Starostwo Powiatowe w Działdowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "455887": {
       "channel": "Czarna Dąbrowka",
@@ -6331,6 +6513,32 @@
       "title": "Sesja III Rady Miejskiej w Choszcznie",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "456575": {
+      "channel": "Cewice",
+      "checked_ts": 1797410209.1568732,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "456575",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/456575-iii-sesja-rady-gminy-cewice-osmej-kadencji--czesc-1",
+      "published": "2018-01-01",
+      "title": "III sesja Rady Gminy Cewice ósmej kadencji, część 1",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "456596": {
+      "channel": "Cewice",
+      "checked_ts": 1797410207.9559221,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "456596",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/456596-iii-sesja-rady-gminy-cewice-osmej-kadencji--czesc-2",
+      "published": "2018-01-01",
+      "title": "III sesja Rady Gminy Cewice ósmej kadencji, część 2",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "456627": {
       "channel": "Nowe Warpno",
@@ -6399,7 +6607,7 @@
     },
     "460002": {
       "channel": "Będzino",
-      "checked_ts": 1796589166.8136988,
+      "checked_ts": 1797410038.3972485,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "460002",
@@ -6408,11 +6616,11 @@
       "published": "2018-01-01",
       "title": "II Sesja Rady Gminy w Będzinie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "460004": {
       "channel": "Będzino",
-      "checked_ts": 1796589165.6183932,
+      "checked_ts": 1797410037.1991298,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "460004",
@@ -6421,11 +6629,11 @@
       "published": "2018-01-01",
       "title": "III Sesja Rady Gminy w Będzinie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "460008": {
       "channel": "Będzino",
-      "checked_ts": 1796589164.4151049,
+      "checked_ts": 1797410035.9993477,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "460008",
@@ -6434,11 +6642,11 @@
       "published": "2018-01-01",
       "title": "IV Sesja Rady Gminy w Będzinie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "460009": {
       "channel": "Będzino",
-      "checked_ts": 1796589163.218967,
+      "checked_ts": 1797410034.7978911,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "460009",
@@ -6447,7 +6655,7 @@
       "published": "2019-01-01",
       "title": "V Sesja Rady Gminy w Będzinie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "460676": {
       "channel": "Trzebiatów",
@@ -6474,6 +6682,19 @@
       "title": "Ułan z Trzebiatowa",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "461005": {
+      "channel": "Cewice",
+      "checked_ts": 1797410206.7574131,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "461005",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/461005-iv-sesja-rady-gminy-cewice-osmej-kadencji",
+      "published": "2019-01-01",
+      "title": "IV Sesja Rady Gminy Cewice ósmej kadencji",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "461105": {
       "channel": "Police",
@@ -6566,6 +6787,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "464379": {
+      "channel": "Cewice",
+      "checked_ts": 1797410205.5773213,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "464379",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/464379-vi-sesja-rady-gminy-cewice-osmej-kadencji",
+      "published": "2019-01-01",
+      "title": "VI Sesja Rady Gminy Cewice ósmej kadencji",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "464739": {
       "channel": "Choszczno",
       "checked_ts": 1796630751.0663137,
@@ -6617,6 +6851,19 @@
       "title": "Stocznia Szczecińska 1958 (wersja angielska)",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "466034": {
+      "channel": "Cewice",
+      "checked_ts": 1797410204.3581352,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "466034",
+      "media": "",
+      "page": "https://cewice.tv-polska.eu/film/466034-vii-sesja-rady-gminy-cewice-osmej-kadencji",
+      "published": "2019-01-01",
+      "title": "VII Sesja Rady Gminy Cewice ósmej kadencji",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "466287": {
       "channel": "Nowe Warpno",
@@ -7476,6 +7723,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "487974": {
+      "channel": "Banie",
+      "checked_ts": 1797409958.7064056,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "487974",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/487974-xv-sesja-rady-gminy-banie",
+      "published": "2020-01-01",
+      "title": "XV Sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "488916": {
       "channel": "Pełczyce",
       "checked_ts": 1797001346.6244814,
@@ -7634,7 +7894,7 @@
     },
     "492131": {
       "channel": "alfaTV",
-      "checked_ts": 1796589036.3559957,
+      "checked_ts": 1797409915.5924098,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "492131",
@@ -7643,7 +7903,20 @@
       "published": "2019-01-01",
       "title": "XIII Sesja nadzwyczajna Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
+    },
+    "492207": {
+      "channel": "Banie",
+      "checked_ts": 1797409957.480927,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "492207",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/492207-xvi-sesja-rady-gminy-banie",
+      "published": "2020-01-01",
+      "title": "XVI Sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "492275": {
       "channel": "Stepnica",
@@ -7764,7 +8037,7 @@
     },
     "494098": {
       "channel": "alfaTV",
-      "checked_ts": 1796589029.9793463,
+      "checked_ts": 1797409909.194161,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "494098",
@@ -7773,7 +8046,7 @@
       "published": "2020-01-01",
       "title": "Przykładowa sesja w Kamieniu Pomorskim",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "494344": {
       "channel": "Czarna Dąbrowka",
@@ -7852,6 +8125,19 @@
       "title": "XIV sesja Rady Powiatu w Żninie - 11.08.2020r.",
       "tourism": false,
       "updated": "2026-12-12"
+    },
+    "495434": {
+      "channel": "Banie",
+      "checked_ts": 1797409956.2846737,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "495434",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/495434-xvii-sesja-rady-gminy-banie",
+      "published": "2020-01-01",
+      "title": "XVII Sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "495522": {
       "channel": "Połajewo",
@@ -8230,6 +8516,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "498981": {
+      "channel": "Banie",
+      "checked_ts": 1797409955.0837927,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "498981",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/498981-xviii-sesja-rady-gminy-banie",
+      "published": "2020-01-01",
+      "title": "XVIII Sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "498990": {
       "channel": "Stare Czarnowo",
       "checked_ts": 1797197717.8879964,
@@ -8360,6 +8659,32 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "499709": {
+      "channel": "Boleszkowice",
+      "checked_ts": 1797410148.1091378,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "499709",
+      "media": "",
+      "page": "https://boleszkowice.tv-polska.eu/film/499709-xix-sesja-rady-gminy-boleszkowice-w-trybie-nadzwyczajnym",
+      "published": "2020-01-01",
+      "title": "XIX Sesja Rady Gminy Boleszkowice w trybie nadzwyczajnym",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "499711": {
+      "channel": "Boleszkowice",
+      "checked_ts": 1797410146.8974679,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "499711",
+      "media": "",
+      "page": "https://boleszkowice.tv-polska.eu/film/499711-xviii-sesja-rady-gminy-boleszkowice-w-trybie-nadzwyczajnym",
+      "published": "2020-01-01",
+      "title": "XVIII Sesja Rady Gminy Boleszkowice w trybie nadzwyczajnym",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "499734": {
       "channel": "Tomaszów Mazowiecki",
       "checked_ts": 1797256998.3544028,
@@ -8437,6 +8762,19 @@
       "title": "test",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "500327": {
+      "channel": "Boleszkowice",
+      "checked_ts": 1797410145.695418,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "500327",
+      "media": "",
+      "page": "https://boleszkowice.tv-polska.eu/film/500327-xx-sesja-rady-gminy-boleszkowice-",
+      "published": "2020-01-01",
+      "title": "XX Sesja Rady Gminy Boleszkowice",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "500405": {
       "channel": "Czarna Dąbrowka",
@@ -8516,6 +8854,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "500570": {
+      "channel": "Boleszkowice",
+      "checked_ts": 1797410144.4926221,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "500570",
+      "media": "",
+      "page": "https://boleszkowice.tv-polska.eu/film/500570-jaselka-w-przedszkolu-gminnym-w-boleszkowicach",
+      "published": "2020-01-01",
+      "title": "Jasełka w Przedszkolu Gminnym w Boleszkowicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "500630": {
       "channel": "Resko",
       "checked_ts": 1797136017.1348727,
@@ -8542,6 +8893,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "500782": {
+      "channel": "Banie",
+      "checked_ts": 1797409953.8815358,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "500782",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/500782-xix-sesja-rady-gminy-banie",
+      "published": "2020-01-01",
+      "title": "XIX Sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "500846": {
       "channel": "test",
       "checked_ts": 1797256980.3490088,
@@ -8567,6 +8931,19 @@
       "title": "XVII sesja Rady Powiatu w Żninie - 18.12.2020 r.",
       "tourism": false,
       "updated": "2026-12-12"
+    },
+    "501009": {
+      "channel": "Boleszkowice",
+      "checked_ts": 1797410143.2957246,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "501009",
+      "media": "",
+      "page": "https://boleszkowice.tv-polska.eu/film/501009-xxi-sesja-rady-gminy-boleszkowice",
+      "published": "2020-01-01",
+      "title": "XXI Sesja Rady Gminy Boleszkowice",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "501058": {
       "channel": "Gmina Drawsko",
@@ -8724,9 +9101,22 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "502404": {
+      "channel": "Boleszkowice",
+      "checked_ts": 1797410142.095288,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "502404",
+      "media": "",
+      "page": "https://boleszkowice.tv-polska.eu/film/502404-xxii-sesja-rady-gminy-boleszkowice",
+      "published": "2021-01-01",
+      "title": "XXII Sesja Rady Gminy Boleszkowice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "502407": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589243.6292145,
+      "checked_ts": 1797410118.0912058,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "502407",
@@ -8735,7 +9125,7 @@
       "published": "2021-01-01",
       "title": "Dzień Babci i Dziadka w Przedszkolu Gminnym w Boleszkowicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "502423": {
       "channel": "Cewice",
@@ -8802,6 +9192,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "502673": {
+      "channel": "Banie",
+      "checked_ts": 1797409952.687545,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "502673",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/502673-xx-sesja-rady-gminy-banie",
+      "published": "2021-01-01",
+      "title": "XX Sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "502946": {
       "channel": "Łanięta",
       "checked_ts": 1796871646.3106213,
@@ -8827,6 +9230,19 @@
       "title": "XXIII Sesja Rady Gminy Osiek",
       "tourism": false,
       "updated": "2026-12-11"
+    },
+    "502988": {
+      "channel": "Boleszkowice",
+      "checked_ts": 1797410140.8949196,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "502988",
+      "media": "",
+      "page": "https://boleszkowice.tv-polska.eu/film/502988-xxiii-sesja-rady-gminy-boleszkowice-w-trybie-nadzwyczajnym-",
+      "published": "2021-01-01",
+      "title": "XXIII SESJA RADY GMINY BOLESZKOWICE W TRYBIE NADZWYCZAJNYM",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "503002": {
       "channel": "test",
@@ -8971,6 +9387,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "504465": {
+      "channel": "Banie",
+      "checked_ts": 1797409951.483393,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "504465",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/504465-xxi-sesja-rady-gminy-banie",
+      "published": "2021-01-01",
+      "title": "XXI sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "504489": {
       "channel": "Tomaszów Mazowiecki",
       "checked_ts": 1796502741.8952312,
@@ -8996,6 +9425,19 @@
       "title": "XL sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "504934": {
+      "channel": "Boleszkowice",
+      "checked_ts": 1797410138.493125,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "504934",
+      "media": "",
+      "page": "https://boleszkowice.tv-polska.eu/film/504934-xxiv-sesja-rady-gminy-boleszkowice-w-dniu-24-marca-2021r-",
+      "published": "2021-01-01",
+      "title": "XXIV SESJA RADY GMINY BOLESZKOWICE w dniu 24 marca 2021r.",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "505005": {
       "channel": "Łanięta",
@@ -9179,6 +9621,45 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "506037": {
+      "channel": "Bielice",
+      "checked_ts": 1797410082.361952,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506037",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506037-vi-sesja-rady-gminy-bielice",
+      "published": "2019-01-01",
+      "title": "VI Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506045": {
+      "channel": "Bielice",
+      "checked_ts": 1797410081.1751122,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506045",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506045-x-sesja-rady-gminy-bielice",
+      "published": "2019-01-01",
+      "title": "X Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506081": {
+      "channel": "Bielice",
+      "checked_ts": 1797410079.9573405,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506081",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506081-iii-sesja-rady-gminy-bielice",
+      "published": "2018-01-01",
+      "title": "III Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "506085": {
       "channel": "Osiek Gmina",
       "checked_ts": 1797001268.58781,
@@ -9192,9 +9673,113 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "506228": {
+      "channel": "Bielice",
+      "checked_ts": 1797410078.761287,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506228",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506228-xvi-sesja-rady-gminy-bielice",
+      "published": "2021-01-01",
+      "title": "XVI Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506236": {
+      "channel": "Bielice",
+      "checked_ts": 1797410077.5574408,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506236",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506236-xi-sesja-rady-gminy-bielice",
+      "published": "2020-01-01",
+      "title": "XI Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506237": {
+      "channel": "Bielice",
+      "checked_ts": 1797410076.3581815,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506237",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506237-v-sesja-rady-gminy-bielice",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506247": {
+      "channel": "Bielice",
+      "checked_ts": 1797410075.157775,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506247",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506247-viii-sesja-rady-gminy-bielice",
+      "published": "2019-01-01",
+      "title": "VIII Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506248": {
+      "channel": "Bielice",
+      "checked_ts": 1797410073.9584208,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506248",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506248-xiii-sesja-rady-gminy-bielice",
+      "published": "2020-01-01",
+      "title": "XIII Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506249": {
+      "channel": "Bielice",
+      "checked_ts": 1797410071.558271,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506249",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506249-xii-sesja-rady-gminy-bielice",
+      "published": "2020-01-01",
+      "title": "XII Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506259": {
+      "channel": "Bielice",
+      "checked_ts": 1797410070.3607748,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506259",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506259-xiv-sesja-rady-gminy-bielice",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "506298": {
+      "channel": "Bielice",
+      "checked_ts": 1797410069.1718698,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506298",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/506298-ix-sesja-rady-gminy-bielice",
+      "published": "2020-01-01",
+      "title": "IX Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "506518": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589273.6309273,
+      "checked_ts": 1797410137.2937932,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "506518",
@@ -9203,7 +9788,7 @@
       "published": "2021-01-01",
       "title": "XXV SESJA RADY GMINY BOLESZKOWICE w dniu 28.04.2021r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "506624": {
       "channel": "Szczecin z drona",
@@ -9218,9 +9803,35 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "506997": {
+      "channel": "Banie",
+      "checked_ts": 1797409950.2822742,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "506997",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/506997-xxii-sesja-rady-gminy-banie",
+      "published": "2021-01-01",
+      "title": "XXII sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "507020": {
+      "channel": "Bielice",
+      "checked_ts": 1797410067.9691906,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "507020",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/507020-xvii-nadzwyczajna-sesja-rady-gminy-bielice",
+      "published": "2021-01-01",
+      "title": "XVII Nadzwyczajna Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "507064": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589272.4361398,
+      "checked_ts": 1797410136.0919049,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "507064",
@@ -9229,7 +9840,7 @@
       "published": "2021-05-12",
       "title": "XXVI Sesja Rady Gminy Boleszkowice w trybie nadzwyczajnym w dniu 12.05.2021 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "507081": {
       "channel": "Rymań",
@@ -9387,6 +9998,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "507904": {
+      "channel": "Bielice",
+      "checked_ts": 1797410066.7579176,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "507904",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/507904-xviii-sesja-rady-gminy-bielice",
+      "published": "2021-01-01",
+      "title": "XVIII Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "508201": {
       "channel": "Węgorzyno",
       "checked_ts": 1797257139.977941,
@@ -9530,6 +10154,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "509319": {
+      "channel": "Bielice",
+      "checked_ts": 1797410065.56086,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "509319",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/509319-xix-sesja-rady-gminy-bielice",
+      "published": "2021-01-01",
+      "title": "XIX Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "509391": {
       "channel": "Stepnica",
       "checked_ts": 1796502522.0297225,
@@ -9542,6 +10179,32 @@
       "title": "XX Sesja Rady Miejskiej w Stepnicy w kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "509568": {
+      "channel": "Bielice",
+      "checked_ts": 1797410064.3574913,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "509568",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/509568-xv-sesja-rady-gminy-bielice",
+      "published": "2021-01-01",
+      "title": "XV Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "509632": {
+      "channel": "Bielice",
+      "checked_ts": 1797410063.16633,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "509632",
+      "media": "",
+      "page": "https://bielice.tv-polska.eu/film/509632-xx-nadzwyczajna-sesja-rady-gminy-bielice",
+      "published": "2021-01-01",
+      "title": "XX Nadzwyczajna Sesja Rady Gminy Bielice",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "509694": {
       "channel": "Tomaszów Mazowiecki",
@@ -9597,7 +10260,7 @@
     },
     "509809": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589271.2533908,
+      "checked_ts": 1797410134.8941476,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "509809",
@@ -9606,11 +10269,11 @@
       "published": "2021-05-26",
       "title": "XXVII Sesja Rady Gminy Boleszkowice w dniu 26.05.2021 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "509848": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589270.0329866,
+      "checked_ts": 1797410133.695737,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "509848",
@@ -9619,7 +10282,7 @@
       "published": "2021-06-23",
       "title": "XXVIII Sesja Rady Gminy Boleszkowice w dniu 23.06.2021 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "509869": {
       "channel": "Rewal",
@@ -9633,6 +10296,19 @@
       "title": "XXXIX Sesja Rady Gminy Rewal - 31.05.2021 r.",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "509921": {
+      "channel": "Banie",
+      "checked_ts": 1797409947.8835995,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "509921",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/509921-xxiii-sesja-rady-gminy-banie",
+      "published": "2021-01-01",
+      "title": "XXIII sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "509983": {
       "channel": "Połajewo",
@@ -10065,7 +10741,7 @@
     },
     "513282": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589268.8469098,
+      "checked_ts": 1797410132.5035524,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "513282",
@@ -10074,7 +10750,7 @@
       "published": "2021-01-01",
       "title": "XXIX Sesja Rady Gminy Boleszkowice w dniu 30 czerwca 2021 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "513285": {
       "channel": "Studzienice",
@@ -10091,7 +10767,7 @@
     },
     "513292": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589267.63189,
+      "checked_ts": 1797410131.2963924,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "513292",
@@ -10100,11 +10776,11 @@
       "published": "2021-01-01",
       "title": "XXX Sesja Rady Gminy Boleszkowice w trybie nadzwyczajnym w dniu 26 lipca 2021 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "513327": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589266.4455543,
+      "checked_ts": 1797410130.0920026,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "513327",
@@ -10113,7 +10789,7 @@
       "published": "2021-01-01",
       "title": "XXXI Sesja Rady Gminy Boleszkowice w dniu 31 sierpnia 2021 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "513351": {
       "channel": "Boleszkowice",
@@ -10218,6 +10894,19 @@
       "title": "XXIX sesja Rady Miejskiej w Kamieniu Pomorskim",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "513595": {
+      "channel": "Banie",
+      "checked_ts": 1797409946.6875274,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "513595",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/513595-xxiv-sesja-rady-gminy-banie",
+      "published": "2021-01-01",
+      "title": "XXIV sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "513604": {
       "channel": "Widuchowa",
@@ -10700,6 +11389,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "514817": {
+      "channel": "Barcin",
+      "checked_ts": 1797409992.5719526,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "514817",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/514817-gmina-barcin---xxxiv-sesja-rady-miejskiej-w-barcinie",
+      "published": "2021-01-01",
+      "title": "Gmina Barcin | XXXIV sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "514820": {
       "channel": "Osiek Gmina",
       "checked_ts": 1797001263.790766,
@@ -10829,6 +11531,19 @@
       "title": "XXXIX Sesja Rady Gminy Łanięta, powiat kutnowski - 16.11.2021 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "515521": {
+      "channel": "Banie",
+      "checked_ts": 1797409945.4846992,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "515521",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/515521-xxv-sesja-rady-gminy-banie",
+      "published": "2021-01-01",
+      "title": "XXV sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "515702": {
       "channel": "Międzyzdroje",
@@ -11116,6 +11831,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "516372": {
+      "channel": "Barcin",
+      "checked_ts": 1797409991.3721783,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "516372",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/516372-gmina-barcin---xxxv-sesja-rady-miejskiej-w-barcinie",
+      "published": "2021-01-01",
+      "title": "Gmina Barcin | XXXV sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "516430": {
       "channel": "Stepnica",
       "checked_ts": 1797197731.108842,
@@ -11219,6 +11947,19 @@
       "title": "Sesja Rady Gminy Karnice 17.12.2021",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "516943": {
+      "channel": "Barcin",
+      "checked_ts": 1797409990.1714964,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "516943",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/516943-gmina-barcin---xxxvi-sesja-rady-miejskiej-w-barcinie",
+      "published": "2021-01-01",
+      "title": "Gmina Barcin | XXXVI sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "516962": {
       "channel": "Dygowo",
@@ -11544,6 +12285,19 @@
       "title": "XXIV sesja Rady Powiatu w Żninie - 17.12.2021 r.",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "517619": {
+      "channel": "Banie",
+      "checked_ts": 1797409944.2811131,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "517619",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/517619-xxvi-sesja-rady-gminy-banie",
+      "published": "2022-01-01",
+      "title": "XXVI sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "517643": {
       "channel": "Osiek Gmina",
@@ -12182,6 +12936,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "519549": {
+      "channel": "Barcin",
+      "checked_ts": 1797409988.9704902,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "519549",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/519549-gmina-barcin---xxxvii-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XXXVII sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "519550": {
       "channel": "Resko",
       "checked_ts": 1797136011.1284316,
@@ -12519,6 +13286,32 @@
       "title": "XXXV Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "520625": {
+      "channel": "Banie",
+      "checked_ts": 1797409943.0825698,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "520625",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/520625-xxvii-sesja-rady-gminy-banie",
+      "published": "2022-01-01",
+      "title": "XXVII sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "520655": {
+      "channel": "Barcin",
+      "checked_ts": 1797409987.7687237,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "520655",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/520655-gmina-barcin---xxxviii-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XXXVIII sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "520699": {
       "channel": "Stepnica",
@@ -13183,6 +13976,19 @@
       "tourism": false,
       "updated": "2026-12-15"
     },
+    "521914": {
+      "channel": "Barwice",
+      "checked_ts": 1797410032.07211,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "521914",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/521914-xli-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "XLI Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "521917": {
       "channel": "Dolice",
       "checked_ts": 1796695127.309982,
@@ -13261,6 +14067,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "521993": {
+      "channel": "Banie",
+      "checked_ts": 1797409941.8876286,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "521993",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/521993-xxviii-nadzwyczajna-sesja-rady-gminy-banie",
+      "published": "2022-01-01",
+      "title": "XXVIII nadzwyczajna sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "522018": {
       "channel": "Powiat Malborski",
       "checked_ts": 1797068026.0256503,
@@ -13299,6 +14118,19 @@
       "title": "XXXI Sesja Rady Gminy Ręczno dn. 04.05.2022 r.",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "522134": {
+      "channel": "Barcin",
+      "checked_ts": 1797409986.5704734,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "522134",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/522134-gmina-barcin---xxxix-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XXXIX sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "522138": {
       "channel": "Węgorzyno",
@@ -13599,6 +14431,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "522833": {
+      "channel": "Barwice",
+      "checked_ts": 1797410030.8524675,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "522833",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/522833-xlii-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "XLII Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "522844": {
       "channel": "Karnice",
       "checked_ts": 1796815038.3313973,
@@ -13729,6 +14574,32 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "523105": {
+      "channel": "Brusy",
+      "checked_ts": 1797410182.0733767,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523105",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523105-wiesci-z-zaborow-2-pazdziernika-2020-r-",
+      "published": "2020-01-01",
+      "title": "Wieści z Zaborów 2 października 2020 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523106": {
+      "channel": "Brusy",
+      "checked_ts": 1797410180.8719752,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523106",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523106-wiesci-z-zaborow-16-pazdziernika-2020-r--",
+      "published": "2020-01-01",
+      "title": "Wieści z Zaborów 16 października 2020 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "523109": {
       "channel": "Warnice",
       "checked_ts": 1797257103.967593,
@@ -13742,6 +14613,32 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "523123": {
+      "channel": "Brusy",
+      "checked_ts": 1797410179.6914916,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523123",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523123-wiesci-z-zaborow-7-listopada-2020-r-",
+      "published": "2020-01-01",
+      "title": "Wieści z Zaborów 7 listopada 2020 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523130": {
+      "channel": "Brusy",
+      "checked_ts": 1797410178.477204,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523130",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523130-wiesci-z-zaborow-27-listopada-2020-r-",
+      "published": "2020-01-01",
+      "title": "Wieści z Zaborów 27 listopada 2020 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "523132": {
       "channel": "Miasto Leżajsk",
       "checked_ts": 1796871854.6120796,
@@ -13754,6 +14651,84 @@
       "title": "XLIX Sesja Rady Miejskiej w Leżajsku nadzwyczajna 23.05.2022",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "523146": {
+      "channel": "Brusy",
+      "checked_ts": 1797410177.286656,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523146",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523146-wiesci-z-zaborow-11-grudnia-2020-r-",
+      "published": "2020-01-01",
+      "title": "Wieści z Zaborów 11 grudnia 2020 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523153": {
+      "channel": "Brusy",
+      "checked_ts": 1797410176.071525,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523153",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523153-wiesci-z-zaborow-25-grudnia-2020-r-",
+      "published": "2020-01-01",
+      "title": "Wieści z Zaborów 25 grudnia 2020 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523159": {
+      "channel": "Barcin",
+      "checked_ts": 1797409985.3672514,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "523159",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/523159-gmina-barcin---xl-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XL sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523186": {
+      "channel": "Brusy",
+      "checked_ts": 1797410174.871152,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523186",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523186-wiesci-z-zaborow-5-lutego-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 5 lutego 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523188": {
+      "channel": "Brusy",
+      "checked_ts": 1797410173.6734326,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523188",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523188-wiesci-z-zaborow-5-marca-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 5 marca 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523191": {
+      "channel": "Brusy",
+      "checked_ts": 1797410171.2724354,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523191",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523191-wiesci-z-zaborow-19-marca-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 19 marca 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "523194": {
       "channel": "Stare Czarnowo",
@@ -13807,6 +14782,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "523243": {
+      "channel": "Brusy",
+      "checked_ts": 1797410170.0718694,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523243",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523243-wiesci-z-zaborow-18-czerwca-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 18 czerwca 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "523244": {
       "channel": "Smołdzino",
       "checked_ts": 1797197621.88044,
@@ -13846,6 +14834,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "523250": {
+      "channel": "Brusy",
+      "checked_ts": 1797410168.8732371,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523250",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523250-wiesci-z-zaborow-2-lipca-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 2 lipca 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "523299": {
       "channel": "Rogowo pow. Źniński",
       "checked_ts": 1797136126.6178162,
@@ -13859,6 +14860,45 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "523321": {
+      "channel": "Brusy",
+      "checked_ts": 1797410167.6701667,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523321",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523321-wiesci-z-zaborow-30-lipca-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 30 lipca 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523322": {
+      "channel": "Brusy",
+      "checked_ts": 1797410166.471989,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523322",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523322-wiesci-z-zaborow-13-sierpnia-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 13 sierpnia 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523327": {
+      "channel": "Brusy",
+      "checked_ts": 1797410165.270567,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523327",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523327-wiesci-z-zaborow-10-wrzesnia-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 10 września 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "523329": {
       "channel": "Marianowo",
       "checked_ts": 1796871749.8216014,
@@ -13871,6 +14911,32 @@
       "title": "XL sesja Rady Gminy Marianowo w dniu 07.06.2022 r.",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "523332": {
+      "channel": "Brusy",
+      "checked_ts": 1797410164.078298,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523332",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523332-wiesci-z-zaborow-8-pazdziernika-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 8 października 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "523335": {
+      "channel": "Brusy",
+      "checked_ts": 1797410162.8712814,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523335",
+      "media": "",
+      "page": "https://brusy.tv-polska.eu/film/523335-wiesci-z-zaborow-26-pazdziernika-2021-r-",
+      "published": "2021-01-01",
+      "title": "Wieści z Zaborów 26 października 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "523338": {
       "channel": "Kocierzew Południowy",
@@ -14249,6 +15315,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "523892": {
+      "channel": "Barcin",
+      "checked_ts": 1797409984.1717722,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "523892",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/523892-gmina-barcin---xli-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLI sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "523909": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796282015.3595445,
@@ -14534,6 +15613,32 @@
       "title": "Sesja Rady Gminy Karnice 30.06.2022",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "524264": {
+      "channel": "Barwice",
+      "checked_ts": 1797410029.6532044,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "524264",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/524264-xliii-sesja-rady-miejskiej-w-barwicach-cz-1",
+      "published": "2022-01-01",
+      "title": "XLIII Sesja Rady Miejskiej w Barwicach cz.1",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "524265": {
+      "channel": "Barwice",
+      "checked_ts": 1797410028.4532645,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "524265",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/524265-xliii-sesja-rady-miejskiej-w-barwicach-cz-2",
+      "published": "2022-01-01",
+      "title": "XLIII Sesja Rady Miejskiej w Barwicach cz.2",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "524266": {
       "channel": "Węgorzyno",
@@ -15029,6 +16134,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "524855": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410115.3355446,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "524855",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/524855-liii-sesja-rady-gminy-bierzwnik",
+      "published": "2022-01-01",
+      "title": "LIII Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "524883": {
       "channel": "Pełczyce",
       "checked_ts": 1797001327.4224927,
@@ -15054,6 +16172,19 @@
       "title": "LI Sesja Rady Miejskiej w Leżajsku",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "524926": {
+      "channel": "Banie",
+      "checked_ts": 1797409940.687404,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "524926",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/524926-xxix-sesja-rady-gminy-banie",
+      "published": "2022-01-01",
+      "title": "XXIX sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "524973": {
       "channel": "Gniewoszów",
@@ -15354,6 +16485,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "525553": {
+      "channel": "Banie",
+      "checked_ts": 1797409939.483702,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "525553",
+      "media": "",
+      "page": "https://banie.tv-polska.eu/film/525553-xxx-nadzwyczajna-sesja-rady-gminy-banie",
+      "published": "2022-01-01",
+      "title": "XXX nadzwyczajna sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "525558": {
       "channel": "Połajewo",
       "checked_ts": 1796282286.5850422,
@@ -15366,6 +16510,19 @@
       "title": "XXVI sesja Rady Gminy w Połajewie odbyta dnia 2 sierpnia 2022 r.",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "525610": {
+      "channel": "Barcin",
+      "checked_ts": 1797409981.784864,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "525610",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/525610-gmina-barcin---xlii-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLII sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "525616": {
       "channel": "Pełczyce",
@@ -15432,6 +16589,32 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "525931": {
+      "channel": "Barwice",
+      "checked_ts": 1797410027.2498326,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "525931",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/525931-xliv-nadzwyczajna-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "XLIV Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "525932": {
+      "channel": "Barwice",
+      "checked_ts": 1797410026.0517561,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "525932",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/525932-xlv-nadzwyczajna-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "XLV Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "525934": {
       "channel": "Skąpe",
       "checked_ts": 1797197565.47256,
@@ -15484,6 +16667,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "525988": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410114.134192,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "525988",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/525988-liv-sesja-rady-gminy-bierzwnik",
+      "published": "2022-01-01",
+      "title": "LIV Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "526031": {
       "channel": "Łanięta",
       "checked_ts": 1796090523.83816,
@@ -15523,6 +16719,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "526047": {
+      "channel": "Barcin",
+      "checked_ts": 1797409980.5674233,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "526047",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/526047-gmina-barcin---xliii-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLIII sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "526057": {
       "channel": "Gorzkowice",
       "checked_ts": 1796754086.689325,
@@ -15561,6 +16770,19 @@
       "title": "XXXV sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
       "updated": "2026-12-12"
+    },
+    "526144": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410112.9418626,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "526144",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/526144-lv-sesja-rady-gminy-bierzwnik",
+      "published": "2022-01-01",
+      "title": "LV Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "526191": {
       "channel": "Kępice",
@@ -15678,6 +16900,19 @@
       "title": "XXXIX Nadzwyczajna Sesja Rady Gminy Warnice - 02.09.2022 r.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "526450": {
+      "channel": "Barcin",
+      "checked_ts": 1797409979.3663406,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "526450",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/526450-gmina-barcin---xliv-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLIV sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "526457": {
       "channel": "Suchań",
@@ -15913,6 +17148,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "526899": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410111.734126,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "526899",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/526899-lvi-sesja-rady-gminy-bierzwnik",
+      "published": "2022-01-01",
+      "title": "LVI Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "526927": {
       "channel": "Widuchowa",
       "checked_ts": 1797342882.3518033,
@@ -15977,6 +17225,19 @@
       "title": "XLII Sesja Rady Gminy Rogowo z dnia 20.09.2022 r",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "526948": {
+      "channel": "Barcin",
+      "checked_ts": 1797409978.17032,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "526948",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/526948-gmina-barcin---xlv-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLV sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "527001": {
       "channel": "Suchań",
@@ -16199,6 +17460,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "527146": {
+      "channel": "Barwice",
+      "checked_ts": 1797410024.8522928,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "527146",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/527146-xlvi-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "XLVI Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "527149": {
       "channel": "Myślibórz",
       "checked_ts": 1796178412.7586796,
@@ -16367,6 +17641,19 @@
       "title": "XLI Sesja Rady Gminy Manowo, 2022-09-30, godz.9:00",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "527238": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410110.5326974,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "527238",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/527238-lvii-sesja-rady-gminy-bierzwnik",
+      "published": "2022-01-01",
+      "title": "LVII Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "527240": {
       "channel": "Karnice",
@@ -16680,6 +17967,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "527568": {
+      "channel": "Barcin",
+      "checked_ts": 1797409976.9658027,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "527568",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/527568-gmina-barcin---xlvi-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLVI sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "527606": {
       "channel": "Mogilno",
       "checked_ts": 1796942449.4008791,
@@ -16822,6 +18122,19 @@
       "title": "Gmina Strzelce – LII Sesja Rady Gminy Strzelce powiat kutnowski 29.09.2022r.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "527947": {
+      "channel": "Barwice",
+      "checked_ts": 1797410023.6520352,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "527947",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/527947-xlvii-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "XLVII Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "528004": {
       "channel": "Dziwnów",
@@ -16991,6 +18304,19 @@
       "title": "Transmisja L posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "528233": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410109.3343136,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "528233",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/528233-lviii-sesja-rady-gminy-bierzwnik",
+      "published": "2022-01-01",
+      "title": "LVIII Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "528241": {
       "channel": "Karnice",
@@ -17304,6 +18630,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "528523": {
+      "channel": "Barcin",
+      "checked_ts": 1797409975.7696567,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528523",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/528523-gmina-barcin---xlvii-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLVII sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "528536": {
       "channel": "Powiat Myśliborski",
       "checked_ts": 1797068083.625142,
@@ -17564,6 +18903,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "528969": {
+      "channel": "Barcin",
+      "checked_ts": 1797409974.5678763,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528969",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/528969-gmina-barcin---xlviii-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLVIII sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "528979": {
       "channel": "Studzienice",
       "checked_ts": 1796502580.8308597,
@@ -17628,6 +18980,19 @@
       "title": "XXIX Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "529045": {
+      "channel": "Barwice",
+      "checked_ts": 1797410021.2500708,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "529045",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/529045-xlviii-nadzwyczajna-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "XLVIII Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "529062": {
       "channel": "Skąpe",
@@ -17758,6 +19123,19 @@
       "title": "Sesja Rady Gminy Karnice 24-11-2022",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "529253": {
+      "channel": "Barwice",
+      "checked_ts": 1797410020.052832,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "529253",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/529253-xlix-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "XLIX Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "529258": {
       "channel": "Czerwin",
@@ -18110,6 +19488,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "529446": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410108.1379225,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "529446",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/529446-lix-sesja-rady-gminy-bierzwnik",
+      "published": "2022-01-01",
+      "title": "LIX Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "529448": {
       "channel": "Powiat Kutnowski",
       "checked_ts": 1797067960.0201852,
@@ -18435,6 +19826,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "529722": {
+      "channel": "Barwice",
+      "checked_ts": 1797410018.8488998,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "529722",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/529722-l-nadzwyczajna-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "L Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "529741": {
       "channel": "Mielno",
       "checked_ts": 1796942282.5636165,
@@ -18486,6 +19890,19 @@
       "title": "XLVI Sesja Rady Miejskiej w Lęborku (07.12.2022)",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "529810": {
+      "channel": "Barcin",
+      "checked_ts": 1797409973.3736467,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "529810",
+      "media": "",
+      "page": "https://barcin.tv-polska.eu/film/529810-gmina-barcin---xlix-sesja-rady-miejskiej-w-barcinie",
+      "published": "2022-01-01",
+      "title": "Gmina Barcin | XLIX sesja Rady Miejskiej w Barcinie",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "529816": {
       "channel": "Nowe Warpno",
@@ -18604,6 +20021,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "529930": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410106.9320524,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "529930",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/529930-lx-sesja-rady-gminy-bierzwnik",
+      "published": "2022-01-01",
+      "title": "LX Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "529937": {
       "channel": "Brusy",
       "checked_ts": 1796630659.803628,
@@ -18708,6 +20138,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "530094": {
+      "channel": "Barwice",
+      "checked_ts": 1797410017.654048,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "530094",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/530094-li-nadzwyczajna-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "LI Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "530100": {
       "channel": "Manowo",
       "checked_ts": 1796871712.6184406,
@@ -18749,7 +20192,7 @@
     },
     "530162": {
       "channel": "Biały Bór",
-      "checked_ts": 1796589172.8242602,
+      "checked_ts": 1797410045.9562473,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "530162",
@@ -18758,7 +20201,7 @@
       "published": "1996-01-01",
       "title": "Blizna",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "530164": {
       "channel": "Łabiszyn",
@@ -19033,6 +20476,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "530358": {
+      "channel": "Barwice",
+      "checked_ts": 1797410016.4588168,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "530358",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/530358-lii-nadzwyczajna-sesja-rady-miejskiej-w-barwicach",
+      "published": "2022-01-01",
+      "title": "LII Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "530359": {
       "channel": "Czerwin",
       "checked_ts": 1796630909.6540413,
@@ -19240,6 +20696,19 @@
       "title": "XLVIII Sesja Rady Gminy Dolice",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "530497": {
+      "channel": "Barwice",
+      "checked_ts": 1797410015.2539563,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "530497",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/530497-liii-sesja-rady-miejskiej",
+      "published": "2022-01-01",
+      "title": "LIII Sesja Rady Miejskiej",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "530498": {
       "channel": "Kocierzew Południowy",
@@ -19630,6 +21099,19 @@
       "title": "Sesja Nr LIII Rady Miejskiej w Dziwnowie",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "530618": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410104.534899,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "530618",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/530618-lxi-sesja-rady-gminy-bierzwnik",
+      "published": "2023-01-01",
+      "title": "LXI Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "530632": {
       "channel": "Widuchowa",
@@ -20112,6 +21594,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "531134": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410103.331562,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "531134",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/531134-lxii-sesja-rady-gminy-bierzwnik",
+      "published": "2023-01-01",
+      "title": "LXII Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "531138": {
       "channel": "Pełczyce",
       "checked_ts": 1796282166.5688486,
@@ -20436,6 +21931,32 @@
       "title": "LIV sesja 26.01.2023 cz.3",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "531343": {
+      "channel": "Barwice",
+      "checked_ts": 1797410014.0676162,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "531343",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/531343-liv-sesja-rady-miejskiej-w-barwicach---czesc-1",
+      "published": "2023-01-01",
+      "title": "LIV Sesja Rady Miejskiej w Barwicach - część 1",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
+    "531345": {
+      "channel": "Barwice",
+      "checked_ts": 1797410012.8565638,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "531345",
+      "media": "",
+      "page": "https://barwice.tv-polska.eu/film/531345-liv-sesja-rady-miejskiej-w-barwicach---czesc-2",
+      "published": "2023-01-01",
+      "title": "LIV Sesja Rady Miejskiej w Barwicach - część 2",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "531352": {
       "channel": "Strzelce",
@@ -21151,6 +22672,19 @@
       "title": "LVIII sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
       "updated": "2026-12-12"
+    },
+    "532078": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410102.1315646,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "532078",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/532078-lxiii-sesja-rady-gminy-bierzwnik",
+      "published": "2023-01-01",
+      "title": "LXIII Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "532081": {
       "channel": "Gorzkowice",
@@ -22048,6 +23582,19 @@
       "title": "LXVI Sesja Rady Gminy Iłów z dnia 22.03.2023r.",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "532824": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410100.930827,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "532824",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/532824-lxiv-sesja-rady-gminy-bierzwnik",
+      "published": "2023-01-01",
+      "title": "LXIV Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "532828": {
       "channel": "Węgorzyno",
@@ -23882,6 +25429,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "534134": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410099.732642,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "534134",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/534134-lxv-sesja-rady-gminy-bierzwnik",
+      "published": "2023-01-01",
+      "title": "LXV Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "534139": {
       "channel": "Międzybórz",
       "checked_ts": 1796942343.769932,
@@ -24534,7 +26094,7 @@
     },
     "534640": {
       "channel": "Brusy",
-      "checked_ts": 1796630639.3989363,
+      "checked_ts": 1797410150.873459,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "534640",
@@ -24543,7 +26103,7 @@
       "published": "2023-01-01",
       "title": "Wieści z Zaborów - marzec 2023 r.",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "534648": {
       "channel": "Barcin",
@@ -24700,6 +26260,19 @@
       "title": "LI Sesja Rady Gminy Manowo, 2023-06-02, godz. 8:00",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "534720": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410098.5334055,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "534720",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/534720-lxvi-sesja-rady-gminy-bierzwnik",
+      "published": "2023-01-01",
+      "title": "LXVI Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "534722": {
       "channel": "Sobótka",
@@ -26105,6 +27678,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "535733": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410097.3446279,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "535733",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/535733-lxvii-sesja-rady-gminy-bierzwnik",
+      "published": "2023-01-01",
+      "title": "LXVII Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "535734": {
       "channel": "Banie",
       "checked_ts": 1796589082.7784536,
@@ -26832,6 +28418,19 @@
       "title": "LXII Sesja Rady Gminy Łanięta, powiat kutnowski - 31.07.2023 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "536177": {
+      "channel": "Bierzwnik",
+      "checked_ts": 1797410096.1287365,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "536177",
+      "media": "",
+      "page": "https://bierzwnik.tv-polska.eu/film/536177-lxviii-sesja-rady-gminy-bierzwnik",
+      "published": "2023-01-01",
+      "title": "LXVIII Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "536203": {
       "channel": "Lewin Kłodzki",
@@ -28538,7 +30137,7 @@
     },
     "537229": {
       "channel": "Choszczno",
-      "checked_ts": 1796630743.86765,
+      "checked_ts": 1797410253.402805,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "537229",
@@ -28547,7 +30146,7 @@
       "published": "2023-01-01",
       "title": "Sesja L Rady Miejskiej w Choszcznie cz2",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "537275": {
       "channel": "Przasnysz",
@@ -30163,7 +31762,7 @@
     },
     "538211": {
       "channel": "alfaTV",
-      "checked_ts": 1796589034.7773402,
+      "checked_ts": 1797409914.012161,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "538211",
@@ -30172,7 +31771,7 @@
       "published": "2023-01-01",
       "title": "e-Doręczenia w EZD",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "538213": {
       "channel": "Stare Czarnowo",
@@ -30215,7 +31814,7 @@
     },
     "538251": {
       "channel": "Choszczno",
-      "checked_ts": 1796630742.6672745,
+      "checked_ts": 1797410252.2024674,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "538251",
@@ -30224,7 +31823,7 @@
       "published": "2023-01-01",
       "title": "Sesja LI Rady Miejskiej w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "538252": {
       "channel": "Kobylanka",
@@ -31723,7 +33322,7 @@
     },
     "538937": {
       "channel": "Choszczno",
-      "checked_ts": 1796630741.46786,
+      "checked_ts": 1797410250.9990728,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "538937",
@@ -31732,7 +33331,7 @@
       "published": "2023-01-01",
       "title": "Sesja LII Rady Miejskiej w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "538939": {
       "channel": "Jastarnia",
@@ -33517,7 +35116,7 @@
     },
     "539623": {
       "channel": "Choszczno",
-      "checked_ts": 1796630740.2666605,
+      "checked_ts": 1797410249.802226,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "539623",
@@ -33526,7 +35125,7 @@
       "published": "2023-01-01",
       "title": "Sesja LIII Rady Miejskiej w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "539624": {
       "channel": "Kamień Krajeński",
@@ -34934,7 +36533,7 @@
     },
     "540248": {
       "channel": "Choszczno",
-      "checked_ts": 1796630739.067369,
+      "checked_ts": 1797410248.600614,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "540248",
@@ -34943,7 +36542,7 @@
       "published": "2024-01-01",
       "title": "Sesja LIV Rady Miejskiej w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "540254": {
       "channel": "Powiat Nowosolski",
@@ -36832,7 +38431,7 @@
     },
     "541131": {
       "channel": "Barcin",
-      "checked_ts": 1796589091.2149572,
+      "checked_ts": 1797409961.3681605,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "541131",
@@ -36841,7 +38440,7 @@
       "published": "2024-01-01",
       "title": "Gmina Barcin | Tutaj jestem, tutaj żyję | ODC.4",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "541132": {
       "channel": "Czarnocin",
@@ -37365,7 +38964,7 @@
     },
     "541485": {
       "channel": "Choszczno",
-      "checked_ts": 1796630737.866185,
+      "checked_ts": 1797410247.399704,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "541485",
@@ -37374,7 +38973,7 @@
       "published": "2024-01-01",
       "title": "Sesja LV Rady Miejskiej w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "541503": {
       "channel": "Dygowo",
@@ -39432,7 +41031,7 @@
     },
     "542495": {
       "channel": "alfaTV",
-      "checked_ts": 1796589033.576461,
+      "checked_ts": 1797409912.7947838,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "542495",
@@ -39441,11 +41040,11 @@
       "published": "2017-01-01",
       "title": "Szczecin z drona",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "542496": {
       "channel": "alfaTV",
-      "checked_ts": 1796589032.383099,
+      "checked_ts": 1797409911.5970685,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "542496",
@@ -39454,11 +41053,11 @@
       "published": "2017-01-01",
       "title": "Szczecin from a drone",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "542498": {
       "channel": "alfaTV",
-      "checked_ts": 1796589031.191318,
+      "checked_ts": 1797409910.3948553,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "542498",
@@ -39467,7 +41066,7 @@
       "published": "2024-01-01",
       "title": "Szczecin aus der Drohnenperspektive",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "542538": {
       "channel": "Siekierczyn",
@@ -41330,7 +42929,7 @@
     },
     "542992": {
       "channel": "Choszczno",
-      "checked_ts": 1796630736.6684492,
+      "checked_ts": 1797410246.2009268,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "542992",
@@ -41339,7 +42938,7 @@
       "published": "2024-01-01",
       "title": "Sesja I Rady Miejskiej w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "543001": {
       "channel": "Strzelce",
@@ -41629,7 +43228,7 @@
     },
     "543114": {
       "channel": "Choszczno",
-      "checked_ts": 1796630735.4676735,
+      "checked_ts": 1797410245.0045838,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "543114",
@@ -41638,7 +43237,7 @@
       "published": "2024-01-01",
       "title": "Sesja II Rady Miejskiej w Choszcznie",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "543118": {
       "channel": "Manowo",
@@ -41915,7 +43514,7 @@
     },
     "543242": {
       "channel": "Cewice",
-      "checked_ts": 1796630690.4767091,
+      "checked_ts": 1797410201.956993,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543242",
@@ -41924,7 +43523,7 @@
       "published": "2024-01-01",
       "title": "LVI Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "543244": {
       "channel": "Rąbino",
@@ -41980,7 +43579,7 @@
     },
     "543256": {
       "channel": "Cewice",
-      "checked_ts": 1796630689.275529,
+      "checked_ts": 1797410200.7583346,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543256",
@@ -41989,11 +43588,11 @@
       "published": "2024-01-01",
       "title": "I Sesja Rady Gminy Cewice dziewiątej kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "543258": {
       "channel": "Cewice",
-      "checked_ts": 1796630688.0772054,
+      "checked_ts": 1797410199.557083,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543258",
@@ -42002,7 +43601,7 @@
       "published": "2024-01-01",
       "title": "II Sesja Rady Gminy Cewice dziewiątej kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "543260": {
       "channel": "Lewin Kłodzki",
@@ -42565,7 +44164,7 @@
     },
     "543546": {
       "channel": "Cewice",
-      "checked_ts": 1796630686.8738346,
+      "checked_ts": 1797410198.3609724,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543546",
@@ -42574,7 +44173,7 @@
       "published": "2024-01-01",
       "title": "III Sesja Rady Gminy Cewice dziewiątej kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "543565": {
       "channel": "Dygowo",
@@ -44788,7 +46387,7 @@
     },
     "544326": {
       "channel": "Cewice",
-      "checked_ts": 1796630685.6820018,
+      "checked_ts": 1797410197.1565874,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "544326",
@@ -44797,7 +46396,7 @@
       "published": "2024-01-01",
       "title": "IV Sesja Rady Gminy Cewice dziewiątej kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "544327": {
       "channel": "Dolice",
@@ -46543,7 +48142,7 @@
     },
     "545472": {
       "channel": "Cewice",
-      "checked_ts": 1796630684.4734116,
+      "checked_ts": 1797410195.9577155,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "545472",
@@ -46552,11 +48151,11 @@
       "published": "2024-01-01",
       "title": "V Sesja Rady Gminy Cewice dziewiątej kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "545473": {
       "channel": "Cewice",
-      "checked_ts": 1796630683.2766182,
+      "checked_ts": 1797410194.7567925,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "545473",
@@ -46565,7 +48164,7 @@
       "published": "2024-01-01",
       "title": "VI Sesja Rady Gminy Cewice dziewiątej kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "545474": {
       "channel": "Krokowa",
@@ -52562,7 +54161,7 @@
     },
     "548206": {
       "channel": "alfaTV",
-      "checked_ts": 1796589028.7821767,
+      "checked_ts": 1797409907.9940436,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "548206",
@@ -52571,7 +54170,7 @@
       "published": "2024-01-01",
       "title": "Ińsko z drona 2019",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "548212": {
       "channel": "Osiek Gmina",
@@ -71347,7 +72946,7 @@
     },
     "557419": {
       "channel": "Barwice",
-      "checked_ts": 1796589139.2224767,
+      "checked_ts": 1797410010.480328,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "557419",
@@ -71356,7 +72955,7 @@
       "published": "2026-01-01",
       "title": "XXXI Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "557420": {
       "channel": "Powiat Szczecinecki",
@@ -72101,7 +73700,7 @@
     },
     "557723": {
       "channel": "Barcin",
-      "checked_ts": 1796589100.8224778,
+      "checked_ts": 1797409970.9775295,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "557723",
@@ -72110,7 +73709,7 @@
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXIII sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "557756": {
       "channel": "Przasnysz Gmina",
@@ -72192,7 +73791,7 @@
     },
     "557807": {
       "channel": "Brusy",
-      "checked_ts": 1796630649.0090408,
+      "checked_ts": 1797410160.4810095,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "557807",
@@ -72201,7 +73800,7 @@
       "published": "2026-01-01",
       "title": "XIX sesja IX kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "557825": {
       "channel": "Sokolniki",
@@ -72699,7 +74298,7 @@
     },
     "558043": {
       "channel": "Barwice",
-      "checked_ts": 1796589138.0271485,
+      "checked_ts": 1797410009.2642603,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "558043",
@@ -72708,7 +74307,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "558044": {
       "channel": "Siemyśl",
@@ -72959,7 +74558,7 @@
     },
     "558100": {
       "channel": "Bielice",
-      "checked_ts": 1796589187.2311172,
+      "checked_ts": 1797410060.7841878,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558100",
@@ -72968,7 +74567,7 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Gminy Bielice",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "558101": {
       "channel": "Iłów",
@@ -73349,7 +74948,7 @@
     },
     "558283": {
       "channel": "Brusy",
-      "checked_ts": 1796630647.810566,
+      "checked_ts": 1797410159.283836,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "558283",
@@ -73358,7 +74957,7 @@
       "published": "2026-01-01",
       "title": "XX sesja IX kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "558286": {
       "channel": "Czarnocin",
@@ -73375,7 +74974,7 @@
     },
     "558290": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589253.2369857,
+      "checked_ts": 1797410127.7017832,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558290",
@@ -73384,7 +74983,7 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Gminy Boleszkowice w dniu 26 marca 2025 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "558303": {
       "channel": "Czarne",
@@ -74051,7 +75650,7 @@
     },
     "558677": {
       "channel": "Barcin",
-      "checked_ts": 1796589099.6375575,
+      "checked_ts": 1797409969.777702,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "558677",
@@ -74060,7 +75659,7 @@
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXIV sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "558681": {
       "channel": "Pełczyce",
@@ -74077,7 +75676,7 @@
     },
     "558683": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589252.0409393,
+      "checked_ts": 1797410126.5120032,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558683",
@@ -74086,7 +75685,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Gminy Boleszkowice w dniu 23 kwietnia 2026 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "558685": {
       "channel": "Puck Gmina",
@@ -74649,7 +76248,7 @@
     },
     "558931": {
       "channel": "Bierzwnik",
-      "checked_ts": 1796589219.648202,
+      "checked_ts": 1797410093.7420955,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558931",
@@ -74658,11 +76257,11 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Gminy Bierzwnik",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "558932": {
       "channel": "Bierzwnik",
-      "checked_ts": 1796589218.4297204,
+      "checked_ts": 1797410092.5416038,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558932",
@@ -74671,7 +76270,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Gminy Bierzwnik",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "558938": {
       "channel": "Dobra Gmina",
@@ -74701,7 +76300,7 @@
     },
     "558952": {
       "channel": "Bielice",
-      "checked_ts": 1796589186.0285468,
+      "checked_ts": 1797410059.5687554,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558952",
@@ -74710,7 +76309,7 @@
       "published": "2026-01-01",
       "title": "XXIV Nadzwyczajna Sesja Rady Gminy Bielice",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "558956": {
       "channel": "Gniewoszów",
@@ -74909,7 +76508,7 @@
     },
     "559136": {
       "channel": "Barcin",
-      "checked_ts": 1796589098.4207687,
+      "checked_ts": 1797409968.580048,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559136",
@@ -74918,7 +76517,7 @@
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXV sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "559141": {
       "channel": "Skąpe",
@@ -75377,7 +76976,7 @@
     },
     "559375": {
       "channel": "Barwice",
-      "checked_ts": 1796589136.8357015,
+      "checked_ts": 1797410008.068951,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "559375",
@@ -75386,7 +76985,7 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "559379": {
       "channel": "Ręczno",
@@ -75741,7 +77340,7 @@
     },
     "559464": {
       "channel": "Brusy",
-      "checked_ts": 1796630646.613385,
+      "checked_ts": 1797410158.08527,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559464",
@@ -75750,7 +77349,7 @@
       "published": "2026-01-01",
       "title": "XXI sesja IX kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "559465": {
       "channel": "Powiat Człuchowski",
@@ -76001,7 +77600,7 @@
     },
     "559621": {
       "channel": "Bielice",
-      "checked_ts": 1796589184.8292367,
+      "checked_ts": 1797410058.3727806,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559621",
@@ -76010,7 +77609,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Gminy Bielice",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "559658": {
       "channel": "Gniewino",
@@ -76092,7 +77691,7 @@
     },
     "559676": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589250.8387742,
+      "checked_ts": 1797410125.304867,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559676",
@@ -76101,7 +77700,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Boleszkowice w dniu 27 maja 2026 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "559677": {
       "channel": "Szczecinek Gmina",
@@ -76183,7 +77782,7 @@
     },
     "559735": {
       "channel": "Banie",
-      "checked_ts": 1796589067.182226,
+      "checked_ts": 1797409937.0925865,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559735",
@@ -76192,7 +77791,7 @@
       "published": "2026-01-01",
       "title": "XIX nadzwyczajna sesja Rady Gminy Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "559744": {
       "channel": "Miastko",
@@ -76755,7 +78354,7 @@
     },
     "559964": {
       "channel": "Bielice",
-      "checked_ts": 1796589183.6363783,
+      "checked_ts": 1797410057.1775522,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559964",
@@ -76764,7 +78363,7 @@
       "published": "2026-01-01",
       "title": "XXVI",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "559967": {
       "channel": "Czerwin",
@@ -76950,7 +78549,7 @@
     },
     "560017": {
       "channel": "Barwice",
-      "checked_ts": 1796589135.6241848,
+      "checked_ts": 1797410006.8762565,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560017",
@@ -76959,11 +78558,11 @@
       "published": "2026-01-01",
       "title": "XXXIV Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "560021": {
       "channel": "Barcin",
-      "checked_ts": 1796589097.2356374,
+      "checked_ts": 1797409967.3753102,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560021",
@@ -76972,7 +78571,7 @@
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXVI sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "560023": {
       "channel": "Jastarnia",
@@ -77210,7 +78809,7 @@
     },
     "560098": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589249.6384501,
+      "checked_ts": 1797410124.104405,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560098",
@@ -77219,7 +78818,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Gminy Boleszkowice w dniu 24 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "560108": {
       "channel": "Sokolniki",
@@ -77691,7 +79290,7 @@
     },
     "560264": {
       "channel": "Brusy",
-      "checked_ts": 1796630645.409087,
+      "checked_ts": 1797410156.8853555,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560264",
@@ -77700,7 +79299,7 @@
       "published": "2026-01-01",
       "title": "XXII sesja IX kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "560272": {
       "channel": "Międzybórz",
@@ -77808,7 +79407,7 @@
     },
     "560307": {
       "channel": "Banie",
-      "checked_ts": 1796589065.9842129,
+      "checked_ts": 1797409935.890796,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560307",
@@ -77817,7 +79416,7 @@
       "published": "2026-01-01",
       "title": "XX sesja Rady Gminy Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "560309": {
       "channel": "Połajewo",
@@ -78133,7 +79732,7 @@
     },
     "560478": {
       "channel": "Bielice",
-      "checked_ts": 1796589182.4275658,
+      "checked_ts": 1797410055.9854894,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560478",
@@ -78142,7 +79741,7 @@
       "published": "2026-01-01",
       "title": "XXVII Nadzwyczajna Sesja Rady Gminy Bielice",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "560511": {
       "channel": "Gniewino",
@@ -78757,7 +80356,7 @@
     },
     "560743": {
       "channel": "Bierzwnik",
-      "checked_ts": 1796589217.2312233,
+      "checked_ts": 1797410091.3542023,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560743",
@@ -78766,7 +80365,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Gminy Bierzwnik",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "560769": {
       "channel": "Przasnysz Gmina",
@@ -79277,7 +80876,7 @@
     },
     "560969": {
       "channel": "Banie",
-      "checked_ts": 1796589064.7846804,
+      "checked_ts": 1797409934.69273,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560969",
@@ -79286,7 +80885,7 @@
       "published": "2026-01-01",
       "title": "XXI nadzwyczajna sesja Rady Gminy Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "560982": {
       "channel": "Osiek Gmina",
@@ -79420,7 +81019,7 @@
     },
     "561049": {
       "channel": "Barcin",
-      "checked_ts": 1796589096.0219321,
+      "checked_ts": 1797409966.1767337,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561049",
@@ -79429,7 +81028,7 @@
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXVII sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561051": {
       "channel": "Siekierczyn",
@@ -79498,7 +81097,7 @@
     },
     "561081": {
       "channel": "Banie",
-      "checked_ts": 1796589063.5819948,
+      "checked_ts": 1797409933.5089273,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561081",
@@ -79507,7 +81106,7 @@
       "published": "2026-01-01",
       "title": "XXII nadzwyczajna sesja Rady Gminy Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561093": {
       "channel": "Dziwnów",
@@ -80083,7 +81682,7 @@
     },
     "561262": {
       "channel": "Bielice",
-      "checked_ts": 1796589181.2284267,
+      "checked_ts": 1797410054.7689195,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561262",
@@ -80092,7 +81691,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy Bielice",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561269": {
       "channel": "Rąbino",
@@ -80109,7 +81708,7 @@
     },
     "561270": {
       "channel": "Barwice",
-      "checked_ts": 1796589134.4223769,
+      "checked_ts": 1797410005.660192,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561270",
@@ -80118,7 +81717,7 @@
       "published": "2026-01-01",
       "title": "XXXV Nadzwyczajna Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561277": {
       "channel": "Władysławowo",
@@ -80187,7 +81786,7 @@
     },
     "561328": {
       "channel": "Banie",
-      "checked_ts": 1796589062.3840277,
+      "checked_ts": 1797409932.2968736,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561328",
@@ -80196,7 +81795,7 @@
       "published": "2026-01-01",
       "title": "XXIII nadzwyczajna sesja Rady Gminy Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561361": {
       "channel": "Czarne",
@@ -80850,7 +82449,7 @@
     },
     "561634": {
       "channel": "Bierzwnik",
-      "checked_ts": 1796589216.0284255,
+      "checked_ts": 1797410090.1383142,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561634",
@@ -80859,11 +82458,11 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy Bierzwnik",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561635": {
       "channel": "Bierzwnik",
-      "checked_ts": 1796589214.8291416,
+      "checked_ts": 1797410088.943399,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561635",
@@ -80872,7 +82471,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy Bierzwnik",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561636": {
       "channel": "Przasnysz Gmina",
@@ -81071,7 +82670,7 @@
     },
     "561690": {
       "channel": "Barcin",
-      "checked_ts": 1796589094.8221846,
+      "checked_ts": 1797409964.9867442,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561690",
@@ -81080,7 +82679,7 @@
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXVIII sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561692": {
       "channel": "Skąpe",
@@ -81110,7 +82709,7 @@
     },
     "561696": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589248.4382524,
+      "checked_ts": 1797410122.9028234,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561696",
@@ -81119,7 +82718,7 @@
       "published": "2026-09-21",
       "title": "XXIII SESJA RADY GMINY BOLESZKOWICE zwołana w trybie nadzwyczajnym w dniu 21.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561698": {
       "channel": "Suchań",
@@ -81266,7 +82865,7 @@
     },
     "561711": {
       "channel": "Brusy",
-      "checked_ts": 1796630644.219064,
+      "checked_ts": 1797410155.6817803,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561711",
@@ -81275,7 +82874,7 @@
       "published": "2026-01-01",
       "title": "XXIII sesja IX kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "561713": {
       "channel": "Kutno Gmina",
@@ -81513,7 +83112,7 @@
     },
     "561744": {
       "channel": "Barwice",
-      "checked_ts": 1796589133.2223506,
+      "checked_ts": 1797410004.4652073,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561744",
@@ -81522,7 +83121,7 @@
       "published": "2026-01-01",
       "title": "XXXVI Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561745": {
       "channel": "Rymań",
@@ -81747,7 +83346,7 @@
     },
     "561823": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589247.2394376,
+      "checked_ts": 1797410121.7048724,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561823",
@@ -81756,7 +83355,7 @@
       "published": "2026-09-30",
       "title": "XXIV SESJA RADY GMINY BOLESZKOWICE w dniu 30.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561831": {
       "channel": "Czarnocin",
@@ -81890,7 +83489,7 @@
     },
     "561898": {
       "channel": "Bielice",
-      "checked_ts": 1796589180.0273037,
+      "checked_ts": 1797410053.5752318,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561898",
@@ -81899,7 +83498,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy Bielice",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "561904": {
       "channel": "Kępice",
@@ -81967,17 +83566,17 @@
       "updated": "2026-12-12"
     },
     "561998": {
-      "channel": "Pomorskie",
-      "checked_ts": 1797001459.5526886,
+      "channel": "Cewice",
+      "checked_ts": 1797410193.574595,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561998",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1236492801.mp4",
-      "page": "https://pomorskie.tv-polska.eu/film/561998-xxxii-sesja-rady-gminy-cewice-dziewiatej-kadencji",
+      "page": "https://cewice.tv-polska.eu/film/561998-xxxii-sesja-rady-gminy-cewice-dziewiatej-kadencji",
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy Cewice dziewiątej kadencji",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     "562010": {
       "channel": "Sobótka",
@@ -82124,7 +83723,7 @@
     },
     "562057": {
       "channel": "Brusy",
-      "checked_ts": 1796630643.0138645,
+      "checked_ts": 1797410154.5066597,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562057",
@@ -82133,7 +83732,7 @@
       "published": "2026-01-01",
       "title": "XXIV sesja IX kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "562077": {
       "channel": "Strzelce",
@@ -82150,7 +83749,7 @@
     },
     "562079": {
       "channel": "Banie",
-      "checked_ts": 1796589061.1982021,
+      "checked_ts": 1797409931.10073,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562079",
@@ -82159,11 +83758,11 @@
       "published": "2026-01-01",
       "title": "XXIV nadzwyczajna sesja Rady Gminy Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562081": {
       "channel": "Barcin",
-      "checked_ts": 1796589093.6248376,
+      "checked_ts": 1797409963.7848113,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562081",
@@ -82172,7 +83771,7 @@
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXIX sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562082": {
       "channel": "Miasto Turek",
@@ -82293,7 +83892,7 @@
     },
     "562098": {
       "channel": "Barwice",
-      "checked_ts": 1796589132.0219314,
+      "checked_ts": 1797410003.2598765,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562098",
@@ -82302,7 +83901,7 @@
       "published": "2026-01-01",
       "title": "XXXVII Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562099": {
       "channel": "Łęki Szlacheckie",
@@ -82410,7 +84009,7 @@
     },
     "562111": {
       "channel": "Cisna",
-      "checked_ts": 1796630768.574034,
+      "checked_ts": 1797410273.1963048,
       "date_source": "data w tytule",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "562111",
@@ -82419,11 +84018,11 @@
       "published": "2026-09-29",
       "title": "Sesja nr XXXVIII Rady Gminy Cisna z dnia 29.09.2026",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "562112": {
       "channel": "Cisna",
-      "checked_ts": 1796630767.3747363,
+      "checked_ts": 1797410271.9944673,
       "date_source": "data w tytule",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "562112",
@@ -82432,7 +84031,7 @@
       "published": "2026-10-28",
       "title": "Sesja nr XXXIX Rady Gminy Cisna z dnia 28.10.2026",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "562113": {
       "channel": "Ilowo Osada",
@@ -82917,7 +84516,7 @@
     },
     "562151": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589246.0359986,
+      "checked_ts": 1797410120.5040367,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562151",
@@ -82926,7 +84525,7 @@
       "published": "2026-10-28",
       "title": "XXV SESJA RADY GMINY BOLESZKOWICE w dniu 28.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562153": {
       "channel": "Mieszkowice",
@@ -83528,7 +85127,7 @@
     },
     "562215": {
       "channel": "Banie",
-      "checked_ts": 1796589059.9819665,
+      "checked_ts": 1797409929.8903801,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562215",
@@ -83537,7 +85136,7 @@
       "published": "2026-01-01",
       "title": "XXV sesja Rady Gminy Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562217": {
       "channel": "Powiat Myśliborski",
@@ -84711,7 +86310,7 @@
     },
     "562361": {
       "channel": "Brusy",
-      "checked_ts": 1796630641.8104937,
+      "checked_ts": 1797410153.2914035,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562361",
@@ -84720,7 +86319,7 @@
       "published": "2026-01-01",
       "title": "XXV sesja IX kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "562363": {
       "channel": "Jadów",
@@ -85075,7 +86674,7 @@
     },
     "562404": {
       "channel": "Barwice",
-      "checked_ts": 1796589130.8245203,
+      "checked_ts": 1797410002.0607708,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562404",
@@ -85084,7 +86683,7 @@
       "published": "2026-01-01",
       "title": "XXXVIII Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562405": {
       "channel": "Siemyśl",
@@ -85114,7 +86713,7 @@
     },
     "562408": {
       "channel": "Barcin",
-      "checked_ts": 1796589092.421555,
+      "checked_ts": 1797409962.576357,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562408",
@@ -85123,7 +86722,7 @@
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXX sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562410": {
       "channel": "Powiat Łódzki Wschodni",
@@ -85348,7 +86947,7 @@
     },
     "562431": {
       "channel": "Bielice",
-      "checked_ts": 1796589178.8298335,
+      "checked_ts": 1797410052.371221,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562431",
@@ -85357,7 +86956,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Bielice",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562432": {
       "channel": "Siekierczyn",
@@ -85387,7 +86986,7 @@
     },
     "562434": {
       "channel": "Boleszkowice",
-      "checked_ts": 1796589244.8643343,
+      "checked_ts": 1797410119.3019118,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562434",
@@ -85396,7 +86995,7 @@
       "published": "2026-11-25",
       "title": "XXVI SESJA RADY GMINY BOLESZKOWICE w dniu 25.11.2026 r.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562435": {
       "channel": "Marianowo",
@@ -85608,7 +87207,7 @@
     },
     "562457": {
       "channel": "Brusy",
-      "checked_ts": 1796630640.6130922,
+      "checked_ts": 1797410152.0813236,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562457",
@@ -85617,7 +87216,7 @@
       "published": "2026-01-01",
       "title": "XXVI sesja IX kadencji",
       "tourism": false,
-      "updated": "2026-12-07"
+      "updated": "2026-12-16"
     },
     "562459": {
       "channel": "Mogilno",
@@ -85699,7 +87298,7 @@
     },
     "562474": {
       "channel": "Bierzwnik",
-      "checked_ts": 1796589213.629291,
+      "checked_ts": 1797410087.7414205,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562474",
@@ -85708,11 +87307,11 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy Bierzwnik",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562475": {
       "channel": "Bierzwnik",
-      "checked_ts": 1796589212.4279714,
+      "checked_ts": 1797410086.5404956,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562475",
@@ -85721,11 +87320,11 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Bierzwnik",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562476": {
       "channel": "Bierzwnik",
-      "checked_ts": 1796589211.2285516,
+      "checked_ts": 1797410085.341397,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562476",
@@ -85734,7 +87333,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Bierzwnik",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562477": {
       "channel": "Czerwin",
@@ -85764,7 +87363,7 @@
     },
     "562481": {
       "channel": "Banie",
-      "checked_ts": 1796589058.7842844,
+      "checked_ts": 1797409928.6933532,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562481",
@@ -85773,7 +87372,7 @@
       "published": "2026-01-01",
       "title": "XXVI nadzwyczajna sesja Rady Gminy Banie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-16"
     },
     "562482": {
       "channel": "Warnice",
@@ -85918,6 +87517,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "562509": {
+      "channel": "Cisna",
+      "checked_ts": 1797410270.7962255,
+      "date_source": "data w tytule",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "562509",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1253550790.mp4",
+      "page": "https://gminacisna.tv-polska.eu/film/562509-sesja-nr-xl-rady-gminy-cisna-z-dnia-17-11-2026",
+      "published": "2026-11-17",
+      "title": "Sesja nr XL Rady Gminy Cisna z dnia 17.11.2026",
+      "tourism": false,
+      "updated": "2026-12-16"
+    },
     "562510": {
       "channel": "Przasnysz",
       "checked_ts": 1797068237.7773924,
@@ -85943,6 +87555,19 @@
       "title": "39 SESJA RADY MIASTA I GMINY KIERNOZIA 07.12.26",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "562520": {
+      "channel": "Cisna",
+      "checked_ts": 1797410269.5910652,
+      "date_source": "data w tytule",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "562520",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1253705045.mp4",
+      "page": "https://gminacisna.tv-polska.eu/film/562520-sesja-nr-xli-rady-gminy-cisna-z-dnia-04-12-2026",
+      "published": "2026-12-04",
+      "title": "Sesja nr XLI Rady Gminy Cisna z dnia 04.12.2026",
+      "tourism": false,
+      "updated": "2026-12-16"
     },
     "562526": {
       "channel": "Osiek Gmina",
@@ -86062,23 +87687,23 @@
       "updated": "2026-12-12"
     }
   },
-  "last_run": "2026-12-15T14:00:14.255108+00:00",
+  "last_run": "2026-12-16T08:37:53.196395+00:00",
   "page_cursors": {
-    "alfatv": 7,
-    "banie": 6,
-    "barcin": 8,
+    "alfatv": 2,
+    "banie": 8,
+    "barcin": 10,
     "barlinek": 2,
-    "barwice": 8,
+    "barwice": 10,
     "bedzino": 2,
     "bialybor": 2,
-    "bielice": 8,
-    "bierzwnik": 6,
-    "boleszkowice": 7,
-    "brusy": 8,
-    "cewice": 8,
+    "bielice": 10,
+    "bierzwnik": 8,
+    "boleszkowice": 9,
+    "brusy": 10,
+    "cewice": 10,
     "chodziez": 2,
     "chojna": 2,
-    "choszczno": 8,
+    "choszczno": 2,
     "ciechocinek": 2,
     "czarnadabrowka": 2,
     "czarne": 8,
