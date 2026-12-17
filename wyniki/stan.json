@@ -1,5 +1,5 @@
 {
-  "cursor": 65,
+  "cursor": 84,
   "items": {
     "119232": {
       "channel": "Złocieniec",
@@ -67,17 +67,17 @@
       "updated": "2026-12-16"
     },
     "13256": {
-      "channel": "Powiat Kamieński",
-      "checked_ts": 1796371025.0770576,
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1797544988.7335021,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13256",
       "media": "",
-      "page": "https://powiatkamienski.tv-polska.eu/film/13256-biskupie-miasto",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/13256-biskupie-miasto",
       "published": "2009-01-01",
       "title": "Biskupie miasto",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-17"
     },
     "13257": {
       "channel": "Powiat Stargardzki",
@@ -157,9 +157,22 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "13264": {
+      "channel": "Kościoły Pomorza Zachodniego",
+      "checked_ts": 1797544987.5384583,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "13264",
+      "media": "",
+      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/13264-krzyze-pokutne",
+      "published": "2009-01-01",
+      "title": "Krzyże pokutne",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "13265": {
       "channel": "Lipiany",
-      "checked_ts": 1796871575.0466714,
+      "checked_ts": 1797545174.9525502,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13265",
@@ -168,7 +181,7 @@
       "published": "2009-01-01",
       "title": "Lipiany",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "13269": {
       "channel": "Świnoujście",
@@ -718,7 +731,7 @@
     },
     "13351": {
       "channel": "Lębork",
-      "checked_ts": 1796871540.2506688,
+      "checked_ts": 1797545139.5951076,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "13351",
@@ -727,7 +740,7 @@
       "published": "1995-01-01",
       "title": "Lębork - 1995r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "13352": {
       "channel": "Kobylanka",
@@ -913,7 +926,7 @@
     },
     "13372": {
       "channel": "Kołobrzeg",
-      "checked_ts": 1796815181.705976,
+      "checked_ts": 1797544965.3511364,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13372",
@@ -922,11 +935,11 @@
       "published": "2004-01-01",
       "title": "Kołobrzeg - 2004r.",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "13373": {
       "channel": "Łódź",
-      "checked_ts": 1796871685.9717906,
+      "checked_ts": 1797545270.295225,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "13373",
@@ -935,7 +948,7 @@
       "published": "1992-01-01",
       "title": "Łódź - 1992r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "13374": {
       "channel": "Powiat Stargardzki",
@@ -1238,7 +1251,7 @@
     },
     "13401": {
       "channel": "Koszalin",
-      "checked_ts": 1796815187.96689,
+      "checked_ts": 1797544971.8020515,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13401",
@@ -1247,7 +1260,7 @@
       "published": "1994-01-01",
       "title": "Koszalińskie - panorama biznesu -1994r.",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "13402": {
       "channel": "Trzcińsko-Zdrój",
@@ -1537,7 +1550,7 @@
     },
     "13453": {
       "channel": "Lębork",
-      "checked_ts": 1796871541.4484608,
+      "checked_ts": 1797545140.797455,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "13453",
@@ -1546,7 +1559,7 @@
       "published": "1994-01-01",
       "title": "Farm Frites - 1994r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "13459": {
       "channel": "Stargard",
@@ -1692,17 +1705,17 @@
       "updated": "2026-12-17"
     },
     "13476": {
-      "channel": "Świnoujście",
-      "checked_ts": 1797256965.9580328,
+      "channel": "Kołobrzeg",
+      "checked_ts": 1797544962.9550781,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13476",
       "media": "",
-      "page": "https://swinoujscie.tv-polska.eu/film/13476-polska-zegluga-baltycka---1997r-",
+      "page": "https://kolobrzeg.tv-polska.eu/film/13476-polska-zegluga-baltycka---1997r-",
       "published": "1997-01-01",
       "title": "Polska Żegluga Bałtycka - 1997r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-17"
     },
     "13478": {
       "channel": "Gryfino",
@@ -2343,7 +2356,7 @@
     },
     "13589": {
       "channel": "Lasy",
-      "checked_ts": 1796815331.7251976,
+      "checked_ts": 1797545101.3000517,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13589",
@@ -2352,11 +2365,11 @@
       "published": "2011-01-01",
       "title": "Groźny czerwony kur",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "13590": {
       "channel": "Lasy",
-      "checked_ts": 1796815330.534745,
+      "checked_ts": 1797545100.1018603,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13590",
@@ -2365,7 +2378,7 @@
       "published": "2011-01-01",
       "title": "Bezpieczniej cieszmy się lasem",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "13591": {
       "channel": "Powiat Drawski",
@@ -2512,7 +2525,7 @@
     },
     "13617": {
       "channel": "Manowo",
-      "checked_ts": 1796871691.0155504,
+      "checked_ts": 1797545275.57895,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13617",
@@ -2521,7 +2534,7 @@
       "published": "2012-01-01",
       "title": "Niecodzienne miejsca okolic Manowa",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "13619": {
       "channel": "Agrofirma Witkowo",
@@ -3175,7 +3188,7 @@
     },
     "147794": {
       "channel": "Lipiany",
-      "checked_ts": 1796871576.247596,
+      "checked_ts": 1797545176.153276,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "147794",
@@ -3184,7 +3197,7 @@
       "published": "2000-01-01",
       "title": "Kościół pw. Najświętszej Maryji Panny w Lipianach",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "148418": {
       "channel": "Międzyzdroje",
@@ -3630,7 +3643,7 @@
     },
     "195611": {
       "channel": "Kołobrzeg",
-      "checked_ts": 1796815180.4765682,
+      "checked_ts": 1797544964.1485095,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "195611",
@@ -3639,7 +3652,7 @@
       "published": "2014-01-01",
       "title": "Kontrasty Kołobrzegu",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "19587": {
       "channel": "Rewal",
@@ -3708,7 +3721,7 @@
     },
     "19592": {
       "channel": "Koszalin",
-      "checked_ts": 1796815186.7395816,
+      "checked_ts": 1797544970.6047304,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "19592",
@@ -3717,7 +3730,7 @@
       "published": "2001-01-01",
       "title": "Ryszard Ulicki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "19593": {
       "channel": "Dębno",
@@ -3760,7 +3773,7 @@
     },
     "19596": {
       "channel": "Kołobrzeg",
-      "checked_ts": 1796815178.0757961,
+      "checked_ts": 1797544961.7509341,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "19596",
@@ -3769,7 +3782,7 @@
       "published": "2001-01-01",
       "title": "Bogdan Błaszczyk",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "19597": {
       "channel": "Gryfino",
@@ -4046,7 +4059,7 @@
     },
     "217513": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815201.2591503,
+      "checked_ts": 1797544985.1339564,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "217513",
@@ -4055,11 +4068,11 @@
       "published": "2001-01-01",
       "title": "Kościół Gwiazdy Morza w Świnoujściu",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "218156": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815200.084203,
+      "checked_ts": 1797544983.933895,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "218156",
@@ -4068,11 +4081,11 @@
       "published": "2001-01-01",
       "title": "Kościół Mariacki w Trzebiatowie",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "218161": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815198.8698332,
+      "checked_ts": 1797544982.7323706,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "218161",
@@ -4081,7 +4094,7 @@
       "published": "2001-01-01",
       "title": "Kościół Wiary i polskości (kościół św. Krzyża) w Myśliborzu",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "226130": {
       "channel": "Złocieniec",
@@ -4163,7 +4176,7 @@
     },
     "235383": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815197.7182653,
+      "checked_ts": 1797544981.5318263,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "235383",
@@ -4172,11 +4185,11 @@
       "published": "2002-01-01",
       "title": "Kołobrzeska Bazylika cz I",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "235384": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815196.4806345,
+      "checked_ts": 1797544980.3338919,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "235384",
@@ -4185,11 +4198,11 @@
       "published": "2002-01-01",
       "title": "Kołobrzeska Bazylika cz II",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "235387": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815195.2798414,
+      "checked_ts": 1797544979.1358862,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "235387",
@@ -4198,11 +4211,11 @@
       "published": "2002-01-01",
       "title": "Kołobrzeska Bazylika cz III",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "235389": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815192.8792915,
+      "checked_ts": 1797544976.7348423,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "235389",
@@ -4211,7 +4224,7 @@
       "published": "2002-01-01",
       "title": "Zachowane Piękno - Kościół w Jarszewie",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "239239": {
       "channel": "Zapiski Łazęgi",
@@ -4552,17 +4565,17 @@
       "updated": "2026-12-14"
     },
     "31911": {
-      "channel": "Śląskie",
-      "checked_ts": 1797256952.7550876,
+      "channel": "Kuźnia Raciborska",
+      "checked_ts": 1797545095.3049834,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "31911",
       "media": "",
-      "page": "https://slaskie.tv-polska.eu/film/31911-las-utracony---las-odzyskany",
+      "page": "https://kuzniaraciborska.tv-polska.eu/film/31911-las-utracony---las-odzyskany",
       "published": "2012-01-01",
       "title": "Las utracony - Las odzyskany",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-17"
     },
     "31926": {
       "channel": "Złocieniec",
@@ -5034,7 +5047,7 @@
     },
     "425614": {
       "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815194.0756857,
+      "checked_ts": 1797544977.9341464,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "425614",
@@ -5043,7 +5056,7 @@
       "published": "2000-01-01",
       "title": "Sanktuarium Nadodrzańskiej Królowej Pokoju",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "426707": {
       "channel": "Drawno",
@@ -6358,6 +6371,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "454352": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545210.18476,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "454352",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/454352-i-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2018-01-01",
+      "title": "I Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "454473": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796942571.818037,
@@ -6409,6 +6435,19 @@
       "title": "I sesja Rady Gminy Czarna Dąbrówka",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "455081": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545208.9824483,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "455081",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/455081-ii-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2018-01-01",
+      "title": "II Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "455212": {
       "channel": "Cewice",
@@ -6527,6 +6566,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "456516": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545207.7994416,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "456516",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/456516-iii-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2018-01-01",
+      "title": "III Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "456575": {
       "channel": "Cewice",
       "checked_ts": 1797410209.1568732,
@@ -6630,6 +6682,19 @@
       "title": "III Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "458993": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545206.589356,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "458993",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/458993-iv-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2019-01-01",
+      "title": "IV Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "460002": {
       "channel": "Będzino",
@@ -6774,6 +6839,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "462316": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545205.3841689,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "462316",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/462316-v-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "462440": {
       "channel": "Choszczno",
       "checked_ts": 1796630752.2672734,
@@ -6878,6 +6956,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "465535": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545204.1839728,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "465535",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/465535-vi-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2019-01-01",
+      "title": "VI Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "465699": {
       "channel": "Szczecin",
       "checked_ts": 1797256889.1484952,
@@ -6981,6 +7072,19 @@
       "title": "IV Sesja Rady Gminy Czarna Dąbrówka",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "467990": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545202.9826846,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "467990",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/467990-vii-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2019-01-01",
+      "title": "VII Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "468030": {
       "channel": "Czarna Dąbrowka",
@@ -7164,6 +7268,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "470139": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545200.587135,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "470139",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/470139-viii-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2019-01-01",
+      "title": "VIII Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "470707": {
       "channel": "Gmina Stargard",
       "checked_ts": 1797486697.5975137,
@@ -7228,6 +7345,19 @@
       "title": "Sesja X Rady Miejskiej w Choszcznie",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "472767": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545199.3865283,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "472767",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/472767-ix-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2019-01-01",
+      "title": "IX Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "473020": {
       "channel": "Cewice",
@@ -7372,6 +7502,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "476696": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545198.1857605,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "476696",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/476696-x-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2019-01-01",
+      "title": "X Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "476954": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796942562.1972578,
@@ -7502,6 +7645,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "479383": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545196.9825318,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "479383",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/479383-xi-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2019-01-01",
+      "title": "XI Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "479748": {
       "channel": "Maszewo",
       "checked_ts": 1796871758.6010087,
@@ -7616,6 +7772,19 @@
       "page": "https://kiernozia.tv-polska.eu/film/480658-xiv-sesja-rady-gminy-w-kiernozi-30-12-2019",
       "published": "2019-01-01",
       "title": "XIV SESJA RADY GMINY W KIERNOZI 30-12-2019",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "480721": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545195.7822144,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "480721",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/480721-xii-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2020-01-01",
+      "title": "XII Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -7814,6 +7983,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "484094": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545194.5822496,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "484094",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/484094-xiii-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2020-01-01",
+      "title": "XIII Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "484453": {
       "channel": "Kamień Pomorski",
       "checked_ts": 1797512579.6376076,
@@ -7902,6 +8084,19 @@
       "page": "https://gniewoszow.tv-polska.eu/film/485885-xv-sesja-rady-gminy",
       "published": "2020-01-01",
       "title": "XV Sesja Rady Gminy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "486493": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545193.383453,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "486493",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/486493-xiv-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -8100,6 +8295,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "490394": {
+      "channel": "Łabiszyn",
+      "checked_ts": 1797545192.1824653,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "490394",
+      "media": "",
+      "page": "https://labiszyn.tv-polska.eu/film/490394-xv-sesja-rady-miejskiej-w-labiszynie",
+      "published": "2020-01-01",
+      "title": "XV Sesja Rady Miejskiej w Łabiszynie",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "490585": {
       "channel": "Rymań",
       "checked_ts": 1797197408.2551787,
@@ -8115,7 +8323,7 @@
     },
     "490609": {
       "channel": "Manowo",
-      "checked_ts": 1796871692.2156823,
+      "checked_ts": 1797545276.7754529,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "490609",
@@ -8124,7 +8332,7 @@
       "published": "2020-01-01",
       "title": "Podróżowanie na rowerze po Gminie Manowo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "490677": {
       "channel": "Karnice",
@@ -8568,6 +8776,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "495103": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544959.1488364,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "495103",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/495103-xxiii-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2020-01-01",
+      "title": "XXIII sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "495210": {
       "channel": "Kamień Pomorski",
       "checked_ts": 1797512576.0597339,
@@ -9010,6 +9231,32 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "498107": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544957.95138,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "498107",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/498107-xxiv-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2020-01-01",
+      "title": "XXIV sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "498114": {
+      "channel": "Lębork",
+      "checked_ts": 1797545172.0006168,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "498114",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/498114-xix-sesja-rady-miejskiej-w-leborku--30-10-2020-",
+      "published": "2020-10-30",
+      "title": "XIX Sesja Rady Miejskiej w Lęborku (30.10.2020)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "498202": {
       "channel": "Tomaszów Mazowiecki",
       "checked_ts": 1797256999.5559328,
@@ -9074,6 +9321,19 @@
       "title": "XIV Sesja Rady Miejskiej w Suchaniu - 2020-11-10",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "498496": {
+      "channel": "Łanięta",
+      "checked_ts": 1797545229.6112382,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "498496",
+      "media": "",
+      "page": "https://lanieta.tv-polska.eu/film/498496-xxiii-sesja-rady-gminy-lanieta--powiat-kutnowski---09-11-2020-r----transmisja-na-zywo",
+      "published": "2020-11-09",
+      "title": "XXIII Sesja Rady Gminy Łanięta, powiat kutnowski - 09.11.2020 r. - transmisja na żywo",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "498797": {
       "channel": "Kępice",
@@ -9140,9 +9400,22 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "499066": {
+      "channel": "Łanięta",
+      "checked_ts": 1797545228.4095094,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "499066",
+      "media": "",
+      "page": "https://lanieta.tv-polska.eu/film/499066-xxiv-sesja-rady-gminy-lanieta--powiat-kutnowski---20-11-2020-r----transmisja-na-zywo",
+      "published": "2020-11-20",
+      "title": "XXIV Sesja Rady Gminy Łanięta, powiat kutnowski - 20.11.2020 r. - transmisja na żywo",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "499142": {
       "channel": "Łanięta",
-      "checked_ts": 1796871613.9055836,
+      "checked_ts": 1797545212.8105464,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "499142",
@@ -9151,7 +9424,7 @@
       "published": "2020-11-24",
       "title": "XXV Sesja Rady Gminy Łanięta, powiat kutnowski - 24.11.2020 r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "499179": {
       "channel": "Kiernozia",
@@ -9413,6 +9686,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "500097": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544956.7534733,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "500097",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/500097-xxv-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2020-01-01",
+      "title": "XXV sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "500171": {
       "channel": "test",
       "checked_ts": 1797256981.550944,
@@ -9529,6 +9815,19 @@
       "title": "XV Sesja Rady Miejskiej w Suchaniu - 2020-12-22",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "500568": {
+      "channel": "Łanięta",
+      "checked_ts": 1797545227.213853,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "500568",
+      "media": "",
+      "page": "https://lanieta.tv-polska.eu/film/500568-xxvi-sesja-rady-gminy-lanieta--powiat-kutnowski---18-12-2020-r----transmisja-na-zywo",
+      "published": "2020-12-18",
+      "title": "XXVI Sesja Rady Gminy Łanięta, powiat kutnowski - 18.12.2020 r. - transmisja na żywo",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "500570": {
       "channel": "Boleszkowice",
@@ -9816,6 +10115,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "501802": {
+      "channel": "Łanięta",
+      "checked_ts": 1797545226.0094163,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "501802",
+      "media": "",
+      "page": "https://lanieta.tv-polska.eu/film/501802-xxvii-sesja-rady-gminy-lanieta--powiat-kutnowski---19-01-2020-r----transmisja-na-zywo",
+      "published": "2020-01-19",
+      "title": "XXVII Sesja Rady Gminy Łanięta, powiat kutnowski - 19.01.2020 r. - transmisja na żywo",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "501820": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796282021.363709,
@@ -9893,6 +10205,19 @@
       "title": "XV Sesja",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "502342": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544955.5507767,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "502342",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/502342-xxvi-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2020-01-01",
+      "title": "XXVI sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "502404": {
       "channel": "Boleszkowice",
@@ -10140,6 +10465,19 @@
       "title": "XXI Sesja Rady Gminy Rymań z dnia 23 luty 2021 roku",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "503447": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544954.349182,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "503447",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/503447-xxvii-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXVII sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "503448": {
       "channel": "Karnice",
@@ -10411,6 +10749,19 @@
       "page": "https://gniewino.tv-polska.eu/film/504759-xvi-sesja-rady-gminy-gniewino-kadencji-2018-2023",
       "published": "2020-05-29",
       "title": "XVI Sesja Rady Gminy Gniewino Kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "504803": {
+      "channel": "Manowo",
+      "checked_ts": 1797545301.9805348,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "504803",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/504803--xxv-sesja-rady-gminy-manowo--26-03-2021--godz--9-00",
+      "published": "2021-03-26",
+      "title": "XXV Sesja Rady Gminy Manowo, 26.03.2021, godz. 9:00",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -11025,6 +11376,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "506468": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544953.1526067,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "506468",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/506468-xxviii-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXVIII sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "506518": {
       "channel": "Boleszkowice",
       "checked_ts": 1797410137.2937932,
@@ -11050,6 +11414,19 @@
       "title": "Dzielnice Szczecina z drona - Majowe",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "506740": {
+      "channel": "Manowo",
+      "checked_ts": 1797545300.776639,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "506740",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/506740-xxvi-sesja-rady-gminy-manowo--2021-05-07--godz--9-00",
+      "published": "2021-05-07",
+      "title": "XXVI Sesja Rady Gminy Manowo, 2021-05-07, godz. 9:00",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "506870": {
       "channel": "Dziwnów",
@@ -11337,6 +11714,71 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "508071": {
+      "channel": "Lębork",
+      "checked_ts": 1797545170.8017032,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "508071",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/508071-xx-sesja-rady-miejskiej-w-leborku--27-11-2020-",
+      "published": "2020-11-27",
+      "title": "XX Sesja Rady Miejskiej w Lęborku (27.11.2020)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "508120": {
+      "channel": "Lębork",
+      "checked_ts": 1797545169.5998251,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "508120",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/508120--xxi-sesja-rady-miejskiej-w-leborku--22-12-2020-",
+      "published": "2020-12-22",
+      "title": "XXI Sesja Rady Miejskiej w Lęborku (22.12.2020)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "508130": {
+      "channel": "Lębork",
+      "checked_ts": 1797545168.4104075,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "508130",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/508130--xxii-sesja-rady-miejskiej-w-leborku--29-01-2021-",
+      "published": "2021-01-29",
+      "title": "XXII Sesja Rady Miejskiej w Lęborku (29.01.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "508143": {
+      "channel": "Lębork",
+      "checked_ts": 1797545167.2000434,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "508143",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/508143-xxiii-sesja-rady-miejskiej-w-leborku--26-02-2021-",
+      "published": "2021-02-26",
+      "title": "XXIII Sesja Rady Miejskiej w Lęborku (26.02.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "508150": {
+      "channel": "Lębork",
+      "checked_ts": 1797545166.005461,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "508150",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/508150--xxiv-sesja-rady-miejskiej-w-leborku--26-03-2021-",
+      "published": "2021-03-26",
+      "title": "XXIV Sesja Rady Miejskiej w Lęborku (26.03.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "508172": {
       "channel": "Czerwin",
       "checked_ts": 1797455043.2256656,
@@ -11350,6 +11792,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "508174": {
+      "channel": "Lębork",
+      "checked_ts": 1797545164.7974546,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "508174",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/508174-xxv-sesja-rady-miejskiej-w-leborku--29-04-2021-",
+      "published": "2021-04-29",
+      "title": "XXV Sesja Rady Miejskiej w Lęborku (29.04.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "508201": {
       "channel": "Węgorzyno",
       "checked_ts": 1797257139.977941,
@@ -11362,6 +11817,32 @@
       "title": "XXV sesja Rady Miejskiej w Węgorzynie - 28.05.2021 roku",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "508203": {
+      "channel": "Lębork",
+      "checked_ts": 1797545163.6048946,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "508203",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/508203-xxvi-sesja-rady-miejskiej-w-leborku--28-05-2021-",
+      "published": "2021-05-28",
+      "title": "XXVI Sesja Rady Miejskiej w Lęborku (28.05.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "508301": {
+      "channel": "Manowo",
+      "checked_ts": 1797545299.5816305,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "508301",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/508301-xxvii-sesja-rady-gminy-manowo--2021-06-10--godz--8-00",
+      "published": "2021-06-10",
+      "title": "XXVII Sesja Rady Gminy Manowo, 2021-06-10, godz. 8:00",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "508308": {
       "channel": "Dziwnów",
@@ -11584,6 +12065,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "509198": {
+      "channel": "Manowo",
+      "checked_ts": 1797545297.179992,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "509198",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/509198-xxviii-sesja-rady-gminy-manowo--2021-06-25--godz--10-00",
+      "published": "2021-06-25",
+      "title": "XXVIII Sesja Rady Gminy Manowo, 2021-06-25, godz. 10:00",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "509260": {
       "channel": "Łanięta",
       "checked_ts": 1796871640.3104565,
@@ -11648,6 +12142,19 @@
       "title": "XIX Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "509321": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544951.9510937,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "509321",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/509321-xxix-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXIX sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "509391": {
       "channel": "Stepnica",
@@ -11843,6 +12350,32 @@
       "title": "XXIV Sesja Rady Gminy Rymań z dnia 08 lipca 2021 roku",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "510024": {
+      "channel": "Lębork",
+      "checked_ts": 1797545161.198687,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "510024",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/510024-xxvii-sesja-rady-miejskiej-w-leborku--29-06-2021-",
+      "published": "2021-06-29",
+      "title": "XXVII Sesja Rady Miejskiej w Lęborku (29.06.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "510068": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544950.7500079,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "510068",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/510068-xxx-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXX sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "510149": {
       "channel": "Studzienice",
@@ -12143,6 +12676,110 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "511810": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545055.6201277,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511810",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/511810-xx-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2020-01-01",
+      "title": "XX Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "511841": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545054.422019,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511841",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/511841-xxi-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2020-01-01",
+      "title": "XXI Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "511899": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545053.2194,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511899",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/511899-xxii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2020-01-01",
+      "title": "XXII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "511903": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545052.0204084,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511903",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/511903-xxiii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2020-01-01",
+      "title": "XXIII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "511904": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545050.8187172,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511904",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/511904-xxiv-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2020-01-01",
+      "title": "XXIV Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "511909": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545049.618724,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511909",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/511909-xxv-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2020-01-01",
+      "title": "XXV Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "511912": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545048.4195094,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511912",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/511912-xxvi-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2021-01-01",
+      "title": "XXVI Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "511919": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545047.2167006,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511919",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/511919-xxvii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2021-01-01",
+      "title": "XXVII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "511979": {
       "channel": "Dolice",
       "checked_ts": 1797455187.2569923,
@@ -12325,6 +12962,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "512876": {
+      "channel": "Lębork",
+      "checked_ts": 1797545159.9994354,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "512876",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/512876-xxviii-sesja-rady-miejskiej-w-leborku--09-09-2021-",
+      "published": "2021-09-09",
+      "title": "XXVIII Sesja Rady Miejskiej w Lęborku (09.09.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "512895": {
       "channel": "Łanięta",
       "checked_ts": 1796871635.5101182,
@@ -12429,6 +13079,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "513240": {
+      "channel": "Manowo",
+      "checked_ts": 1797545295.9810064,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "513240",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/513240-xxix-sesja-rady-gminy-manowo--2021-09-24--godz--9-00",
+      "published": "2021-09-24",
+      "title": "XXIX Sesja Rady Gminy Manowo, 2021-09-24, godz. 9.00",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "513260": {
       "channel": "Stepnica",
       "checked_ts": 1796502519.6320357,
@@ -12454,6 +13117,19 @@
       "title": "XXIX Sesja Rady Gminy Boleszkowice w dniu 30 czerwca 2021 r.",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "513284": {
+      "channel": "Lębork",
+      "checked_ts": 1797545158.798485,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "513284",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/513284-xxix-sesja-rady-miejskiej-w-leborku--24-09-2021-",
+      "published": "2021-09-24",
+      "title": "XXIX Sesja Rady Miejskiej w Lęborku (24.09.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "513285": {
       "channel": "Studzienice",
@@ -12845,6 +13521,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "514185": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544948.3595984,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "514185",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/514185-xxxi-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXXI sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "514398": {
       "channel": "Dobra Gmina",
       "checked_ts": 1797455152.4382777,
@@ -13092,6 +13781,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "514660": {
+      "channel": "Lębork",
+      "checked_ts": 1797545157.5998309,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "514660",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/514660-xxx-sesja-rady-miejskiej-w-leborku--22-10-2021-",
+      "published": "2021-10-22",
+      "title": "XXX Sesja Rady Miejskiej w Lęborku (22.10.2021)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "514668": {
       "channel": "Recz",
       "checked_ts": 1797135996.731685,
@@ -13169,6 +13871,19 @@
       "title": "XXXVIII Sesja Rady Gminy Łanięta, powiat kutnowski - 29.10.2021 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "514755": {
+      "channel": "Manowo",
+      "checked_ts": 1797545294.7793238,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "514755",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/514755-xxx-sesja-rady-gminy-manowo--2021-10-29--godz--9-00",
+      "published": "2021-10-29",
+      "title": "XXX Sesja Rady Gminy Manowo, 2021-10-29, godz. 9.00",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "514763": {
       "channel": "Łabiszyn",
@@ -13417,6 +14132,32 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "515592": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544947.1527982,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "515592",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/515592-xxxiii-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXXIII sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "515593": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544945.9558036,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "515593",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/515593-xxxiv-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXXIV sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "515702": {
       "channel": "Międzyzdroje",
       "checked_ts": 1796942386.9761739,
@@ -13481,6 +14222,19 @@
       "title": "XXXI Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "515886": {
+      "channel": "Manowo",
+      "checked_ts": 1797545293.5821557,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "515886",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/515886-xxxi-sesja-rady-gminy-manowo--2021-11-25--godz--10-00",
+      "published": "2021-11-25",
+      "title": "XXXI Sesja Rady Gminy Manowo, 2021-11-25, godz. 10.00",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "515902": {
       "channel": "Karnice",
@@ -13611,6 +14365,19 @@
       "title": "XXXV Sesja Rady Gminy Dolice",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "516004": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544944.753381,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "516004",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/516004-xxxv-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXXV sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "516036": {
       "channel": "Łanięta",
@@ -13752,6 +14519,19 @@
       "page": "https://kepice.tv-polska.eu/film/516269-xxviii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
       "published": "2021-01-01",
       "title": "XXVIII Sesja VIII Kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "516270": {
+      "channel": "Lębork",
+      "checked_ts": 1797545156.4161477,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "516270",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/516270--xxxi-sesja-rady-miejskiej-w-leborku--26-11-2021-",
+      "published": "2021-11-26",
+      "title": "XXXI Sesja Rady Miejskiej w Lęborku (26.11.2021)",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -14327,6 +15107,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "517392": {
+      "channel": "Manowo",
+      "checked_ts": 1797545292.380398,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "517392",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/517392-xxxii-sesja-rady-gminy-manowo--2021-12-30--godz--11-00",
+      "published": "2021-12-30",
+      "title": "XXXII Sesja Rady Gminy Manowo, 2021-12-30, godz. 11.00",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "517409": {
       "channel": "Karnice",
       "checked_ts": 1796815045.5309842,
@@ -14415,6 +15208,19 @@
       "page": "https://jastarnia.tv-polska.eu/film/517500-xxxix-nadzwyczajna-sesja-rady-miejskiej-jastarni",
       "published": "2022-01-01",
       "title": "XXXIX nadzwyczajna sesja Rady Miejskiej Jastarni",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "517505": {
+      "channel": "Lębork",
+      "checked_ts": 1797545155.2025685,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "517505",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/517505-xxxii-sesja-rady-miejskiej-w-leborku--30-12-2021-",
+      "published": "2021-12-30",
+      "title": "XXXII Sesja Rady Miejskiej w Lęborku (30.12.2021)",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -14574,6 +15380,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "517802": {
+      "channel": "Manowo",
+      "checked_ts": 1797545291.1779368,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "517802",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/517802-xxxiii-sesja-rady-gminy-manowo--2022-01-13--godz--9-00",
+      "published": "2022-01-13",
+      "title": "XXXIII Sesja Rady Gminy Manowo, 2022-01-13, godz. 9.00",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "517811": {
       "channel": "Gniew",
       "checked_ts": 1797486733.6038988,
@@ -14704,6 +15523,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "518219": {
+      "channel": "Lębork",
+      "checked_ts": 1797545153.998254,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "518219",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/518219-xxxiii-sesja-rady-miejskiej-w-leborku--21-01-2022-",
+      "published": "2022-01-21",
+      "title": "XXXIII Sesja Rady Miejskiej w Lęborku (21.01.2022)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "518234": {
       "channel": "Czerwin",
       "checked_ts": 1797455031.2247422,
@@ -14782,6 +15614,19 @@
       "tourism": false,
       "updated": "2026-12-15"
     },
+    "518393": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545092.4502103,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "518393",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/518393-sesja-nr-41-rady-gminy-kutno",
+      "published": "2021-01-01",
+      "title": "Sesja nr 41 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "518410": {
       "channel": "Jednorożec",
       "checked_ts": 1797512502.4923267,
@@ -14805,6 +15650,45 @@
       "page": "https://gorzkowice.tv-polska.eu/film/518418-xxxiv-sesja-rady-gminy-gorzkowice-kadencji-2018-2023",
       "published": "2022-01-01",
       "title": "XXXIV Sesja Rady Gminy Gorzkowice kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "518426": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545091.2517986,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "518426",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/518426-sesja-nr-42-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 42 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "518457": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544943.54675,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "518457",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/518457-xxxvi-sesja-nadzwyczajna-rady-gminy-kocierzew-poludniowy",
+      "published": "2021-01-01",
+      "title": "XXXVI sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "518458": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544942.3513713,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "518458",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/518458-xxxvii-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XXXVII sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -15083,7 +15967,7 @@
     },
     "519032": {
       "channel": "Łanięta",
-      "checked_ts": 1796871615.1068969,
+      "checked_ts": 1797545214.008992,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "519032",
@@ -15092,7 +15976,7 @@
       "published": "2022-01-01",
       "title": "Podsumowanie roku 2021 w Gminie Łanięta",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "519076": {
       "channel": "Osiek Gmina",
@@ -15211,6 +16095,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "519292": {
+      "channel": "Lębork",
+      "checked_ts": 1797545152.7999973,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "519292",
+      "media": "",
+      "page": "https://lebork.tv-polska.eu/film/519292-xxxiv-sesja-rady-miejskiej-w-leborku--18-02-2022-",
+      "published": "2022-02-18",
+      "title": "XXXIV Sesja Rady Miejskiej w Lęborku (18.02.2022)",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "519329": {
       "channel": "Dobra Gmina",
       "checked_ts": 1796695094.7076464,
@@ -15247,6 +16144,19 @@
       "page": "https://jastarnia.tv-polska.eu/film/519344-xli-zwyczajna-sesja-rady-miejskiej-jastarni",
       "published": "2022-01-01",
       "title": "XLI zwyczajna sesja Rady Miejskiej Jastarni",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "519362": {
+      "channel": "Manowo",
+      "checked_ts": 1797545289.9800847,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "519362",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/519362-xxxiv-sesja-rady-gminy-manowo--2022-02-25--godz--9-00",
+      "published": "2022-02-25",
+      "title": "XXXIV Sesja Rady Gminy Manowo, 2022-02-25, godz. 9.00",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -15536,6 +16446,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "519756": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544941.1501925,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "519756",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/519756-xxxviii-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XXXVIII sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "519763": {
       "channel": "Czerwin",
       "checked_ts": 1797455030.0219228,
@@ -15689,6 +16612,19 @@
       "page": "https://ilowoosada.tv-polska.eu/film/520108-xliii-nadzwyczajna-sesja-rady-gminy-ilowo-osada",
       "published": "2022-01-01",
       "title": "XLIII Nadzwyczajna Sesja Rady Gminy Iłowo-Osada",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "520298": {
+      "channel": "Manowo",
+      "checked_ts": 1797545288.7774272,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "520298",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/520298-xxxv-sesja-rady-gminy-manowo--2022-03-18--godz--10-00",
+      "published": "2022-03-18",
+      "title": "XXXV Sesja Rady Gminy Manowo, 2022-03-18, godz. 10.00",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -16043,6 +16979,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "520816": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545267.343849,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "520816",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/520816-sesja-nr-xlii-rady-gminy-leki-szlacheckie-z-dnia-30-03-2022-r-",
+      "published": "2022-03-30",
+      "title": "Sesja nr XLII Rady Gminy Łęki Szlacheckie z dnia 30.03.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "520818": {
       "channel": "Recz",
       "checked_ts": 1797135989.5369325,
@@ -16120,6 +17069,19 @@
       "title": "XXVII Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "520877": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545136.5448864,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "520877",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/520877-xl-sesja-rady-gminy-lewin-klodzki",
+      "published": "2022-01-01",
+      "title": "XL Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "520883": {
       "channel": "Skąpe",
@@ -16329,6 +17291,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "521159": {
+      "channel": "Kocierzew Południowy",
+      "checked_ts": 1797544939.950525,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "521159",
+      "media": "",
+      "page": "https://kocierzew.tv-polska.eu/film/521159-xxxix-sesja-rady-gminy-kocierzew-poludniowy",
+      "published": "2022-01-01",
+      "title": "XXXIX sesja Rady Gminy Kocierzew Południowy",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "521188": {
       "channel": "Warnice",
       "checked_ts": 1797257106.3713694,
@@ -16341,6 +17316,32 @@
       "title": "XXXV Sesja Rady Gminy Warnice - 30.03.2022 r.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "521270": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545090.0454879,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "521270",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/521270-sesja-nr-43-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 43 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "521272": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545088.847653,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "521272",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/521272-sesja-nr-44-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 44 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "521281": {
       "channel": "Studzienice",
@@ -16641,6 +17642,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "521817": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545087.6458828,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "521817",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/521817-sesja-nr-45-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 45 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "521830": {
       "channel": "Stepnica",
       "checked_ts": 1796502514.8293529,
@@ -16666,6 +17680,19 @@
       "title": "2022-04-27: XLI Sesja Rady Miejskiej w Reczu",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "521843": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545086.4500818,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "521843",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/521843-sesja-nr-46-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 46 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "521866": {
       "channel": "Międzychód",
@@ -16887,6 +17914,19 @@
       "title": "XXXIX sesja Rady Gminy Marianowo w dniu 29.04.2022 r.",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "522080": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545266.1442788,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "522080",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/522080-sesja-nr-xliii-rady-gminy-leki-szlacheckie-z-dnia-28-04-2022-r-",
+      "published": "2022-04-28",
+      "title": "Sesja nr XLIII Rady Gminy Łęki Szlacheckie z dnia 28.04.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "522081": {
       "channel": "Deszczno",
@@ -17434,6 +18474,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "523000": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545264.9448583,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "523000",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/523000-sesja-nr-xliv-rady-gminy-leki-szlacheckie-z-dnia-30-05-2022-r-",
+      "published": "2022-05-30",
+      "title": "Sesja nr XLIV Rady Gminy Łęki Szlacheckie z dnia 30.05.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "523015": {
       "channel": "Bielice",
       "checked_ts": 1796589200.4247332,
@@ -17548,6 +18601,19 @@
       "page": "https://ilowoosada.tv-polska.eu/film/523139-xlvi-sesja-rady-gminy-ilowo-osada",
       "published": "2022-01-01",
       "title": "XLVI Sesja Rady Gminy Iłowo-Osada",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "523141": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545135.3402722,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "523141",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/523141-xli-sesja-rady-gminy-lewin-klodzki",
+      "published": "2022-01-01",
+      "title": "XLI Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -17966,6 +19032,19 @@
       "title": "Transmisja XLIV posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "523552": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545085.2474656,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "523552",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/523552-sesja-nr-47-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 47 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "523557": {
       "channel": "Osina",
@@ -18396,6 +19475,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "524052": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545084.0459807,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "524052",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/524052-sesja-nr-48-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 48 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "524071": {
       "channel": "Rymań",
       "checked_ts": 1796456664.1511333,
@@ -18408,6 +19500,19 @@
       "title": "XXX Sesja Rady Gminy Rymań z dnia 27 czerwca 2022 roku",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "524084": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545081.653183,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "524084",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/524084-sesja-nr-49-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 49 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "524090": {
       "channel": "Bielice",
@@ -18630,6 +19735,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "524183": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545134.141793,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "524183",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/524183-xlii-sesja-rady-gminy-lewin-klodzki",
+      "published": "2022-01-01",
+      "title": "XLII Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "524193": {
       "channel": "Czarnocin",
       "checked_ts": 1797455006.0265462,
@@ -18668,6 +19786,19 @@
       "title": "Sesja Rady Gminy Karnice 30.06.2022",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "524254": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545263.7428632,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "524254",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/524254-sesja-nr-xlv-rady-gminy-leki-szlacheckie-z-dnia-27-06-2022-r-",
+      "published": "2022-06-27",
+      "title": "Sesja nr XLV Rady Gminy Łęki Szlacheckie z dnia 27.06.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "524264": {
       "channel": "Barwice",
@@ -19189,6 +20320,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "524719": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545080.4482076,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "524719",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/524719-sesja-nr-50-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 50 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "524720": {
       "channel": "Suchań",
       "checked_ts": 1797256861.5037851,
@@ -19305,6 +20449,19 @@
       "title": "XXV Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-11"
+    },
+    "524915": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545079.2464023,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "524915",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/524915-sesja-nr-51-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 51 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "524920": {
       "channel": "Miasto Leżajsk",
@@ -19448,6 +20605,19 @@
       "title": "XXXIV Sesja Rady Gminy Ręczno dn. 29.07.2022 r.",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "525177": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545262.5440552,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "525177",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/525177-sesja-nr-xlvi-rady-gminy-leki-szlacheckie-z-dnia-28-07-2022-r-",
+      "published": "2022-07-28",
+      "title": "Sesja nr XLVI Rady Gminy Łęki Szlacheckie z dnia 28.07.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "525195": {
       "channel": "Strzelce",
@@ -19680,6 +20850,45 @@
       "page": "https://jednorozec.tv-polska.eu/film/525376--xli-zwyczajna-sesja-rady-gminy-jednorozec-26-07-2022-r--",
       "published": "2022-07-26",
       "title": "XLI zwyczajna sesja Rady Gminy Jednorożec 26.07.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "525405": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545022.9884148,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "525405",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/525405-l-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-05-26",
+      "title": "L Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "525410": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545021.7842214,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "525410",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/525410-li-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-06-15",
+      "title": "LI Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "525411": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545020.5874183,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "525411",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/525411-lii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-06-30",
+      "title": "LII Sesja Rady Gminy Krokowa VIII kadencji",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -19995,6 +21204,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "526134": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545078.0549476,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526134",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/526134-sesja-nr-52-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 52 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "526141": {
       "channel": "Powiat Kutnowski",
       "checked_ts": 1797067966.0177982,
@@ -20020,6 +21242,19 @@
       "title": "LV Sesja Rady Gminy Bierzwnik",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "526187": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545261.3425758,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526187",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/526187-sesja-nr-xlvii-rady-gminy-leki-szlacheckie-z-dnia-31-08-2022-r-",
+      "published": "2022-08-31",
+      "title": "Sesja nr XLVII Rady Gminy Łęki Szlacheckie z dnia 31.08.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "526191": {
       "channel": "Kępice",
@@ -20476,6 +21711,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "526699": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545132.9671512,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "526699",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/526699-xliii-sesja-rady-gminy-lewin-klodzki",
+      "published": "2022-01-01",
+      "title": "XLIII Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "526724": {
       "channel": "Przelewice",
       "checked_ts": 1797135851.288633,
@@ -20514,6 +21762,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2022.09.19",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "526794": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545260.143245,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526794",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/526794-sesja-nr-xlviii-rady-gminy-leki-szlacheckie-z-dnia-19-09-2022-r-",
+      "published": "2022-09-19",
+      "title": "Sesja nr XLVIII Rady Gminy Łęki Szlacheckie z dnia 19.09.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "526814": {
       "channel": "Gmina Miejska Szczytno",
@@ -21201,6 +22462,19 @@
       "page": "https://ilowoosada.tv-polska.eu/film/527259-li-nadzwyczajna-sesja-rady-gminy-ilowo-osada",
       "published": "2022-01-01",
       "title": "LI Nadzwyczajna Sesja Rady Gminy Iłowo-Osada",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "527262": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545131.7426147,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "527262",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/527262-xliv-sesja-rady-gminy-lewin-klodzki",
+      "published": "2022-01-01",
+      "title": "XLIV Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
       "updated": "2026-12-17"
     },
@@ -21971,6 +23245,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "528232": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545258.941682,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "528232",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/528232-sesja-nr-xlix-rady-gminy-leki-szlacheckie-z-dnia-27-10-2022-r-",
+      "published": "2022-10-27",
+      "title": "Sesja nr XLIX Rady Gminy Łęki Szlacheckie z dnia 27.10.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "528233": {
       "channel": "Bierzwnik",
       "checked_ts": 1797410109.3343136,
@@ -22048,6 +23335,19 @@
       "title": "LIII Sesja Rady Gminy Łanięta, powiat kutnowski - 28.10.2022 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "528257": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545130.5521896,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "528257",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/528257-xlv-sesja-rady-gminy-lewin-klodzki",
+      "published": "2022-01-01",
+      "title": "XLV Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "528270": {
       "channel": "Dolice",
@@ -23427,6 +24727,32 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "529472": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545256.5420206,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "529472",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/529472-sesja-nr-l-rady-gminy-leki-szlacheckie-z-dnia-30-11-2022-r-",
+      "published": "2022-11-30",
+      "title": "Sesja nr L Rady Gminy Łęki Szlacheckie z dnia 30.11.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "529474": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545129.3447354,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "529474",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/529474-xlvi-sesja-rady-gminy-lewin-klodzki",
+      "published": "2022-01-01",
+      "title": "XLVI Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "529501": {
       "channel": "Mogilno",
       "checked_ts": 1796942446.9847116,
@@ -23660,6 +24986,45 @@
       "title": "XLI sesja Rady Miejskiej w Maszewie  Data posiedzenia: 29-11-2022 godz. 15:00",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "529604": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545076.846054,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "529604",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/529604-sesja-nr-53-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 53 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "529613": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545075.6457782,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "529613",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/529613-sesja-nr-54-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 54 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "529621": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545074.4470398,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "529621",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/529621-sesja-nr-55-rady-gminy-kutno",
+      "published": "2022-01-01",
+      "title": "Sesja nr 55 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "529641": {
       "channel": "Siemyśl",
@@ -24714,6 +26079,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "530457": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545128.14457,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "530457",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/530457-xlvii-sesja-rady-gminy-lewin-klodzki",
+      "published": "2022-01-01",
+      "title": "XLVII Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "530468": {
       "channel": "Manowo",
       "checked_ts": 1796871711.4183388,
@@ -24960,6 +26338,19 @@
       "title": "XXIX sesja Rady Gminy w Połajewie odbyta dnia 29 grudnia 2022 r.",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "530536": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545255.3435535,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "530536",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/530536-sesja-nr-li-rady-gminy-leki-szlacheckie-z-dnia-29-12-2022-r-",
+      "published": "2022-12-29",
+      "title": "Sesja nr LI Rady Gminy Łęki Szlacheckie z dnia 29.12.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "530538": {
       "channel": "Barcin",
@@ -25715,6 +27106,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "530977": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545125.744955,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "530977",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/530977-xlviii-sesja-rady-gminy-lewin-klodzki",
+      "published": "2023-01-01",
+      "title": "XLVIII Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "530995": {
       "channel": "Czarnocin",
       "checked_ts": 1797454995.2195616,
@@ -26248,6 +27652,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "531357": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545254.141576,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "531357",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/531357-sesja-nr-lii-rady-gminy-leki-szlacheckie-z-dnia-30-01-2023-r-",
+      "published": "2023-01-30",
+      "title": "Sesja nr LII Rady Gminy Łęki Szlacheckie z dnia 30.01.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "531371": {
       "channel": "Powiat Malborski",
       "checked_ts": 1797068016.4219522,
@@ -26299,6 +27716,19 @@
       "title": "XLIX sesja Rady Gminy Czerwin 27.01.2023",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "531389": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545124.5435793,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "531389",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/531389-xlix-sesja-rady-gminy-lewin-klodzki",
+      "published": "2023-01-01",
+      "title": "XLIX Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "531392": {
       "channel": "Brusy",
@@ -26390,6 +27820,162 @@
       "title": "LIV NADZWYCZAJNA SESJA - Międzybórz 30.01.2023",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "531500": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545019.3868015,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531500",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531500-liii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-08-23",
+      "title": "LIII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531501": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545018.1820977,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531501",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531501-liv-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-09-15",
+      "title": "LIV Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531502": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545016.9849927,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531502",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531502-lv-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-09-27",
+      "title": "LV Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531503": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545015.7834642,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531503",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531503-lvi-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-10-11",
+      "title": "LVI Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531504": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545014.5905077,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531504",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531504-lvii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-10-20",
+      "title": "LVII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531505": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545012.1878974,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531505",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531505-lviii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-10-27",
+      "title": "LVIII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531506": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545010.986172,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531506",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531506-lix-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-11-09",
+      "title": "LIX Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531507": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545009.7884834,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531507",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531507-lx-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-11-30",
+      "title": "LX Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531509": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545008.5998113,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531509",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531509-lxi-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2022-12-22",
+      "title": "LXI Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531511": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545007.388257,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531511",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531511-lxii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-10",
+      "title": "LXII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531512": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545006.1880963,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531512",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531512-lxiii-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-26",
+      "title": "LXIII Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "531513": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545004.9878252,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "531513",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/531513-lxiv-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-01-30",
+      "title": "LXIV Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "531514": {
       "channel": "Gniewino",
@@ -26950,6 +28536,19 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "532057": {
+      "channel": "Krokowa",
+      "checked_ts": 1797545003.7869499,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "532057",
+      "media": "",
+      "page": "https://krokowa.tv-polska.eu/film/532057-lxv-sesja-rady-gminy-krokowa-viii-kadencji",
+      "published": "2023-02-24",
+      "title": "LXV Sesja Rady Gminy Krokowa VIII kadencji",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "532058": {
       "channel": "Marianowo",
       "checked_ts": 1796871737.8188589,
@@ -27197,6 +28796,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "532185": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545123.347327,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "532185",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/532185-l-sesja-rady-gminy-lewin-klodzki",
+      "published": "2023-01-01",
+      "title": "L Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "532189": {
       "channel": "Choszczno",
       "checked_ts": 1795610766.3817806,
@@ -27326,6 +28938,19 @@
       "title": "LI sesja Rady Miejskiej w Piątku",
       "tourism": false,
       "updated": "2026-12-03"
+    },
+    "532252": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545252.9468467,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "532252",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/532252-sesja-nr-liii-rady-gminy-leki-szlacheckie-z-dnia-27-02-2023-r-",
+      "published": "2023-02-27",
+      "title": "Sesja nr LIII Rady Gminy Łęki Szlacheckie z dnia 27.02.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "532270": {
       "channel": "Dynów",
@@ -28185,6 +29810,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "533011": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545251.744117,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "533011",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/533011-sesja-nr-liv-rady-gminy-leki-szlacheckie-z-dnia-30-03-2023-r-",
+      "published": "2023-03-30",
+      "title": "Sesja nr LIV Rady Gminy Łęki Szlacheckie z dnia 30.03.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "533014": {
       "channel": "Siekierczyn",
       "checked_ts": 1797197494.662787,
@@ -28887,6 +30525,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "533433": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545122.1472197,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "533433",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/533433-li-sesja-rady-gminy-lewin-klodzki",
+      "published": "2023-01-01",
+      "title": "LI Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "533472": {
       "channel": "Powiat Drawski",
       "checked_ts": 1796370992.6711712,
@@ -29238,6 +30889,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "533727": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545120.9425573,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "533727",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/533727-lii-sesja-rady-gminy-lewin-klodzki",
+      "published": "2023-01-01",
+      "title": "LII Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "533731": {
       "channel": "Widuchowa",
       "checked_ts": 1796542239.591058,
@@ -29315,6 +30979,19 @@
       "title": "L sesja Rady Gminy Siekierczyn VIII kadencji",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "533745": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545250.5442507,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "533745",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/533745-sesja-nr-lv-rady-gminy-leki-szlacheckie-z-dnia-26-04-2023-r-",
+      "published": "2023-04-26",
+      "title": "Sesja nr LV Rady Gminy Łęki Szlacheckie z dnia 26.04.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "533771": {
       "channel": "Powiat Żniński",
@@ -30160,6 +31837,19 @@
       "title": "XLV SESJA RADY GMINY W KIERNOZI 24-05-2023",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "534453": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545249.3432608,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "534453",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/534453-sesja-nr-lvi-rady-gminy-leki-szlacheckie-z-dnia-24-05-2023-r-",
+      "published": "2023-05-24",
+      "title": "Sesja nr LVI Rady Gminy Łęki Szlacheckie z dnia 24.05.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "534456": {
       "channel": "Skąpe",
@@ -31552,6 +33242,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "535399": {
+      "channel": "Łęki Szlacheckie",
+      "checked_ts": 1797545248.1424818,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535399",
+      "media": "",
+      "page": "https://lekiszlacheckie.tv-polska.eu/film/535399-sesja-nr-lvii-rady-gminy-leki-szlacheckie-z-dnia-27-06-2023-r-",
+      "published": "2023-06-27",
+      "title": "Sesja nr LVII Rady Gminy Łęki Szlacheckie z dnia 27.06.2023 r.",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "535400": {
       "channel": "Suchań",
       "checked_ts": 1796502614.4347615,
@@ -31837,6 +33540,19 @@
       "title": "LXV zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "535555": {
+      "channel": "Lewin Kłodzki",
+      "checked_ts": 1797545119.7573464,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "535555",
+      "media": "",
+      "page": "https://lewinklodzki.tv-polska.eu/film/535555-liii-sesja-rady-gminy-lewin-klodzki",
+      "published": "2023-01-01",
+      "title": "LIII Sesja Rady Gminy Lewin Kłodzki",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "535556": {
       "channel": "Połajewo",
@@ -32397,6 +34113,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "535881": {
+      "channel": "Kutno Gmina",
+      "checked_ts": 1797545073.2483714,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "535881",
+      "media": "",
+      "page": "https://gminakutno.tv-polska.eu/film/535881-sesja-nr-56-rady-gminy-kutno",
+      "published": "2023-01-01",
+      "title": "Sesja nr 56 Rady Gminy Kutno",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "535882": {
       "channel": "Kutno Gmina",
       "checked_ts": 1796815323.3668737,
@@ -32893,7 +34622,7 @@
     },
     "536203": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815348.9059172,
+      "checked_ts": 1797545118.5451274,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "536203",
@@ -32902,7 +34631,7 @@
       "published": "2023-01-01",
       "title": "LIV Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "536210": {
       "channel": "Łęki Szlacheckie",
@@ -34193,7 +35922,7 @@
     },
     "536982": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815347.7075112,
+      "checked_ts": 1797545117.3450549,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "536982",
@@ -34202,7 +35931,7 @@
       "published": "2023-01-01",
       "title": "LV Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "536984": {
       "channel": "Powiat Nowosolski",
@@ -42602,6 +44331,19 @@
       "tourism": false,
       "updated": "2026-11-30"
     },
+    "540901": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545044.8180838,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540901",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540901-xxviii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2021-01-01",
+      "title": "XXVIII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "540903": {
       "channel": "Rogowo pow. Źniński",
       "checked_ts": 1796456631.6743724,
@@ -42615,6 +44357,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "540904": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545043.6160462,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540904",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540904-xxix-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2021-01-01",
+      "title": "XXIX Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
     "540905": {
       "channel": "Powiat Żniński",
       "checked_ts": 1795712066.4303737,
@@ -42627,6 +44382,19 @@
       "title": "XL sesja Rady Powiatu w Żninie - 23.02.2024 r.",
       "tourism": false,
       "updated": "2026-11-26"
+    },
+    "540909": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545042.4201796,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540909",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540909-xxx-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2021-01-01",
+      "title": "XXX Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "540916": {
       "channel": "Zwierzyn",
@@ -42679,6 +44447,71 @@
       "title": "LX Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "540939": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545041.2190669,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540939",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540939-xxxi-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2021-01-01",
+      "title": "XXXI Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "540941": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545040.0170326,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540941",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540941-xxxii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2021-01-01",
+      "title": "XXXII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "540946": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545038.8178833,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540946",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540946-xxxiii-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2021-01-01",
+      "title": "XXXIII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "540949": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545037.6180995,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540949",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540949-xxxiv-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XXXIV Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
+    },
+    "540951": {
+      "channel": "Krzynowłoga Mała",
+      "checked_ts": 1797545036.4161582,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "540951",
+      "media": "",
+      "page": "https://krzynowloga.tv-polska.eu/film/540951-xxxv-zwyczajna-sesja-rady-gminy-w-krzynowlodze-malej",
+      "published": "2022-01-01",
+      "title": "XXXV Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
+      "tourism": false,
+      "updated": "2026-12-17"
     },
     "540953": {
       "channel": "Krzynowłoga Mała",
@@ -51795,7 +53628,7 @@
     },
     "544498": {
       "channel": "Łanięta",
-      "checked_ts": 1796871624.7059429,
+      "checked_ts": 1797545223.6230779,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "544498",
@@ -51804,7 +53637,7 @@
       "published": "2024-07-18",
       "title": "IV Sesja 9 kadencji Rady Gminy Łanięta,  powiat kutnowski - 18.07.2024 r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "544509": {
       "channel": "Puck Gmina",
@@ -52770,7 +54603,7 @@
     },
     "545248": {
       "channel": "Łanięta",
-      "checked_ts": 1796871623.5079734,
+      "checked_ts": 1797545222.4087596,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "545248",
@@ -52779,7 +54612,7 @@
       "published": "2024-01-01",
       "title": "V Sesja IX kadencji Rady Gminy Łanięta powiat kutnowski - 30.08.2024r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "545253": {
       "channel": "Żukowo",
@@ -53251,7 +55084,7 @@
     },
     "545520": {
       "channel": "Łanięta",
-      "checked_ts": 1796871622.3063486,
+      "checked_ts": 1797545221.2085547,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "545520",
@@ -53260,7 +55093,7 @@
       "published": "2024-01-01",
       "title": "VI Sesja IX kadencji Rady Gminy Łanięta powiat kutnowski - 10.09.2024r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "545547": {
       "channel": "Drawno",
@@ -53602,7 +55435,7 @@
     },
     "545871": {
       "channel": "Łanięta",
-      "checked_ts": 1796871621.1199892,
+      "checked_ts": 1797545220.0133026,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "545871",
@@ -53611,7 +55444,7 @@
       "published": "2024-01-01",
       "title": "VII Sesja IX kadencji Rady Gminy Łanięta powiat kutnowski - 24.09.2024r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "545880": {
       "channel": "Powiat Drawski",
@@ -56540,7 +58373,7 @@
     },
     "547058": {
       "channel": "Łanięta",
-      "checked_ts": 1796871619.9051301,
+      "checked_ts": 1797545218.8081863,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "547058",
@@ -56549,7 +58382,7 @@
       "published": "2024-01-01",
       "title": "VIII Nadzwyczajna Sesja IX kadencji Rady Gminy Łanięta powiat kutnowski - 12.11.2024r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "547068": {
       "channel": "Węgorzyno",
@@ -57476,7 +59309,7 @@
     },
     "547517": {
       "channel": "Łanięta",
-      "checked_ts": 1796871618.7067187,
+      "checked_ts": 1797545217.6103196,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "547517",
@@ -57485,7 +59318,7 @@
       "published": "2024-01-01",
       "title": "IX Sesja IX kadencji Rady Gminy Łanięta powiat kutnowski - 29.11.2024r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "547518": {
       "channel": "Krokowa",
@@ -58880,7 +60713,7 @@
     },
     "548029": {
       "channel": "Łanięta",
-      "checked_ts": 1796871617.50553,
+      "checked_ts": 1797545216.40824,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "548029",
@@ -58889,7 +60722,7 @@
       "published": "2024-01-01",
       "title": "X Sesja IX kadencji Rady Gminy Łanięta powiat kutnowski - 19.12.2024r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "548036": {
       "channel": "Jastarnia",
@@ -60271,7 +62104,7 @@
     },
     "548710": {
       "channel": "Łanięta",
-      "checked_ts": 1796871616.3060713,
+      "checked_ts": 1797545215.2098076,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "548710",
@@ -60280,7 +62113,7 @@
       "published": "2025-01-01",
       "title": "XI Sesja IX kadencji Rady Gminy Łanięta powiat kutnowski - 23.01.2025r. - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "548719": {
       "channel": "Krokowa",
@@ -73466,7 +75299,7 @@
     },
     "555318": {
       "channel": "Łabiszyn",
-      "checked_ts": 1796871589.6829324,
+      "checked_ts": 1797545189.7973328,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "555318",
@@ -73475,7 +75308,7 @@
       "published": "2025-01-01",
       "title": "XIV Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "555330": {
       "channel": "Czarnocin",
@@ -76235,7 +78068,7 @@
     },
     "556387": {
       "channel": "Łabiszyn",
-      "checked_ts": 1796871588.4915578,
+      "checked_ts": 1797545188.5935001,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "556387",
@@ -76244,7 +78077,7 @@
       "published": "2026-01-01",
       "title": "XV Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "556388": {
       "channel": "Węgorzyno",
@@ -76443,7 +78276,7 @@
     },
     "556632": {
       "channel": "Łabiszyn",
-      "checked_ts": 1796871587.295695,
+      "checked_ts": 1797545187.3992496,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "556632",
@@ -76452,7 +78285,7 @@
       "published": "2026-01-01",
       "title": "XVI Sesja Rady Miejskiej w Łabjszynie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "556635": {
       "channel": "Stare Czarnowo",
@@ -77613,7 +79446,7 @@
     },
     "557152": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815345.3160203,
+      "checked_ts": 1797545114.9477406,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "557152",
@@ -77622,7 +79455,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "557158": {
       "channel": "Manowo",
@@ -78614,7 +80447,7 @@
     },
     "557509": {
       "channel": "Łabiszyn",
-      "checked_ts": 1796871586.0908897,
+      "checked_ts": 1797545186.1918144,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "557509",
@@ -78623,7 +80456,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "557511": {
       "channel": "Osina",
@@ -80239,7 +82072,7 @@
     },
     "558276": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815344.1303241,
+      "checked_ts": 1797545113.7473578,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "558276",
@@ -80248,7 +82081,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "558283": {
       "channel": "Brusy",
@@ -81032,7 +82865,7 @@
     },
     "558695": {
       "channel": "Lębork",
-      "checked_ts": 1796871551.0595455,
+      "checked_ts": 1797545150.427136,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "558695",
@@ -81041,7 +82874,7 @@
       "published": "2026-04-24",
       "title": "XXI Sesja Rady Miejskiej w Lęborku, kadencja 2024 - 2029 (24.04.2026 r.)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "558698": {
       "channel": "Czarne",
@@ -81110,7 +82943,7 @@
     },
     "558719": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796815262.8365164,
+      "checked_ts": 1797545034.0236633,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "558719",
@@ -81119,7 +82952,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "558734": {
       "channel": "Powiat Szczecinecki",
@@ -81136,7 +82969,7 @@
     },
     "558747": {
       "channel": "Łęki Szlacheckie",
-      "checked_ts": 1796871661.5763597,
+      "checked_ts": 1797545245.7476413,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "558747",
@@ -81145,11 +82978,11 @@
       "published": "2026-04-28",
       "title": "Sesja nr XXVII Rady Gminy Łęki Szlacheckie z dnia 28.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "558755": {
       "channel": "Łabiszyn",
-      "checked_ts": 1796871584.8896992,
+      "checked_ts": 1797545184.9899716,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "558755",
@@ -81158,7 +82991,7 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "558756": {
       "channel": "Powiat Malborski",
@@ -81903,7 +83736,7 @@
     },
     "559208": {
       "channel": "Manowo",
-      "checked_ts": 1796871701.8251631,
+      "checked_ts": 1797545286.383815,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "559208",
@@ -81912,7 +83745,7 @@
       "published": "2026-05-22",
       "title": "XXI Sesja Rady Gminy Manowo, 2026-05-22, godz. 8:00",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "559222": {
       "channel": "Szczecinek Gmina",
@@ -81955,7 +83788,7 @@
     },
     "559253": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815342.9174292,
+      "checked_ts": 1797545112.548637,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559253",
@@ -81964,7 +83797,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "559257": {
       "channel": "Żnin",
@@ -82592,7 +84425,7 @@
     },
     "559455": {
       "channel": "Lębork",
-      "checked_ts": 1796871549.8570864,
+      "checked_ts": 1797545149.2033842,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "559455",
@@ -82601,7 +84434,7 @@
       "published": "2026-05-29",
       "title": "XXII Sesja Rady Miejskiej w Lęborku IX kadencji 2024-2029 (29.05.2026 r.)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "559459": {
       "channel": "Jednorożec",
@@ -82670,7 +84503,7 @@
     },
     "559470": {
       "channel": "Łęki Szlacheckie",
-      "checked_ts": 1796871660.3764124,
+      "checked_ts": 1797545244.5479693,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559470",
@@ -82679,7 +84512,7 @@
       "published": "2026-05-26",
       "title": "Sesja nr XXVIII Rady Gminy Łęki Szlacheckie z dnia 26.05.2026 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "559480": {
       "channel": "Maszewo",
@@ -83281,7 +85114,7 @@
     },
     "559770": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796815153.6585903,
+      "checked_ts": 1797544937.5559623,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559770",
@@ -83290,11 +85123,11 @@
       "published": "2026-01-01",
       "title": "XXI sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "559774": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796815152.450669,
+      "checked_ts": 1797544936.3543615,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559774",
@@ -83303,11 +85136,11 @@
       "published": "2026-01-01",
       "title": "XXII sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "559775": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796815151.2654705,
+      "checked_ts": 1797544935.158882,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559775",
@@ -83316,11 +85149,11 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "559782": {
       "channel": "Krokowa",
-      "checked_ts": 1796815230.2651658,
+      "checked_ts": 1797545001.3942795,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559782",
@@ -83329,7 +85162,7 @@
       "published": "2026-01-01",
       "title": "XXXIV sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "559785": {
       "channel": "Przelewice",
@@ -83437,7 +85270,7 @@
     },
     "559826": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815341.718421,
+      "checked_ts": 1797545111.346602,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559826",
@@ -83446,7 +85279,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "559828": {
       "channel": "Szczecinek Gmina",
@@ -83606,7 +85439,7 @@
     },
     "559938": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796815261.6363401,
+      "checked_ts": 1797545032.838284,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559938",
@@ -83615,7 +85448,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "559939": {
       "channel": "Kępice",
@@ -83684,7 +85517,7 @@
     },
     "559983": {
       "channel": "Łęki Szlacheckie",
-      "checked_ts": 1796871659.17535,
+      "checked_ts": 1797545243.348334,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559983",
@@ -83693,7 +85526,7 @@
       "published": "2026-06-23",
       "title": "Sesja nr XXIX Rady Gminy Łęki Szlacheckie z dnia 23.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "559985": {
       "channel": "Połajewo",
@@ -83840,7 +85673,7 @@
     },
     "560015": {
       "channel": "Manowo",
-      "checked_ts": 1796871700.6280088,
+      "checked_ts": 1797545285.1854382,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560015",
@@ -83849,7 +85682,7 @@
       "published": "2026-06-25",
       "title": "XXII Sesja Rady Gminy Manowo, 2026-06-25, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "560017": {
       "channel": "Barwice",
@@ -83996,7 +85829,7 @@
     },
     "560058": {
       "channel": "Krokowa",
-      "checked_ts": 1796815229.062261,
+      "checked_ts": 1797545000.1993525,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560058",
@@ -84005,7 +85838,7 @@
       "published": "2026-01-01",
       "title": "Nadzwyczajna XXXV sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "560060": {
       "channel": "Gorzkowice",
@@ -84139,7 +85972,7 @@
     },
     "560109": {
       "channel": "Lębork",
-      "checked_ts": 1796871548.6625466,
+      "checked_ts": 1797545148.0070083,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "560109",
@@ -84148,7 +85981,7 @@
       "published": "2026-06-26",
       "title": "XXIII Sesja Rady Miejskiej w Lęborku, kadencja 2024 - 2029 (26.06.2026 r.)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "560112": {
       "channel": "Władysławowo",
@@ -84373,7 +86206,7 @@
     },
     "560164": {
       "channel": "Łabiszyn",
-      "checked_ts": 1796871583.6891956,
+      "checked_ts": 1797545183.7898703,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560164",
@@ -84382,7 +86215,7 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "560167": {
       "channel": "Siekierczyn",
@@ -84568,7 +86401,7 @@
     },
     "560221": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796815260.4417355,
+      "checked_ts": 1797545031.6242414,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560221",
@@ -84577,7 +86410,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "560235": {
       "channel": "Międzychód",
@@ -84672,7 +86505,7 @@
     },
     "560302": {
       "channel": "Krokowa",
-      "checked_ts": 1796815227.8637383,
+      "checked_ts": 1797544998.9954083,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560302",
@@ -84681,7 +86514,7 @@
       "published": "2026-01-01",
       "title": "Nadzwyczajna XXXVI sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "560305": {
       "channel": "Miastko",
@@ -84698,7 +86531,7 @@
     },
     "560306": {
       "channel": "Manowo",
-      "checked_ts": 1796871699.4232507,
+      "checked_ts": 1797545283.9829655,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560306",
@@ -84707,7 +86540,7 @@
       "published": "2026-07-10",
       "title": "XXIII Sesja Rady Gminy Manowo, 2026-07-10, godz. 8:00",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "560307": {
       "channel": "Banie",
@@ -85387,7 +87220,7 @@
     },
     "560647": {
       "channel": "Łęki Szlacheckie",
-      "checked_ts": 1796871657.9762254,
+      "checked_ts": 1797545242.1484907,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560647",
@@ -85396,11 +87229,11 @@
       "published": "2026-07-28",
       "title": "Sesja nr XXX Rady Gminy Łęki Szlacheckie z dnia 28.07.2026 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "560648": {
       "channel": "Manowo",
-      "checked_ts": 1796871698.2263782,
+      "checked_ts": 1797545282.8009193,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560648",
@@ -85409,7 +87242,7 @@
       "published": "2026-07-29",
       "title": "XXIV Sesja Rady Gminy Manowo, 2026-07-29, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "560651": {
       "channel": "Gniewoszów",
@@ -85491,7 +87324,7 @@
     },
     "560679": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796815259.2376413,
+      "checked_ts": 1797545030.423257,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560679",
@@ -85500,7 +87333,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "560685": {
       "channel": "Powiat Malborski",
@@ -85582,7 +87415,7 @@
     },
     "560711": {
       "channel": "Krokowa",
-      "checked_ts": 1796815226.6732283,
+      "checked_ts": 1797544997.7948918,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560711",
@@ -85591,7 +87424,7 @@
       "published": "2026-01-01",
       "title": "Nadzwyczajna XXXVII sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "560712": {
       "channel": "Skąpe",
@@ -85699,7 +87532,7 @@
     },
     "560771": {
       "channel": "Manowo",
-      "checked_ts": 1796871697.0383942,
+      "checked_ts": 1797545281.5830543,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560771",
@@ -85708,7 +87541,7 @@
       "published": "2026-08-05",
       "title": "XXV Sesja Rady Gminy Manowo, 2026-08-05, godz. 7:30",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "560788": {
       "channel": "Marianowo",
@@ -85816,7 +87649,7 @@
     },
     "560892": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796815258.0421405,
+      "checked_ts": 1797545029.2268424,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560892",
@@ -85825,11 +87658,11 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "560923": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796815256.8221776,
+      "checked_ts": 1797545028.0227156,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560923",
@@ -85838,7 +87671,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "560925": {
       "channel": "Kępice",
@@ -86622,7 +88455,7 @@
     },
     "561145": {
       "channel": "Lębork",
-      "checked_ts": 1796871547.458488,
+      "checked_ts": 1797545146.8042715,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "561145",
@@ -86631,7 +88464,7 @@
       "published": "2026-08-27",
       "title": "XXIV Sesja Rady Miejskiej w Lęborku, kadencja 2024 - 2029 (27.08.2026 r.)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "561149": {
       "channel": "Jastarnia",
@@ -86869,7 +88702,7 @@
     },
     "561218": {
       "channel": "Łęki Szlacheckie",
-      "checked_ts": 1796871656.7779994,
+      "checked_ts": 1797545240.9456258,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561218",
@@ -86878,7 +88711,7 @@
       "published": "2026-08-31",
       "title": "Sesja nr XXXI Rady Gminy Łęki Szlacheckie z dnia 31.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "561223": {
       "channel": "Przelewice",
@@ -86960,7 +88793,7 @@
     },
     "561255": {
       "channel": "Krokowa",
-      "checked_ts": 1796815225.4691086,
+      "checked_ts": 1797544996.59255,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561255",
@@ -86969,7 +88802,7 @@
       "published": "2026-01-01",
       "title": "XXXVIII Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "561261": {
       "channel": "Dygowo",
@@ -87272,7 +89105,7 @@
     },
     "561412": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796815255.6330533,
+      "checked_ts": 1797545026.8292418,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561412",
@@ -87281,7 +89114,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "561421": {
       "channel": "Powiat Szczecinecki",
@@ -87389,7 +89222,7 @@
     },
     "561485": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815340.5139596,
+      "checked_ts": 1797545110.1452212,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561485",
@@ -87398,7 +89231,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "561490": {
       "channel": "Gmina Miejska Szczytno",
@@ -87532,7 +89365,7 @@
     },
     "561569": {
       "channel": "Krokowa",
-      "checked_ts": 1796815224.282194,
+      "checked_ts": 1797544995.392946,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561569",
@@ -87541,7 +89374,7 @@
       "published": "2026-01-01",
       "title": "XXXIX Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "561572": {
       "channel": "Kamień Krajeński",
@@ -87701,7 +89534,7 @@
     },
     "561613": {
       "channel": "Manowo",
-      "checked_ts": 1796871695.824505,
+      "checked_ts": 1797545280.3845134,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561613",
@@ -87710,7 +89543,7 @@
       "published": "2026-09-25",
       "title": "XXVI Sesja Rady Gminy Manowo, 2026-09-25, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "561620": {
       "channel": "Powiat Łódzki Wschodni",
@@ -87805,7 +89638,7 @@
     },
     "561642": {
       "channel": "Lębork",
-      "checked_ts": 1796871546.2647724,
+      "checked_ts": 1797545145.6049194,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "561642",
@@ -87814,7 +89647,7 @@
       "published": "2026-09-25",
       "title": "XXV Sesja Rady Miejskiej w Lęborku, kadencja 2024 - 2029 (25.09.2026 r.)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "561646": {
       "channel": "Powiat Myśliborski",
@@ -88299,7 +90132,7 @@
     },
     "561724": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796815301.7661326,
+      "checked_ts": 1797545070.8517835,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561724",
@@ -88308,11 +90141,11 @@
       "published": "2026-01-01",
       "title": "Sesja nr 30 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "561725": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796815300.5666368,
+      "checked_ts": 1797545069.6681297,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561725",
@@ -88321,11 +90154,11 @@
       "published": "2026-01-01",
       "title": "Sesja nr 31 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "561726": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796815299.3458612,
+      "checked_ts": 1797545068.454273,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561726",
@@ -88334,7 +90167,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 32 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "561730": {
       "channel": "Czarnocin",
@@ -88390,7 +90223,7 @@
     },
     "561739": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815339.3060436,
+      "checked_ts": 1797545108.9682744,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561739",
@@ -88399,7 +90232,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "561741": {
       "channel": "Siekierczyn",
@@ -88468,7 +90301,7 @@
     },
     "561750": {
       "channel": "Łabiszyn",
-      "checked_ts": 1796871582.4936311,
+      "checked_ts": 1797545182.6042082,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561750",
@@ -88477,7 +90310,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "561751": {
       "channel": "Gniewoszów",
@@ -88897,7 +90730,7 @@
     },
     "562011": {
       "channel": "Łęki Szlacheckie",
-      "checked_ts": 1796871655.5759442,
+      "checked_ts": 1797545239.7471259,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562011",
@@ -88906,7 +90739,7 @@
       "published": "2026-09-29",
       "title": "Sesja nr XXXII Rady Gminy Łęki Szlacheckie z dnia 29.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562015": {
       "channel": "Przasnysz Gmina",
@@ -88923,7 +90756,7 @@
     },
     "562018": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796815298.1388693,
+      "checked_ts": 1797545067.254135,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562018",
@@ -88932,7 +90765,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 34 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562028": {
       "channel": "Powiat Szczecinecki",
@@ -88949,7 +90782,7 @@
     },
     "562040": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796815150.0996072,
+      "checked_ts": 1797544933.9728127,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562040",
@@ -88958,11 +90791,11 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562041": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796815148.8358123,
+      "checked_ts": 1797544932.7542932,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562041",
@@ -88971,11 +90804,11 @@
       "published": "2026-01-01",
       "title": "XXV sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562042": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796815147.657439,
+      "checked_ts": 1797544931.551922,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562042",
@@ -88984,11 +90817,11 @@
       "published": "2026-01-01",
       "title": "XXVI sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562044": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796815146.4808242,
+      "checked_ts": 1797544930.3539162,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562044",
@@ -88997,11 +90830,11 @@
       "published": "2026-01-01",
       "title": "XXVII sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562045": {
       "channel": "Kocierzew Południowy",
-      "checked_ts": 1796815145.2607605,
+      "checked_ts": 1797544929.1560981,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562045",
@@ -89010,11 +90843,11 @@
       "published": "2026-01-01",
       "title": "XXVIII sesja nadzwyczajna Rady Gminy Kocierzew Południowy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562050": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796815296.9367406,
+      "checked_ts": 1797545066.0552804,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562050",
@@ -89023,7 +90856,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 33 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562057": {
       "channel": "Brusy",
@@ -89209,7 +91042,7 @@
     },
     "562099": {
       "channel": "Łęki Szlacheckie",
-      "checked_ts": 1796871654.3772526,
+      "checked_ts": 1797545238.5476,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562099",
@@ -89218,7 +91051,7 @@
       "published": "2026-10-27",
       "title": "Sesja nr XXXIII Rady Gminy Łęki Szlacheckie z dnia 27.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562102": {
       "channel": "Gniew",
@@ -89417,7 +91250,7 @@
     },
     "562119": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796815295.7482135,
+      "checked_ts": 1797545064.852508,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562119",
@@ -89426,11 +91259,11 @@
       "published": "2026-01-01",
       "title": "Sesja nr 35 Rady Gminy Kutno Część I",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562121": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796815294.5589921,
+      "checked_ts": 1797545063.6513767,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562121",
@@ -89439,7 +91272,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 35 Rady Gminy Kutno Część II",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562122": {
       "channel": "Gmina Miejska Szczytno",
@@ -89573,7 +91406,7 @@
     },
     "562132": {
       "channel": "Krokowa",
-      "checked_ts": 1796815223.0899522,
+      "checked_ts": 1797544994.194232,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562132",
@@ -89582,7 +91415,7 @@
       "published": "2026-01-01",
       "title": "XL Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562133": {
       "channel": "Siekierczyn",
@@ -89612,7 +91445,7 @@
     },
     "562135": {
       "channel": "Manowo",
-      "checked_ts": 1796871694.626288,
+      "checked_ts": 1797545279.1851294,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562135",
@@ -89621,7 +91454,7 @@
       "published": "2026-10-30",
       "title": "XXVII Sesja Rady Gminy Manowo, 2026-10-30, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562136": {
       "channel": "Jednorożec",
@@ -89755,7 +91588,7 @@
     },
     "562146": {
       "channel": "Lębork",
-      "checked_ts": 1796871545.0569656,
+      "checked_ts": 1797545144.4024682,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562146",
@@ -89764,7 +91597,7 @@
       "published": "2026-10-29",
       "title": "XXVI Sesja Rady Miejskiej w Lęborku, kadencja 2024 - 2029 (29.10.2026 r.)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562147": {
       "channel": "Suchań",
@@ -89859,7 +91692,7 @@
     },
     "562157": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815338.1135309,
+      "checked_ts": 1797545107.7478278,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562157",
@@ -89868,7 +91701,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562159": {
       "channel": "Międzyzdroje",
@@ -89885,7 +91718,7 @@
     },
     "562160": {
       "channel": "Krzynowłoga Mała",
-      "checked_ts": 1796815254.437269,
+      "checked_ts": 1797545025.6219,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562160",
@@ -89894,7 +91727,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562161": {
       "channel": "Maszewo",
@@ -90639,7 +92472,7 @@
     },
     "562261": {
       "channel": "Lębork",
-      "checked_ts": 1796871543.857036,
+      "checked_ts": 1797545143.2031355,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562261",
@@ -90648,7 +92481,7 @@
       "published": "2026-11-12",
       "title": "XXVII Sesja Rady Miejskiej w Lęborku, kadencja 2024 - 2029 (12.11.2026 r.)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562262": {
       "channel": "Jaktorów",
@@ -91757,7 +93590,7 @@
     },
     "562378": {
       "channel": "Łęki Szlacheckie",
-      "checked_ts": 1796871653.174269,
+      "checked_ts": 1797545237.3487148,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562378",
@@ -91766,7 +93599,7 @@
       "published": "2026-11-23",
       "title": "Sesja nr XXXIV Rady Gminy Łęki Szlacheckie z dnia 23.11.2026 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562379": {
       "channel": "Dąbrowice",
@@ -92082,7 +93915,7 @@
     },
     "562414": {
       "channel": "Krokowa",
-      "checked_ts": 1796815221.8939,
+      "checked_ts": 1797544992.9921393,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562414",
@@ -92091,7 +93924,7 @@
       "published": "2026-01-01",
       "title": "XLI Sesja Rady Gminy Krokowa IX kadencji",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562415": {
       "channel": "Szczecinek Gmina",
@@ -92121,7 +93954,7 @@
     },
     "562417": {
       "channel": "Lębork",
-      "checked_ts": 1796871542.6571977,
+      "checked_ts": 1797545142.0018897,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562417",
@@ -92130,7 +93963,7 @@
       "published": "2026-11-26",
       "title": "XXVIII Sesja Rady Miejskiej w Lęborku, kadencja 2024 - 2029 (26.11.2026 r.)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562418": {
       "channel": "Szczecinek Gmina",
@@ -92160,7 +93993,7 @@
     },
     "562421": {
       "channel": "Kutno Gmina",
-      "checked_ts": 1796815293.3462799,
+      "checked_ts": 1797545062.451349,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562421",
@@ -92169,7 +94002,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr 36 Rady Gminy Kutno",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562422": {
       "channel": "Zelów",
@@ -92368,7 +94201,7 @@
     },
     "562441": {
       "channel": "Łabiszyn",
-      "checked_ts": 1796871581.2906542,
+      "checked_ts": 1797545181.3903441,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562441",
@@ -92377,7 +94210,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562442": {
       "channel": "Puck Gmina",
@@ -92420,7 +94253,7 @@
     },
     "562449": {
       "channel": "Lewin Kłodzki",
-      "checked_ts": 1796815336.912942,
+      "checked_ts": 1797545106.550023,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562449",
@@ -92429,7 +94262,7 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-17"
     },
     "562450": {
       "channel": "Powiat Człuchowski",
@@ -92810,7 +94643,7 @@
     },
     "562507": {
       "channel": "Manowo",
-      "checked_ts": 1796871693.4245412,
+      "checked_ts": 1797545277.9964187,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562507",
@@ -92819,7 +94652,7 @@
       "published": "2026-12-04",
       "title": "XXVIII Sesja Rady Gminy Manowo, 2026-12-04, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     "562509": {
       "channel": "Cisna",
@@ -93069,7 +94902,7 @@
       "updated": "2026-12-12"
     }
   },
-  "last_run": "2026-12-17T13:04:48.110582+00:00",
+  "last_run": "2026-12-17T22:08:21.980551+00:00",
   "page_cursors": {
     "alfatv": 2,
     "banie": 8,
@@ -93109,7 +94942,7 @@
     "filmowepanoramysferycznezdrona": 2,
     "gminacisna": 8,
     "gminadrawsko": 2,
-    "gminakutno": 8,
+    "gminakutno": 10,
     "gminamielno": 8,
     "gminaosiek": 8,
     "gminapiatek": 8,
@@ -93141,25 +94974,25 @@
     "kepice": 10,
     "kiernozia": 10,
     "kobylanka": 2,
-    "kocierzew": 8,
+    "kocierzew": 10,
     "kolobrzeg": 2,
-    "kosciolypomorzazachodniego": 8,
+    "kosciolypomorzazachodniego": 2,
     "koszalin": 2,
-    "krokowa": 8,
-    "krzynowloga": 8,
+    "krokowa": 10,
+    "krzynowloga": 10,
     "kujawsko-pomorskie": 2,
     "kuzniaraciborska": 2,
-    "labiszyn": 8,
-    "lanieta": 8,
+    "labiszyn": 10,
+    "lanieta": 2,
     "lasy": 2,
     "leba": 2,
-    "lebork": 8,
-    "lekiszlacheckie": 7,
-    "lewinklodzki": 6,
+    "lebork": 10,
+    "lekiszlacheckie": 9,
+    "lewinklodzki": 8,
     "lipiany": 2,
     "lodz": 2,
     "lodzkiwschodni": 8,
-    "manowo": 8,
+    "manowo": 9,
     "marianowo": 8,
     "maszewo": 8,
     "miastko": 7,
