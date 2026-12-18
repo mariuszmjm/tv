@@ -1,5 +1,5 @@
 {
-  "cursor": 95,
+  "cursor": 113,
   "items": {
     "119232": {
       "channel": "Złocieniec",
@@ -94,7 +94,7 @@
     },
     "13258": {
       "channel": "Nowogard",
-      "checked_ts": 1796942588.600356,
+      "checked_ts": 1797597800.8665807,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13258",
@@ -103,20 +103,20 @@
       "published": "2009-01-01",
       "title": "Cela śmierci",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13260": {
-      "channel": "Trzebiatów",
-      "checked_ts": 1797257064.3887582,
+      "channel": "Mrzeżyno",
+      "checked_ts": 1797597674.8461976,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13260",
       "media": "",
-      "page": "https://trzebiatow.tv-polska.eu/film/13260-hydroplany",
+      "page": "https://mrzezyno.tv-polska.eu/film/13260-hydroplany",
       "published": "2009-01-01",
       "title": "Hydroplany",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-18"
     },
     "13261": {
       "channel": "Świnoujście",
@@ -224,7 +224,7 @@
     },
     "13273": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001315.4201267,
+      "checked_ts": 1797597899.2642186,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13273",
@@ -233,7 +233,20 @@
       "published": "2009-01-01",
       "title": "Pełczyce",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
+    },
+    "13274": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597708.4498909,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "13274",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/13274-przerwany-lot",
+      "published": "2008-01-01",
+      "title": "Przerwany lot",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "13277": {
       "channel": "Powiat Goleniowski",
@@ -275,17 +288,17 @@
       "updated": "2026-12-12"
     },
     "13283": {
-      "channel": "Trzebiatów",
-      "checked_ts": 1797257063.1641176,
+      "channel": "Mrzeżyno",
+      "checked_ts": 1797597673.6457539,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13283",
       "media": "",
-      "page": "https://trzebiatow.tv-polska.eu/film/13283-zaslubiny-z-morzem",
+      "page": "https://mrzezyno.tv-polska.eu/film/13283-zaslubiny-z-morzem",
       "published": "2009-01-01",
       "title": "Zaślubiny z morzem",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-18"
     },
     "13284": {
       "channel": "Trzcińsko-Zdrój",
@@ -379,21 +392,21 @@
       "updated": "2026-12-12"
     },
     "13303": {
-      "channel": "Trzebiatów",
-      "checked_ts": 1797257061.965785,
+      "channel": "Mrzeżyno",
+      "checked_ts": 1797597671.245034,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13303",
       "media": "",
-      "page": "https://trzebiatow.tv-polska.eu/film/13303-mrzezyno",
+      "page": "https://mrzezyno.tv-polska.eu/film/13303-mrzezyno",
       "published": "2009-01-01",
       "title": "Mrzeżyno",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-18"
     },
     "13305": {
       "channel": "Nowogard",
-      "checked_ts": 1796942587.404666,
+      "checked_ts": 1797597799.6593666,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13305",
@@ -402,7 +415,7 @@
       "published": "2009-01-01",
       "title": "Nowogard",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13308": {
       "channel": "ZWIK Szczecin",
@@ -444,17 +457,17 @@
       "updated": "2026-12-14"
     },
     "13322": {
-      "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815219.2840636,
+      "channel": "Police",
+      "checked_ts": 1797597956.8707383,
       "date_source": "brak daty",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13322",
       "media": "",
-      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/13322-klasztor-w-jasienicy",
+      "page": "https://police.tv-polska.eu/film/13322-klasztor-w-jasienicy",
       "published": "",
       "title": "Klasztor w Jasienicy",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-18"
     },
     "13323": {
       "channel": "Powiat Kamieński",
@@ -991,7 +1004,7 @@
     },
     "13377": {
       "channel": "Nowogard",
-      "checked_ts": 1796942586.1988053,
+      "checked_ts": 1797597798.4577217,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13377",
@@ -1000,7 +1013,7 @@
       "published": "1992-01-01",
       "title": "Ziemia Nowogardzka - 1992r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13378": {
       "channel": "Złocieniec",
@@ -1147,7 +1160,7 @@
     },
     "13392": {
       "channel": "Police",
-      "checked_ts": 1797001398.3281448,
+      "checked_ts": 1797597964.0904765,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13392",
@@ -1156,7 +1169,7 @@
       "published": "1999-01-01",
       "title": "Gmina Police - 1999r.",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "13394": {
       "channel": "Pyrzyce",
@@ -1173,7 +1186,7 @@
     },
     "13395": {
       "channel": "Piła",
-      "checked_ts": 1797001380.3396199,
+      "checked_ts": 1797597946.0687513,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13395",
@@ -1182,7 +1195,7 @@
       "published": "1993-01-01",
       "title": "Piła i okolice - 1993r.",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "13396": {
       "channel": "Powiat Stargardzki",
@@ -1199,7 +1212,7 @@
     },
     "13397": {
       "channel": "Piła",
-      "checked_ts": 1797001379.1287305,
+      "checked_ts": 1797597944.869184,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13397",
@@ -1208,7 +1221,7 @@
       "published": "1994-01-01",
       "title": "Pilskie - filmowa panorama biznesu - 1994r.",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "13398": {
       "channel": "Kępice",
@@ -1277,7 +1290,7 @@
     },
     "13403": {
       "channel": "Police",
-      "checked_ts": 1797001393.5236862,
+      "checked_ts": 1797597959.274614,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13403",
@@ -1286,7 +1299,7 @@
       "published": "2008-01-01",
       "title": "Trzebież",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "13406": {
       "channel": "Powiat Stargardzki",
@@ -1316,7 +1329,7 @@
     },
     "13409": {
       "channel": "Police",
-      "checked_ts": 1797001397.1268802,
+      "checked_ts": 1797597962.8715088,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13409",
@@ -1325,7 +1338,7 @@
       "published": "1993-01-01",
       "title": "Police - 1993r.",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "13411": {
       "channel": "Powiat Stargardzki",
@@ -1355,7 +1368,7 @@
     },
     "13416": {
       "channel": "Połczyn Zdrój",
-      "checked_ts": 1797001453.5310872,
+      "checked_ts": 1797598016.8752391,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13416",
@@ -1364,7 +1377,7 @@
       "published": "1994-01-01",
       "title": "Połczyn - Zdrój - Cztery pory roku - 1994r.",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "13420": {
       "channel": "Słupsk",
@@ -1407,7 +1420,7 @@
     },
     "13436": {
       "channel": "Połczyn Zdrój",
-      "checked_ts": 1797001452.3314962,
+      "checked_ts": 1797598015.673504,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13436",
@@ -1416,7 +1429,7 @@
       "published": "2001-01-01",
       "title": "Darz Bór Połczyn Zdrój - 2001r.",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "13438": {
       "channel": "Przelewice",
@@ -1459,7 +1472,7 @@
     },
     "13443": {
       "channel": "Police",
-      "checked_ts": 1797001395.9267495,
+      "checked_ts": 1797597961.6747804,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13443",
@@ -1468,7 +1481,7 @@
       "published": "1999-01-01",
       "title": "Zakłady Chemiczne Police -  XXX-lecie",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "13444": {
       "channel": "Trzcianka",
@@ -1770,17 +1783,17 @@
       "updated": "2026-12-17"
     },
     "13487": {
-      "channel": "Trzebiatów",
-      "checked_ts": 1797257057.1647933,
+      "channel": "Mrzeżyno",
+      "checked_ts": 1797597668.8486197,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13487",
       "media": "",
-      "page": "https://trzebiatow.tv-polska.eu/film/13487-swieto-latawcow-w-mrzezynie",
+      "page": "https://mrzezyno.tv-polska.eu/film/13487-swieto-latawcow-w-mrzezynie",
       "published": "2002-01-01",
       "title": "Święto latawców w Mrzeżynie",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-18"
     },
     "13490": {
       "channel": "Stargard",
@@ -1797,7 +1810,7 @@
     },
     "13491": {
       "channel": "Nowogard",
-      "checked_ts": 1796942584.9981475,
+      "checked_ts": 1797597797.2714746,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13491",
@@ -1806,7 +1819,7 @@
       "published": "2000-01-01",
       "title": "PRD Nowogard",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13498": {
       "channel": "Świnoujście",
@@ -1992,7 +2005,7 @@
     },
     "13527": {
       "channel": "Nowogard",
-      "checked_ts": 1796942583.7979963,
+      "checked_ts": 1797597796.0579433,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13527",
@@ -2001,11 +2014,11 @@
       "published": "2010-01-01",
       "title": "Rozdanie nagród  - EKOFILM 2010",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13528": {
       "channel": "Na Rzecz Wybrzeża",
-      "checked_ts": 1796942499.7878287,
+      "checked_ts": 1797597712.0493996,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13528",
@@ -2014,7 +2027,7 @@
       "published": "2010-01-01",
       "title": "Szczęśliwe krowy",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13529": {
       "channel": "Słupsk",
@@ -2044,7 +2057,7 @@
     },
     "13538": {
       "channel": "Nowogard",
-      "checked_ts": 1796942581.3985724,
+      "checked_ts": 1797597793.6570396,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13538",
@@ -2053,11 +2066,11 @@
       "published": "2010-01-01",
       "title": "Sarni las",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13539": {
       "channel": "Nowogard",
-      "checked_ts": 1796942580.196363,
+      "checked_ts": 1797597792.4577436,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13539",
@@ -2066,11 +2079,11 @@
       "published": "2010-01-01",
       "title": "Stary Nowogard",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13548": {
       "channel": "Nowogard",
-      "checked_ts": 1796942578.9995835,
+      "checked_ts": 1797597791.2568972,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13548",
@@ -2079,11 +2092,11 @@
       "published": "2010-01-01",
       "title": "Zaproszenie do Nowogardu",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13549": {
       "channel": "Nowogard",
-      "checked_ts": 1796942574.1988556,
+      "checked_ts": 1797597786.4579859,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13549",
@@ -2092,7 +2105,7 @@
       "published": "2010-01-01",
       "title": "Nowogard - Inwestycje i Rozwój 2006 - 2010",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13551": {
       "channel": "Choszczno",
@@ -2408,7 +2421,7 @@
     },
     "13597": {
       "channel": "Na Rzecz Wybrzeża",
-      "checked_ts": 1796942502.2068493,
+      "checked_ts": 1797597714.4517145,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13597",
@@ -2417,7 +2430,7 @@
       "published": "2012-01-01",
       "title": "Cicha noc",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13600": {
       "channel": "Trzebiatów",
@@ -2460,7 +2473,7 @@
     },
     "13606": {
       "channel": "Na Rzecz Wybrzeża",
-      "checked_ts": 1796942500.9866438,
+      "checked_ts": 1797597713.2472963,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13606",
@@ -2469,7 +2482,7 @@
       "published": "2012-01-01",
       "title": "Dzikie konie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13609": {
       "channel": "Powiat Goleniowski",
@@ -2601,6 +2614,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "13629": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597782.8613374,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "13629",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/13629-iv-targi-ekonomii-spolecznej",
+      "published": "2012-01-01",
+      "title": "IV Targi Ekonomii Społecznej",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "13630": {
       "channel": "Suchań",
       "checked_ts": 1797256844.7014287,
@@ -2640,6 +2666,19 @@
       "tourism": false,
       "updated": "2026-12-15"
     },
+    "13638": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597781.6593692,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "13638",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/13638-muzyka-znad-zalewu",
+      "published": "2012-01-01",
+      "title": "Muzyka znad zalewu",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "13639": {
       "channel": "Resko",
       "checked_ts": 1797136023.1319225,
@@ -2653,6 +2692,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "13640": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597780.4575706,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "13640",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/13640-zlote-warpno",
+      "published": "2012-01-01",
+      "title": "Złote Warpno",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "13641": {
       "channel": "Sieja",
       "checked_ts": 1797197468.2596953,
@@ -2665,6 +2717,32 @@
       "title": "Nieco na północ od Stargardu",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "13643": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597779.2725546,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "13643",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/13643-i-festiwal-chorow-i-zespolow-wokalnych-uniwersytetu-trzeciego-wieku",
+      "published": "2012-01-01",
+      "title": "I Festiwal Chórów i Zespołów Wokalnych Uniwersytetu Trzeciego Wieku",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "13644": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597778.06,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "13644",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/13644-hardfire",
+      "published": "2012-01-01",
+      "title": "Hardfire",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "13650": {
       "channel": "Zapiski Łazęgi",
@@ -2926,6 +3004,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "13687": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597776.8601916,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "13687",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/13687-miedzynarodowy-festiwal-muzyczny",
+      "published": "2013-01-01",
+      "title": "Międzynarodowy Festiwal Muzyczny",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "13688": {
       "channel": "Sieja",
       "checked_ts": 1797197459.860545,
@@ -3006,7 +3097,7 @@
     },
     "13694": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942542.9943886,
+      "checked_ts": 1797597754.05463,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13694",
@@ -3015,7 +3106,7 @@
       "published": "2013-01-01",
       "title": "750 lat Nowego Warpna",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "13697": {
       "channel": "Sieja",
@@ -3109,17 +3200,17 @@
       "updated": "2026-12-09"
     },
     "143371": {
-      "channel": "Kościoły Pomorza Zachodniego",
-      "checked_ts": 1796815207.2849352,
+      "channel": "Nowogard",
+      "checked_ts": 1797597785.2587473,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "143371",
       "media": "",
-      "page": "https://kosciolypomorzazachodniego.tv-polska.eu/film/143371-kosciol-pw--wniebowziecia-najswietszej-maryji-panny-w-nowogardzie",
+      "page": "https://nowogard.tv-polska.eu/film/143371-kosciol-pw--wniebowziecia-najswietszej-maryji-panny-w-nowogardzie",
       "published": "2000-01-01",
       "title": "Kościół pw. Wniebowzięcia Najświętszej Maryji Panny w Nowogardzie",
       "tourism": false,
-      "updated": "2026-12-09"
+      "updated": "2026-12-18"
     },
     "143379": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -3799,7 +3890,7 @@
     },
     "19605": {
       "channel": "Pojezierze Drawskie",
-      "checked_ts": 1797001387.5265274,
+      "checked_ts": 1797597952.0674644,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "19605",
@@ -3808,11 +3899,11 @@
       "published": "2010-01-01",
       "title": "Jan Rudy",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "19606": {
       "channel": "Pojezierze Drawskie",
-      "checked_ts": 1797001386.3228085,
+      "checked_ts": 1797597950.8698335,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "19606",
@@ -3821,7 +3912,7 @@
       "published": "2010-01-01",
       "title": "Waldemar Włodarczyk",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "19607": {
       "channel": "Powiat Stargardzki",
@@ -3864,7 +3955,7 @@
     },
     "19613": {
       "channel": "Nowogard",
-      "checked_ts": 1796942577.7991438,
+      "checked_ts": 1797597790.0591428,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19613",
@@ -3873,11 +3964,11 @@
       "published": "2010-01-01",
       "title": "Agnieszka Biegańska - Sawicka",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "19614": {
       "channel": "Nowogard",
-      "checked_ts": 1796942576.598158,
+      "checked_ts": 1797597788.8558817,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19614",
@@ -3886,11 +3977,11 @@
       "published": "2010-01-01",
       "title": "Kazimierz Ziemba",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "19615": {
       "channel": "Nowogard",
-      "checked_ts": 1796942575.3990529,
+      "checked_ts": 1797597787.659851,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19615",
@@ -3899,7 +3990,7 @@
       "published": "2010-01-01",
       "title": "Tadeusz Kubica",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "19616": {
       "channel": "Powiat Goleniowski",
@@ -3929,7 +4020,7 @@
     },
     "19620": {
       "channel": "Na Rzecz Wybrzeża",
-      "checked_ts": 1796942498.5859914,
+      "checked_ts": 1797597710.8504362,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "19620",
@@ -3938,11 +4029,11 @@
       "published": "2013-01-01",
       "title": "Krowy",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "19622": {
       "channel": "Police",
-      "checked_ts": 1797001392.325138,
+      "checked_ts": 1797597958.0687199,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19622",
@@ -3951,7 +4042,7 @@
       "published": "2013-01-01",
       "title": "Wyspa Chełminek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "19625": {
       "channel": "Trzcińsko-Zdrój",
@@ -4019,21 +4110,99 @@
       "updated": "2026-12-15"
     },
     "20894": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1796542334.4047472,
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597774.4587724,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "20894",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/20894-klify--plaze--trzcinowiska",
+      "page": "https://nowewarpno.tv-polska.eu/film/20894-klify--plaze--trzcinowiska",
       "published": "2014-01-01",
       "title": "Klify, plaże, trzcinowiska",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-18"
+    },
+    "210105": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597773.2569318,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "210105",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/210105-miasto-galeria---wystawa-sztuki-i-rzemiosla-artystycznego",
+      "published": "2014-01-01",
+      "title": "Miasto Galeria - wystawa sztuki i rzemiosła artystycznego",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "210136": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597772.0705597,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "210136",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/210136-gmina-na-szostke-",
+      "published": "2014-01-01",
+      "title": "Gmina na szóstkę!",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "212543": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597770.8548527,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "212543",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/212543-nowe-warpno-w-obiektywie-2014",
+      "published": "2014-01-01",
+      "title": "Nowe Warpno w obiektywie 2014",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "212561": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597769.6584792,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "212561",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/212561-nowe-warpno-w-obiektywie-2013",
+      "published": "2013-01-01",
+      "title": "Nowe Warpno w obiektywie 2013",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "213205": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597768.4571364,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "213205",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/213205-powiatowe-obchody-dnia-strazaka-",
+      "published": "2014-01-01",
+      "title": "Powiatowe Obchody Dnia Strażaka",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "213823": {
+      "channel": "Nowe Warpno",
+      "checked_ts": 1797597767.2581265,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "213823",
+      "media": "",
+      "page": "https://nowewarpno.tv-polska.eu/film/213823-nowe-warpno-w-obiektywie-2012",
+      "published": "2012-01-01",
+      "title": "Nowe Warpno w obiektywie 2012",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "213835": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942544.1959066,
+      "checked_ts": 1797597755.2566378,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "213835",
@@ -4042,7 +4211,7 @@
       "published": "2013-01-01",
       "title": "Obchody nadania praw miejskich dla Nowego Warpna",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "216871": {
       "channel": "Powiat Kamieński",
@@ -4512,6 +4681,19 @@
       "tourism": false,
       "updated": "2026-12-15"
     },
+    "303118": {
+      "channel": "Polska z drona",
+      "checked_ts": 1797597978.5243037,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "303118",
+      "media": "",
+      "page": "https://polskazdrona.tv-polska.eu/film/303118-wrzesniowe-ustronie-morskie-z-drona-z-komentarzem-lektorskim",
+      "published": "2017-01-01",
+      "title": "Wrześniowe Ustronie Morskie z drona z komentarzem lektorskim",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "304954": {
       "channel": "Szczecin z drona",
       "checked_ts": 1797256902.4935675,
@@ -4552,17 +4734,17 @@
       "updated": "2026-12-14"
     },
     "312151": {
-      "channel": "Szczecin",
-      "checked_ts": 1797256895.302772,
+      "channel": "Polska z drona",
+      "checked_ts": 1797597976.215552,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "312151",
       "media": "",
-      "page": "https://szczecin.tv-polska.eu/film/312151-wszystkich-swietych-na-cmentarzu-centralnym-w-szczecinie-z-drona",
+      "page": "https://polskazdrona.tv-polska.eu/film/312151-wszystkich-swietych-na-cmentarzu-centralnym-w-szczecinie-z-drona",
       "published": "2017-01-01",
       "title": "Wszystkich Świętych na Cmentarzu Centralnym w Szczecinie z drona",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-18"
     },
     "31911": {
       "channel": "Kuźnia Raciborska",
@@ -4605,7 +4787,7 @@
     },
     "338159": {
       "channel": "Polska z drona",
-      "checked_ts": 1797001405.697774,
+      "checked_ts": 1797597970.2342246,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "338159",
@@ -4614,7 +4796,7 @@
       "published": "2018-01-01",
       "title": "Zimowy Szczecin z drona 2018",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "343227": {
       "channel": "Szczecin z drona",
@@ -4709,7 +4891,7 @@
     },
     "377110": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942541.891974,
+      "checked_ts": 1797597752.9568272,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "377110",
@@ -4718,7 +4900,7 @@
       "published": "2017-01-01",
       "title": "Nowe Warpno z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "384243": {
       "channel": "Międzyzdroje",
@@ -4968,30 +5150,108 @@
       "updated": "2026-12-14"
     },
     "418555": {
-      "channel": "Pomorskie z drona",
-      "checked_ts": 1797001484.7366536,
+      "channel": "Polska z drona",
+      "checked_ts": 1797597977.2831452,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "04 Pomorskie i Żuławy",
+      "group": "12 Kanały tematyczne i inne",
       "id": "418555",
       "media": "",
-      "page": "https://pomorskiezdrona.tv-polska.eu/film/418555-zalew-i-mierzeja-wislana",
+      "page": "https://polskazdrona.tv-polska.eu/film/418555-zalew-i-mierzeja-wislana",
       "published": "2017-01-01",
       "title": "Zalew i Mierzeja Wiślana",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
+    },
+    "420806": {
+      "channel": "Polska z drona",
+      "checked_ts": 1797597990.522621,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "420806",
+      "media": "",
+      "page": "https://polskazdrona.tv-polska.eu/film/420806-gmina-warnice-z-drona---kleby",
+      "published": "2017-01-01",
+      "title": "Gmina Warnice z drona - Kłęby",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "420807": {
+      "channel": "Polska z drona",
+      "checked_ts": 1797597989.3262,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "420807",
+      "media": "",
+      "page": "https://polskazdrona.tv-polska.eu/film/420807-gmina-warnice-z-drona---obryta",
+      "published": "2017-01-01",
+      "title": "Gmina Warnice z drona - Obryta",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "420809": {
+      "channel": "Polska z drona",
+      "checked_ts": 1797597988.1199727,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "420809",
+      "media": "",
+      "page": "https://polskazdrona.tv-polska.eu/film/420809-gmina-warnice-z-drona---stary-przylep",
+      "published": "2017-01-01",
+      "title": "Gmina Warnice z drona - Stary Przylep",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "420810": {
+      "channel": "Polska z drona",
+      "checked_ts": 1797597986.919381,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "420810",
+      "media": "",
+      "page": "https://polskazdrona.tv-polska.eu/film/420810-solectwo-warnice-z-drona",
+      "published": "2017-01-01",
+      "title": "Sołectwo Warnice z drona",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "420811": {
+      "channel": "Polska z drona",
+      "checked_ts": 1797597985.7411332,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "420811",
+      "media": "",
+      "page": "https://polskazdrona.tv-polska.eu/film/420811-gmina-warnice-z-drona---wierzbno",
+      "published": "2017-01-01",
+      "title": "Gmina Warnice z drona - Wierzbno",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "420812": {
-      "channel": "Warnice",
-      "checked_ts": 1797257077.618103,
+      "channel": "Polska z drona",
+      "checked_ts": 1797597984.5201616,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "420812",
       "media": "",
-      "page": "https://warnice.tv-polska.eu/film/420812-gmina-warnice-z-drona---zaborsko",
+      "page": "https://polskazdrona.tv-polska.eu/film/420812-gmina-warnice-z-drona---zaborsko",
       "published": "2017-01-01",
       "title": "Gmina Warnice z drona - Zaborsko",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-18"
+    },
+    "421382": {
+      "channel": "Polska z drona",
+      "checked_ts": 1797597983.2806764,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "421382",
+      "media": "",
+      "page": "https://polskazdrona.tv-polska.eu/film/421382-zwiastun--pomorze-zachodnie-z-drona-",
+      "published": "2017-01-01",
+      "title": "Zwiastun \"Pomorze Zachodnie z drona\"",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "422719": {
       "channel": "Cewice",
@@ -5031,6 +5291,19 @@
       "title": "Dzień Kobiet w Domu Kultury w Maszewie Lęborskim 2017 r.",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "423121": {
+      "channel": "Polska z drona",
+      "checked_ts": 1797597980.8813665,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "423121",
+      "media": "",
+      "page": "https://polskazdrona.tv-polska.eu/film/423121-wolin-z-drona-z-komentarzem-lektorskim",
+      "published": "2017-01-01",
+      "title": "Wolin z drona z komentarzem lektorskim",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "424422": {
       "channel": "Drawno",
@@ -5697,7 +5970,7 @@
     },
     "433534": {
       "channel": "Polska z drona",
-      "checked_ts": 1797001409.1347666,
+      "checked_ts": 1797597973.6801393,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "433534",
@@ -5706,11 +5979,11 @@
       "published": "2017-01-01",
       "title": "Suchań z drona",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "433546": {
       "channel": "Polska z drona",
-      "checked_ts": 1797001407.9347398,
+      "checked_ts": 1797597972.4806995,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "433546",
@@ -5719,11 +5992,11 @@
       "published": "2017-01-01",
       "title": "Dobrzany z drona",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "434416": {
       "channel": "Polska z drona",
-      "checked_ts": 1797001406.84005,
+      "checked_ts": 1797597971.3746686,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "434416",
@@ -5732,7 +6005,7 @@
       "published": "2018-01-01",
       "title": "Zalew Szczeciński z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "438579": {
       "channel": "alfaTV",
@@ -6384,6 +6657,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "454439": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597922.0667243,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "454439",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/454439-i-sesja-rady-miejskiej-w-pelczycach",
+      "published": "2018-01-01",
+      "title": "I Sesja Rady Miejskiej w Pełczycach",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "454473": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796942571.818037,
@@ -6448,6 +6734,45 @@
       "title": "II Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "455095": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597864.4626396,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "455095",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/455095-i-sesja-rady-gminy-osiek",
+      "published": "2018-01-01",
+      "title": "I Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "455097": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597863.2604802,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "455097",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/455097-ii-sesja-rady-gminy-osiek",
+      "published": "2018-01-01",
+      "title": "II Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "455199": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597919.6657073,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "455199",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/455199-ii-sesja-rady-miejskiej-w-pelczycach",
+      "published": "2018-01-01",
+      "title": "II Sesja Rady Miejskiej w Pełczycach",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "455212": {
       "channel": "Cewice",
@@ -6552,6 +6877,19 @@
       "title": "Sesja III Rady Miejskiej w Choszcznie",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "456128": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597918.4641006,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "456128",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/456128-iii-sesja-rady-miejskiej-w-pelczycach",
+      "published": "2018-01-01",
+      "title": "III Sesja Rady Miejskiej w Pełczycach",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "456371": {
       "channel": "Kiernozia",
@@ -6749,17 +7087,17 @@
       "updated": "2026-12-16"
     },
     "460676": {
-      "channel": "Trzebiatów",
-      "checked_ts": 1797257053.5641716,
+      "channel": "Mrzeżyno",
+      "checked_ts": 1797597672.4480834,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "460676",
       "media": "",
-      "page": "https://trzebiatow.tv-polska.eu/film/460676-ulani-na-plan-",
+      "page": "https://mrzezyno.tv-polska.eu/film/460676-ulani-na-plan-",
       "published": "1995-01-01",
       "title": "Ułani na plan!",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-18"
     },
     "460763": {
       "channel": "Trzebiatów",
@@ -6789,7 +7127,7 @@
     },
     "461105": {
       "channel": "Police",
-      "checked_ts": 1797001394.7277005,
+      "checked_ts": 1797597960.4800105,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "461105",
@@ -6798,7 +7136,7 @@
       "published": "1996-01-01",
       "title": "Grecy z Polic",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "461227": {
       "channel": "Agrofirma Witkowo",
@@ -6826,6 +7164,19 @@
       "tourism": false,
       "updated": "2026-12-15"
     },
+    "461813": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597917.2813463,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "461813",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/461813-iv-sesja-rady-miejskiej-w-pelczycach",
+      "published": "2019-01-01",
+      "title": "IV Sesja Rady Miejskiej w Pełczycach",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "462135": {
       "channel": "Świnoujście",
       "checked_ts": 1797256962.354931,
@@ -6838,6 +7189,45 @@
       "title": "Morska Stocznia Remontowa w Świnoujściu. Spotkanie z Przew. NSZZ Solidarność Marianem Krzaklewskim 10.1991 r.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "462241": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597862.0622375,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "462241",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/462241-iii-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "III Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "462242": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597860.8596332,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "462242",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/462242-iv-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "IV Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "462243": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597859.6599538,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "462243",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/462243-v-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "462316": {
       "channel": "Łabiszyn",
@@ -6997,7 +7387,7 @@
     },
     "466287": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942539.3956368,
+      "checked_ts": 1797597751.672013,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "466287",
@@ -7006,7 +7396,7 @@
       "published": "2019-01-01",
       "title": "Koncert polsko-niemieckiego chóru w Kościele w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "466398": {
       "channel": "Czarna Dąbrowka",
@@ -7020,6 +7410,32 @@
       "title": "III Sesja Rady Gminy Czarna Dąbrówka",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "466426": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597858.4615197,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "466426",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/466426-v-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "466431": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597856.0597608,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "466431",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/466431-vii-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "VII Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "466455": {
       "channel": "Szczecin",
@@ -7059,6 +7475,19 @@
       "title": "Słupsk z drona",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "467921": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597916.0647583,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "467921",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/467921-v-sesja-rady-miejskiej-w-pelczycach",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Miejskiej w Pełczycach",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "467974": {
       "channel": "Czarna Dąbrowka",
@@ -7216,6 +7645,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "469218": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597854.8594265,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "469218",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/469218-viii-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "VIII Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "469655": {
       "channel": "Czarna Dąbrowka",
       "checked_ts": 1797454937.6155984,
@@ -7307,6 +7749,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "471225": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597853.6877058,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "471225",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/471225-ix-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "IX Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "471295": {
       "channel": "Powiat Żniński",
       "checked_ts": 1797068226.7441995,
@@ -7332,6 +7787,19 @@
       "title": "IX Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "471626": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597914.8647525,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "471626",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/471626-vi-sesja-rady-miejskiej-w-pelczycach",
+      "published": "2019-01-01",
+      "title": "VI Sesja Rady Miejskiej w Pełczycach",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "472677": {
       "channel": "Choszczno",
@@ -7384,6 +7852,32 @@
       "title": "VIII sesja Rady Powiatu w Żninie - 23.09.2019r.",
       "tourism": false,
       "updated": "2026-12-12"
+    },
+    "474307": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597913.6654258,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "474307",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/474307-vii-sesja-rady-miejskiej-w-pelczycach",
+      "published": "2019-01-01",
+      "title": "VII Sesja Rady Miejskiej w Pełczycach",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "474332": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597852.4589937,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "474332",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/474332-x-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "X Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "474432": {
       "channel": "Kiernozia",
@@ -7463,6 +7957,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "476479": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597912.463229,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "476479",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/476479-viii-sesja-rady-miejskiej-w-pelczycach",
+      "published": "2019-01-01",
+      "title": "VIII Sesja Rady Miejskiej w Pełczycach",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "476541": {
       "channel": "Choszczno",
       "checked_ts": 1795909334.4839156,
@@ -7527,6 +8034,19 @@
       "title": "VIII Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "477891": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597851.2614155,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "477891",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/477891-xi-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "XI Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "477993": {
       "channel": "Rymań",
@@ -7697,6 +8217,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "480009": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597850.059011,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "480009",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/480009-xii-sesja-rady-gminy-osiek",
+      "published": "2019-01-01",
+      "title": "XII Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "480066": {
       "channel": "Karnice",
       "checked_ts": 1797512616.8336904,
@@ -7722,6 +8255,19 @@
       "title": "X Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "480250": {
+      "channel": "Pełczyce",
+      "checked_ts": 1797597911.267873,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "480250",
+      "media": "",
+      "page": "https://pelczyce.tv-polska.eu/film/480250-ix-sesja-rady-miejskiej",
+      "published": "2019-01-01",
+      "title": "IX Sesja Rady Miejskiej",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "480272": {
       "channel": "Powiat Żniński",
@@ -7866,6 +8412,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "481945": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597848.8613455,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "481945",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/481945-xiii-sesja-rady-gminy-osiek",
+      "published": "2020-01-01",
+      "title": "XIII Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "482172": {
       "channel": "Siekierczyn",
       "checked_ts": 1797197509.0666926,
@@ -7982,6 +8541,19 @@
       "title": "XV Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "483714": {
+      "channel": "Osiek Gmina",
+      "checked_ts": 1797597847.6591587,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "483714",
+      "media": "",
+      "page": "https://gminaosiek.tv-polska.eu/film/483714-xiv-sesja-rady-gminy-osiek",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Osiek",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "483760": {
       "channel": "Siekierczyn",
@@ -8253,6 +8825,19 @@
       "page": "https://maszewo.tv-polska.eu/film/488233-xix-nadzwyczajna-sesja-rady-miejskiej-w-maszewie-30-kwiatnia-2020-rok",
       "published": "2020-01-01",
       "title": "XIX Nadzwyczajna Sesja Rady Miejskiej w Maszewie 30 kwiatnia 2020 rok",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "488536": {
+      "channel": "Osina",
+      "checked_ts": 1797597896.8648705,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "488536",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/488536-xii-sesja-rady-gminy-osina",
+      "published": "2020-01-01",
+      "title": "XII Sesja Rady Gminy Osina",
       "tourism": false,
       "updated": "2026-12-18"
     },
@@ -8528,6 +9113,19 @@
       "title": "XIX sesja Rady Gminy Siekierczyn VIII kadencji",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "491547": {
+      "channel": "Osina",
+      "checked_ts": 1797597895.6687522,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "491547",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/491547-xiii-sesja-rady-gminy-osina",
+      "published": "2020-01-01",
+      "title": "XIII Sesja Rady Gminy Osina",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "491550": {
       "channel": "Maszewo",
@@ -9088,6 +9686,32 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "496024": {
+      "channel": "Osina",
+      "checked_ts": 1797597894.4665143,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496024",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/496024-xiv-sesja-rady-gminy-osina-cz-1",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Osina Cz.1",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "496028": {
+      "channel": "Osina",
+      "checked_ts": 1797597893.264519,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496028",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/496028-xiv-sesja-rady-gminy-osina-cz-2",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Osina Cz.2",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "496039": {
       "channel": "Połajewo",
       "checked_ts": 1797001447.5347779,
@@ -9100,6 +9724,45 @@
       "title": "Sesja XIII Rady Gminy w Połajewie",
       "tourism": false,
       "updated": "2026-12-11"
+    },
+    "496122": {
+      "channel": "Osina",
+      "checked_ts": 1797597892.0826874,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496122",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/496122-xiv-sesja-rady-gminy-osina-cz-3",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Osina Cz.3",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "496123": {
+      "channel": "Osina",
+      "checked_ts": 1797597890.8648965,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496123",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/496123-xiv-sesja-rady-gminy-osina-cz-4",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Osina Cz.4",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "496125": {
+      "channel": "Osina",
+      "checked_ts": 1797597889.6652544,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496125",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/496125-xiv-sesja-rady-gminy-osina-cz-5",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Osina Cz.5",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "496182": {
       "channel": "Czarna Dąbrowka",
@@ -9256,6 +9919,32 @@
       "title": "XVIII Sesja VIII Kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "497655": {
+      "channel": "Osina",
+      "checked_ts": 1797597888.4641051,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "497655",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/497655-xv-sesja-rady-gminy-osina-cz-1",
+      "published": "2020-01-01",
+      "title": "XV Sesja Rady Gminy Osina Cz.1",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "497656": {
+      "channel": "Osina",
+      "checked_ts": 1797597886.0643625,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "497656",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/497656-xv-sesja-rady-gminy-osina-cz-2",
+      "published": "2020-01-01",
+      "title": "XV Sesja Rady Gminy Osina Cz.2",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "497690": {
       "channel": "Powiat Żniński",
@@ -10219,6 +10908,32 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "501132": {
+      "channel": "Osina",
+      "checked_ts": 1797597884.867981,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "501132",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/501132-xvi-sesja-rady-gminy-osina-cz-1",
+      "published": "2021-01-01",
+      "title": "XVI Sesja Rady Gminy Osina cz.1",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "501133": {
+      "channel": "Osina",
+      "checked_ts": 1797597883.663988,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "501133",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/501133-xvi-sesja-rady-gminy-osina-cz-2",
+      "published": "2021-01-01",
+      "title": "XVI Sesja Rady Gminy Osina cz.2",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "501154": {
       "channel": "Osiek Gmina",
       "checked_ts": 1797001272.1886983,
@@ -10556,6 +11271,58 @@
       "title": "XX Sesja Rady Gminy Banie",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "502927": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597707.250514,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "502927",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/502927-xxviii-sesja-rady-miejskiej-28-01-2021-cz-2",
+      "published": "2021-01-28",
+      "title": "XXVIII SESJA RADY MIEJSKIEJ 28.01.2021 cz.2",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "502932": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597706.0480142,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "502932",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/502932-xxviii-sesja-rady-miejskiej-28-01-2021-cz-1",
+      "published": "2021-01-28",
+      "title": "XXVIII SESJA RADY MIEJSKIEJ 28.01.2021 cz.1",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "502934": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597704.8471286,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "502934",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/502934-xxviii-sesja-rady-miejskiej-28-01-2021-cz-3",
+      "published": "2021-01-28",
+      "title": "XXVIII SESJA RADY MIEJSKIEJ 28.01.2021 cz.3",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "502935": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597703.6483555,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "502935",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/502935-xxviii-sesja-rady-miejskiej-28-01-2021-cz-4",
+      "published": "2021-01-28",
+      "title": "XXVIII SESJA RADY MIEJSKIEJ 28.01.2021 cz.4",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "502936": {
       "channel": "Czerwin",
@@ -11011,6 +11778,19 @@
       "title": "XXV Sesja Rady Gminy Manowo, 26.03.2021, godz. 9:00",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "504830": {
+      "channel": "Osina",
+      "checked_ts": 1797597882.4660735,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "504830",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/504830-xvii-sesja-rady-gminy-osina",
+      "published": "2021-01-01",
+      "title": "XVII Sesja Rady Gminy Osina",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "504857": {
       "channel": "Gniewino",
@@ -11740,6 +12520,32 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "506703": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597702.4575164,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506703",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/506703-xxxi-sesja-z-29-04-2021",
+      "published": "2021-04-29",
+      "title": "XXXI SESJA Z 29.04.2021",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "506704": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597701.2648387,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506704",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/506704-xxx-sesja-z-30-03-2021",
+      "published": "2021-03-30",
+      "title": "XXX SESJA Z 30.03.2021",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "506740": {
       "channel": "Manowo",
       "checked_ts": 1797545300.776639,
@@ -12286,6 +13092,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "508668": {
+      "channel": "Osina",
+      "checked_ts": 1797597881.2659595,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508668",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/508668-xviii-sesja-rady-gminy-osina",
+      "published": "2021-01-01",
+      "title": "XVIII Sesja Rady Gminy Osina",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "508724": {
       "channel": "Dolice",
       "checked_ts": 1797455190.839834,
@@ -12597,6 +13416,19 @@
       "title": "XV Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "509592": {
+      "channel": "Osina",
+      "checked_ts": 1797597880.0662491,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "509592",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/509592-xix-sesja-rady-gminy-osina",
+      "published": "2021-01-01",
+      "title": "XIX Sesja Rady Gminy Osina",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "509632": {
       "channel": "Bielice",
@@ -13105,18 +13937,44 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "511298": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597698.855043,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "511298",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/511298-xxxiii-sesja-z-17-06-2021-cz-1-",
+      "published": "2021-06-17",
+      "title": "XXXIII SESJA Z 17.06.2021 cz.1",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "511331": {
-      "channel": "Resko",
-      "checked_ts": 1797136006.3302789,
+      "channel": "Polska z drona",
+      "checked_ts": 1797597979.6796398,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "511331",
       "media": "",
-      "page": "https://resko.tv-polska.eu/film/511331-gmina-resko-z-drona-z-komentarzem-lektorskim",
+      "page": "https://polskazdrona.tv-polska.eu/film/511331-gmina-resko-z-drona-z-komentarzem-lektorskim",
       "published": "2017-01-01",
       "title": "Gmina Resko z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
+    },
+    "511544": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597697.64458,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "511544",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/511544-xxxiii-sesja-z-17-06-2021-cz-2",
+      "published": "2021-06-17",
+      "title": "XXXIII SESJA Z 17.06.2021 cz.2",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "511623": {
       "channel": "Dziwnów",
@@ -13326,6 +14184,58 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "512243": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597696.4552317,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "512243",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/512243-xxxiv-sesja-z-30-08-2021cz-1-",
+      "published": "2021-01-01",
+      "title": "XXXIV SESJA Z 30.08.2021CZ.1",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "512244": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597695.2523446,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "512244",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/512244-xxxiv-sesja-z-30-08-2021cz-2-",
+      "published": "2021-01-01",
+      "title": "XXXIV SESJA Z 30.08.2021CZ.2",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "512245": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597694.0543149,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "512245",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/512245-xxxiv-sesja-z-30-08-2021-cz-3-",
+      "published": "2021-08-30",
+      "title": "XXXIV SESJA Z 30.08.2021 CZ.3",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "512246": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597692.854873,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "512246",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/512246-xxxiv-sesja-z-30-08-2021-cz-4-",
+      "published": "2021-08-30",
+      "title": "XXXIV SESJA Z 30.08.2021 CZ.4",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "512263": {
       "channel": "Rewal",
       "checked_ts": 1797136061.550973,
@@ -13338,6 +14248,19 @@
       "title": "XLI Sesja Rady Gminy Rewal - 27.07.2021 r.",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "512315": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597691.660859,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "512315",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/512315-xxix-sesja-z-02-03-2021",
+      "published": "2021-03-02",
+      "title": "XXIX SESJA Z 02.03.2021",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "512397": {
       "channel": "Gorzkowice",
@@ -13562,7 +14485,7 @@
     },
     "513151": {
       "channel": "Piątek",
-      "checked_ts": 1797001376.6280942,
+      "checked_ts": 1797597941.2706668,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "513151",
@@ -13571,11 +14494,11 @@
       "published": "2021-01-01",
       "title": "Film promocyjny",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "513212": {
       "channel": "Piątek",
-      "checked_ts": 1797001349.024706,
+      "checked_ts": 1797597924.4672658,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "513212",
@@ -13584,7 +14507,7 @@
       "published": "2016-01-01",
       "title": "Las Witowski - Silne Błota",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "513240": {
       "channel": "Manowo",
@@ -13820,6 +14743,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "513575": {
+      "channel": "Osina",
+      "checked_ts": 1797597878.8635712,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "513575",
+      "media": "",
+      "page": "https://osina.tv-polska.eu/film/513575-xx-sesja-rady-gminy-osina",
+      "published": "2021-01-01",
+      "title": "XX Sesja Rady Gminy Osina",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "513595": {
       "channel": "Banie",
       "checked_ts": 1797409946.6875274,
@@ -13871,6 +14807,19 @@
       "title": "XXVII Sesja VIII Kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "513645": {
+      "channel": "Myślibórz",
+      "checked_ts": 1797597690.458678,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "513645",
+      "media": "",
+      "page": "https://mysliborz.tv-polska.eu/film/513645-xxxiii-sesja-z-17-06-2021-",
+      "published": "2021-06-17",
+      "title": "XXXIII SESJA Z 17.06.2021",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "513653": {
       "channel": "Myślibórz",
@@ -14498,7 +15447,7 @@
     },
     "514799": {
       "channel": "Osina",
-      "checked_ts": 1797001312.98994,
+      "checked_ts": 1797597877.6635206,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "514799",
@@ -14507,7 +15456,7 @@
       "published": "2021-01-01",
       "title": "XXI Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "514807": {
       "channel": "Czerwin",
@@ -14914,7 +15863,7 @@
     },
     "515912": {
       "channel": "Piątek",
-      "checked_ts": 1797001375.4322908,
+      "checked_ts": 1797597940.0914268,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "515912",
@@ -14923,7 +15872,7 @@
       "published": "2021-01-01",
       "title": "XXXIV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "515916": {
       "channel": "Dobra Gmina",
@@ -14950,6 +15899,19 @@
       "title": "2021-11-24: XXXVI Sesja Rady Miejskiej w Reczu",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "515925": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597749.255093,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "515925",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/515925-xxix-2021-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2021-01-01",
+      "title": "XXIX.2021 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "515934": {
       "channel": "Jastarnia",
@@ -15096,7 +16058,7 @@
     },
     "516089": {
       "channel": "Piątek",
-      "checked_ts": 1797001374.2284744,
+      "checked_ts": 1797597938.8695304,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "516089",
@@ -15105,7 +16067,7 @@
       "published": "2021-01-01",
       "title": "XXXV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "516093": {
       "channel": "Dziwnów",
@@ -15434,7 +16396,7 @@
     },
     "516661": {
       "channel": "Piątek",
-      "checked_ts": 1797001373.0288591,
+      "checked_ts": 1797597937.6789267,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "516661",
@@ -15443,7 +16405,7 @@
       "published": "2021-01-01",
       "title": "XXXVI sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "516760": {
       "channel": "Czerwin",
@@ -15611,6 +16573,19 @@
       "page": "https://miedzychod.tv-polska.eu/film/517070-xlvi-sesja-rady-miejskiej-miedzychodu---21-12-2021-r-",
       "published": "2021-12-21",
       "title": "XLVI SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 21.12.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "517076": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597748.0545716,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "517076",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/517076-xxx-2021-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2021-01-01",
+      "title": "XXX.2021 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
       "updated": "2026-12-18"
     },
@@ -15783,6 +16758,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "517333": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597746.8545566,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "517333",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/517333-xxxi-2021-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2021-01-01",
+      "title": "XXXI.2021 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "517347": {
       "channel": "Dolice",
       "checked_ts": 1797455183.640056,
@@ -15811,7 +16799,7 @@
     },
     "517356": {
       "channel": "Piątek",
-      "checked_ts": 1797001371.8287983,
+      "checked_ts": 1797597936.4698813,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "517356",
@@ -15820,7 +16808,7 @@
       "published": "2021-01-01",
       "title": "XXXVII sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "517361": {
       "channel": "Gniewoszów",
@@ -16901,6 +17889,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "519273": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597745.6523597,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "519273",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/519273-xxxii-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XXXII.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "519289": {
       "channel": "Recz",
       "checked_ts": 1797135990.7343407,
@@ -17303,6 +18304,19 @@
       "title": "XXXVIII sesja Rady Gminy Czerwin 04.03.2022",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "519764": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597744.454516,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "519764",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/519764-xxxiii-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XXXIII.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "519798": {
       "channel": "Widuchowa",
@@ -17730,6 +18744,19 @@
       "page": "https://miastolezajsk.tv-polska.eu/film/520775-xlvi-sesja-rady-miejskiej-w-lezajsku-28-03-2022",
       "published": "2022-03-28",
       "title": "XLVI Sesja Rady Miejskiej w Leżajsku 28.03.2022",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "520778": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597743.2549727,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "520778",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/520778-xxxiv-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XXXIV.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
       "updated": "2026-12-18"
     },
@@ -18357,6 +19384,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "521450": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597742.0529065,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "521450",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/521450-xxxv-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XXXV.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "521466": {
       "channel": "Kamień Krajeński",
       "checked_ts": 1797512549.4001908,
@@ -18489,7 +19529,7 @@
     },
     "521754": {
       "channel": "Polska z drona",
-      "checked_ts": 1797001403.2587662,
+      "checked_ts": 1797597968.9646733,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "521754",
@@ -18498,7 +19538,7 @@
       "published": "2016-01-01",
       "title": "Powiat Drawski - Gmina Czaplinek z drona",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "521755": {
       "channel": "Gniew",
@@ -18993,6 +20033,19 @@
       "title": "XXXVI Sesja Rady Gminy Warnice - 29.04.2022 r.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "522280": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597740.8581493,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "522280",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/522280-xxxvi-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XXXVI.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "522296": {
       "channel": "Rewal",
@@ -19953,6 +21006,19 @@
       "page": "https://mieszkowice.tv-polska.eu/film/523377-sesja-nr-xxxi-2022-rady-miejskiej-w-mieszkowicach",
       "published": "2022-01-01",
       "title": "Sesja Nr XXXI/2022 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "523410": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597738.459623,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "523410",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/523410-xxxvii-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XXXVII.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
       "updated": "2026-12-18"
     },
@@ -21607,6 +22673,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "525092": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597737.2534604,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "525092",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/525092-xxxviii-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XXXVIII.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "525103": {
       "channel": "Karnice",
       "checked_ts": 1796026738.6973383,
@@ -22113,6 +23192,19 @@
       "title": "XXX Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "525879": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597736.0543516,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "525879",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/525879-xxxix-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XXXIX.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "525899": {
       "channel": "Łabiszyn",
@@ -23348,6 +24440,19 @@
       "title": "XLIII Sesja Rady Gminy Czarnocin (Kadencja 2018-2023)",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "527112": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597734.851084,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "527112",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/527112-xl-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XL.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "527113": {
       "channel": "Kamień Krajeński",
@@ -24987,6 +26092,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "528641": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597733.655833,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "528641",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/528641-xli-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XLI.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "528642": {
       "channel": "Mogilno",
       "checked_ts": 1796942448.185971,
@@ -25844,6 +26962,19 @@
       "title": "XLVI sesja Rady Gminy Marianowo w dniu 24.11.2022 r.",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "529377": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597732.452043,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "529377",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/529377-xlii-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XLII.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "529378": {
       "channel": "Nowe Warpno",
@@ -26924,6 +28055,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "530145": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597731.2530794,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "530145",
+      "media": "",
+      "page": "https://umnowemiasto.tv-polska.eu/film/530145-xliii-2022-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2022-01-01",
+      "title": "XLIII.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "530162": {
       "channel": "Biały Bór",
       "checked_ts": 1797410045.9562473,
@@ -27836,7 +28980,7 @@
     },
     "530555": {
       "channel": "Nowe Miasto Lubawskie",
-      "checked_ts": 1796942536.9931934,
+      "checked_ts": 1797597730.0515804,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "530555",
@@ -27845,7 +28989,7 @@
       "published": "2022-01-01",
       "title": "XLIV.2022 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "530559": {
       "channel": "Powiat Człuchowski",
@@ -28808,6 +29952,19 @@
       "title": "LVIII zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "531252": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597834.4626136,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "531252",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/531252-lxvi-sesja-rady-miejskiej-w-olszynie",
+      "published": "2023-01-01",
+      "title": "LXVI Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "531269": {
       "channel": "Ilowo Osada",
@@ -30304,6 +31461,32 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "532158": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597833.2651331,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "532158",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/532158-lxvii-sesja-rady-miejskiej-w-olszynie---nadzwyczajna",
+      "published": "2023-01-01",
+      "title": "LXVII Sesja Rady Miejskiej w Olszynie - nadzwyczajna",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "532162": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597832.0608246,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "532162",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/532162-lxviii-sesja-rady-miejskiej-w-olszynie-",
+      "published": "2023-01-01",
+      "title": "LXVIII Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "532167": {
       "channel": "Rogowo pow. Źniński",
       "checked_ts": 1797136114.6172192,
@@ -31330,6 +32513,19 @@
       "title": "LVI Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "532969": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597830.8628004,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "532969",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/532969-lxix-sesja-rady-miejskiej-w-olszynie",
+      "published": "2023-01-01",
+      "title": "LXIX Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "532974": {
       "channel": "Międzychód",
@@ -32630,6 +33826,19 @@
       "title": "LI Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "533797": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597829.6651857,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "533797",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/533797-lxx-sesja-rady-miejskiej-w-olszynie--nadzwyczajna",
+      "published": "2023-01-01",
+      "title": "LXX Sesja Rady Miejskiej w Olszynie- nadzwyczajna",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "533827": {
       "channel": "Jednorożec",
@@ -34087,6 +35296,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "534742": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597828.4628398,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "534742",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/534742-lxxi-sesja-rady-miejskiej-w-olszynie",
+      "published": "2023-01-01",
+      "title": "LXXI Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "534762": {
       "channel": "Zwierzyn",
       "checked_ts": 1797343086.807308,
@@ -34671,6 +35893,19 @@
       "title": "LVI Sesja Rady Gminy Przasnysz w dniu 22-06-2023r",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "535270": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597827.265542,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "535270",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/535270-lxxii-sesja-rady-miejskiej-w-olszynie",
+      "published": "2023-01-01",
+      "title": "LXXII Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "535292": {
       "channel": "Powiat Żniński",
@@ -37480,6 +38715,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "536821": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597826.0606756,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "536821",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/536821-lxxiii-sesja-rady-miejskiej-w-olszynie--nadzwyczajna",
+      "published": "2023-01-01",
+      "title": "LXXIII Sesja Rady Miejskiej w Olszynie- nadzwyczajna",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "536844": {
       "channel": "Puck Miasto",
       "checked_ts": 1797135907.3879275,
@@ -38324,6 +39572,19 @@
       "title": "2023-09-27: LIV Sesja Rady Miejskiej w Reczu",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "537357": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597823.6598847,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "537357",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/537357-lxxiv-sesja-rady-miejskiej-w-olszynie",
+      "published": "2023-01-01",
+      "title": "LXXIV Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "537361": {
       "channel": "Powiat Malborski",
@@ -39326,6 +40587,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "538053": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597822.4631252,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "538053",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/538053-lxxv-sesja-rady-miejskiej-w-olszynie",
+      "published": "2023-01-01",
+      "title": "LXXV Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "538054": {
       "channel": "Barwice",
       "checked_ts": 1796589148.8385332,
@@ -39419,7 +40693,7 @@
     },
     "538064": {
       "channel": "Połajewo",
-      "checked_ts": 1795657683.0883927,
+      "checked_ts": 1797598013.2764556,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "538064",
@@ -39428,7 +40702,7 @@
       "published": "2023-01-01",
       "title": "XXXV sesja Rady Gminy w Połajewie odbyta dnia 26 października 2023 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-18"
     },
     "538069": {
       "channel": "Jastarnia",
@@ -40717,6 +41991,19 @@
       "tourism": false,
       "updated": "2026-12-02"
     },
+    "538583": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597821.262778,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "538583",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/538583-lxxvi-sesja-rady-miejskiej-w-olszynie---nadzwyczajna",
+      "published": "2023-01-01",
+      "title": "LXXVI Sesja Rady Miejskiej w Olszynie - nadzwyczajna",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "538587": {
       "channel": "Barwice",
       "checked_ts": 1796589147.6181576,
@@ -41783,6 +43070,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "539096": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597820.0628228,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "539096",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/539096-lxxvii-sesja-rady-miejskiej-w-olszynie",
+      "published": "2023-01-01",
+      "title": "LXXVII Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "539098": {
       "channel": "Węgorzyno",
       "checked_ts": 1796542161.583485,
@@ -41876,7 +43176,7 @@
     },
     "539147": {
       "channel": "Połajewo",
-      "checked_ts": 1795657681.8880346,
+      "checked_ts": 1797598012.0796885,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "539147",
@@ -41885,7 +43185,20 @@
       "published": "2023-01-01",
       "title": "XXXVI sesja Rady Gminy w Połajewie odbyta dnia 7 grudnia 2023 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-18"
+    },
+    "539164": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597818.8612127,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "539164",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/539164-lxxviii-sesja-rady-miejskiej-w-olszynie---nadzwyczajna-",
+      "published": "2023-01-01",
+      "title": "LXXVIII Sesja Rady Miejskiej w Olszynie - nadzwyczajna",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "539165": {
       "channel": "Puck Miasto",
@@ -43189,7 +44502,7 @@
     },
     "539603": {
       "channel": "Połajewo",
-      "checked_ts": 1795657680.689603,
+      "checked_ts": 1797598010.8784964,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "539603",
@@ -43198,7 +44511,7 @@
       "published": "2023-01-01",
       "title": "XXXVII sesja Rady Gminy w Połajewie odbyta dnia 28 grudnia 2023 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-18"
     },
     "539606": {
       "channel": "Dobra Gmina",
@@ -43355,6 +44668,19 @@
       "title": "LXXV sesja Rady Miejskiej w Sobótce",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "539636": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597817.6740484,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "539636",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/539636-lxxix-sesja-rady-miejskiej-w-olszynie-",
+      "published": "2023-01-01",
+      "title": "LXXIX Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
     },
     "539637": {
       "channel": "Powiat Kutnowski",
@@ -45397,6 +46723,19 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "540390": {
+      "channel": "Olszyna",
+      "checked_ts": 1797597816.4598413,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "540390",
+      "media": "",
+      "page": "https://olszyna.tv-polska.eu/film/540390-lxxx-sesja-rady-miejskiej-w-olszynie-",
+      "published": "2024-01-01",
+      "title": "LXXX Sesja Rady Miejskiej w Olszynie",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "540391": {
       "channel": "Zwierzyn",
       "checked_ts": 1797343118.0091643,
@@ -45841,7 +47180,7 @@
     },
     "540609": {
       "channel": "Olszyna",
-      "checked_ts": 1796282074.1665177,
+      "checked_ts": 1797597815.2633538,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "540609",
@@ -45850,7 +47189,7 @@
       "published": "2024-01-01",
       "title": "LXXXI Sesja Rady Miejskiej w Olszynie - nadzwyczajna",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-18"
     },
     "540626": {
       "channel": "Stare Czarnowo",
@@ -48558,7 +49897,7 @@
     },
     "541851": {
       "channel": "Połajewo",
-      "checked_ts": 1795657679.4920628,
+      "checked_ts": 1797598009.694706,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "541851",
@@ -48567,7 +49906,7 @@
       "published": "2024-01-01",
       "title": "XXXVIII sesja Rady Gminy w Połajewie odbyta dnia 28 marca 2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-18"
     },
     "541855": {
       "channel": "Powiat Myśliborski",
@@ -62298,17 +63637,17 @@
       "updated": "2026-11-30"
     },
     "547980": {
-      "channel": "Żukowo",
-      "checked_ts": 1795879872.7433558,
+      "channel": "Pomorskie",
+      "checked_ts": 1797598030.0859628,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "547980",
       "media": "",
-      "page": "https://zukowo.tv-polska.eu/film/547980-ix-sesja-rady-miejskiej-w-zukowie",
+      "page": "https://pomorskie.tv-polska.eu/film/547980-ix-sesja-rady-miejskiej-w-zukowie",
       "published": "2024-01-01",
       "title": "IX Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-18"
     },
     "547987": {
       "channel": "Skąpe",
@@ -62533,7 +63872,7 @@
     },
     "548018": {
       "channel": "Myślibórz",
-      "checked_ts": 1796942474.5921102,
+      "checked_ts": 1797597688.050633,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548018",
@@ -62542,11 +63881,11 @@
       "published": "2024-01-01",
       "title": "III SESJA RADY MIEJSKIEJ W MYŚLIBORZU część II",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "548019": {
       "channel": "Myślibórz",
-      "checked_ts": 1796942473.3831294,
+      "checked_ts": 1797597686.8575428,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548019",
@@ -62555,11 +63894,11 @@
       "published": "2024-01-01",
       "title": "III SESJA RADY MIEJSKIEJ W MYŚLIBORZU część III",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "548020": {
       "channel": "Myślibórz",
-      "checked_ts": 1796942472.184315,
+      "checked_ts": 1797597685.6522393,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548020",
@@ -62568,11 +63907,11 @@
       "published": "2024-10-31",
       "title": "VI SESJA RADY MIEJSKIEJ IX KADENCJI W MYŚLIBORZU z dnia 31.10.2024 - transmisja na żywo.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "548023": {
       "channel": "Myślibórz",
-      "checked_ts": 1796942470.9835637,
+      "checked_ts": 1797597684.4554582,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548023",
@@ -62581,7 +63920,7 @@
       "published": "2024-09-26",
       "title": "V SESJA RADY MIEJSKIEJ IX KADENCJI W MYŚLIBORZU z dnia 26.09.2024 - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "548024": {
       "channel": "Powiat Międzychodzki",
@@ -62598,7 +63937,7 @@
     },
     "548025": {
       "channel": "Myślibórz",
-      "checked_ts": 1796942469.783582,
+      "checked_ts": 1797597683.2501652,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548025",
@@ -62607,11 +63946,11 @@
       "published": "2023-11-30",
       "title": "LXIII SESJA RADY MIEJSKIEJ W MYŚLIBORZU z dnia 30.11.2023 - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "548026": {
       "channel": "Myślibórz",
-      "checked_ts": 1796942468.5842278,
+      "checked_ts": 1797597682.054899,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548026",
@@ -62620,11 +63959,11 @@
       "published": "2024-08-29",
       "title": "IV SESJA RADY MIEJSKIEJ IX KADENCJI W MYŚLIBORZU z dnia 29.08.2024 - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "548027": {
       "channel": "Myślibórz",
-      "checked_ts": 1796942467.3900552,
+      "checked_ts": 1797597680.853298,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548027",
@@ -62633,11 +63972,11 @@
       "published": "2023-12-07",
       "title": "LXIV SESJA RADY MIEJSKIEJ W MYŚLIBORZU z dnia 7.12.2023 - transmisja na żywo",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "548028": {
       "channel": "Myślibórz",
-      "checked_ts": 1796942466.1837375,
+      "checked_ts": 1797597679.6520436,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548028",
@@ -62646,7 +63985,7 @@
       "published": "2024-11-28",
       "title": "VII SESJA RADY MIEJSKIEJ IX KADENCJI W MYŚLIBORZU z dnia 28.11.2024 - transmisja na żywo.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "548029": {
       "channel": "Łanięta",
@@ -62857,17 +64196,17 @@
       "updated": "2026-12-17"
     },
     "548088": {
-      "channel": "Studzienice",
-      "checked_ts": 1795797720.0290833,
+      "channel": "Pomorskie",
+      "checked_ts": 1797598028.8811822,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "548088",
       "media": "",
-      "page": "https://studzienice.tv-polska.eu/film/548088-vi-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
+      "page": "https://pomorskie.tv-polska.eu/film/548088-vi-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
       "published": "2024-01-01",
       "title": "VI Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-18"
     },
     "548092": {
       "channel": "Iłów",
@@ -62909,17 +64248,17 @@
       "updated": "2026-11-25"
     },
     "548101": {
-      "channel": "Kępice",
-      "checked_ts": 1795611910.8537655,
+      "channel": "Pomorskie",
+      "checked_ts": 1797598027.6838918,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "548101",
-      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1041647814.mp4",
-      "page": "https://kepice.tv-polska.eu/film/548101-viii-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
+      "media": "",
+      "page": "https://pomorskie.tv-polska.eu/film/548101-viii-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
       "published": "2024-01-01",
       "title": "VIII sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-18"
     },
     "548102": {
       "channel": "Barcin",
@@ -63403,17 +64742,17 @@
       "updated": "2026-11-25"
     },
     "548269": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1796542270.7999759,
+      "channel": "Połajewo",
+      "checked_ts": 1797598007.2783806,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "548269",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/548269-vii-sesja-rady-gminy-w-polajewie-odbyta-dnia-30-grudnia-2024-r---kadencja-2024-2029-",
+      "page": "https://polajewo.tv-polska.eu/film/548269-vii-sesja-rady-gminy-w-polajewie-odbyta-dnia-30-grudnia-2024-r---kadencja-2024-2029-",
       "published": "2025-01-01",
       "title": "VII sesja Rady Gminy w Połajewie odbyta dnia 30 grudnia 2024 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-18"
     },
     "548270": {
       "channel": "Powiat Człuchowski",
@@ -64417,17 +65756,17 @@
       "updated": "2026-11-25"
     },
     "548844": {
-      "channel": "Studzienice",
-      "checked_ts": 1795797717.639204,
+      "channel": "Pomorskie",
+      "checked_ts": 1797598026.4803877,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "548844",
       "media": "",
-      "page": "https://studzienice.tv-polska.eu/film/548844-vii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
+      "page": "https://pomorskie.tv-polska.eu/film/548844-vii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
       "published": "2025-01-01",
       "title": "VII Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-18"
     },
     "548850": {
       "channel": "Międzyzdroje",
@@ -64690,17 +66029,17 @@
       "updated": "2026-11-28"
     },
     "548953": {
-      "channel": "Żukowo",
-      "checked_ts": 1795879871.5393467,
+      "channel": "Pomorskie",
+      "checked_ts": 1797598025.2895322,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "548953",
       "media": "",
-      "page": "https://zukowo.tv-polska.eu/film/548953-x-sesja-rady-miejskiej-w-zukowie",
+      "page": "https://pomorskie.tv-polska.eu/film/548953-x-sesja-rady-miejskiej-w-zukowie",
       "published": "2025-01-01",
       "title": "X Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-11-28"
+      "updated": "2026-12-18"
     },
     "548961": {
       "channel": "Władysławowo",
@@ -67082,17 +68421,17 @@
       "updated": "2026-11-25"
     },
     "550106": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1796542267.2010303,
+      "channel": "Połajewo",
+      "checked_ts": 1797598006.076343,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "550106",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/550106-viii-sesja-rady-gminy-w-polajewie-odbyta-dnia-27-marca-2025-r---kadencja-2024-2029-",
+      "page": "https://polajewo.tv-polska.eu/film/550106-viii-sesja-rady-gminy-w-polajewie-odbyta-dnia-27-marca-2025-r---kadencja-2024-2029-",
       "published": "2025-01-01",
       "title": "VIII Sesja Rady Gminy w Połajewie odbyta dnia 27 marca 2025 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-18"
     },
     "550108": {
       "channel": "Trzcińsko-Zdrój",
@@ -69409,17 +70748,17 @@
       "updated": "2026-11-25"
     },
     "551430": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1796542261.1998236,
+      "channel": "Połajewo",
+      "checked_ts": 1797598004.8765364,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "551430",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/551430-ix-sesja-rady-gminy-w-polajewie-odbyta-dnia-27-maja-2025-r---kadencja-2024-2029-",
+      "page": "https://polajewo.tv-polska.eu/film/551430-ix-sesja-rady-gminy-w-polajewie-odbyta-dnia-27-maja-2025-r---kadencja-2024-2029-",
       "published": "2025-01-01",
       "title": "IX Sesja Rady Gminy w Połajewie odbyta dnia 27 maja 2025 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-18"
     },
     "551439": {
       "channel": "Maszewo",
@@ -72490,17 +73829,17 @@
       "updated": "2026-11-25"
     },
     "552819": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1796542258.808905,
+      "channel": "Połajewo",
+      "checked_ts": 1797598003.6739154,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "552819",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/552819-x-sesja-rady-gminy-w-polajewie-odbyta-dnia-14-lipca-2025-r---kadencja-2024-2029-",
+      "page": "https://polajewo.tv-polska.eu/film/552819-x-sesja-rady-gminy-w-polajewie-odbyta-dnia-14-lipca-2025-r---kadencja-2024-2029-",
       "published": "2025-01-01",
       "title": "X sesja Rady Gminy w Połajewie odbyta dnia 14 lipca 2025 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-18"
     },
     "552822": {
       "channel": "Osiek Gmina",
@@ -74713,17 +76052,17 @@
       "updated": "2026-11-25"
     },
     "554133": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1796542257.5976458,
+      "channel": "Połajewo",
+      "checked_ts": 1797598002.4784312,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "554133",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/554133-xi-sesja-rady-gminy-w-polajewie-odbyta-dnia-25-wrzesnia-2025-r---kadencja-2024-2029-",
+      "page": "https://polajewo.tv-polska.eu/film/554133-xi-sesja-rady-gminy-w-polajewie-odbyta-dnia-25-wrzesnia-2025-r---kadencja-2024-2029-",
       "published": "2025-01-01",
       "title": "XI sesja Rady Gminy w Połajewie odbyta dnia 25 września 2025 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-18"
     },
     "554135": {
       "channel": "Przelewice",
@@ -76885,7 +78224,7 @@
     },
     "555089": {
       "channel": "Połajewo",
-      "checked_ts": 1795657663.8865545,
+      "checked_ts": 1797598001.2747576,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "555089",
@@ -76894,7 +78233,7 @@
       "published": "2025-01-01",
       "title": "XII Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-18"
     },
     "555090": {
       "channel": "Drawno",
@@ -77522,7 +78861,7 @@
     },
     "555469": {
       "channel": "Połajewo",
-      "checked_ts": 1797001439.133348,
+      "checked_ts": 1797597998.8715398,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "555469",
@@ -77531,7 +78870,7 @@
       "published": "2025-01-01",
       "title": "XIII Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "555477": {
       "channel": "Gmina Miejska Szczytno",
@@ -78757,7 +80096,7 @@
     },
     "556005": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001325.0305603,
+      "checked_ts": 1797597908.863953,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556005",
@@ -78766,11 +80105,11 @@
       "published": "2025-01-01",
       "title": "XVII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "556006": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001323.8211272,
+      "checked_ts": 1797597907.6641939,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556006",
@@ -78779,7 +80118,7 @@
       "published": "2025-01-01",
       "title": "XIX Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "556008": {
       "channel": "Recz",
@@ -78991,7 +80330,7 @@
     },
     "556061": {
       "channel": "Osiek Gmina",
-      "checked_ts": 1797001259.013353,
+      "checked_ts": 1797597845.2592628,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "556061",
@@ -79000,7 +80339,7 @@
       "published": "2025-01-01",
       "title": "XIII Sesja Rady Gminy Osiek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "556062": {
       "channel": "Powiat Nowosolski",
@@ -79862,7 +81201,7 @@
     },
     "556326": {
       "channel": "Połajewo",
-      "checked_ts": 1797001437.949718,
+      "checked_ts": 1797597997.6876266,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "556326",
@@ -79871,7 +81210,7 @@
       "published": "2026-01-01",
       "title": "XIV Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "556327": {
       "channel": "Przasnysz",
@@ -79953,7 +81292,7 @@
     },
     "556362": {
       "channel": "Piątek",
-      "checked_ts": 1797001358.6282837,
+      "checked_ts": 1797597934.0763655,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "556362",
@@ -79962,11 +81301,11 @@
       "published": "2025-01-01",
       "title": "XIX sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "556363": {
       "channel": "Piątek",
-      "checked_ts": 1797001357.4273553,
+      "checked_ts": 1797597932.872538,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "556363",
@@ -79975,7 +81314,7 @@
       "published": "2025-01-01",
       "title": "XX sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "556378": {
       "channel": "Władysławowo",
@@ -80629,7 +81968,7 @@
     },
     "556831": {
       "channel": "Osiek Gmina",
-      "checked_ts": 1797001257.802036,
+      "checked_ts": 1797597844.071083,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "556831",
@@ -80638,7 +81977,7 @@
       "published": "2026-01-01",
       "title": "XIV Sesja Rady Gminy Osiek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "556837": {
       "channel": "Dynów",
@@ -81695,7 +83034,7 @@
     },
     "557281": {
       "channel": "Nowe Miasto Lubawskie",
-      "checked_ts": 1796942514.1964417,
+      "checked_ts": 1797597727.6636646,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "557281",
@@ -81704,7 +83043,7 @@
       "published": "2026-01-01",
       "title": "XVIII.2026 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "557283": {
       "channel": "Mielno",
@@ -82306,7 +83645,7 @@
     },
     "557488": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942553.8041906,
+      "checked_ts": 1797597764.8697705,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557488",
@@ -82315,7 +83654,7 @@
       "published": "2026-01-01",
       "title": "X Sesja IX Kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "557489": {
       "channel": "Szczecinek Gmina",
@@ -82332,7 +83671,7 @@
     },
     "557490": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942552.605428,
+      "checked_ts": 1797597763.67225,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557490",
@@ -82341,11 +83680,11 @@
       "published": "2026-01-01",
       "title": "XI Sesja IX Kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "557495": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942551.4060895,
+      "checked_ts": 1797597762.4707744,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557495",
@@ -82354,11 +83693,11 @@
       "published": "2026-01-01",
       "title": "XII Sesja IX Kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "557499": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942550.2025087,
+      "checked_ts": 1797597761.2679489,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557499",
@@ -82367,7 +83706,7 @@
       "published": "2026-01-01",
       "title": "XIII Sesja IX Kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "557504": {
       "channel": "Mogilno",
@@ -82397,7 +83736,7 @@
     },
     "557511": {
       "channel": "Osina",
-      "checked_ts": 1797001290.196872,
+      "checked_ts": 1797597875.2769678,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557511",
@@ -82406,7 +83745,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "557512": {
       "channel": "Rąbino",
@@ -83619,7 +84958,7 @@
     },
     "558098": {
       "channel": "Połajewo",
-      "checked_ts": 1797001436.7442558,
+      "checked_ts": 1797597996.484333,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "558098",
@@ -83628,7 +84967,7 @@
       "published": "2026-01-01",
       "title": "XV sesja Rady Gminy w Połajewie odbyta dnia 26 marca 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "558100": {
       "channel": "Bielice",
@@ -84438,7 +85777,7 @@
     },
     "558570": {
       "channel": "Osina",
-      "checked_ts": 1797001289.002212,
+      "checked_ts": 1797597874.0799422,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558570",
@@ -84447,7 +85786,7 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "558571": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
@@ -84529,7 +85868,7 @@
     },
     "558615": {
       "channel": "Nowe Miasto Lubawskie",
-      "checked_ts": 1796942512.998294,
+      "checked_ts": 1797597726.4641688,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "558615",
@@ -84538,7 +85877,7 @@
       "published": "2026-01-01",
       "title": "XIX.2026 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "558623": {
       "channel": "Puck Miasto",
@@ -84711,7 +86050,7 @@
     },
     "558676": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001322.6334002,
+      "checked_ts": 1797597906.4766307,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558676",
@@ -84720,7 +86059,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "558677": {
       "channel": "Barcin",
@@ -84737,7 +86076,7 @@
     },
     "558681": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001321.4324095,
+      "checked_ts": 1797597905.2770083,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558681",
@@ -84746,7 +86085,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "558683": {
       "channel": "Boleszkowice",
@@ -85062,7 +86401,7 @@
     },
     "558791": {
       "channel": "Osiek Gmina",
-      "checked_ts": 1797001256.5974665,
+      "checked_ts": 1797597842.8968265,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "558791",
@@ -85071,7 +86410,7 @@
       "published": "2026-01-01",
       "title": "XVI Sesja Rady Gminy Osiek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "558796": {
       "channel": "Olszyna",
@@ -85790,7 +87129,7 @@
     },
     "559290": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942549.0232458,
+      "checked_ts": 1797597760.069722,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559290",
@@ -85799,11 +87138,11 @@
       "published": "2026-01-01",
       "title": "XIV Sesja IX Kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "559292": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942547.8053148,
+      "checked_ts": 1797597758.8712692,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559292",
@@ -85812,7 +87151,7 @@
       "published": "2026-01-01",
       "title": "XV Sesja IX Kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "559298": {
       "channel": "Rogowo pow. Źniński",
@@ -85972,7 +87311,7 @@
     },
     "559359": {
       "channel": "Olszyna",
-      "checked_ts": 1796282051.370326,
+      "checked_ts": 1797597812.871617,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559359",
@@ -85981,7 +87320,7 @@
       "published": "2026-01-01",
       "title": "XXIX sesja Rady Miejskiej w Olszynie - IX kadencja",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-18"
     },
     "559367": {
       "channel": "Międzychód",
@@ -86076,7 +87415,7 @@
     },
     "559381": {
       "channel": "Połajewo",
-      "checked_ts": 1797001435.54506,
+      "checked_ts": 1797597995.2873812,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559381",
@@ -86085,7 +87424,7 @@
       "published": "2026-01-01",
       "title": "XVI sesja Rady Gminy w Połajewie odbyta dnia 28 maja 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "559382": {
       "channel": "Drawno",
@@ -86518,7 +87857,7 @@
     },
     "559499": {
       "channel": "Osiek Gmina",
-      "checked_ts": 1797001255.4048848,
+      "checked_ts": 1797597841.6691425,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "559499",
@@ -86527,7 +87866,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Gminy Osiek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "559509": {
       "channel": "Przelewice",
@@ -86648,7 +87987,7 @@
     },
     "559612": {
       "channel": "Nowe Miasto Lubawskie",
-      "checked_ts": 1796942511.7991486,
+      "checked_ts": 1797597725.2779794,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "559612",
@@ -86657,7 +87996,7 @@
       "published": "2026-01-01",
       "title": "XX.2026 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "559613": {
       "channel": "Powiat Szczecinecki",
@@ -86804,7 +88143,7 @@
     },
     "559709": {
       "channel": "Osina",
-      "checked_ts": 1797001287.7995822,
+      "checked_ts": 1797597872.8763824,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559709",
@@ -86813,7 +88152,7 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "559713": {
       "channel": "Strzelce",
@@ -87467,7 +88806,7 @@
     },
     "559985": {
       "channel": "Połajewo",
-      "checked_ts": 1797001434.3456538,
+      "checked_ts": 1797597994.0867052,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559985",
@@ -87476,7 +88815,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Gminy w Połajewie odbyta dnia 24 czerwca 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "559986": {
       "channel": "Rogowo pow. Źniński",
@@ -87987,7 +89326,7 @@
     },
     "560126": {
       "channel": "Piątek",
-      "checked_ts": 1797001356.240757,
+      "checked_ts": 1797597931.682272,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560126",
@@ -87996,11 +89335,11 @@
       "published": "2026-01-01",
       "title": "XXI sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560127": {
       "channel": "Piątek",
-      "checked_ts": 1797001355.0548344,
+      "checked_ts": 1797597930.4843292,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560127",
@@ -88009,11 +89348,11 @@
       "published": "2026-01-01",
       "title": "XXII sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560128": {
       "channel": "Piątek",
-      "checked_ts": 1797001353.8386402,
+      "checked_ts": 1797597929.2846165,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560128",
@@ -88022,7 +89361,7 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560129": {
       "channel": "Warnice",
@@ -88039,7 +89378,7 @@
     },
     "560130": {
       "channel": "Piątek",
-      "checked_ts": 1797001352.6420772,
+      "checked_ts": 1797597928.0793,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560130",
@@ -88048,11 +89387,11 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560131": {
       "channel": "Piątek",
-      "checked_ts": 1797001351.4393451,
+      "checked_ts": 1797597926.883346,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560131",
@@ -88061,11 +89400,11 @@
       "published": "2026-01-01",
       "title": "XXV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560132": {
       "channel": "Piątek",
-      "checked_ts": 1797001350.2395072,
+      "checked_ts": 1797597925.683842,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560132",
@@ -88074,11 +89413,11 @@
       "published": "2026-01-01",
       "title": "XXVI sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560135": {
       "channel": "Olszyna",
-      "checked_ts": 1796282050.1689003,
+      "checked_ts": 1797597811.6729088,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "560135",
@@ -88087,7 +89426,7 @@
       "published": "2026-01-01",
       "title": "XXX sesja Rady Miejskiej w Olszynie - IX kadencja",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-18"
     },
     "560146": {
       "channel": "Przasnysz",
@@ -88260,7 +89599,7 @@
     },
     "560202": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942546.6042354,
+      "checked_ts": 1797597757.6715763,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560202",
@@ -88269,7 +89608,7 @@
       "published": "2026-01-01",
       "title": "XVI Sesja IX Kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "560206": {
       "channel": "Miasto Turek",
@@ -88494,7 +89833,7 @@
     },
     "560309": {
       "channel": "Połajewo",
-      "checked_ts": 1797001433.1432424,
+      "checked_ts": 1797597992.8854,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560309",
@@ -88503,7 +89842,7 @@
       "published": "2026-01-01",
       "title": "XVIII sesja Rady Gminy w Połajewie odbyta dnia 10 lipca 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560313": {
       "channel": "Ilowo Osada",
@@ -88936,7 +90275,7 @@
     },
     "560553": {
       "channel": "Nowe Miasto Lubawskie",
-      "checked_ts": 1796942510.5967586,
+      "checked_ts": 1797597724.06446,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "560553",
@@ -88945,7 +90284,7 @@
       "published": "2026-01-01",
       "title": "XXI.2026 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "560556": {
       "channel": "Sokolniki",
@@ -89040,7 +90379,7 @@
     },
     "560582": {
       "channel": "Osiek Gmina",
-      "checked_ts": 1797001254.201833,
+      "checked_ts": 1797597840.4729156,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "560582",
@@ -89049,11 +90388,11 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Gminy Osiek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560589": {
       "channel": "Osina",
-      "checked_ts": 1797001286.601544,
+      "checked_ts": 1797597871.6766427,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560589",
@@ -89062,7 +90401,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "560590": {
       "channel": "Powiat Kutnowski",
@@ -89209,7 +90548,7 @@
     },
     "560664": {
       "channel": "Olszyna",
-      "checked_ts": 1796282048.9714034,
+      "checked_ts": 1797597810.4717216,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "560664",
@@ -89218,7 +90557,7 @@
       "published": "2026-01-01",
       "title": "XXXI sesja Rady Miejskiej w Olszynie - IX kadencja",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-18"
     },
     "560669": {
       "channel": "Przasnysz",
@@ -89963,7 +91302,7 @@
     },
     "560982": {
       "channel": "Osiek Gmina",
-      "checked_ts": 1797001252.9973943,
+      "checked_ts": 1797597839.2700882,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "560982",
@@ -89972,7 +91311,7 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Gminy Osiek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "561005": {
       "channel": "Suchań",
@@ -89989,7 +91328,7 @@
     },
     "561025": {
       "channel": "Osina",
-      "checked_ts": 1797001285.4016724,
+      "checked_ts": 1797597870.4739728,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561025",
@@ -89998,7 +91337,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "561030": {
       "channel": "Rąbino",
@@ -91029,7 +92368,7 @@
     },
     "561409": {
       "channel": "Olszyna",
-      "checked_ts": 1796282047.7726607,
+      "checked_ts": 1797597809.272406,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561409",
@@ -91038,7 +92377,7 @@
       "published": "2026-01-01",
       "title": "XXXII sesja Rady Miejskiej w Olszynie - IX kadencja.",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-18"
     },
     "561412": {
       "channel": "Krzynowłoga Mała",
@@ -91211,7 +92550,7 @@
     },
     "561526": {
       "channel": "Nowe Miasto Lubawskie",
-      "checked_ts": 1796942509.3975258,
+      "checked_ts": 1797597722.8636763,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "561526",
@@ -91220,7 +92559,7 @@
       "published": "2026-01-01",
       "title": "XXII.2026 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "561529": {
       "channel": "Trzcińsko-Zdrój",
@@ -92264,7 +93603,7 @@
     },
     "561754": {
       "channel": "Olszyna",
-      "checked_ts": 1796282046.5737479,
+      "checked_ts": 1797597808.0760174,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "561754",
@@ -92273,7 +93612,7 @@
       "published": "2026-01-01",
       "title": "XXXIII sesja Rady Miejskiej w Olszynie - IX kadencja.",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-18"
     },
     "561755": {
       "channel": "Drawno",
@@ -92381,7 +93720,7 @@
     },
     "561806": {
       "channel": "Pomorskie",
-      "checked_ts": 1797001460.751373,
+      "checked_ts": 1797598022.896493,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561806",
@@ -92390,7 +93729,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "561807": {
       "channel": "Wicko",
@@ -92407,7 +93746,7 @@
     },
     "561819": {
       "channel": "Osina",
-      "checked_ts": 1797001284.19673,
+      "checked_ts": 1797597869.285074,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561819",
@@ -92416,7 +93755,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "561823": {
       "channel": "Boleszkowice",
@@ -92602,7 +93941,7 @@
     },
     "561960": {
       "channel": "Osiek Gmina",
-      "checked_ts": 1797001251.7988245,
+      "checked_ts": 1797597838.0687013,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "561960",
@@ -92611,7 +93950,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Gminy Osiek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "561968": {
       "channel": "Dziwnów",
@@ -93512,7 +94851,7 @@
     },
     "562145": {
       "channel": "Osina",
-      "checked_ts": 1797001282.997418,
+      "checked_ts": 1797597868.090246,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562145",
@@ -93521,7 +94860,7 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "562146": {
       "channel": "Lębork",
@@ -93577,7 +94916,7 @@
     },
     "562150": {
       "channel": "Olszyna",
-      "checked_ts": 1796942594.6310158,
+      "checked_ts": 1797597806.8738146,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562150",
@@ -93586,7 +94925,7 @@
       "published": "2026-01-01",
       "title": "XXXIV sesja Rady Miejskiej w Olszynie - IX kadencja.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "562151": {
       "channel": "Boleszkowice",
@@ -93720,7 +95059,7 @@
     },
     "562165": {
       "channel": "Pomorskie",
-      "checked_ts": 1797001458.349261,
+      "checked_ts": 1797598021.69554,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562165",
@@ -93729,7 +95068,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "562166": {
       "channel": "Jaktorów",
@@ -93798,7 +95137,7 @@
     },
     "562174": {
       "channel": "Nowe Miasto Lubawskie",
-      "checked_ts": 1796942508.1973896,
+      "checked_ts": 1797597721.664039,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "562174",
@@ -93807,7 +95146,7 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "562182": {
       "channel": "Zelów",
@@ -94344,7 +95683,7 @@
     },
     "562250": {
       "channel": "Nowe Warpno",
-      "checked_ts": 1796942545.4031608,
+      "checked_ts": 1797597756.467451,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562250",
@@ -94353,7 +95692,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja IX Kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "562254": {
       "channel": "Dąbrowice",
@@ -95137,7 +96476,7 @@
     },
     "562327": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001320.2291605,
+      "checked_ts": 1797597904.075102,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562327",
@@ -95146,7 +96485,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "562328": {
       "channel": "Drawno",
@@ -95163,7 +96502,7 @@
     },
     "562329": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001319.036498,
+      "checked_ts": 1797597902.8764389,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562329",
@@ -95172,11 +96511,11 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "562330": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001317.8310246,
+      "checked_ts": 1797597901.676389,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562330",
@@ -95185,11 +96524,11 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "562331": {
       "channel": "Pełczyce",
-      "checked_ts": 1797001316.6303227,
+      "checked_ts": 1797597900.473968,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562331",
@@ -95198,7 +96537,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "562333": {
       "channel": "Stare Czarnowo",
@@ -95358,7 +96697,7 @@
     },
     "562359": {
       "channel": "Olszyna",
-      "checked_ts": 1796942593.4087152,
+      "checked_ts": 1797597805.6687753,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562359",
@@ -95367,7 +96706,7 @@
       "published": "2026-01-01",
       "title": "XXXV sesja Rady Miejskiej w Olszynie - IX kadencja (na wniosek)",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "562360": {
       "channel": "Jadów",
@@ -96333,7 +97672,7 @@
     },
     "562469": {
       "channel": "Nowe Miasto Lubawskie",
-      "checked_ts": 1796942506.9940782,
+      "checked_ts": 1797597720.4638374,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "562469",
@@ -96342,7 +97681,7 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "562470": {
       "channel": "Władysławowo",
@@ -96528,7 +97867,7 @@
     },
     "562502": {
       "channel": "Olszyna",
-      "checked_ts": 1796942592.2100935,
+      "checked_ts": 1797597804.4728591,
       "date_source": "rok produkcji (dolna granica)",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562502",
@@ -96537,7 +97876,7 @@
       "published": "2026-01-01",
       "title": "XXXVI sesja Rady Miejskiej w Olszynie - IX kadencja",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     "562504": {
       "channel": "Sobótka",
@@ -96684,7 +98023,7 @@
     },
     "562526": {
       "channel": "Osiek Gmina",
-      "checked_ts": 1797001250.6002438,
+      "checked_ts": 1797597836.873123,
       "date_source": "rok produkcji (dolna granica)",
       "group": "05 Warmia Mazury i Podlasie",
       "id": "562526",
@@ -96693,7 +98032,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Osiek",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     "562535": {
       "channel": "Puck Gmina",
@@ -96786,6 +98125,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "562560": {
+      "channel": "Osina",
+      "checked_ts": 1797597866.8773856,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "562560",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1255734419.mp4",
+      "page": "https://osina.tv-polska.eu/film/562560-xxiv-sesja-rady-gminy-osina",
+      "published": "2026-01-01",
+      "title": "XXIV Sesja Rady Gminy Osina",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
     "562568": {
       "channel": "Międzychód",
       "checked_ts": 1797571383.7196367,
@@ -96796,6 +98148,19 @@
       "page": "https://miedzychod.tv-polska.eu/film/562568-xlii-sesja-rady-miejskiej-miedzychodu---15-12-2026",
       "published": "2026-12-15",
       "title": "XLII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 15.12.2026",
+      "tourism": false,
+      "updated": "2026-12-18"
+    },
+    "562573": {
+      "channel": "Nowe Miasto Lubawskie",
+      "checked_ts": 1797597719.2632837,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "05 Warmia Mazury i Podlasie",
+      "id": "562573",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256108961.mp4",
+      "page": "https://umnowemiasto.tv-polska.eu/film/562573-xxv-sesja-rady-miejskiej-w-nowym-miescie-lubawskim",
+      "published": "2026-01-01",
+      "title": "XXV sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
       "updated": "2026-12-18"
     },
@@ -96826,17 +98191,17 @@
       "updated": "2026-12-06"
     },
     "76329": {
-      "channel": "Trzebiatów",
-      "checked_ts": 1797257054.7651405,
+      "channel": "Mrzeżyno",
+      "checked_ts": 1797597670.0467362,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "76329",
       "media": "",
-      "page": "https://trzebiatow.tv-polska.eu/film/76329-fladry-i-zagle",
+      "page": "https://mrzezyno.tv-polska.eu/film/76329-fladry-i-zagle",
       "published": "2014-01-01",
       "title": "Flądry i Żagle",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-18"
     },
     "96127": {
       "channel": "Powiat Goleniowski",
@@ -96852,7 +98217,7 @@
       "updated": "2026-12-12"
     }
   },
-  "last_run": "2026-12-18T05:24:15.745402+00:00",
+  "last_run": "2026-12-18T12:47:10.085981+00:00",
   "page_cursors": {
     "alfatv": 2,
     "banie": 8,
@@ -96894,8 +98259,8 @@
     "gminadrawsko": 2,
     "gminakutno": 10,
     "gminamielno": 10,
-    "gminaosiek": 8,
-    "gminapiatek": 8,
+    "gminaosiek": 10,
+    "gminapiatek": 2,
     "gminaprzasnysz": 8,
     "gminapuck": 8,
     "gminaslupsk": 2,
@@ -96956,19 +98321,19 @@
     "mieszkowice": 10,
     "mogilno": 8,
     "mrzezyno": 2,
-    "mysliborz": 8,
+    "mysliborz": 10,
     "narzeczwybrzeza": 2,
-    "nowewarpno": 8,
+    "nowewarpno": 10,
     "nowogard": 2,
-    "olszyna": 6,
-    "osina": 8,
-    "pelczyce": 8,
+    "olszyna": 8,
+    "osina": 10,
+    "pelczyce": 10,
     "pila": 2,
     "pojezierzedrawskie": 2,
-    "polajewo": 2,
+    "polajewo": 4,
     "polczynzdroj": 2,
     "police": 2,
-    "polskazdrona": 8,
+    "polskazdrona": 10,
     "pomorskie": 8,
     "pomorskiezdrona": 2,
     "pomorzezachodnie": 6,
@@ -97026,7 +98391,7 @@
     "trzebiatow": 2,
     "ugjoniec": 2,
     "ugposwietne": 8,
-    "umnowemiasto": 6,
+    "umnowemiasto": 8,
     "walcz": 2,
     "warminskomazurskiezdrona": 2,
     "warnice": 8,
