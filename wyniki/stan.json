@@ -1,5 +1,5 @@
 {
-  "cursor": 176,
+  "cursor": 0,
   "items": {
     "119232": {
       "channel": "Złocieniec",
@@ -42,7 +42,7 @@
     },
     "13253": {
       "channel": "ZWIK Szczecin",
-      "checked_ts": 1797343130.008601,
+      "checked_ts": 1797715240.755394,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13253",
@@ -51,7 +51,7 @@
       "published": "2006-01-01",
       "title": "I etap budowy oczyszczalni",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13255": {
       "channel": "Dębno",
@@ -328,7 +328,7 @@
     },
     "13293": {
       "channel": "ZWIK Szczecin",
-      "checked_ts": 1797343127.608442,
+      "checked_ts": 1797715238.3544614,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13293",
@@ -337,7 +337,7 @@
       "published": "2008-01-01",
       "title": "Program - Poprawa jakości wody w Szczecinie - 2008r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13298": {
       "channel": "Choszczno",
@@ -419,7 +419,7 @@
     },
     "13308": {
       "channel": "ZWIK Szczecin",
-      "checked_ts": 1797343126.4104877,
+      "checked_ts": 1797715237.1627586,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13308",
@@ -428,7 +428,7 @@
       "published": "2005-01-01",
       "title": "Z biegiem lat z nurtem wody",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13313": {
       "channel": "Sieja",
@@ -440,6 +440,19 @@
       "page": "https://sieja.tv-polska.eu/film/13313-berlinka",
       "published": "2009-01-01",
       "title": "Berlinka",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "13314": {
+      "channel": "Złocieniec",
+      "checked_ts": 1797715173.9336882,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13314",
+      "media": "",
+      "page": "https://zlocieniec.tv-polska.eu/film/13314-cieszyno",
+      "published": "2009-01-01",
+      "title": "Cieszyno",
       "tourism": false,
       "updated": "2026-12-19"
     },
@@ -588,7 +601,7 @@
     },
     "13335": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342861.9514549,
+      "checked_ts": 1797715006.040215,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13335",
@@ -597,7 +610,7 @@
       "published": "2010-01-01",
       "title": "Widuchowa",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13336": {
       "channel": "Trzebiatów",
@@ -835,7 +848,7 @@
     },
     "13362": {
       "channel": "Włocławek",
-      "checked_ts": 1797342962.817633,
+      "checked_ts": 1797715101.3221576,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13362",
@@ -844,7 +857,7 @@
       "published": "1993-01-01",
       "title": "W samym sercu Polski... Włocławskie - 1993r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13364": {
       "channel": "Banie",
@@ -1498,7 +1511,7 @@
     },
     "13445": {
       "channel": "Włocławek",
-      "checked_ts": 1797342961.6161582,
+      "checked_ts": 1797715100.132812,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13445",
@@ -1507,7 +1520,7 @@
       "published": "1994-01-01",
       "title": "Panorama biznesu woj. Włocławskiego - 1994r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13446": {
       "channel": "Chojna",
@@ -1589,7 +1602,7 @@
     },
     "13461": {
       "channel": "Wronki",
-      "checked_ts": 1797342972.4164047,
+      "checked_ts": 1797715111.6219769,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13461",
@@ -1598,11 +1611,11 @@
       "published": "1996-01-01",
       "title": "Budowa fabryki lodówek Amica Wronki - 1996r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13462": {
       "channel": "Wronki",
-      "checked_ts": 1797342973.6177425,
+      "checked_ts": 1797715112.8242702,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13462",
@@ -1611,7 +1624,7 @@
       "published": "1995-01-01",
       "title": "Amica Wronki - 1995r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13464": {
       "channel": "Słupsk",
@@ -1680,7 +1693,7 @@
     },
     "13471": {
       "channel": "ZWIK Szczecin",
-      "checked_ts": 1797343125.2083118,
+      "checked_ts": 1797715235.9536402,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13471",
@@ -1689,7 +1702,7 @@
       "published": "2010-01-01",
       "title": "Program - Poprawa jakości wody w Szczecinie -  2009r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13473": {
       "channel": "Świnoujście",
@@ -1821,6 +1834,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "13492": {
+      "channel": "Złocieniec",
+      "checked_ts": 1797715172.7355156,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13492",
+      "media": "",
+      "page": "https://zlocieniec.tv-polska.eu/film/13492-pomniki-przyrody",
+      "published": "1996-01-01",
+      "title": "Pomniki przyrody",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "13498": {
       "channel": "Świnoujście",
       "checked_ts": 1797699925.5887241,
@@ -1836,7 +1862,7 @@
     },
     "13499": {
       "channel": "ZWIK Szczecin",
-      "checked_ts": 1797343124.0093424,
+      "checked_ts": 1797715234.7564688,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13499",
@@ -1845,7 +1871,33 @@
       "published": "2007-01-01",
       "title": "Program - Poprawa jakości wody w Szczecinie - 2007r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
+    },
+    "13500": {
+      "channel": "Złocieniec",
+      "checked_ts": 1797715171.5339892,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13500",
+      "media": "",
+      "page": "https://zlocieniec.tv-polska.eu/film/13500-drawski-park-krajobrazowy---1993r-",
+      "published": "1993-01-01",
+      "title": "Drawski Park Krajobrazowy - 1993r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "13501": {
+      "channel": "Złocieniec",
+      "checked_ts": 1797715170.332752,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "13501",
+      "media": "",
+      "page": "https://zlocieniec.tv-polska.eu/film/13501-rezerwaty-przyrody---1995r-",
+      "published": "1995-01-01",
+      "title": "Rezerwaty przyrody - 1995r.",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "13502": {
       "channel": "Powiat Drawski",
@@ -1862,7 +1914,7 @@
     },
     "13509": {
       "channel": "ZWIK Szczecin",
-      "checked_ts": 1797343122.8084102,
+      "checked_ts": 1797715233.5583305,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13509",
@@ -1871,7 +1923,7 @@
       "published": "2010-01-01",
       "title": "Konferencja \\\"Czysta woda - lepsze życie\\\"",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13510": {
       "channel": "Powiat Drawski",
@@ -2291,7 +2343,7 @@
     },
     "13568": {
       "channel": "ZWIK Szczecin",
-      "checked_ts": 1797343121.649488,
+      "checked_ts": 1797715232.3588903,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13568",
@@ -2300,7 +2352,7 @@
       "published": "2011-01-01",
       "title": "Program - Poprawa jakości wody w Szczecinie - 2010r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13569": {
       "channel": "Świnoujście",
@@ -2343,7 +2395,7 @@
     },
     "13575": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342860.7575555,
+      "checked_ts": 1797715004.8452961,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13575",
@@ -2352,7 +2404,7 @@
       "published": "2011-01-01",
       "title": "Niezwykłości Widuchowej",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13576": {
       "channel": "Trzebiatów",
@@ -2498,17 +2550,17 @@
       "updated": "2026-12-19"
     },
     "13604": {
-      "channel": "Powiat Stargardzki",
-      "checked_ts": 1795711990.8308535,
+      "channel": "Zapiski Łazęgi",
+      "checked_ts": 1797715133.4658377,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "09 Śląskie i Małopolskie",
       "id": "13604",
       "media": "",
-      "page": "https://powiatstargardzki.tv-polska.eu/film/13604-suchan",
+      "page": "https://zapiskilazegi.tv-polska.eu/film/13604-suchan",
       "published": "2012-01-01",
       "title": "Suchań",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-19"
     },
     "13606": {
       "channel": "Na Rzecz Wybrzeża",
@@ -2522,6 +2574,19 @@
       "title": "Dzikie konie",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "13607": {
+      "channel": "Zapiski Łazęgi",
+      "checked_ts": 1797715132.2666235,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "09 Śląskie i Małopolskie",
+      "id": "13607",
+      "media": "",
+      "page": "https://zapiskilazegi.tv-polska.eu/film/13607-nowe-nowe-warpno",
+      "published": "2012-01-01",
+      "title": "Nowe Nowe Warpno",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "13609": {
       "channel": "Powiat Goleniowski",
@@ -2615,17 +2680,17 @@
       "updated": "2026-12-06"
     },
     "13623": {
-      "channel": "Sieja",
-      "checked_ts": 1797197469.4596195,
+      "channel": "Zapiski Łazęgi",
+      "checked_ts": 1797715129.8657799,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "09 Śląskie i Małopolskie",
       "id": "13623",
       "media": "",
-      "page": "https://sieja.tv-polska.eu/film/13623-chociwel",
+      "page": "https://zapiskilazegi.tv-polska.eu/film/13623-chociwel",
       "published": "2012-01-01",
       "title": "Chociwel",
       "tourism": false,
-      "updated": "2026-12-13"
+      "updated": "2026-12-19"
     },
     "13624": {
       "channel": "Powiat Drawski",
@@ -2641,17 +2706,30 @@
       "updated": "2026-12-18"
     },
     "13625": {
-      "channel": "Choszczno",
-      "checked_ts": 1797410240.1999764,
+      "channel": "Zapiski Łazęgi",
+      "checked_ts": 1797715128.6669805,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "03 Pomorze Zachodnie - pojezierza",
+      "group": "09 Śląskie i Małopolskie",
       "id": "13625",
       "media": "",
-      "page": "https://choszczno.tv-polska.eu/film/13625-wokol-jeziora-klukom-",
+      "page": "https://zapiskilazegi.tv-polska.eu/film/13625-wokol-jeziora-klukom-",
       "published": "2012-01-01",
       "title": "Wokół jeziora Klukom",
       "tourism": false,
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
+    },
+    "13628": {
+      "channel": "Zapiski Łazęgi",
+      "checked_ts": 1797715127.4646766,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "09 Śląskie i Małopolskie",
+      "id": "13628",
+      "media": "",
+      "page": "https://zapiskilazegi.tv-polska.eu/film/13628-daleko-nad-zalewem",
+      "published": "2012-01-01",
+      "title": "Daleko nad zalewem",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "13629": {
       "channel": "Nowe Warpno",
@@ -2694,7 +2772,7 @@
     },
     "13636": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342863.1482015,
+      "checked_ts": 1797715007.238929,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13636",
@@ -2703,7 +2781,7 @@
       "published": "2012-01-01",
       "title": "Kampania społeczna",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13638": {
       "channel": "Nowe Warpno",
@@ -2928,7 +3006,7 @@
     },
     "13671": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343035.163825,
+      "checked_ts": 1797715157.15405,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13671",
@@ -2937,7 +3015,7 @@
       "published": "2013-01-01",
       "title": "Spot reklamowy \\\"Gmina Złocieniec\\\"",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "13672": {
       "channel": "Sieja",
@@ -4514,7 +4592,7 @@
     },
     "241365": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343033.9330125,
+      "checked_ts": 1797715155.9322207,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "241365",
@@ -4523,7 +4601,7 @@
       "published": "2015-01-01",
       "title": "Projekt \"Ochrona Wód Zlewni Rzek Drawy i Regi\" - zakończenie projektu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "246715": {
       "channel": "Zapiski Łazęgi",
@@ -4631,7 +4709,7 @@
     },
     "273686": {
       "channel": "ZWIK Szczecin",
-      "checked_ts": 1797343120.4165757,
+      "checked_ts": 1797715231.1555426,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "273686",
@@ -4640,7 +4718,7 @@
       "published": "2015-01-01",
       "title": "Uruchomienie farmy fotowoltaicznej o mocy 1,45 MW w Zakładzie Produkcji Wody Miedwie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "281039": {
       "channel": "Barlinek",
@@ -4657,7 +4735,7 @@
     },
     "281042": {
       "channel": "Zapiski Łazęgi",
-      "checked_ts": 1797342985.719567,
+      "checked_ts": 1797715125.064612,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "281042",
@@ -4666,7 +4744,7 @@
       "published": "2015-01-01",
       "title": "Tuczno",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "281063": {
       "channel": "Barlinek",
@@ -4696,7 +4774,7 @@
     },
     "294744": {
       "channel": "Zapiski Łazęgi",
-      "checked_ts": 1797342984.5727997,
+      "checked_ts": 1797715123.9095762,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "294744",
@@ -4705,11 +4783,11 @@
       "published": "2015-01-01",
       "title": "Odkrywanie Wyspy Wolin",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "294745": {
       "channel": "Zapiski Łazęgi",
-      "checked_ts": 1797342983.3189838,
+      "checked_ts": 1797715122.666181,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "294745",
@@ -4718,11 +4796,11 @@
       "published": "2015-01-01",
       "title": "Jezioro osobliwości",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "299481": {
       "channel": "Zapiski Łazęgi",
-      "checked_ts": 1797342982.121314,
+      "checked_ts": 1797715121.4714415,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "299481",
@@ -4731,7 +4809,7 @@
       "published": "2015-01-01",
       "title": "Świdwińskie historie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "299483": {
       "channel": "Wałcz",
@@ -4748,7 +4826,7 @@
     },
     "300822": {
       "channel": "Zapiski Łazęgi",
-      "checked_ts": 1797342978.5235915,
+      "checked_ts": 1797715117.8658895,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "300822",
@@ -4757,11 +4835,11 @@
       "published": "2015-01-01",
       "title": "Czaplinek",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "300824": {
       "channel": "Zapiski Łazęgi",
-      "checked_ts": 1797342980.9192429,
+      "checked_ts": 1797715120.2684474,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "300824",
@@ -4770,7 +4848,7 @@
       "published": "2015-01-01",
       "title": "Wrzosowiska, żubry i ...",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "303118": {
       "channel": "Polska z drona",
@@ -5047,7 +5125,7 @@
     },
     "395220": {
       "channel": "Zapiski Łazęgi",
-      "checked_ts": 1797342979.7202804,
+      "checked_ts": 1797715119.0664716,
       "date_source": "rok produkcji (dolna granica)",
       "group": "09 Śląskie i Małopolskie",
       "id": "395220",
@@ -5056,7 +5134,7 @@
       "published": "2016-01-01",
       "title": "Most Europejski",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "397375": {
       "channel": "Dębno",
@@ -5827,7 +5905,7 @@
     },
     "431268": {
       "channel": "Wolin",
-      "checked_ts": 1797342967.6191902,
+      "checked_ts": 1797715106.474891,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "431268",
@@ -5836,7 +5914,7 @@
       "published": "2017-01-01",
       "title": "Wolin z drona",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "431297": {
       "channel": "Pomorze Zachodnie z drona",
@@ -7684,6 +7762,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "464719": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714969.2433012,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "464719",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/464719-vii-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2019-01-01",
+      "title": "VII sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "464739": {
       "channel": "Choszczno",
       "checked_ts": 1796630751.0663137,
@@ -7879,6 +7970,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "466811": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714968.0440881,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "466811",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/466811-viii-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2019-01-01",
+      "title": "VIII sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "467608": {
       "channel": "Gmina Słupsk",
       "checked_ts": 1797486691.6746938,
@@ -7969,6 +8073,19 @@
       "title": "IV SESJA RADY GMINY W KIERNOZI  22-03-2019",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "468153": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714966.8446007,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "468153",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/468153-ix-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2019-01-01",
+      "title": "IX sesja Rady Miejskiej w Wegorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "468194": {
       "channel": "Powiat Żniński",
@@ -8347,6 +8464,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "474038": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714965.64396,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "474038",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/474038-x-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2019-01-01",
+      "title": "X Sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "474183": {
       "channel": "Siekierczyn",
       "checked_ts": 1797681756.350918,
@@ -8568,6 +8698,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "476798": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714964.4477167,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "476798",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/476798-xi-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2019-01-01",
+      "title": "XI sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "476828": {
       "channel": "Studzienice",
       "checked_ts": 1797699798.523531,
@@ -8762,6 +8905,19 @@
       "title": "X SESJA RADY GMINY W KIERNOZI 16-09-2019",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "478948": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714963.2481668,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "478948",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/478948-xii-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2019-01-01",
+      "title": "XII sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "479064": {
       "channel": "Siemyśl",
@@ -9101,6 +9257,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "481037": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715038.4437358,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "481037",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/481037-sesja-nr-xiv-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XIV/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "481101": {
       "channel": "Suchań",
       "checked_ts": 1797699831.2052603,
@@ -9126,6 +9295,19 @@
       "title": "Spółdzielcza Agrofirma Witkowo - Dożynki 2019",
       "tourism": false,
       "updated": "2026-12-15"
+    },
+    "481282": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714962.0455484,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "481282",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/481282-xiii-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2020-01-01",
+      "title": "XIII sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "481663": {
       "channel": "Recz",
@@ -9269,6 +9451,19 @@
       "title": "XII Sesja Rady Gminy Rymań z dnia 13 lutego 2020 roku",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "483258": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714960.8528378,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "483258",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/483258-xiv-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "483378": {
       "channel": "Agrofirma Witkowo",
@@ -9816,6 +10011,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "489264": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714958.446471,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "489264",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/489264-xv-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2020-01-01",
+      "title": "XV sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "489486": {
       "channel": "Siekierczyn",
       "checked_ts": 1797197505.4666266,
@@ -10310,6 +10518,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "492612": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714957.2422698,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "492612",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/492612-xvi-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2020-01-01",
+      "title": "XVI Sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "492675": {
       "channel": "Siekierczyn",
       "checked_ts": 1797197503.064351,
@@ -10608,6 +10829,19 @@
       "title": "XIX Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "494752": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714956.0413346,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "494752",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/494752-xvii-nadzwyczajna-sesja-rady-miejskiej-w-wegorzynie--13-08-2020r-",
+      "published": "2020-01-01",
+      "title": "XVII Nadzwyczajna Sesja Rady Miejskiej w Węgorzynie- 13.08.2020r.",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "494971": {
       "channel": "Czarna Dąbrowka",
@@ -11038,6 +11272,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "496389": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714954.8545914,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "496389",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/496389-xviii-sesja-rady-miejskiej-w-wegorzynie-15-09-2020r-",
+      "published": "2020-01-01",
+      "title": "XVIII Sesja Rady Miejskiej w Węgorzynie 15.09.2020r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "496438": {
       "channel": "Powiat Żniński",
       "checked_ts": 1797068215.9312513,
@@ -11077,6 +11324,32 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "496692": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715037.2435563,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496692",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/496692-sesja-nr-xv-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XV/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "496693": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715036.0424168,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496693",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/496693-sesja-nr-xvi-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XVI/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "496694": {
       "channel": "Pełczyce",
       "checked_ts": 1797001343.0264118,
@@ -11089,6 +11362,58 @@
       "title": "XIII Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-11"
+    },
+    "496695": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715034.8475108,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496695",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/496695-sesja-nr-xvii-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XVII/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "496696": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715033.6447294,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496696",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/496696-sesja-nr-xviii-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XVIII/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "496698": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715032.443882,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496698",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/496698-sesja-nr-xix-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XIX/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "496701": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715031.2441914,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "496701",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/496701-sesja-nr-xx-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XX/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "496742": {
       "channel": "Kamień Pomorski",
@@ -11297,6 +11622,19 @@
       "title": "Sesja Rady Gminy Karnice 29.10.2020",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "497793": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715030.0434673,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "497793",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/497793-sesja-nr-xxi-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XXI/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "497874": {
       "channel": "Tomaszów Mazowiecki",
@@ -11623,6 +11961,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "499216": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715027.643801,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "499216",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/499216-sesja-nr-xxii-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XXII/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "499296": {
       "channel": "Stepnica",
       "checked_ts": 1797699733.909315,
@@ -11649,6 +12000,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "499336": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714953.6421998,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "499336",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/499336-xix-sesja-rady-miejskiej-w-wegorzynie",
+      "published": "2020-01-01",
+      "title": "XIX Sesja Rady Miejskiej w Węgorzynie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "499361": {
       "channel": "Ręczno",
       "checked_ts": 1797681625.468737,
@@ -11672,6 +12036,19 @@
       "page": "https://siemysl.tv-polska.eu/film/499368-sesja-rady-gminy-siemysl-2020-11-30",
       "published": "2020-01-01",
       "title": "Sesja Rady Gminy Siemyśl 2020.11.30",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "499421": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714952.4552631,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "499421",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/499421-xx-sesja-rady-miejskiej-w-wegorzynie--30-11-2020r-",
+      "published": "2020-01-01",
+      "title": "XX Sesja Rady Miejskiej w Węgorzynie- 30.11.2020r.",
       "tourism": false,
       "updated": "2026-12-19"
     },
@@ -11893,6 +12270,19 @@
       "page": "https://studzienice.tv-polska.eu/film/499948-xiv-sesja",
       "published": "2020-01-01",
       "title": "XIV Sesja",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "500016": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715026.443184,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "500016",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/500016-sesja-nr-xxiii-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XXIII/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
     },
@@ -12130,6 +12520,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "500595": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714951.2427628,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "500595",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/500595-xxi-nadzwyczajna-sesja-rady-miejskiej-w-wegorzynie--18-12-2020r-",
+      "published": "2020-01-01",
+      "title": "XXI Nadzwyczajna Sesja Rady Miejskiej w Węgorzynie- 18.12.2020r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "500630": {
       "channel": "Resko",
       "checked_ts": 1797657172.2908669,
@@ -12338,6 +12741,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "501045": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715025.2451372,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "501045",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/501045-sesja-nr-xxiv-2020-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XXIV/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "501058": {
       "channel": "Gmina Drawsko",
       "checked_ts": 1797486653.1928616,
@@ -12441,6 +12857,19 @@
       "title": "XXIII SESJA RADY GMINY W KIERNOZI 30-12-2020",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "501231": {
+      "channel": "Węgorzyno",
+      "checked_ts": 1797714950.0425544,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "501231",
+      "media": "",
+      "page": "https://wegorzyno.tv-polska.eu/film/501231-xxii-sesja-rady-miejskiej-w-wegorzynie--30-12-2020r-",
+      "published": "2020-01-01",
+      "title": "XXII Sesja Rady Miejskiej w Węgorzynie- 30.12.2020r.",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "501235": {
       "channel": "Pełczyce",
@@ -12582,6 +13011,19 @@
       "page": "https://reczno.tv-polska.eu/film/502167-xix-sesja-rady-gminy-reczno-dn--27-01-2021-r-",
       "published": "2021-01-27",
       "title": "XIX Sesja Rady Gminy Ręczno dn. 27.01.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "502181": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715024.0421753,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "502181",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/502181-sesja-nr-xxv-2021-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXV/2021 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
     },
@@ -13001,6 +13443,32 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "503269": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715299.0612307,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "503269",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/503269-xxviii-sesja-rady-miejskiej-w-zukowie-",
+      "published": "2021-01-01",
+      "title": "XXVIII Sesja Rady Miejskiej w Żukowie.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "503270": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715296.6594117,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "503270",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/503270-xxx-sesja-rady-miejskiej-w-zukowie-",
+      "published": "2021-01-01",
+      "title": "XXX Sesja Rady Miejskiej w Żukowie.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "503275": {
       "channel": "Marianowo",
       "checked_ts": 1797571145.9535587,
@@ -13065,6 +13533,19 @@
       "title": "Sesja Rady Gminy Karnice 25.02.2021",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "503450": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715295.463652,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "503450",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/503450-xxxi-sesja-rady-miejskiej-w-zukowie",
+      "published": "2021-01-01",
+      "title": "XXXI Sesja Rady Miejskiej w Żukowie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "503455": {
       "channel": "Recz",
@@ -13508,6 +13989,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "504822": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715294.2618823,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "504822",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/504822-xxxii-sesja-rady-miejskiej-w-zukowie",
+      "published": "2021-01-01",
+      "title": "XXXII Sesja Rady Miejskiej w Żukowie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "504830": {
       "channel": "Osina",
       "checked_ts": 1797597882.4660735,
@@ -13846,6 +14340,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "505328": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715022.844829,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "505328",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/505328-sesja-nr-xxvi-2021-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXVI/2021 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "505398": {
       "channel": "Suchań",
       "checked_ts": 1797256873.5036683,
@@ -14119,6 +14626,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "506098": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715021.6405988,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506098",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/506098-sesja-nr-xxvii-2021-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXVII/2021 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "506110": {
       "channel": "Gniewino",
       "checked_ts": 1797486754.0052521,
@@ -14248,6 +14768,19 @@
       "title": "XIV Sesja Rady Gminy Bielice",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "506263": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715293.0618238,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "506263",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/506263-xxxiii-sesja-rady-miejskiej-w-zukowie",
+      "published": "2021-01-01",
+      "title": "XXXIII Sesja Rady Miejskiej w Żukowie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "506281": {
       "channel": "Międzychód",
@@ -14638,6 +15171,19 @@
       "title": "XXXI Sesja Rady Gminy Łanięta, powiat kutnowski - 18.05.2021 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "507572": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715291.860768,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "507572",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/507572-xxxiv-sesja-rady-miejskiej-w-zukowie",
+      "published": "2021-01-01",
+      "title": "XXXIV Sesja Rady Miejskiej w Żukowie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "507634": {
       "channel": "Ręczno",
@@ -15341,6 +15887,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "509207": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715020.4454682,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "509207",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/509207-sesja-nr-xxviii-2021-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXVIII/2021 Rady Gminy Widuchowa, kadencja 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "509233": {
       "channel": "Strzelce",
       "checked_ts": 1797699777.748297,
@@ -15496,6 +16055,19 @@
       "title": "XXIX sesja Rady Gminy Czerwin 29.06.2021",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "509472": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715290.6637056,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "509472",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/509472-xxxv-sesja-rady-miejskiej-w-zukowie",
+      "published": "2021-01-01",
+      "title": "XXXV Sesja Rady Miejskiej w Żukowie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "509545": {
       "channel": "Ręczno",
@@ -16001,6 +16573,19 @@
       "page": "https://skape.tv-polska.eu/film/510657-transmisja-xxxv-posiedzenia-rady-gminy-skape-w-kadencji-2018-2023",
       "published": "2021-01-01",
       "title": "Transmisja XXXV posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "510684": {
+      "channel": "Widuchowa",
+      "checked_ts": 1797715019.2394097,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "510684",
+      "media": "",
+      "page": "https://widuchowa.tv-polska.eu/film/510684-sesja-nr-xxix-2021-rady-gminy-widuchowa--kadencja-2018-2023",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXIX/2021 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
     },
@@ -16693,6 +17278,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "512275": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715289.4633214,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "512275",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/512275-xxxvi-sesja-rady-miejskiej-w-zukowie",
+      "published": "2021-01-01",
+      "title": "XXXVI Sesja Rady Miejskiej w Żukowie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "512315": {
       "channel": "Myślibórz",
       "checked_ts": 1797597691.660859,
@@ -17108,6 +17706,19 @@
       "title": "XL Sesja Rady Miejskiej w Leżajsku",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "513409": {
+      "channel": "Żukowo",
+      "checked_ts": 1797715288.2614634,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "513409",
+      "media": "",
+      "page": "https://zukowo.tv-polska.eu/film/513409-xxxvii-sesja-rady-miejskiej-w-zukowie",
+      "published": "2021-01-01",
+      "title": "XXXVII Sesja Rady Miejskiej w Żukowie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "513416": {
       "channel": "Łabiszyn",
@@ -18123,6 +18734,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "514794": {
+      "channel": "Wicko",
+      "checked_ts": 1797715001.9615138,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "514794",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/514794-xxviii-sesja-viii-kadencji-rady-gminy-wicko---26-pazdziernika-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXVIII sesja VIII kadencji Rady Gminy Wicko - 26 października 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "514799": {
       "channel": "Osina",
       "checked_ts": 1797597877.6635206,
@@ -18564,6 +19188,19 @@
       "title": "XXXIII sesja Rady Gminy Marianowo w dniu 19.11.2021 r.",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "515831": {
+      "channel": "Wicko",
+      "checked_ts": 1797715000.767649,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515831",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/515831-xxix-sesja-viii-kadencji-rady-gminy-wicko---23-listopada-2021-r-",
+      "published": "2021-11-23",
+      "title": "XXIX sesja VIII kadencji Rady Gminy Wicko - 23 listopada 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "515851": {
       "channel": "Stepnica",
@@ -19722,6 +20359,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "517262": {
+      "channel": "Wicko",
+      "checked_ts": 1797714999.5627544,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "517262",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/517262-xxx-sesja-viii-kadencji-rady-gminy-wicko---21-grudnia-2021-r-",
+      "published": "2021-12-21",
+      "title": "XXX sesja VIII kadencji Rady Gminy Wicko - 21 grudnia 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "517301": {
       "channel": "Dobra Gmina",
       "checked_ts": 1797455148.8373122,
@@ -20307,6 +20957,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "517838": {
+      "channel": "Wicko",
+      "checked_ts": 1797714998.3617682,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "517838",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/517838-xxxi-nadzwyczajna-sesja-viii-kadencji-rady-gminy-wicko---10-stycznia-2022-r-",
+      "published": "2022-01-10",
+      "title": "XXXI Nadzwyczajna sesja VIII kadencji Rady Gminy Wicko - 10 stycznia 2022 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "517853": {
       "channel": "Marianowo",
       "checked_ts": 1796871754.6233926,
@@ -20670,6 +21333,19 @@
       "title": "Sesja nr 42 Rady Gminy Kutno",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "518439": {
+      "channel": "Wicko",
+      "checked_ts": 1797714997.1623175,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "518439",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/518439-xxxii-sesja-viii-kadencji-rady-gminy-wicko---25-stycznia-2022-r-",
+      "published": "2022-01-25",
+      "title": "XXXII Sesja VIII kadencji Rady Gminy Wicko - 25 stycznia 2022 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "518457": {
       "channel": "Kocierzew Południowy",
@@ -21750,6 +22426,19 @@
       "tourism": false,
       "updated": "2026-12-15"
     },
+    "519816": {
+      "channel": "Wicko",
+      "checked_ts": 1797714995.9637825,
+      "date_source": "data opisana",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "519816",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/519816-xxxiii-nadzwyczajna-sesja-viii-kadencji-rady-gminy-wicko---03-marca-2022-r-",
+      "published": "2022-03-03",
+      "title": "XXXIII Nadzwyczajna sesja VIII kadencji Rady Gminy Wicko - 03 marca 2022 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "519842": {
       "channel": "Kamień Krajeński",
       "checked_ts": 1797512550.5994852,
@@ -22699,6 +23388,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "520903": {
+      "channel": "Wicko",
+      "checked_ts": 1797714994.767936,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "520903",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/520903-xxxiv-sesja-viii-kadencji-rady-gminy-wicko---29-marca-2022-r-",
+      "published": "2022-01-01",
+      "title": "XXXIV sesja VIII kadencji Rady Gminy Wicko - 29 marca 2022 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "520904": {
       "channel": "Przasnysz Gmina",
       "checked_ts": 1797656973.9235656,
@@ -22945,6 +23647,19 @@
       "title": "XXXV Sesja Rady Gminy Warnice - 30.03.2022 r.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "521232": {
+      "channel": "Wicko",
+      "checked_ts": 1797714993.5609388,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "521232",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/521232-xxxv-nadzwyczajna-sesja-viii-kadencji-rady-gminy-wicko---06-kwietnia-2022-r-",
+      "published": "2022-01-01",
+      "title": "XXXV Nadzwyczajna sesja VIII kadencji Rady Gminy Wicko - 06 kwietnia 2022 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "521252": {
       "channel": "Powiat Szczecinecki",
@@ -24532,6 +25247,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "523029": {
+      "channel": "Wicko",
+      "checked_ts": 1797714991.1864069,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523029",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/523029-xxxvi-sesja-viii-kadencji-rady-gminy-wicko---31-maja-2022-r-",
+      "published": "2022-01-01",
+      "title": "XXXVI sesja VIII kadencji Rady Gminy Wicko - 31 maja 2022 r.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "523048": {
       "channel": "Powiat Łódzki Wschodni",
       "checked_ts": 1797631233.1831732,
@@ -25935,6 +26663,19 @@
       "title": "XXXVIII Sesja Rady Gminy Warnice - 24.06.2022 r.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "524173": {
+      "channel": "Wicko",
+      "checked_ts": 1797714989.966443,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524173",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/524173-xxxvii-sesja-viii-kadencji-rady-gminy-wicko---28-czerwca-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXVII sesja VIII kadencji Rady Gminy Wicko - 28 czerwca 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "524174": {
       "channel": "Czarnocin",
@@ -29329,6 +30070,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "527247": {
+      "channel": "Wicko",
+      "checked_ts": 1797714988.76807,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "527247",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/527247-xxxviii-sesja-viii-kadencji-rady-gminy-wicko---27-wrzesnia-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXVIII sesja VIII kadencji Rady Gminy Wicko - 27 września 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "527251": {
       "channel": "Iłów",
       "checked_ts": 1797486912.6569538,
@@ -29718,6 +30472,19 @@
       "title": "XXX Sesja Rady Gminy Osina",
       "tourism": false,
       "updated": "2026-12-11"
+    },
+    "527497": {
+      "channel": "Wicko",
+      "checked_ts": 1797714987.5571413,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "527497",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/527497-xxxix-nadzwyczajna-sesja-viii-kadencji-rady-gminy-wicko---07-pazdziernika-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XXXIX Nadzwyczajna sesja VIII kadencji Rady Gminy Wicko - 07 Października 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "527522": {
       "channel": "Węgorzyno",
@@ -30967,6 +31734,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "528633": {
+      "channel": "Wicko",
+      "checked_ts": 1797714986.3646915,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "528633",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/528633-xl-sesja-viii-kadencji-rady-gminy-wicko---08-listopada-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XL sesja VIII kadencji Rady Gminy Wicko - 08 listopada 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "528641": {
       "channel": "Nowe Miasto Lubawskie",
       "checked_ts": 1797597733.655833,
@@ -31161,6 +31941,110 @@
       "title": "2022-11-14: XLV Sesja Rady Miejskiej w Reczu",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "528807": {
+      "channel": "Żnin",
+      "checked_ts": 1797715274.7773917,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528807",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/528807-lix-sesja-rady-miejskiej-w-zninie",
+      "published": "2022-01-01",
+      "title": "LIX sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "528808": {
+      "channel": "Żnin",
+      "checked_ts": 1797715273.5713525,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528808",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/528808-lx-sesja-rady-miejskiej-w-zninie",
+      "published": "2022-01-01",
+      "title": "LX sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "528809": {
+      "channel": "Żnin",
+      "checked_ts": 1797715272.3698397,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528809",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/528809-lxi-sesja-rady-miejskiej-w-zninie",
+      "published": "2022-01-01",
+      "title": "LXI sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "528810": {
+      "channel": "Żnin",
+      "checked_ts": 1797715271.1785936,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528810",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/528810-lxii-sesja-rady-miejskiej-w-zninie",
+      "published": "2022-01-01",
+      "title": "LXII sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "528811": {
+      "channel": "Żnin",
+      "checked_ts": 1797715269.9648523,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528811",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/528811-lxiii-sesja-rady-miejskiej-w-zninie",
+      "published": "2022-01-01",
+      "title": "LXIII sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "528812": {
+      "channel": "Żnin",
+      "checked_ts": 1797715268.7662873,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528812",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/528812-lxiv-sesja-rady-miejskiej-w-zninie",
+      "published": "2022-01-01",
+      "title": "LXIV sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "528814": {
+      "channel": "Żnin",
+      "checked_ts": 1797715267.5661142,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528814",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/528814-lxv-sesja-rady-miejskiej-w-zninie",
+      "published": "2022-01-01",
+      "title": "LXV sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "528816": {
+      "channel": "Żnin",
+      "checked_ts": 1797715266.3816936,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528816",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/528816-lxvi-sesja-rady-miejskiej-w-zninie",
+      "published": "2022-01-01",
+      "title": "LXVI Sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "528825": {
       "channel": "Czarne",
@@ -32735,6 +33619,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "529738": {
+      "channel": "Wicko",
+      "checked_ts": 1797714985.1599948,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "529738",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/529738-xli-sesja-viii-kadencji-rady-gminy-wicko---06-grudnia-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XLI sesja VIII kadencji Rady Gminy Wicko - 06 grudnia 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "529741": {
       "channel": "Mielno",
       "checked_ts": 1796942282.5636165,
@@ -34009,6 +34906,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "530493": {
+      "channel": "Wicko",
+      "checked_ts": 1797714983.9629223,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "530493",
+      "media": "",
+      "page": "https://wicko.tv-polska.eu/film/530493-xlii-sesja-viii-kadencji-rady-gminy-wicko---29-grudnia-2022-roku-",
+      "published": "2022-01-01",
+      "title": "XLII sesja VIII kadencji Rady Gminy Wicko - 29 grudnia 2022 roku.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "530494": {
       "channel": "Dobra Gmina",
       "checked_ts": 1796695080.2874498,
@@ -35207,7 +36117,7 @@
     },
     "531057": {
       "channel": "Wicko",
-      "checked_ts": 1796542205.9865499,
+      "checked_ts": 1797714982.7575223,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "531057",
@@ -35216,7 +36126,7 @@
       "published": "2023-01-01",
       "title": "XLIII Nadzwyczajna sesja VIII kadencji Rady Gminy Wicko - 19 stycznia 2023 roku.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "531102": {
       "channel": "Rąbino",
@@ -35530,6 +36440,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "531289": {
+      "channel": "Żnin",
+      "checked_ts": 1797715263.9670024,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "531289",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/531289-lxvii-sesja-rady-miejskiej-w-zninie",
+      "published": "2023-01-01",
+      "title": "LXVII sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "531292": {
       "channel": "Gorzkowice",
       "checked_ts": 1796754080.688593,
@@ -35556,6 +36479,32 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "531294": {
+      "channel": "Żnin",
+      "checked_ts": 1797715262.767048,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "531294",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/531294-lxviii-sesja-rady-miejskiej-w-zninie",
+      "published": "2023-01-01",
+      "title": "LXVIII Sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "531295": {
+      "channel": "Żnin",
+      "checked_ts": 1797715261.569586,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "531295",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/531295-lxix-sesja-rady-miejskiej-w-zninie",
+      "published": "2023-01-01",
+      "title": "LXIX Sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "531298": {
       "channel": "Dygowo",
       "checked_ts": 1796695188.9200275,
@@ -35569,6 +36518,32 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "531300": {
+      "channel": "Żnin",
+      "checked_ts": 1797715260.3671315,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "531300",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/531300-lxx-sesja-rady-miejskiej-w-zninie",
+      "published": "2023-01-01",
+      "title": "LXX Sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "531301": {
+      "channel": "Żnin",
+      "checked_ts": 1797715259.1693575,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "531301",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/531301-lxxi-sesja-rady-miejskiej-w-zninie",
+      "published": "2023-01-01",
+      "title": "LXXI Sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "531302": {
       "channel": "Puck Miasto",
       "checked_ts": 1797135916.9885511,
@@ -35581,6 +36556,32 @@
       "title": "LXIV Zwyczajna Sesja Rady Miasta Puck VIII Kadencji w latach 2018 - 2023",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "531303": {
+      "channel": "Żnin",
+      "checked_ts": 1797715257.965854,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "531303",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/531303-lxxii-sesja-rady-miejskiej-w-zninie",
+      "published": "2023-01-01",
+      "title": "LXXII Sesja Rady Miejskiej w Żninie",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "531305": {
+      "channel": "Żnin",
+      "checked_ts": 1797715256.770615,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "531305",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/531305-lxxiii-sesja-rady-miejskiej-w-zninie---18-01-2023",
+      "published": "2023-01-18",
+      "title": "LXXIII Sesja Rady Miejskiej w Żninie - 18.01.2023",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "531306": {
       "channel": "Miastko",
@@ -35971,6 +36972,19 @@
       "title": "Sesja nr LIV Rady Gminy Cisna z dnia 30.12.2022",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "531436": {
+      "channel": "Żnin",
+      "checked_ts": 1797715255.5745647,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "531436",
+      "media": "",
+      "page": "https://znin.tv-polska.eu/film/531436-lxxiii-sesja-rady-miejskiej-w-zninie---01-02-2023",
+      "published": "2023-02-01",
+      "title": "LXXIII Sesja Rady Miejskiej w Żninie - 01.02.2023",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "531438": {
       "channel": "Międzybórz",
@@ -39535,17 +40549,17 @@
       "updated": "2026-12-08"
     },
     "533724": {
-      "channel": "Międzychód",
-      "checked_ts": 1796942362.9722621,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715065.0548234,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "533724",
       "media": "",
-      "page": "https://miedzychod.tv-polska.eu/film/533724-lxviii-sesja-rady-miejskiej-miedzychodu---25-04-2023-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/533724-lxviii-sesja-rady-miejskiej-miedzychodu---25-04-2023-r-",
       "published": "2023-04-25",
       "title": "LXVIII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 25.04.2023 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-19"
     },
     "533727": {
       "channel": "Lewin Kłodzki",
@@ -40314,6 +41328,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "534154": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715228.2773776,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "534154",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/534154-premiera-programu--tv-kiczen---hepi-alers----kabaret-chwila-moment-z-gminnego-osrodka-kultury--jutrzenka--w-zwierzynie--11-maja-2023",
+      "published": "2023-01-01",
+      "title": "Premiera programu \"TV Kiczen - Hepi Ałers\" - kabaret Chwila-Moment z Gminnego Ośrodka Kultury \"Jutrzenka\" w Zwierzynie, 11 maja 2023",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "534176": {
       "channel": "Szczecinek Gmina",
       "checked_ts": 1797699899.0469203,
@@ -40535,6 +41562,19 @@
       "tourism": false,
       "updated": "2026-11-27"
     },
+    "534340": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715227.0982533,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "534340",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/534340-podroze-z-pazurem-czyli-z-psem-dookola-swiata",
+      "published": "2023-01-01",
+      "title": "Podróże z pazurem czyli z psem dookoła świata",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "534351": {
       "channel": "Gniewino",
       "checked_ts": 1795984174.9617646,
@@ -40690,6 +41730,19 @@
       "title": "XL Sesja",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "534476": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715225.8782272,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "534476",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/534476-liv-zwyczajna-sesja-rady-gminy-zwierzyn",
+      "published": "2023-01-01",
+      "title": "LIV zwyczajna Sesja Rady Gminy Zwierzyn",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "534477": {
       "channel": "Iłów",
@@ -41043,17 +42096,17 @@
       "updated": "2026-11-28"
     },
     "534636": {
-      "channel": "Połajewo",
-      "checked_ts": 1796282278.1814027,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715063.87321,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "534636",
       "media": "",
-      "page": "https://polajewo.tv-polska.eu/film/534636-xxxii-sesja-rady-gminy-w-polajewie-odbyta-dnia-30-maja-2023-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/534636-xxxii-sesja-rady-gminy-w-polajewie-odbyta-dnia-30-maja-2023-r-",
       "published": "2023-01-01",
       "title": "XXXII sesja Rady Gminy w Połajewie odbyta dnia 30 maja 2023 r.",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-19"
     },
     "534637": {
       "channel": "Powiat Człuchowski",
@@ -41330,7 +42383,7 @@
     },
     "534762": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343086.807308,
+      "checked_ts": 1797715198.2730901,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "534762",
@@ -41339,7 +42392,7 @@
       "published": "2023-01-01",
       "title": "Spotkanie z Elizą Piotrowską, autorką książek dla dzieci z cyklu \"Literackie podróże\" - Gminna Biblioteka Publiczna w Zwierzynie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "534773": {
       "channel": "Przelewice",
@@ -42082,9 +43135,61 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "535348": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715224.6793687,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "535348",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/535348-urzad-gminy-zwierzyn---jezyk-migowy",
+      "published": "2023-01-01",
+      "title": "Urząd Gminy Zwierzyn - język migowy",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "535349": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715223.4912024,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "535349",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/535349-gminny-zespol-obslugi-placowek-oswiatowych-w-jezyku-migowym",
+      "published": "2023-01-01",
+      "title": "Gminny Zespół Obsługi Placówek Oświatowych w języku migowym",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "535351": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715222.2736516,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "535351",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/535351-gminny-osrodek-pomocy-spolecznej-w-zwierzynie---jezyk-migowy",
+      "published": "2023-01-01",
+      "title": "Gminny Ośrodek Pomocy Społecznej w Zwierzynie - język migowy",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "535352": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715221.0745213,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "535352",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/535352-gminna-biblioteka-publiczna-w-zwierzynie---jezyk-migowy",
+      "published": "2023-01-01",
+      "title": "Gminna Biblioteka Publiczna w Zwierzynie - język migowy",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "535353": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343088.0072117,
+      "checked_ts": 1797715199.4764972,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "535353",
@@ -42093,7 +43198,7 @@
       "published": "2023-01-01",
       "title": "Gminny Dom Kultury \"Jutrzenka\" w Zwierzynie - język migowy",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "535361": {
       "channel": "Szczecinek Gmina",
@@ -42200,17 +43305,17 @@
       "updated": "2026-11-29"
     },
     "535387": {
-      "channel": "Międzychód",
-      "checked_ts": 1796942361.7760344,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715062.65668,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "535387",
       "media": "",
-      "page": "https://miedzychod.tv-polska.eu/film/535387-lxx-sesja-rady-miejskiej-miedzychodu---30-05-2023-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/535387-lxx-sesja-rady-miejskiej-miedzychodu---30-05-2023-r-",
       "published": "2023-05-30",
       "title": "LXX SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 30.05.2023 r.",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-19"
     },
     "535388": {
       "channel": "Barwice",
@@ -42289,6 +43394,19 @@
       "title": "XLVI SESJA RADY GMINY W KIERNOZI 28-06-2023",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "535417": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715218.6809423,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "535417",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/535417-lv-zwyczajna-sesja-rady-gminy-zwierzyn",
+      "published": "2023-01-01",
+      "title": "LV zwyczajna Sesja Rady Gminy Zwierzyn",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "535419": {
       "channel": "Recz",
@@ -42564,17 +43682,17 @@
       "updated": "2026-12-17"
     },
     "535556": {
-      "channel": "Połajewo",
-      "checked_ts": 1796282276.9848332,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715061.4591324,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "535556",
       "media": "",
-      "page": "https://polajewo.tv-polska.eu/film/535556-xxxiii-sesja-rady-gminy-w-polajewie-odbyta-dnia-29-czerwca-2023-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/535556-xxxiii-sesja-rady-gminy-w-polajewie-odbyta-dnia-29-czerwca-2023-r-",
       "published": "2023-01-01",
       "title": "XXXIII sesja Rady Gminy w Połajewie odbyta dnia 29 czerwca 2023 r.",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-19"
     },
     "535557": {
       "channel": "Siekierczyn",
@@ -42953,6 +44071,45 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "535760": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715097.6320808,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535760",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/535760-sesja-rady-miejskiej-wladyslawowa-2023-06-20",
+      "published": "2023-06-20",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-06-20",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "535762": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715096.4276004,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535762",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/535762--sesja-rady-miejskiej-wladyslawowa-2023-06-20-cz-2",
+      "published": "2023-06-20",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-06-20 cz.2",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "535765": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715095.226979,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535765",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/535765-sesja-rady-miejskiej-wladyslawowa-2023-07-07",
+      "published": "2023-07-07",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-07-07",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "535767": {
       "channel": "Czarnocin",
       "checked_ts": 1796630879.2953155,
@@ -43004,6 +44161,19 @@
       "title": "LIII sesja Rady Gminy Czerwin 30.06.2023",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "535780": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715094.0302618,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "535780",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/535780-uroczysta-sesja-rady-miejskiej-wladyslawowa-z-okazji-60-lecia-miasta-2023-06-30",
+      "published": "2023-06-30",
+      "title": "Uroczysta Sesja Rady Miejskiej Władysławowa z okazji 60-lecia Miasta 2023-06-30",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "535789": {
       "channel": "Przelewice",
@@ -44488,17 +45658,17 @@
       "updated": "2026-12-05"
     },
     "536688": {
-      "channel": "Międzychód",
-      "checked_ts": 1796178302.081371,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715060.2565446,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "536688",
       "media": "",
-      "page": "https://miedzychod.tv-polska.eu/film/536688-lxxi-sesja-rady-miejskiej-miedzychodu---29-08-2023-r--",
+      "page": "https://wielkopolskie.tv-polska.eu/film/536688-lxxi-sesja-rady-miejskiej-miedzychodu---29-08-2023-r--",
       "published": "2023-08-29",
       "title": "LXXI SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 29.08.2023 r.",
       "tourism": false,
-      "updated": "2026-12-02"
+      "updated": "2026-12-19"
     },
     "536693": {
       "channel": "Rewal",
@@ -44551,6 +45721,19 @@
       "title": "XLIX sesja Rady Miejskiej w Kamieniu Pomorskim zwołana w trybie art. 20 ust. 3 ustawy o samorządzie gminnym",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "536708": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715217.4811413,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "536708",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/536708-lvi-zwyczajna-sesja-rady-gminy-zwierzyn",
+      "published": "2023-01-01",
+      "title": "LVI zwyczajna Sesja Rady Gminy Zwierzyn",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "536709": {
       "channel": "Stare Czarnowo",
@@ -44761,17 +45944,17 @@
       "updated": "2026-12-01"
     },
     "536770": {
-      "channel": "Połajewo",
-      "checked_ts": 1796282275.7967129,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715059.058142,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "536770",
       "media": "",
-      "page": "https://polajewo.tv-polska.eu/film/536770-xxxiv-sesja-rady-gminy-w-polajewie-odbyta-dnia-31-sierpnia-2023-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/536770-xxxiv-sesja-rady-gminy-w-polajewie-odbyta-dnia-31-sierpnia-2023-r-",
       "published": "2023-01-01",
       "title": "XXXIV sesja Rady Gminy w Połajewie odbyta dnia 31 sierpnia 2023 r.",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-19"
     },
     "536772": {
       "channel": "Krokowa",
@@ -45111,6 +46294,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "536991": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715092.828642,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "536991",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/536991-sesja-rady-miejskiej-wladyslawowa-2023-08-29",
+      "published": "2023-08-29",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-08-29",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "537002": {
       "channel": "Widuchowa",
       "checked_ts": 1796542231.188932,
@@ -45201,6 +46397,19 @@
       "title": "LVIII Sesja Rady Gminy Przasnysz w dniu 12-09-2023r",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "537073": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715216.2768004,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "537073",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/537073-narodowe-czytanie---nad-niemnem",
+      "published": "2023-01-01",
+      "title": "Narodowe czytanie - Nad Niemnem",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "537074": {
       "channel": "Mieszkowice",
@@ -45696,6 +46905,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "537331": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715215.0759187,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "537331",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/537331-lvii-zwyczajna-sesja-rady-gminy-zwierzyn",
+      "published": "2023-01-01",
+      "title": "LVII zwyczajna Sesja Rady Gminy Zwierzyn",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "537336": {
       "channel": "Gniewino",
       "checked_ts": 1795984171.361958,
@@ -45905,17 +47127,17 @@
       "updated": "2026-12-11"
     },
     "537397": {
-      "channel": "Międzychód",
-      "checked_ts": 1796178299.680831,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715057.8575578,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "537397",
       "media": "",
-      "page": "https://miedzychod.tv-polska.eu/film/537397-lxxii-sesja-rady-miejskiej-miedzychodu---26-09-2023-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/537397-lxxii-sesja-rady-miejskiej-miedzychodu---26-09-2023-r-",
       "published": "2023-09-26",
       "title": "LXXII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 26.09.2023 r.",
       "tourism": false,
-      "updated": "2026-12-02"
+      "updated": "2026-12-19"
     },
     "537399": {
       "channel": "Kobylanka",
@@ -46319,6 +47541,19 @@
       "title": "XLV sesja Rady Miejskiej w Węgorzynie - 27.09.2023 r.",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "537616": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715091.6303873,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "537616",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/537616-sesja-rady-miejskiej-wladyslawowa-2023-09-27",
+      "published": "2023-09-27",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-09-27",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "537620": {
       "channel": "Ilowo Osada",
@@ -47047,6 +48282,19 @@
       "title": "LV Sesja Rady Gminy Rogowo z dnia 30.10.2023 r.",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "538136": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715213.877991,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "538136",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/538136-lviii-zwyczajna-sesja-rady-gminy-zwierzyn",
+      "published": "2023-01-01",
+      "title": "LVIII zwyczajna Sesja Rady Gminy Zwierzyn",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "538137": {
       "channel": "Osina",
@@ -48193,17 +49441,17 @@
       "updated": "2026-12-04"
     },
     "538581": {
-      "channel": "Międzychód",
-      "checked_ts": 1796178298.4759724,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715055.4560604,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "538581",
       "media": "",
-      "page": "https://miedzychod.tv-polska.eu/film/538581-lxxiii-sesja-rady-miejskiej-miedzychodu---14-11-2023-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/538581-lxxiii-sesja-rady-miejskiej-miedzychodu---14-11-2023-r-",
       "published": "2023-11-14",
       "title": "LXXIII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 14.11.2023 r.",
       "tourism": false,
-      "updated": "2026-12-02"
+      "updated": "2026-12-19"
     },
     "538583": {
       "channel": "Olszyna",
@@ -48738,6 +49986,32 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "538876": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715090.4280064,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "538876",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/538876-sesja-rady-miejskiej-wladyslawowa-2023-10-31-cz--1",
+      "published": "2023-10-31",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-10-31 cz. 1",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "538877": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715089.230849,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "538877",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/538877-sesja-rady-miejskiej-wladyslawowa-2023-10-31-cz--2",
+      "published": "2023-10-31",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-10-31 cz. 2",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "538883": {
       "channel": "Rąbino",
       "checked_ts": 1797135961.4201744,
@@ -49192,6 +50466,19 @@
       "title": "XLVII sesja VIII kadencji",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "539040": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715212.6770089,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "539040",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/539040-lix-zwyczajna-sesja-rady-gminy-zwierzyn",
+      "published": "2023-01-01",
+      "title": "LIX zwyczajna Sesja Rady Gminy Zwierzyn",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "539041": {
       "channel": "Pełczyce",
@@ -50091,17 +51378,17 @@
       "updated": "2026-12-05"
     },
     "539403": {
-      "channel": "Międzychód",
-      "checked_ts": 1796178297.276766,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715054.2557228,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "539403",
       "media": "",
-      "page": "https://miedzychod.tv-polska.eu/film/539403-lxxiv-sesja-rady-miejskiej-miedzychodu---19-12-2023-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/539403-lxxiv-sesja-rady-miejskiej-miedzychodu---19-12-2023-r-",
       "published": "2023-12-19",
       "title": "LXXIV SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 19.12.2023 r.",
       "tourism": false,
-      "updated": "2026-12-02"
+      "updated": "2026-12-19"
     },
     "539415": {
       "channel": "Wicko",
@@ -50752,6 +52039,19 @@
       "title": "LIX Sesja Rady Gminy Dolice",
       "tourism": false,
       "updated": "2026-11-29"
+    },
+    "539609": {
+      "channel": "Zwierzyn",
+      "checked_ts": 1797715211.4812844,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "539609",
+      "media": "",
+      "page": "https://zwierzyn.tv-polska.eu/film/539609-lx-zwyczajna-sesja-rady-gminy-zwierzyn",
+      "published": "2023-01-01",
+      "title": "LX zwyczajna Sesja Rady Gminy Zwierzyn",
+      "tourism": false,
+      "updated": "2026-12-19"
     },
     "539611": {
       "channel": "Iłów",
@@ -52716,6 +54016,84 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "540290": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715086.8477397,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540290",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/540290-sesja-rady-miejskiej-wladyslawowa-2023-11-29-",
+      "published": "2023-11-29",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-11-29",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "540291": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715085.628423,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540291",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/540291-sesja-rady-miejskiej-wladyslawowa-2023-12-29-cz--1",
+      "published": "2023-12-29",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-12-29 cz. 1",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "540292": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715084.4292922,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540292",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/540292-sesja-rady-miejskiej-wladyslawowa-2023-12-29-cz--2",
+      "published": "2023-12-29",
+      "title": "Sesja Rady Miejskiej Władysławowa 2023-12-29 cz. 2",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "540293": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715083.2327607,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540293",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/540293-sesja-rady-miejskiej-wladyslawowa-2024-01-10-cz--1",
+      "published": "2024-01-10",
+      "title": "Sesja Rady Miejskiej Władysławowa 2024-01-10 cz. 1",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "540294": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715082.0291703,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540294",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/540294-sesja-rady-miejskiej-wladyslawowa-2024-01-10-cz--2",
+      "published": "2024-01-10",
+      "title": "Sesja Rady Miejskiej Władysławowa 2024-01-10 cz. 2",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "540297": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715080.825628,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "540297",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/540297-sesja-rady-miejskiej-wladyslawowa-2024-01-10-cz--3",
+      "published": "2024-01-10",
+      "title": "Sesja Rady Miejskiej Władysławowa 2024-01-10 cz. 3",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "540298": {
       "channel": "Barcin",
       "checked_ts": 1795880002.3936718,
@@ -52990,17 +54368,17 @@
       "updated": "2026-12-07"
     },
     "540396": {
-      "channel": "Międzychód",
-      "checked_ts": 1796178296.0806177,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715053.0537767,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "540396",
       "media": "",
-      "page": "https://miedzychod.tv-polska.eu/film/540396-lxxvi-sesja-rady-miejskiej-miedzychodu---30-01-2024-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/540396-lxxvi-sesja-rady-miejskiej-miedzychodu---30-01-2024-r-",
       "published": "2024-01-30",
       "title": "LXXVI SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 30.01.2024 r.",
       "tourism": false,
-      "updated": "2026-12-02"
+      "updated": "2026-12-19"
     },
     "540399": {
       "channel": "Cisna",
@@ -54759,7 +56137,7 @@
     },
     "541158": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343085.6074064,
+      "checked_ts": 1797715197.0744188,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "541158",
@@ -54768,7 +56146,7 @@
       "published": "2024-01-01",
       "title": "Warsztaty fotografii - Gminny Dom Kultury -  luty 2024r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "541160": {
       "channel": "Nowe Miasto Lubawskie",
@@ -56096,6 +57474,32 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "541833": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715079.6286848,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "541833",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/541833-sesja-rady-miejskiej-wladyslawowa-2024-01-31",
+      "published": "2024-01-31",
+      "title": "Sesja Rady Miejskiej Władysławowa 2024-01-31",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
+    "541834": {
+      "channel": "Władysławowo",
+      "checked_ts": 1797715078.427206,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "541834",
+      "media": "",
+      "page": "https://wladyslawowo.tv-polska.eu/film/541834-sesja-rady-miejskiej-wladyslawowa-2024-02-28",
+      "published": "2024-02-28",
+      "title": "Sesja Rady Miejskiej Władysławowa 2024-02-28",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "541835": {
       "channel": "Władysławowo",
       "checked_ts": 1797342959.2395883,
@@ -56812,21 +58216,21 @@
       "updated": "2026-12-05"
     },
     "542292": {
-      "channel": "Międzychód",
-      "checked_ts": 1796178294.8759642,
+      "channel": "Wielkopolskie",
+      "checked_ts": 1797715051.8589585,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "542292",
       "media": "",
-      "page": "https://miedzychod.tv-polska.eu/film/542292-lxxix-sesja-rady-miejskiej-miedzychodu---23-04-2024-r-",
+      "page": "https://wielkopolskie.tv-polska.eu/film/542292-lxxix-sesja-rady-miejskiej-miedzychodu---23-04-2024-r-",
       "published": "2024-04-23",
       "title": "LXXIX SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 23.04.2024 r.",
       "tourism": false,
-      "updated": "2026-12-02"
+      "updated": "2026-12-19"
     },
     "542293": {
       "channel": "Wielkopolskie",
-      "checked_ts": 1797342926.8238518,
+      "checked_ts": 1797715050.6598072,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "542293",
@@ -56835,7 +58239,7 @@
       "published": "2024-02-27",
       "title": "LXXVII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 27.02.2024 r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "542307": {
       "channel": "Przelewice",
@@ -82878,7 +84282,7 @@
     },
     "554324": {
       "channel": "Żukowo",
-      "checked_ts": 1797343174.5889075,
+      "checked_ts": 1797715285.8645055,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "554324",
@@ -82887,7 +84291,7 @@
       "published": "2025-01-01",
       "title": "XIX Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554331": {
       "channel": "Przelewice",
@@ -83112,7 +84516,7 @@
     },
     "554491": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343082.0020723,
+      "checked_ts": 1797715193.3579643,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554491",
@@ -83121,7 +84525,7 @@
       "published": "2023-03-01",
       "title": "XXI Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 1.03.2023",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554496": {
       "channel": "Bierzwnik",
@@ -83164,7 +84568,7 @@
     },
     "554529": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343080.8048007,
+      "checked_ts": 1797715192.1560028,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554529",
@@ -83173,11 +84577,11 @@
       "published": "2023-12-20",
       "title": "XXVIII Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 20.12.2023",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554530": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343079.6016629,
+      "checked_ts": 1797715190.9539175,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554530",
@@ -83186,11 +84590,11 @@
       "published": "2024-02-28",
       "title": "XXIX Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 28.02.2024",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554531": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343078.4054143,
+      "checked_ts": 1797715189.7546406,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554531",
@@ -83199,11 +84603,11 @@
       "published": "2024-04-24",
       "title": "XXX Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 24.04.2024",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554532": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343077.201948,
+      "checked_ts": 1797715188.5511174,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554532",
@@ -83212,11 +84616,11 @@
       "published": "2024-05-29",
       "title": "I Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 29.05.2024",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554533": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343076.0041814,
+      "checked_ts": 1797715187.3581774,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554533",
@@ -83225,11 +84629,11 @@
       "published": "2024-07-03",
       "title": "II Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 3.07.2024",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554534": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343073.6281447,
+      "checked_ts": 1797715184.953502,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554534",
@@ -83238,7 +84642,7 @@
       "published": "2024-08-28",
       "title": "III Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 28.08.2024",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554546": {
       "channel": "Krzynowłoga Mała",
@@ -83281,7 +84685,7 @@
     },
     "554567": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343072.401484,
+      "checked_ts": 1797715183.7507942,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554567",
@@ -83290,11 +84694,11 @@
       "published": "2024-12-16",
       "title": "IV Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 16.12.2024",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554568": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343071.203366,
+      "checked_ts": 1797715182.5519512,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554568",
@@ -83303,11 +84707,11 @@
       "published": "2025-03-31",
       "title": "V Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 31.03.2025",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554573": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343070.0003874,
+      "checked_ts": 1797715181.358855,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554573",
@@ -83316,11 +84720,11 @@
       "published": "2025-05-23",
       "title": "VI Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 23.05.2025",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554574": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343068.8012285,
+      "checked_ts": 1797715180.1517367,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554574",
@@ -83329,11 +84733,11 @@
       "published": "2025-07-02",
       "title": "VII Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 2.07.2025",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554575": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343067.6051428,
+      "checked_ts": 1797715178.9503415,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554575",
@@ -83342,7 +84746,7 @@
       "published": "2025-08-28",
       "title": "VIII Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 28.08.2025",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554578": {
       "channel": "Powiat Łódzki Wschodni",
@@ -83892,7 +85296,7 @@
     },
     "554857": {
       "channel": "Żukowo",
-      "checked_ts": 1797343173.3898392,
+      "checked_ts": 1797715284.6634037,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "554857",
@@ -83901,7 +85305,7 @@
       "published": "2025-01-01",
       "title": "XX Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554859": {
       "channel": "Karnice",
@@ -84217,7 +85621,7 @@
     },
     "554942": {
       "channel": "Żnin",
-      "checked_ts": 1797343142.1851616,
+      "checked_ts": 1797715253.174492,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "554942",
@@ -84226,7 +85630,7 @@
       "published": "2025-01-01",
       "title": "XIV sesja Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "554949": {
       "channel": "Przelewice",
@@ -84529,7 +85933,7 @@
     },
     "555098": {
       "channel": "Żukowo",
-      "checked_ts": 1797343172.1861215,
+      "checked_ts": 1797715283.4628978,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "555098",
@@ -84538,7 +85942,7 @@
       "published": "2025-01-01",
       "title": "XXI Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "555119": {
       "channel": "Mieszkowice",
@@ -85829,7 +87233,7 @@
     },
     "555649": {
       "channel": "Żukowo",
-      "checked_ts": 1797343171.0243604,
+      "checked_ts": 1797715282.2647116,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "555649",
@@ -85838,7 +87242,7 @@
       "published": "2025-01-01",
       "title": "XXII Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "555656": {
       "channel": "Sobótka",
@@ -86830,7 +88234,7 @@
     },
     "556128": {
       "channel": "Żnin",
-      "checked_ts": 1797343140.979819,
+      "checked_ts": 1797715251.9774914,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "556128",
@@ -86839,7 +88243,7 @@
       "published": "2025-01-01",
       "title": "XV sesja Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "556132": {
       "channel": "Krokowa",
@@ -87363,7 +88767,7 @@
     },
     "556281": {
       "channel": "Żukowo",
-      "checked_ts": 1797343169.7906044,
+      "checked_ts": 1797715281.066182,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "556281",
@@ -87372,7 +88776,7 @@
       "published": "2025-01-01",
       "title": "XXIII Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "556285": {
       "channel": "Karnice",
@@ -88754,7 +90158,7 @@
     },
     "557029": {
       "channel": "Żukowo",
-      "checked_ts": 1797343168.5979395,
+      "checked_ts": 1797715279.8743005,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "557029",
@@ -88763,7 +90167,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "557035": {
       "channel": "Trzcińsko-Zdrój",
@@ -89170,7 +90574,7 @@
     },
     "557217": {
       "channel": "Wicko",
-      "checked_ts": 1796542183.196851,
+      "checked_ts": 1797714980.3745358,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "557217",
@@ -89179,7 +90583,7 @@
       "published": "2026-01-01",
       "title": "XVIII sesja IX kadencji Rady Gminy Wicko - 17 lutego 2026 roku.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "557227": {
       "channel": "Łęki Szlacheckie",
@@ -90041,7 +91445,7 @@
     },
     "557514": {
       "channel": "Żnin",
-      "checked_ts": 1797343139.8027565,
+      "checked_ts": 1797715250.8062332,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "557514",
@@ -90050,7 +91454,7 @@
       "published": "2026-01-01",
       "title": "XVI sesja Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "557519": {
       "channel": "Czerwin",
@@ -90457,7 +91861,7 @@
     },
     "557795": {
       "channel": "Żukowo",
-      "checked_ts": 1797343167.3933928,
+      "checked_ts": 1797715278.6805108,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "557795",
@@ -90466,7 +91870,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "557807": {
       "channel": "Brusy",
@@ -91315,7 +92719,7 @@
     },
     "558108": {
       "channel": "Żnin",
-      "checked_ts": 1797343138.5899558,
+      "checked_ts": 1797715249.5830514,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "558108",
@@ -91324,7 +92728,7 @@
       "published": "2026-01-01",
       "title": "XVII sesja Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558112": {
       "channel": "Gmina Miejska Szczytno",
@@ -91406,7 +92810,7 @@
     },
     "558125": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343044.7416615,
+      "checked_ts": 1797715166.7505324,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "558125",
@@ -91415,7 +92819,7 @@
       "published": "2026-01-01",
       "title": "2026.03.26 XXIII Sesja Rady Miejskiej w Złocieńcu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558132": {
       "channel": "Krokowa",
@@ -91484,7 +92888,7 @@
     },
     "558153": {
       "channel": "Wicko",
-      "checked_ts": 1796542181.9992476,
+      "checked_ts": 1797714979.1747527,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "558153",
@@ -91493,7 +92897,7 @@
       "published": "2026-01-01",
       "title": "XIX sesja IX kadencji Rady Gminy Wicko - 31 marca 2026 roku.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "558155": {
       "channel": "Powiat Malborski",
@@ -91510,7 +92914,7 @@
     },
     "558159": {
       "channel": "Żukowo",
-      "checked_ts": 1797343166.1948104,
+      "checked_ts": 1797715277.467338,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "558159",
@@ -91519,7 +92923,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558167": {
       "channel": "Suchań",
@@ -91796,7 +93200,7 @@
     },
     "558437": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342872.7661223,
+      "checked_ts": 1797715016.842841,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558437",
@@ -91805,11 +93209,11 @@
       "published": "2025-01-01",
       "title": "Sesja Nr XIV/2025 Rady Gminy Widuchowa, kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558438": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342871.5511642,
+      "checked_ts": 1797715015.6574929,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558438",
@@ -91818,11 +93222,11 @@
       "published": "2025-01-01",
       "title": "Sesja Nr XV/2025 Rady Gminy Widuchowa, kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558439": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342870.3516598,
+      "checked_ts": 1797715014.442579,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558439",
@@ -91831,11 +93235,11 @@
       "published": "2025-01-01",
       "title": "Sesja Nr XVI/2025 Rady Gminy Widuchowa, kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558440": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342869.1495311,
+      "checked_ts": 1797715013.2468135,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558440",
@@ -91844,11 +93248,11 @@
       "published": "2025-01-01",
       "title": "Sesja Nr XVII/2025 Rady Gminy Widuchowa, kadencja 2024-2029 - część I",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558443": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342867.956928,
+      "checked_ts": 1797715012.050261,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558443",
@@ -91857,11 +93261,11 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XVIII/2026 Rady Gminy Widuchowa, kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558444": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342866.7668061,
+      "checked_ts": 1797715010.8533704,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558444",
@@ -91870,7 +93274,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XX/2026 Rady Gminy Widuchowa, kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558451": {
       "channel": "Maszewo",
@@ -91887,7 +93291,7 @@
     },
     "558454": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342865.5549717,
+      "checked_ts": 1797715009.6504664,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558454",
@@ -91896,11 +93300,11 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XVII/2025 Rady Gminy Widuchowa, kadencja 2024-2029 - część II",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558455": {
       "channel": "Widuchowa",
-      "checked_ts": 1797342864.3560889,
+      "checked_ts": 1797715008.4489202,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558455",
@@ -91909,7 +93313,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XIX/2026 Rady Gminy Widuchowa, kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558462": {
       "channel": "Rogowo pow. Źniński",
@@ -92017,7 +93421,7 @@
     },
     "558549": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343097.6167262,
+      "checked_ts": 1797715209.0873299,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "558549",
@@ -92026,7 +93430,7 @@
       "published": "2026-04-20",
       "title": "XXIV zwyczajna Sesja Rady Gminy Zwierzyn (20.04.2026 - kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558550": {
       "channel": "Powiat Nowosolski",
@@ -92056,20 +93460,20 @@
     },
     "558571": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343066.408546,
+      "checked_ts": 1797715177.7697642,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558571",
-      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1185214894.mp4",
+      "media": "",
       "page": "https://zzsc.tv-polska.eu/film/558571-ix-sesja-zgromadzenia-zwiazku-zachodniopomorskiej-strefy-centralnej---17-12-2025",
       "published": "2025-12-17",
       "title": "IX Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 17.12.2025",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558574": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
-      "checked_ts": 1797343065.2071722,
+      "checked_ts": 1797715176.5616212,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558574",
@@ -92078,7 +93482,7 @@
       "published": "2026-03-17",
       "title": "X Sesja Zgromadzenia Związku Zachodniopomorskiej Strefy Centralnej - 17.03.2026",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558575": {
       "channel": "Sobótka",
@@ -92758,7 +94162,7 @@
     },
     "558835": {
       "channel": "Węgorzyno",
-      "checked_ts": 1797257120.783777,
+      "checked_ts": 1797714947.6532462,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "558835",
@@ -92767,7 +94171,7 @@
       "published": "2026-04-28",
       "title": "XIX Sesja Rady Miejskiej w Węgorzynie - 28.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "558838": {
       "channel": "Sokolniki",
@@ -92810,7 +94214,7 @@
     },
     "558859": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343043.5469267,
+      "checked_ts": 1797715165.5456583,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "558859",
@@ -92819,7 +94223,7 @@
       "published": "2026-01-01",
       "title": "2026.04.30 XXIV Sesja Rady Miejskiej w Złocieńcu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "558865": {
       "channel": "Władysławowo",
@@ -93343,7 +94747,7 @@
     },
     "559257": {
       "channel": "Żnin",
-      "checked_ts": 1797343137.3942728,
+      "checked_ts": 1797715248.3882277,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559257",
@@ -93352,7 +94756,7 @@
       "published": "2026-01-01",
       "title": "XVIII sesja Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "559268": {
       "channel": "Dziwnów",
@@ -93499,7 +94903,7 @@
     },
     "559341": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343096.4522383,
+      "checked_ts": 1797715207.887066,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "559341",
@@ -93508,11 +94912,11 @@
       "published": "2026-05-27",
       "title": "XXV zwyczajna Sesja Rady Gminy Zwierzyn (27.05.2026 - kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "559344": {
       "channel": "Węgorzyno",
-      "checked_ts": 1797257119.5820925,
+      "checked_ts": 1797714946.457036,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "559344",
@@ -93521,7 +94925,7 @@
       "published": "2026-05-27",
       "title": "XX Sesja Rady Miejskiej w Węgorzynie - 27.05.2026 r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "559352": {
       "channel": "Sobótka",
@@ -93837,7 +95241,7 @@
     },
     "559412": {
       "channel": "Wicko",
-      "checked_ts": 1796542180.8256707,
+      "checked_ts": 1797714977.9827657,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559412",
@@ -93846,7 +95250,7 @@
       "published": "2026-01-01",
       "title": "XX sesja IX kadencji Rady Gminy Wicko - 26 maja 2026 roku.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "559414": {
       "channel": "Kamień Pomorski",
@@ -94214,7 +95618,7 @@
     },
     "559559": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343042.3409245,
+      "checked_ts": 1797715164.3480287,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "559559",
@@ -94223,7 +95627,7 @@
       "published": "2026-01-01",
       "title": "2026.05.28 XXV Sesja Rady Miejskiej w Złocieńcu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "559562": {
       "channel": "Trzcińsko-Zdrój",
@@ -95111,7 +96515,7 @@
     },
     "559990": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343095.219573,
+      "checked_ts": 1797715206.6854086,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "559990",
@@ -95120,7 +96524,7 @@
       "published": "2026-06-24",
       "title": "XXVI zwyczajna Sesja Rady Gminy Zwierzyn (24.06.2026 - kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "559993": {
       "channel": "Dobra Gmina",
@@ -95475,7 +96879,7 @@
     },
     "560090": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343041.1418035,
+      "checked_ts": 1797715163.144848,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560090",
@@ -95484,7 +96888,7 @@
       "published": "2026-01-01",
       "title": "2026.06.25 XXVI Sesja Rady Miejskiej w Złocieńcu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "560098": {
       "channel": "Boleszkowice",
@@ -95540,7 +96944,7 @@
     },
     "560113": {
       "channel": "Władysławowo",
-      "checked_ts": 1797342937.6515682,
+      "checked_ts": 1797715076.0381627,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560113",
@@ -95549,11 +96953,11 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 25.06.2026r. cześć 2",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "560114": {
       "channel": "Władysławowo",
-      "checked_ts": 1797342936.4583218,
+      "checked_ts": 1797715074.8370469,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560114",
@@ -95562,7 +96966,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 25.06.2026r. cześć 3",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "560115": {
       "channel": "Gniewoszów",
@@ -95579,7 +96983,7 @@
     },
     "560117": {
       "channel": "Władysławowo",
-      "checked_ts": 1797342935.2355485,
+      "checked_ts": 1797715073.639721,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560117",
@@ -95588,7 +96992,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 25.06.2026r. cześć 4",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "560126": {
       "channel": "Piątek",
@@ -95774,7 +97178,7 @@
     },
     "560172": {
       "channel": "Wicko",
-      "checked_ts": 1796542179.5958784,
+      "checked_ts": 1797714976.7763414,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560172",
@@ -95783,7 +97187,7 @@
       "published": "2026-01-01",
       "title": "XXI sesja IX kadencji Rady Gminy Wicko - 30 czerwca 2026 roku.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "560179": {
       "channel": "Iłów",
@@ -95839,7 +97243,7 @@
     },
     "560190": {
       "channel": "Żnin",
-      "checked_ts": 1797343136.1932173,
+      "checked_ts": 1797715247.1813412,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560190",
@@ -95848,7 +97252,7 @@
       "published": "2026-01-01",
       "title": "XIX sesja Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "560192": {
       "channel": "Strzelce",
@@ -96151,7 +97555,7 @@
     },
     "560338": {
       "channel": "Węgorzyno",
-      "checked_ts": 1797257118.38081,
+      "checked_ts": 1797714945.255244,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560338",
@@ -96160,7 +97564,7 @@
       "published": "2026-07-13",
       "title": "XXI Sesja Rady Miejskiej w Węgorzynie - 13.07.2026 r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "560343": {
       "channel": "Powiat Człuchowski",
@@ -96710,7 +98114,7 @@
     },
     "560618": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343094.0170128,
+      "checked_ts": 1797715205.4841428,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "560618",
@@ -96719,7 +98123,7 @@
       "published": "2026-07-27",
       "title": "XXVII nadzwyczajna Sesja Rady Gminy Zwierzyn (27.07.2026 - kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "560626": {
       "channel": "Gmina Miejska Szczytno",
@@ -96749,7 +98153,7 @@
     },
     "560645": {
       "channel": "Węgorzyno",
-      "checked_ts": 1797257117.1816475,
+      "checked_ts": 1797714944.062512,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560645",
@@ -96758,7 +98162,7 @@
       "published": "2026-07-28",
       "title": "Nadzwyczajna Sesja Rady Miejskiej w Węgorzynie - 28.07.2026 r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "560647": {
       "channel": "Łęki Szlacheckie",
@@ -97178,7 +98582,7 @@
     },
     "560880": {
       "channel": "Wicko",
-      "checked_ts": 1796542178.3922172,
+      "checked_ts": 1797714975.5709171,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560880",
@@ -97187,7 +98591,7 @@
       "published": "2026-01-01",
       "title": "XXII sesja IX kadencji Rady Gminy Wicko - 11 sierpnia 2026 roku.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "560892": {
       "channel": "Krzynowłoga Mała",
@@ -97646,7 +99050,7 @@
     },
     "561040": {
       "channel": "Wielkopolskie",
-      "checked_ts": 1797342904.0283709,
+      "checked_ts": 1797715048.2685568,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561040",
@@ -97655,11 +99059,11 @@
       "published": "2026-07-22",
       "title": "XXXVI SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 22.07.2026",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561041": {
       "channel": "Wielkopolskie",
-      "checked_ts": 1797342902.8311892,
+      "checked_ts": 1797715047.0698342,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561041",
@@ -97668,7 +99072,7 @@
       "published": "2026-07-28",
       "title": "XXXVII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 28.07.2026",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561042": {
       "channel": "Skąpe",
@@ -97802,7 +99206,7 @@
     },
     "561102": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343092.8253155,
+      "checked_ts": 1797715204.2856467,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "561102",
@@ -97811,7 +99215,7 @@
       "published": "2026-01-01",
       "title": "XXVIII zwyczajna Sesja Rady Gminy Zwierzyn (kadencja 2024-2029, 26.08.2026r.)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561106": {
       "channel": "Przasnysz Gmina",
@@ -97880,7 +99284,7 @@
     },
     "561118": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343039.9433033,
+      "checked_ts": 1797715161.945044,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561118",
@@ -97889,7 +99293,7 @@
       "published": "2026-01-01",
       "title": "2026.08.26 XXVII Sesja Rady Miejskiej w Złocieńcu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561119": {
       "channel": "Janowiec Wielkopolski",
@@ -98140,7 +99544,7 @@
     },
     "561185": {
       "channel": "Węgorzyno",
-      "checked_ts": 1797257115.9806216,
+      "checked_ts": 1797714942.853509,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561185",
@@ -98149,7 +99553,7 @@
       "published": "2026-08-27",
       "title": "XXIII Sesja Rady Miejskiej w Węgorzynie - 27.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "561191": {
       "channel": "Przelewice",
@@ -98400,7 +99804,7 @@
     },
     "561277": {
       "channel": "Władysławowo",
-      "checked_ts": 1797342934.0420198,
+      "checked_ts": 1797715072.4380047,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561277",
@@ -98409,11 +99813,11 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 31.08.2026r. - część 1",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561278": {
       "channel": "Władysławowo",
-      "checked_ts": 1797342932.8370385,
+      "checked_ts": 1797715071.2362487,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561278",
@@ -98422,7 +99826,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 31.08.2026r. - część 2",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561316": {
       "channel": "Czerwin",
@@ -98569,7 +99973,7 @@
     },
     "561386": {
       "channel": "Żnin",
-      "checked_ts": 1797343134.9921517,
+      "checked_ts": 1797715245.9825885,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561386",
@@ -98578,7 +99982,7 @@
       "published": "2026-01-01",
       "title": "XX sesja Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561394": {
       "channel": "Suchań",
@@ -99050,7 +100454,7 @@
     },
     "561607": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343038.7420897,
+      "checked_ts": 1797715160.7482655,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561607",
@@ -99059,7 +100463,7 @@
       "published": "2026-01-01",
       "title": "2026.09.24 XXVIII Sesja Rady Miejskiej w Złocieńcu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561608": {
       "channel": "Mieszkowice",
@@ -99219,7 +100623,7 @@
     },
     "561651": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343091.615077,
+      "checked_ts": 1797715203.101076,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "561651",
@@ -99228,7 +100632,7 @@
       "published": "2026-01-01",
       "title": "XXIX zwyczajna Sesja Rady Gminy Zwierzyn - 2026.09.28 (kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561652": {
       "channel": "Drawno",
@@ -99830,7 +101234,7 @@
     },
     "561748": {
       "channel": "Wielkopolskie",
-      "checked_ts": 1797342901.6299522,
+      "checked_ts": 1797715045.8699505,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561748",
@@ -99839,7 +101243,7 @@
       "published": "2026-01-01",
       "title": "XIX sesja Rady Gminy w Połajewie odbyta dnia 30 września 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561750": {
       "channel": "Łabiszyn",
@@ -99999,7 +101403,7 @@
     },
     "561807": {
       "channel": "Wicko",
-      "checked_ts": 1796542177.2074153,
+      "checked_ts": 1797714974.3715732,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561807",
@@ -100008,7 +101412,7 @@
       "published": "2026-01-01",
       "title": "XXIII sesja IX kadencji Rady Gminy Wicko - 29 września 2026 roku.",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "561819": {
       "channel": "Osina",
@@ -100064,7 +101468,7 @@
     },
     "561839": {
       "channel": "Władysławowo",
-      "checked_ts": 1797342931.6364486,
+      "checked_ts": 1797715070.0387065,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561839",
@@ -100073,7 +101477,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 30.09.2026r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "561841": {
       "channel": "Czerwin",
@@ -100090,7 +101494,7 @@
     },
     "561849": {
       "channel": "Węgorzyno",
-      "checked_ts": 1797257114.7815094,
+      "checked_ts": 1797714941.6522574,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561849",
@@ -100099,7 +101503,7 @@
       "published": "2026-10-07",
       "title": "XXIV sesja Rady Miejskiej w Węgorzynie - 07.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "561856": {
       "channel": "Kiernozia",
@@ -100727,7 +102131,7 @@
     },
     "562114": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343090.4125688,
+      "checked_ts": 1797715201.8882363,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "562114",
@@ -100736,7 +102140,7 @@
       "published": "2026-10-28",
       "title": "XXX zwyczajna Sesja Rady Gminy Zwierzyn (28.10.2026 - kadencja 2024-2029,)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562115": {
       "channel": "Recz",
@@ -100831,7 +102235,7 @@
     },
     "562123": {
       "channel": "Węgorzyno",
-      "checked_ts": 1797257113.5824368,
+      "checked_ts": 1797714940.4551399,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562123",
@@ -100840,7 +102244,7 @@
       "published": "2026-10-29",
       "title": "XXV Sesja Rady Miejskiej w Węgorzynie - 29.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "562124": {
       "channel": "Czarne",
@@ -101091,7 +102495,7 @@
     },
     "562143": {
       "channel": "Władysławowo",
-      "checked_ts": 1797342930.4369514,
+      "checked_ts": 1797715068.8361855,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562143",
@@ -101100,11 +102504,11 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 28.10.2026r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562144": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343037.5400963,
+      "checked_ts": 1797715159.5452282,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562144",
@@ -101113,7 +102517,7 @@
       "published": "2026-01-01",
       "title": "2026.10.29 XXIX Sesja Rady Miejskiej w Złocieńcu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562145": {
       "channel": "Osina",
@@ -101416,7 +102820,7 @@
     },
     "562182": {
       "channel": "Zelów",
-      "checked_ts": 1796542362.0072901,
+      "checked_ts": 1797715152.0996838,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562182",
@@ -101425,11 +102829,11 @@
       "published": "2026-01-01",
       "title": "I Sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "562183": {
       "channel": "Zelów",
-      "checked_ts": 1796542360.8092644,
+      "checked_ts": 1797715150.9038346,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562183",
@@ -101438,11 +102842,11 @@
       "published": "2026-01-01",
       "title": "II sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "562184": {
       "channel": "Zelów",
-      "checked_ts": 1796542359.6120307,
+      "checked_ts": 1797715149.7002048,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562184",
@@ -101451,11 +102855,11 @@
       "published": "2026-01-01",
       "title": "III sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "562185": {
       "channel": "Zelów",
-      "checked_ts": 1796542358.4053988,
+      "checked_ts": 1797715148.4991605,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562185",
@@ -101464,11 +102868,11 @@
       "published": "2026-01-01",
       "title": "IV sesja nadzwyczajna Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "562186": {
       "channel": "Zelów",
-      "checked_ts": 1796542357.2101278,
+      "checked_ts": 1797715147.2970734,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562186",
@@ -101477,7 +102881,7 @@
       "published": "2026-01-01",
       "title": "V sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-19"
     },
     "562187": {
       "channel": "Zelów",
@@ -101689,7 +103093,7 @@
     },
     "562205": {
       "channel": "Zelów",
-      "checked_ts": 1797343008.761581,
+      "checked_ts": 1797715144.8985038,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562205",
@@ -101698,11 +103102,11 @@
       "published": "2026-01-01",
       "title": "XXII sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562206": {
       "channel": "Zelów",
-      "checked_ts": 1797343007.5383375,
+      "checked_ts": 1797715143.6988437,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562206",
@@ -101711,11 +103115,11 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562208": {
       "channel": "Zelów",
-      "checked_ts": 1797343006.338214,
+      "checked_ts": 1797715142.5035512,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562208",
@@ -101724,11 +103128,11 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562209": {
       "channel": "Zelów",
-      "checked_ts": 1797343005.13913,
+      "checked_ts": 1797715141.300344,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562209",
@@ -101737,11 +103141,11 @@
       "published": "2026-01-01",
       "title": "XXV sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562210": {
       "channel": "Zelów",
-      "checked_ts": 1797343003.9365475,
+      "checked_ts": 1797715140.0997362,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562210",
@@ -101750,11 +103154,11 @@
       "published": "2026-01-01",
       "title": "XXVI sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562211": {
       "channel": "Zelów",
-      "checked_ts": 1797343002.7330263,
+      "checked_ts": 1797715138.8962893,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562211",
@@ -101763,11 +103167,11 @@
       "published": "2026-01-01",
       "title": "XXVII sesja nadzwyczanja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562212": {
       "channel": "Zelów",
-      "checked_ts": 1797343001.534704,
+      "checked_ts": 1797715137.7202537,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562212",
@@ -101776,7 +103180,7 @@
       "published": "2026-01-01",
       "title": "XXVIII sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562213": {
       "channel": "Dąbrowice",
@@ -101845,7 +103249,7 @@
     },
     "562222": {
       "channel": "Wicko",
-      "checked_ts": 1797257144.789054,
+      "checked_ts": 1797714973.1742013,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562222",
@@ -101854,7 +103258,7 @@
       "published": "2026-01-01",
       "title": "XXIV sesja IX kadencji Rady Gminy Wicko - 3 listopada 2026 roku.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "562223": {
       "channel": "Warnice",
@@ -102001,7 +103405,7 @@
     },
     "562258": {
       "channel": "Wielkopolskie",
-      "checked_ts": 1797342900.427478,
+      "checked_ts": 1797715044.6667807,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562258",
@@ -102010,7 +103414,7 @@
       "published": "2026-01-01",
       "title": "XX sesja Rady Gminy w Połajewie odbyta dnia 12 listopada 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562261": {
       "channel": "Lębork",
@@ -102287,7 +103691,7 @@
     },
     "562284": {
       "channel": "Żnin",
-      "checked_ts": 1797343133.7958677,
+      "checked_ts": 1797715244.7817738,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562284",
@@ -102296,7 +103700,7 @@
       "published": "2026-01-01",
       "title": "XXI sesja Rady Miejskiej w Żninie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562285": {
       "channel": "Powiat Człuchowski",
@@ -103288,7 +104692,7 @@
     },
     "562395": {
       "channel": "Zwierzyn",
-      "checked_ts": 1797343089.2150812,
+      "checked_ts": 1797715200.6903641,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "562395",
@@ -103297,7 +104701,7 @@
       "published": "2026-01-01",
       "title": "XXXI zwyczajna Sesja Rady Gminy Zwierzyn - 2026.11,25 (kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562396": {
       "channel": "Powiat Malborski",
@@ -103548,7 +104952,7 @@
     },
     "562422": {
       "channel": "Zelów",
-      "checked_ts": 1797343000.3376734,
+      "checked_ts": 1797715136.4968987,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562422",
@@ -103557,7 +104961,7 @@
       "published": "2026-01-01",
       "title": "XXIX sesja Rady Miejskiej w Zelowie",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562423": {
       "channel": "Sokolniki",
@@ -103873,7 +105277,7 @@
     },
     "562456": {
       "channel": "Złocieniec",
-      "checked_ts": 1797343036.340933,
+      "checked_ts": 1797715158.3435304,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562456",
@@ -103882,7 +105286,7 @@
       "published": "2026-11-26",
       "title": "26.11.2026 r. XXX Sesja Rady Miejskiej w Złocieńcu",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562457": {
       "channel": "Brusy",
@@ -103951,7 +105355,7 @@
     },
     "562470": {
       "channel": "Władysławowo",
-      "checked_ts": 1797342929.2370613,
+      "checked_ts": 1797715067.6374848,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562470",
@@ -103960,7 +105364,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Miejskiej Władysławowa w dniu 25.11.2026r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562473": {
       "channel": "Czarnocin",
@@ -104159,7 +105563,7 @@
     },
     "562505": {
       "channel": "Węgorzyno",
-      "checked_ts": 1797257112.3801253,
+      "checked_ts": 1797714939.2595308,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562505",
@@ -104168,7 +105572,7 @@
       "published": "2026-12-07",
       "title": "XXVI Sesja Rady Miejskiej w Węgorzynie - 07.12.2026 r.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-19"
     },
     "562506": {
       "channel": "Rąbino",
@@ -104315,7 +105719,7 @@
     },
     "562539": {
       "channel": "Wielkopolskie",
-      "checked_ts": 1797342899.2292395,
+      "checked_ts": 1797715043.4667497,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562539",
@@ -104324,11 +105728,11 @@
       "published": "2026-09-29",
       "title": "XXXIX SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 29.09.2026",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562540": {
       "channel": "Wielkopolskie",
-      "checked_ts": 1797342898.027071,
+      "checked_ts": 1797715042.2682264,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562540",
@@ -104337,11 +105741,11 @@
       "published": "2026-10-27",
       "title": "XL SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 27.10.2026",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562541": {
       "channel": "Wielkopolskie",
-      "checked_ts": 1797342896.8278325,
+      "checked_ts": 1797715041.0819097,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562541",
@@ -104350,7 +105754,7 @@
       "published": "2026-11-24",
       "title": "XLI SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 24.11.2026",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     "562549": {
       "channel": "Skąpe",
@@ -104560,6 +105964,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "562589": {
+      "channel": "Wicko",
+      "checked_ts": 1797714971.9717894,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "562589",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256195886.mp4",
+      "page": "https://wicko.tv-polska.eu/film/562589-xxv-sesja-ix-kadencji-rady-gminy-wicko---14-grudnia-2026-roku-",
+      "published": "2026-01-01",
+      "title": "XXV sesja IX kadencji Rady Gminy Wicko - 14 grudnia 2026 roku.",
+      "tourism": false,
+      "updated": "2026-12-19"
+    },
     "562590": {
       "channel": "Powiat Międzychodzki",
       "checked_ts": 1797631285.3365777,
@@ -104704,7 +106121,7 @@
       "updated": "2026-12-18"
     }
   },
-  "last_run": "2026-12-19T17:07:41.865776+00:00",
+  "last_run": "2026-12-19T21:21:39.061244+00:00",
   "page_cursors": {
     "alfatv": 2,
     "banie": 8,
@@ -104882,20 +106299,20 @@
     "walcz": 2,
     "warminskomazurskiezdrona": 2,
     "warnice": 8,
-    "wegorzyno": 8,
-    "wicko": 6,
-    "widuchowa": 8,
-    "wielkopolskie": 8,
+    "wegorzyno": 10,
+    "wicko": 8,
+    "widuchowa": 10,
+    "wielkopolskie": 10,
     "witkowo": 4,
-    "wladyslawowo": 8,
+    "wladyslawowo": 10,
     "wloclawek": 2,
     "wronki": 2,
-    "zapiskilazegi": 8,
-    "zelow": 4,
-    "zlocieniec": 6,
-    "znin": 8,
-    "zukowo": 8,
-    "zwierzyn": 6,
+    "zapiskilazegi": 10,
+    "zelow": 2,
+    "zlocieniec": 8,
+    "znin": 10,
+    "zukowo": 9,
+    "zwierzyn": 8,
     "zwikszczecin": 2,
     "zzsc": 2
   }
