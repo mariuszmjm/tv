@@ -1,5 +1,5 @@
 {
-  "cursor": 50,
+  "cursor": 64,
   "items": {
     "119232": {
       "channel": "Złocieniec",
@@ -146,7 +146,7 @@
     },
     "13263": {
       "channel": "Kalisz Pomorski",
-      "checked_ts": 1797512515.822804,
+      "checked_ts": 1797802677.4172034,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13263",
@@ -155,7 +155,7 @@
       "published": "2008-01-01",
       "title": "Krople prądu",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "13264": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -1238,7 +1238,7 @@
     },
     "13398": {
       "channel": "Kępice",
-      "checked_ts": 1797512620.4334996,
+      "checked_ts": 1797802777.1623654,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "13398",
@@ -1247,7 +1247,7 @@
       "published": "1994-01-01",
       "title": "Kegar - Kępice - 1994r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "13399": {
       "channel": "Świnoujście",
@@ -1329,7 +1329,7 @@
     },
     "13408": {
       "channel": "Kalisz Pomorski",
-      "checked_ts": 1797512514.5945473,
+      "checked_ts": 1797802676.2176979,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13408",
@@ -1338,7 +1338,7 @@
       "published": "2008-01-01",
       "title": "Kalisz Pomorski",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "13409": {
       "channel": "Police",
@@ -6008,43 +6008,43 @@
       "updated": "2026-12-03"
     },
     "431008": {
-      "channel": "Polska z drona",
-      "checked_ts": 1796282245.8609726,
+      "channel": "Karnice",
+      "checked_ts": 1797802773.5239701,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "431008",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/431008-gmina-karnice-z-drona---solectwo-ciecmierz",
+      "page": "https://karnice.tv-polska.eu/film/431008-gmina-karnice-z-drona---solectwo-ciecmierz",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Ciećmierz",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-20"
     },
     "431011": {
-      "channel": "Polska z drona",
-      "checked_ts": 1796282244.6380115,
+      "channel": "Karnice",
+      "checked_ts": 1797802772.3208754,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "431011",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/431011-gmina-karnice-z-drona---solectwo-cerkwica",
+      "page": "https://karnice.tv-polska.eu/film/431011-gmina-karnice-z-drona---solectwo-cerkwica",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Cerkwica",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-20"
     },
     "431017": {
-      "channel": "Polska z drona",
-      "checked_ts": 1796282243.439028,
+      "channel": "Karnice",
+      "checked_ts": 1797802771.1250813,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "431017",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/431017-solectwo-karnice-z-drona",
+      "page": "https://karnice.tv-polska.eu/film/431017-solectwo-karnice-z-drona",
       "published": "2017-01-01",
       "title": "Sołectwo Karnice z drona",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-20"
     },
     "431268": {
       "channel": "Wolin",
@@ -6060,17 +6060,17 @@
       "updated": "2026-12-19"
     },
     "431297": {
-      "channel": "Pomorze Zachodnie z drona",
-      "checked_ts": 1796370898.7263618,
+      "channel": "Karnice",
+      "checked_ts": 1797802769.919853,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "431297",
       "media": "",
-      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/431297-gmina-karnice-z-drona---solectwo-czaplin-wielki",
+      "page": "https://karnice.tv-polska.eu/film/431297-gmina-karnice-z-drona---solectwo-czaplin-wielki",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Czaplin Wielki",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-20"
     },
     "431655": {
       "channel": "Pomorze Zachodnie z drona",
@@ -6230,7 +6230,7 @@
     },
     "432135": {
       "channel": "Karnice",
-      "checked_ts": 1797512585.6355996,
+      "checked_ts": 1797802743.482499,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "432135",
@@ -6239,7 +6239,7 @@
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "432710": {
       "channel": "Polska z drona",
@@ -6956,9 +6956,22 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "454190": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802741.0736818,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "454190",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/454190-i-sesja-rady-miejskiej--2018-2023-",
+      "published": "2018-01-01",
+      "title": "I Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "454207": {
       "channel": "Kępice",
-      "checked_ts": 1797512619.2298164,
+      "checked_ts": 1797802775.9575174,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "454207",
@@ -6967,7 +6980,20 @@
       "published": "2017-01-01",
       "title": "Gmina Kepice",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
+    },
+    "454315": {
+      "channel": "Kępice",
+      "checked_ts": 1797802808.3616166,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "454315",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/454315-i-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2018-01-01",
+      "title": "I Sesja VIII Kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "454328": {
       "channel": "Choszczno",
@@ -7111,6 +7137,19 @@
       "title": "II sesja Rady Powiatu w Żninie - 27.11.2018r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "454873": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802739.8744056,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "454873",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/454873-ii-sesja-rady-miejskiej--2018-2023-",
+      "published": "2018-01-01",
+      "title": "II Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "454908": {
       "channel": "Będzino",
@@ -7268,6 +7307,32 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "455563": {
+      "channel": "Karnice",
+      "checked_ts": 1797802768.6914303,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "455563",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/455563-sesja-rady-gminy-karnice-22-11-2018",
+      "published": "2018-11-22",
+      "title": "Sesja Rady Gminy Karnice 22.11.2018",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "455564": {
+      "channel": "Karnice",
+      "checked_ts": 1797802767.4741473,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "455564",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/455564-sesja-rady-gminy-karnice-29-11-2018",
+      "published": "2018-11-29",
+      "title": "Sesja Rady Gminy Karnice 29.11.2018",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "455637": {
       "channel": "Banie",
       "checked_ts": 1797742682.2752087,
@@ -7330,6 +7395,19 @@
       "page": "https://czarnadabrowka.tv-polska.eu/film/455887-ii-sesja-rady-gminy-czarna-dabrowka",
       "published": "2018-01-01",
       "title": "II Sesja Rady Gminy Czarna Dąbrówka",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "455906": {
+      "channel": "Kępice",
+      "checked_ts": 1797802807.1619809,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "455906",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/455906-ii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2018-01-01",
+      "title": "II Sesja VIII Kadencji Rady Miejskiej w Kepicach",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -7489,6 +7567,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "456578": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802738.6715086,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "456578",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/456578-iii-sesja-rady-miejskiej--2018-2023-",
+      "published": "2018-01-01",
+      "title": "III Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "456596": {
       "channel": "Cewice",
       "checked_ts": 1797410207.9559221,
@@ -7554,6 +7645,32 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "456853": {
+      "channel": "Kępice",
+      "checked_ts": 1797802805.971885,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "456853",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/456853-iii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "III Sesja VIII Kadencji Rady Miejskiej w Kepicach",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "456960": {
+      "channel": "Karnice",
+      "checked_ts": 1797802766.2739522,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "456960",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/456960-sesja-rady-gminy-karnice-28-12-2018",
+      "published": "2018-12-28",
+      "title": "Sesja Rady Gminy Karnice 28.12.2018",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "457114": {
       "channel": "Rymań",
       "checked_ts": 1797681683.0696764,
@@ -7582,7 +7699,7 @@
     },
     "457329": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512406.3799284,
+      "checked_ts": 1797802568.2098527,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "457329",
@@ -7591,7 +7708,7 @@
       "published": "2018-01-01",
       "title": "Mikołajki 2018",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "458062": {
       "channel": "Choszczno",
@@ -7671,6 +7788,32 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "458694": {
+      "channel": "Karnice",
+      "checked_ts": 1797802763.8748262,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "458694",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/458694-sesja-rady-gminy-karnice-31-01-2019",
+      "published": "2019-01-31",
+      "title": "Sesja Rady Gminy Karnice 31.01.2019",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "458811": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802737.4946294,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "458811",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/458811-iv-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "IV Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "458846": {
       "channel": "Boleszkowice",
       "checked_ts": 1797742854.8825045,
@@ -7681,6 +7824,19 @@
       "page": "https://boleszkowice.tv-polska.eu/film/458846-iv-sesja-rady-gminy-boleszkowice",
       "published": "2019-01-01",
       "title": "IV Sesja Rady Gminy Boleszkowice",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "458939": {
+      "channel": "Kępice",
+      "checked_ts": 1797802804.7613533,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "458939",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/458939-iv-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "IV Sesja VIII Kadencji Rady Miejskiej w Kepicach",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -7827,6 +7983,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "460063": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802736.2703671,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "460063",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/460063-v-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "460404": {
       "channel": "Siekierczyn",
       "checked_ts": 1797681764.7462442,
@@ -7891,6 +8060,19 @@
       "title": "IV Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "461086": {
+      "channel": "Kępice",
+      "checked_ts": 1797802803.5585017,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "461086",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/461086-v-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "V Sesja VIII Kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "461105": {
       "channel": "Police",
@@ -7969,6 +8151,19 @@
       "title": "IV Sesja Rady Miejskiej w Pełczycach",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "461979": {
+      "channel": "Karnice",
+      "checked_ts": 1797802762.6733475,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "461979",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/461979-sesja-rady-gminy-karnice-22-03-2019",
+      "published": "2019-03-22",
+      "title": "Sesja Rady Gminy Karnice 22.03.2019",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "462135": {
       "channel": "Świnoujście",
@@ -8099,6 +8294,32 @@
       "title": "IV Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "462639": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802733.8707495,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "462639",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/462639-vi-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "VI Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "462702": {
+      "channel": "Kępice",
+      "checked_ts": 1797802802.3805106,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "462702",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/462702-vi-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "VI Sesja VIII Kadencji Rady Miejskiej w Kepicach",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "462756": {
       "channel": "Boleszkowice",
@@ -8282,6 +8503,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "465496": {
+      "channel": "Kępice",
+      "checked_ts": 1797802801.1592627,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "465496",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/465496-vii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "VII Sesja VIII Kadencji Rady Miejskiej w Kepicach",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "465535": {
       "channel": "Łabiszyn",
       "checked_ts": 1797545204.1839728,
@@ -8294,6 +8528,19 @@
       "title": "VI Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "465563": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802732.6709495,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "465563",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/465563-vii-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "VII Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "465587": {
       "channel": "Studzienice",
@@ -8476,6 +8723,19 @@
       "title": "V Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "466623": {
+      "channel": "Karnice",
+      "checked_ts": 1797802761.4750946,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "466623",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/466623-sesja-rady-gminy-karnice-31-05-2019-r-",
+      "published": "2019-05-31",
+      "title": "Sesja Rady Gminy Karnice 31.05.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "466811": {
       "channel": "Węgorzyno",
@@ -8711,6 +8971,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "468806": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802731.4693766,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "468806",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/468806-viii-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "VIII Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "468809": {
       "channel": "Dolice",
       "checked_ts": 1797768966.0008337,
@@ -8776,6 +9049,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "468911": {
+      "channel": "Karnice",
+      "checked_ts": 1797802760.2857463,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "468911",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/468911-sesja-rady-gminy-karnice-28-06-2019-r-",
+      "published": "2019-06-28",
+      "title": "Sesja Rady Gminy Karnice 28.06.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "468980": {
       "channel": "Banie",
       "checked_ts": 1797742673.8771708,
@@ -8786,6 +9072,19 @@
       "page": "https://banie.tv-polska.eu/film/468980-vii-sesja-rady-gminy-banie",
       "published": "2019-01-01",
       "title": "VII Sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "469076": {
+      "channel": "Kępice",
+      "checked_ts": 1797802798.7583747,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "469076",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/469076-viii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "VIII Sesja VIII Kadencji Rady Miejskiej w Kepicach",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -9062,6 +9361,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "471715": {
+      "channel": "Karnice",
+      "checked_ts": 1797802759.0748553,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "471715",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/471715-sesja-rady-gminy-karnice-20-sierpnia-2019",
+      "published": "2019-01-01",
+      "title": "Sesja Rady Gminy Karnice 20 sierpnia 2019",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "472209": {
       "channel": "Siekierczyn",
       "checked_ts": 1797681757.5444694,
@@ -9085,6 +9397,19 @@
       "page": "https://banie.tv-polska.eu/film/472240-viii-sesja-rady-gminy-banie",
       "published": "2019-01-01",
       "title": "VIII Sesja Rady Gminy Banie",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "472313": {
+      "channel": "Kępice",
+      "checked_ts": 1797802797.559471,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "472313",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/472313-ix-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "IX Sesja VIII Kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -9283,6 +9608,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "474372": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802730.2764163,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "474372",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/474372-ix-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "IX Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "474432": {
       "channel": "Kiernozia",
       "checked_ts": 1797512672.0628567,
@@ -9295,6 +9633,19 @@
       "title": "VIII SESJA RADY GMINY W KIERNOZI   21-08-2019",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "474470": {
+      "channel": "Kępice",
+      "checked_ts": 1797802796.3579648,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "474470",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/474470-x-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "X Sesja VIII Kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "474629": {
       "channel": "Dygowo",
@@ -9387,6 +9738,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "475669": {
+      "channel": "Karnice",
+      "checked_ts": 1797802757.8754008,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "475669",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/475669-sesja-rady-gminy-karnice-17-10-2019",
+      "published": "2019-10-17",
+      "title": "Sesja Rady Gminy Karnice 17.10.2019",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "475706": {
       "channel": "Cewice",
       "checked_ts": 1796630708.4748235,
@@ -9399,6 +9763,19 @@
       "title": "XI Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "475736": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802729.0724072,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "475736",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/475736-x-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "X Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "476334": {
       "channel": "Dygowo",
@@ -9451,6 +9828,19 @@
       "title": "VIII Sesja Rady Gminy Czarna Dąbrówka",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "476466": {
+      "channel": "Karnice",
+      "checked_ts": 1797802756.6781707,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "476466",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/476466-sesja-rady-gminy-karnice-29-10-2019",
+      "published": "2019-10-29",
+      "title": "Sesja Rady Gminy Karnice 29.10.2019",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "476479": {
       "channel": "Pełczyce",
@@ -9542,6 +9932,19 @@
       "title": "X Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "476797": {
+      "channel": "Kępice",
+      "checked_ts": 1797802795.1600814,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "476797",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/476797-xi-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "XI Sesja VIII Kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "476798": {
       "channel": "Węgorzyno",
@@ -9670,6 +10073,19 @@
       "page": "https://gorzkowice.tv-polska.eu/film/477502-xii-sesja-rady-gminy-gorzkowice-kadencji-2018-2023",
       "published": "2019-01-01",
       "title": "XII Sesja Rady Gminy Gorzkowice kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "477722": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802727.8696465,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "477722",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/477722-xi-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "XI Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -9880,6 +10296,32 @@
       "title": "XI Sesja Rady Gminy Stare Czarnowo z dnia 26 listopada 2019 r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "478502": {
+      "channel": "Karnice",
+      "checked_ts": 1797802755.473634,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "478502",
+      "media": "",
+      "page": "https://karnice.tv-polska.eu/film/478502-sesja-rady-gminy-karnice-28-11-2019",
+      "published": "2019-11-28",
+      "title": "Sesja Rady Gminy Karnice 28.11.2019",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "478667": {
+      "channel": "Kępice",
+      "checked_ts": 1797802793.9585853,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "478667",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/478667-xii-sesja-viii-kadencji-rady-miejskiej-w-kepicach",
+      "published": "2019-01-01",
+      "title": "XII Sesja VIII Kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "478881": {
       "channel": "Kiernozia",
@@ -10154,6 +10596,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "480192": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802726.6700861,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "480192",
+      "media": "",
+      "page": "https://kamienpomorski.tv-polska.eu/film/480192-xii-sesja-rady-miejskiej--2018-2023-",
+      "published": "2019-01-01",
+      "title": "XII Sesja Rady Miejskiej (2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "480250": {
       "channel": "Pełczyce",
       "checked_ts": 1797597911.267873,
@@ -10219,6 +10674,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "480441": {
+      "channel": "Kępice",
+      "checked_ts": 1797802792.7591534,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "480441",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/480441-xiii-sesja-viii-kadencji-rady-miejskiej-w-kepicach-",
+      "published": "2019-01-01",
+      "title": "XIII Sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "480470": {
       "channel": "Siekierczyn",
       "checked_ts": 1797681752.744983,
@@ -10260,7 +10728,7 @@
     },
     "480537": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1797512583.2420146,
+      "checked_ts": 1797802725.4696147,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "480537",
@@ -10269,7 +10737,7 @@
       "published": "2019-01-01",
       "title": "XIII Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "480588": {
       "channel": "Recz",
@@ -10869,6 +11337,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "483700": {
+      "channel": "Kępice",
+      "checked_ts": 1797802791.5613406,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "483700",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/483700-xiv-sesja-viii-kadencji-rady-miejskiej-w-kepicach-",
+      "published": "2020-01-01",
+      "title": "XIV sesja VIII kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "483714": {
       "channel": "Osiek Gmina",
       "checked_ts": 1797597847.6591587,
@@ -11440,6 +11921,19 @@
       "title": "XII Sesja Rady Gminy Osina",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "488875": {
+      "channel": "Kępice",
+      "checked_ts": 1797802790.379225,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "488875",
+      "media": "",
+      "page": "https://kepice.tv-polska.eu/film/488875-xv-sesja-viii-kadencji-rady-miejskiej-w-kepicach-",
+      "published": "2020-01-01",
+      "title": "XV Sesja VIII Kadencji Rady Miejskiej w Kępicach",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "488916": {
       "channel": "Pełczyce",
@@ -12260,6 +12754,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "492831": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802666.6218443,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "492831",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/492831-xx-zwyczajna-sesja-rady-gminy-03-07-2020-r-",
+      "published": "2020-07-03",
+      "title": "XX zwyczajna sesja Rady Gminy 03.07.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "492891": {
       "channel": "Osiek Gmina",
       "checked_ts": 1797001279.3900108,
@@ -12624,6 +13131,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "494775": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802665.418766,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "494775",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/494775-xxi-zwyczajna-sesja-rady-gminy-06-08-2020-r-",
+      "published": "2020-08-06",
+      "title": "XXI zwyczajna sesja Rady Gminy 06.08.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "494971": {
       "channel": "Czarna Dąbrowka",
       "checked_ts": 1797454923.2163591,
@@ -12896,6 +13416,19 @@
       "title": "Sesja Rady Gminy Karnice 24.09.2020",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "495751": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802712.2212508,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "495751",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/495751-xx-sesja-rady-miejskiej-w-kamieniu-krajenskim--z-dnia-31-sierpnia-2020",
+      "published": "2020-01-01",
+      "title": "XX Sesja Rady Miejskiej w Kamieniu Krajeńskim  z dnia 31 sierpnia 2020",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "495817": {
       "channel": "Miasto Turek",
@@ -13573,6 +14106,32 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "497865": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802664.2223089,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "497865",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/497865-xxiii-zwyczajna-sesja-rady-gminy-jednorozec-30-10-2020-r-",
+      "published": "2020-10-30",
+      "title": "XXIII zwyczajna sesja Rady Gminy Jednorożec 30.10.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "497871": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802663.0251842,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "497871",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/497871-xxii-zwyczajna-sesja-rady-gminy-jednorozec-24-09-2020",
+      "published": "2020-09-24",
+      "title": "XXII zwyczajna sesja Rady Gminy Jednorożec 24.09.2020",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "497874": {
       "channel": "Tomaszów Mazowiecki",
       "checked_ts": 1797257000.759111,
@@ -13585,6 +14144,19 @@
       "title": "XXXIV sesja Rady Miejskiej Tomaszowa Maz.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "497940": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802711.0223527,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "497940",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/497940-xxi-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2020-01-01",
+      "title": "XXI SESJA RADY MIEJSKIEJ W KAMIENIU KRAJEŃSKIM",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "497954": {
       "channel": "Stepnica",
@@ -14352,6 +14924,19 @@
       "title": "Sesja Nr XXIII/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "500037": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802709.8190684,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "500037",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/500037-xxii-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2020-01-01",
+      "title": "XXII Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "500057": {
       "channel": "Osiek Gmina",
@@ -15133,6 +15718,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "501307": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802708.6199055,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "501307",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/501307-xxiii-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2020-01-01",
+      "title": "XXIII Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "501396": {
       "channel": "Dziwnów",
       "checked_ts": 1797787257.5399373,
@@ -15535,6 +16133,19 @@
       "title": "XXVI sesja Rady Miejskiej w Maszewie  Data posiedzenia: 2021-01-29 godz. 15:00",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "502513": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802707.419824,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "502513",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/502513-xxiv-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXIV Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "502536": {
       "channel": "Łabiszyn",
@@ -16550,6 +17161,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "504362": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802706.225671,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "504362",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/504362-xxv-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXV Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "504455": {
       "channel": "Czerwin",
       "checked_ts": 1797455044.424385,
@@ -16953,6 +17577,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "505010": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802661.8209002,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "505010",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/505010-xxvii-zwyczajna-sesja-rady-gminy-jednorozec-26-02-2021-r-",
+      "published": "2021-02-26",
+      "title": "XXVII zwyczajna sesja Rady Gminy Jednorożec 26.02.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "505017": {
       "channel": "Barcin",
       "checked_ts": 1797742711.0820425,
@@ -17018,6 +17655,32 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "505093": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802660.6270936,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "505093",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/505093-xxvi-zwyczajna-sesja-rady-gminy-jednorozec-29-01-2021-r-",
+      "published": "2021-01-29",
+      "title": "XXVI zwyczajna sesja Rady Gminy Jednorożec 29.01.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "505097": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802659.4190824,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "505097",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/505097--xxviii-zwyczajna-sesja-rady-gminy-jednorozec-30-03-2021-r-",
+      "published": "2021-03-30",
+      "title": "XXVIII zwyczajna sesja Rady Gminy Jednorożec 30.03.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "505106": {
       "channel": "Węgorzyno",
       "checked_ts": 1797257141.1721556,
@@ -17031,6 +17694,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "505111": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802658.220905,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "505111",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/505111-xxiv-zwyczajna-sesja-rady-gminy-jednorozec-30-11-2020-r-",
+      "published": "2020-11-30",
+      "title": "XXIV zwyczajna sesja Rady Gminy Jednorożec 30.11.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "505141": {
       "channel": "Maszewo",
       "checked_ts": 1797571168.8124316,
@@ -17043,6 +17719,19 @@
       "title": "XXVII sesja Rady Miejskiej w Maszewie 25 03 2021",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "505147": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802655.8280506,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "505147",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/505147-xxv-zwyczajna-sesja-rady-gminy-29-12-2020-r-",
+      "published": "2020-12-29",
+      "title": "XXV zwyczajna sesja Rady Gminy 29.12.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "505151": {
       "channel": "Barcin",
@@ -17082,6 +17771,19 @@
       "title": "Transmisja XXX posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "505199": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802705.0341198,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "505199",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/505199-xxvi-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXVI Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "505228": {
       "channel": "Tomaszów Mazowiecki",
@@ -17551,6 +18253,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "506165": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802654.6186335,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "506165",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/506165-xxix-zwyczajna-sesja-rady-gminy-jednorozec-26-04-2021-r-",
+      "published": "2021-04-26",
+      "title": "XXIX zwyczajna sesja Rady Gminy Jednorożec 26.04.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "506223": {
       "channel": "Siemyśl",
       "checked_ts": 1797681788.7973912,
@@ -17941,6 +18656,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "506770": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802703.82055,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "506770",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/506770-xxvii-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXVII Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "506870": {
       "channel": "Dziwnów",
       "checked_ts": 1797486623.177116,
@@ -18200,6 +18928,19 @@
       "title": "XXIII Sesja Rady Gminy Ręczno dn. 26.05.2021 r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "507636": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802653.4204123,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "507636",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/507636-xxx-zwyczajna-sesja-rady-gminy-jednorozec-25-05-2021-r-",
+      "published": "2021-05-25",
+      "title": "XXX zwyczajna sesja Rady Gminy Jednorożec 25.05.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "507652": {
       "channel": "Przelewice",
@@ -18695,6 +19436,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "508428": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802701.4257152,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "508428",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/508428-xxviii--sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXVIII  Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "508514": {
       "channel": "Siemyśl",
       "checked_ts": 1797681787.5958674,
@@ -19007,6 +19761,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "509009": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802652.2196143,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "509009",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/509009-xxxi-zwyczajna-sesja-rady-gminy-jednorozec-22-06-2021-r-",
+      "published": "2021-06-22",
+      "title": "XXXI zwyczajna sesja Rady Gminy Jednorożec 22.06.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "509084": {
       "channel": "Recz",
       "checked_ts": 1797657139.8854306,
@@ -19110,6 +19877,19 @@
       "title": "Sesja Nr XXVIII/2021 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "509221": {
+      "channel": "Iłów",
+      "checked_ts": 1797802501.0049636,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "509221",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/509221-xl-sesja-rady-gminy-ilow-z-dnia-22-06-2021r-",
+      "published": "2021-01-01",
+      "title": "XL Sesja Rady Gminy Iłów z dnia 22.06.2021r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "509233": {
       "channel": "Strzelce",
@@ -19813,6 +20593,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "510496": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802700.2219644,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "510496",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/510496-xxix--sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXIX  Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "510519": {
       "channel": "Ilowo Osada",
       "checked_ts": 1797787536.5806785,
@@ -19955,6 +20748,19 @@
       "title": "Sesja Nr XXIX/2021 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "510697": {
+      "channel": "Iłów",
+      "checked_ts": 1797802499.8087692,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "510697",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/510697-xli-sesja-rady-gminy-ilow-z-dnia15--22-07-2021r-",
+      "published": "2021-01-01",
+      "title": "XLI Sesja Rady Gminy Iłów z dnia15- 22.07.2021r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "510709": {
       "channel": "Trzcińsko-Zdrój",
@@ -20164,6 +20970,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "511064": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802651.0213058,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511064",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/511064-xxxii-zwyczajna-sesja-rady-gminy-jednorozec-27-07-2021-r-",
+      "published": "2021-07-27",
+      "title": "XXXII zwyczajna sesja Rady Gminy Jednorożec 27.07.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "511071": {
       "channel": "Siemyśl",
       "checked_ts": 1797681785.1973777,
@@ -20358,6 +21177,19 @@
       "title": "Sesja Nr XXXV Rady Miejskiej w Dziwnowie",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "511715": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802649.8160968,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "511715",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/511715-v-nadzwyczajna-sesja-rady-gminy-jednorozec-27-08-2021-r-",
+      "published": "2021-08-27",
+      "title": "V nadzwyczajna sesja Rady Gminy Jednorożec 27.08.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "511770": {
       "channel": "Dynów",
@@ -20850,6 +21682,32 @@
       "page": "https://gniew.tv-polska.eu/film/512624-xxxviii-sesja-rady-miejskiej-w-gniewie-z-dnia-25-sierpnia-2021-r-",
       "published": "2021-01-01",
       "title": "XXXVIII sesja Rady Miejskiej w Gniewie z dnia 25 sierpnia 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "512628": {
+      "channel": "Iłów",
+      "checked_ts": 1797802498.6113994,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "512628",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/512628-xlii-sesja-rady-gminy-ilow-z-dnia07-09-2021r-",
+      "published": "2021-01-01",
+      "title": "XLII Sesja Rady Gminy Iłów z dnia07.09.2021r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "512752": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802648.619144,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "512752",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/512752-xxxiii-zwyczajna-sesja-rady-gminy-jednorozec-10-09-2021-r-",
+      "published": "2021-09-10",
+      "title": "XXXIII zwyczajna sesja Rady Gminy Jednorożec 10.09.2021 r.",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -21581,6 +22439,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "513612": {
+      "channel": "Iłów",
+      "checked_ts": 1797802497.4079595,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "513612",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/513612-xliii-sesja-rady-gminy-ilow-z-dn--30-09-2021-r-",
+      "published": "2021-09-30",
+      "title": "XLIII Sesja Rady Gminy Iłów z dn. 30.09.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "513621": {
       "channel": "Kępice",
       "checked_ts": 1797512639.6317942,
@@ -21867,6 +22738,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "514004": {
+      "channel": "Jadów",
+      "checked_ts": 1797802533.4122326,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "514004",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/514004-xxxi-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia--2021-09-29-godz--15-00",
+      "published": "2021-09-29",
+      "title": "XXXI Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia: 2021-09-29 godz. 15:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "514107": {
       "channel": "Gniewino",
       "checked_ts": 1797486752.8185232,
@@ -21892,6 +22776,19 @@
       "title": "XXVIII Sesja Rady Gminy Gniewino Kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "514140": {
+      "channel": "Iłów",
+      "checked_ts": 1797802496.2067246,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "514140",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/514140-xliv-sesja-rady-gminy-ilow-z-dnia-14-10-2021r-",
+      "published": "2021-01-01",
+      "title": "XLIV Sesja Rady Gminy Iłów z dnia 14.10.2021r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "514152": {
       "channel": "Gniewoszów",
@@ -21942,6 +22839,32 @@
       "page": "https://bierzwnik.tv-polska.eu/film/514202-xlii-sesja-rady-gminy-bierzwnik",
       "published": "2021-01-01",
       "title": "XLII Sesja Rady Gminy Bierzwnik",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "514255": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802699.0212495,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "514255",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/514255-xxx--sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXX  Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "514261": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802697.8198626,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "514261",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/514261-xxxi--sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXXI  Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -22556,6 +23479,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "514811": {
+      "channel": "Iłów",
+      "checked_ts": 1797802495.003759,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "514811",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/514811-xlv-sesja-rady-gminy-ilow-z-dn--28-10-2021-r-",
+      "published": "2021-10-28",
+      "title": "XLV Sesja Rady Gminy Iłów z dn. 28.10.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "514817": {
       "channel": "Barcin",
       "checked_ts": 1797742697.8756654,
@@ -22660,6 +23596,201 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "515173": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802634.2107975,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515173",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515173-xv-zwyczajna-sesja-rady-miejskiej-jastarni-cz--i",
+      "published": "2021-01-01",
+      "title": "XV zwyczajna sesja Rady Miejskiej Jastarni cz. I",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515174": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802633.0116656,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515174",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515174-xv-zwyczajna-sesja-rady-miejskiej-jastarni-cz--ii",
+      "published": "2021-01-01",
+      "title": "XV zwyczajna sesja Rady Miejskiej Jastarni cz. II",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515175": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802631.809675,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515175",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515175-xiv-zwyczajna-sesja-rady-miejskiej-jastarni-cz--i",
+      "published": "2021-01-01",
+      "title": "XIV zwyczajna sesja Rady Miejskiej Jastarni cz. I",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515176": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802630.6260736,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515176",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515176-xiv-zwyczajna-sesja-rady-miejskiej-jastarni-cz--ii",
+      "published": "2021-01-01",
+      "title": "XIV zwyczajna sesja Rady Miejskiej Jastarni cz. II",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515179": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802629.4117036,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515179",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515179-xiii-zwyczajna-sesja-rady-miejskiej-jastarni-cz--i",
+      "published": "2021-01-01",
+      "title": "XIII zwyczajna sesja Rady Miejskiej Jastarni cz. I",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515180": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802628.212787,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515180",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515180-xiii-zwyczajna-sesja-rady-miejskiej-jastarni-cz--ii",
+      "published": "2021-01-01",
+      "title": "XIII zwyczajna sesja Rady Miejskiej Jastarni cz. II",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515181": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802627.0118365,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515181",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515181-xii-zwyczajna-sesja-rady-miejskiej-jastarni-",
+      "published": "2021-01-01",
+      "title": "XII zwyczajna sesja Rady Miejskiej Jastarni",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515183": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802625.809812,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515183",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515183-xi-zwyczajna-sesja-rady-miejskiej-jastarni-",
+      "published": "2021-01-01",
+      "title": "XI zwyczajna sesja Rady Miejskiej Jastarni",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515185": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802623.4101791,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515185",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515185-x-zwyczajna-sesja-rady-miejskiej-jastarni-cz--i",
+      "published": "2021-01-01",
+      "title": "X zwyczajna sesja Rady Miejskiej Jastarni cz. I",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515186": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802622.2185028,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515186",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515186-x-zwyczajna-sesja-rady-miejskiej-jastarni-cz--ii",
+      "published": "2021-01-01",
+      "title": "X zwyczajna sesja Rady Miejskiej Jastarni cz. II",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515190": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802621.0088928,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515190",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515190-ix-zwyczajna-sesja-rady-miejskiej-jastarni-",
+      "published": "2021-01-01",
+      "title": "IX zwyczajna sesja Rady Miejskiej Jastarni",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515191": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802619.8246677,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515191",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515191-viii-zwyczajna-sesja-rady-miejskiej-jastarni-cz--i",
+      "published": "2021-01-01",
+      "title": "VIII zwyczajna sesja Rady Miejskiej Jastarni cz. I",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515192": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802618.6125982,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515192",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515192-viii-zwyczajna-sesja-rady-miejskiej-jastarni-cz--ii",
+      "published": "2021-01-01",
+      "title": "VIII zwyczajna sesja Rady Miejskiej Jastarni cz. II",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515193": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802617.4107995,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515193",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515193-vii-zwyczajna-sesja-rady-miejskiej-jastarni-",
+      "published": "2021-01-01",
+      "title": "VII zwyczajna sesja Rady Miejskiej Jastarni",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "515194": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802616.2101357,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515194",
+      "media": "",
+      "page": "https://jastarnia.tv-polska.eu/film/515194-vi-zwyczajna-sesja-rady-miejskiej-jastarni-",
+      "published": "2021-01-01",
+      "title": "VI zwyczajna sesja Rady Miejskiej Jastarni",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "515208": {
       "channel": "Deszczno",
       "checked_ts": 1797455111.6450968,
@@ -22673,6 +23804,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "515236": {
+      "channel": "Jednorożec",
+      "checked_ts": 1797802647.4225938,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "515236",
+      "media": "",
+      "page": "https://jednorozec.tv-polska.eu/film/515236-xxxiv-zwyczajna-sesja-rady-gminy-jednorozec-27-10-2021-r-",
+      "published": "2021-10-27",
+      "title": "XXXIV zwyczajna sesja Rady Gminy Jednorożec 27.10.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "515249": {
       "channel": "Miasto Leżajsk",
       "checked_ts": 1797571238.4979687,
@@ -22685,6 +23829,19 @@
       "title": "XLI Sesja Rady Miejskiej w Leżajsku",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "515252": {
+      "channel": "Jadów",
+      "checked_ts": 1797802532.2052212,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "515252",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/515252-xxxii-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia--2021-11-03-godz--15-00",
+      "published": "2021-11-03",
+      "title": "XXXII Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia: 2021-11-03 godz. 15:00",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "515256": {
       "channel": "Ręczno",
@@ -22776,6 +23933,19 @@
       "title": "XXXII Sesja Rady Gminy Rogowo z dnia 10.11.2021 r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "515388": {
+      "channel": "Iłów",
+      "checked_ts": 1797802493.8043354,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "515388",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/515388-xlvi-sesja-rady-gminy-ilow-z-dnia-10-11-2021r-",
+      "published": "2021-01-01",
+      "title": "XLVI Sesja Rady Gminy Iłów z dnia 10.11.2021r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "515410": {
       "channel": "Mielno",
@@ -23130,7 +24300,7 @@
     },
     "515934": {
       "channel": "Jastarnia",
-      "checked_ts": 1797512472.3907197,
+      "checked_ts": 1797802615.009449,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "515934",
@@ -23139,7 +24309,7 @@
       "published": "2021-01-01",
       "title": "XXXV zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "515938": {
       "channel": "Studzienice",
@@ -23205,6 +24375,19 @@
       "title": "XXXI Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "515988": {
+      "channel": "Iłów",
+      "checked_ts": 1797802492.6024292,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "515988",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/515988-xlvii-sesja-rady-gminy-ilow-z-dn--25-11-2021-r-",
+      "published": "2021-11-25",
+      "title": "XLVII Sesja Rady Gminy Iłów z dn. 25.11.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "515992": {
       "channel": "Rymań",
@@ -23401,6 +24584,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "516121": {
+      "channel": "Jadów",
+      "checked_ts": 1797802531.0093966,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "516121",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/516121-xxxiii-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia--2021-11-24-godz--15-00",
+      "published": "2021-11-24",
+      "title": "XXXIII Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia: 2021-11-24 godz. 15:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "516132": {
       "channel": "Siemyśl",
       "checked_ts": 1797681782.8001137,
@@ -23413,6 +24609,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2021.11.30",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "516133": {
+      "channel": "Iłów",
+      "checked_ts": 1797802490.203831,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "516133",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/516133-xlviii-sesja-rady-gminy-ilow-z-dnia-30-11-2021r-",
+      "published": "2021-01-01",
+      "title": "XLVIII Sesja Rady Gminy Iłów z dnia 30.11.2021r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "516134": {
       "channel": "Powiat Żniński",
@@ -23609,6 +24818,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "516328": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802696.620123,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "516328",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/516328-xxxii-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXXII Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "516337": {
       "channel": "Powiat Myśliborski",
       "checked_ts": 1797631334.8882737,
@@ -23749,6 +24971,19 @@
       "page": "https://czarnocin.tv-polska.eu/film/516523-xxxvi-sesja-rady-gminy-czarnocin--kadencja-2018-2023-",
       "published": "2021-01-01",
       "title": "XXXVI Sesja Rady Gminy Czarnocin (Kadencja 2018-2023)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "516552": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802695.4165368,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "516552",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/516552-xxxiii-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXXIII Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -23959,6 +25194,19 @@
       "title": "Transmisja XXXIX posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "516858": {
+      "channel": "Iłów",
+      "checked_ts": 1797802489.002674,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "516858",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/516858-xlix-sesja-rady-gminy-ilow-z-dnia-16-12-2021r-",
+      "published": "2021-01-01",
+      "title": "XLIX Sesja Rady Gminy Iłów z dnia 16.12.2021r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "516861": {
       "channel": "Międzychód",
@@ -24571,6 +25819,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "517390": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802694.2267354,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "517390",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/517390-xxxiv-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2021-01-01",
+      "title": "XXXIV Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "517392": {
       "channel": "Manowo",
       "checked_ts": 1797545292.380398,
@@ -24648,6 +25909,19 @@
       "title": "Sesja Rady Gminy Karnice 30.12.2021",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "517412": {
+      "channel": "Iłów",
+      "checked_ts": 1797802487.8037674,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "517412",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/517412-l-sesja-rady-gminy-ilow-z-dn--30-12-2021-r-",
+      "published": "2021-12-30",
+      "title": "L Sesja Rady Gminy Iłów z dn. 30.12.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "517416": {
       "channel": "Strzelce",
@@ -24778,6 +26052,19 @@
       "title": "XXXIX nadzwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "517503": {
+      "channel": "Jadów",
+      "checked_ts": 1797802529.8075054,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "517503",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/517503-xxxiv-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia--2021-11-24-godz--15-00",
+      "published": "2021-11-24",
+      "title": "XXXIV Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia: 2021-11-24 godz. 15:00",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "517505": {
       "channel": "Lębork",
@@ -25286,6 +26573,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "518284": {
+      "channel": "Kamień Krajeński",
+      "checked_ts": 1797802693.0176406,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "518284",
+      "media": "",
+      "page": "https://kamienkrajenski.tv-polska.eu/film/518284-xxxv-sesja-rady-miejskiej-w-kamieniu-krajenskim",
+      "published": "2022-01-01",
+      "title": "XXXV Sesja Rady Miejskiej w Kamieniu Krajeńskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "518294": {
       "channel": "Powiat Kutnowski",
       "checked_ts": 1797631217.5733297,
@@ -25402,6 +26702,19 @@
       "title": "Sesja nr 41 Rady Gminy Kutno",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "518409": {
+      "channel": "Iłów",
+      "checked_ts": 1797802486.6034281,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "518409",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/518409-li-sesja-rady-gminy-ilow-z-dnia-27-01-2022-r-",
+      "published": "2022-01-27",
+      "title": "LI Sesja Rady Gminy Iłów z dnia 27.01.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "518410": {
       "channel": "Jednorożec",
@@ -27041,6 +28354,19 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "520584": {
+      "channel": "Iłów",
+      "checked_ts": 1797802485.4032896,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "520584",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/520584-lii-sesja-rady-gminy-ilow-z-dnia-22-03-2022-r-",
+      "published": "2022-03-22",
+      "title": "LII Sesja Rady Gminy Iłów z dnia 22.03.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "520592": {
       "channel": "Studzienice",
       "checked_ts": 1797256829.0909662,
@@ -27235,6 +28561,19 @@
       "title": "XXX Sesja Rady Gminy Ręczno dn. 29.03.2022 r.",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "520739": {
+      "channel": "Iłów",
+      "checked_ts": 1797802484.204965,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "520739",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/520739-lii-sesja-rady-gminy-ilow-z-dnia-29-03-2022-r--wznowienie-obrad-z-dnia-22-03-2022-r-",
+      "published": "2022-03-29",
+      "title": "LII Sesja Rady Gminy Iłów z dnia 29.03.2022 r. Wznowienie obrad z dnia 22.03.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "520747": {
       "channel": "Gorzkowice",
@@ -28380,6 +29719,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "521802": {
+      "channel": "Iłów",
+      "checked_ts": 1797802483.0061903,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "521802",
+      "media": "",
+      "page": "https://ilow.tv-polska.eu/film/521802-liii--sesja-rady-gminy-ilow-z-dnia-26-04-2022r-",
+      "published": "2022-01-01",
+      "title": "LIII  Sesja Rady Gminy Iłów z dnia 26.04.2022r.",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "521813": {
       "channel": "Miasto Leżajsk",
       "checked_ts": 1797571230.0954578,
@@ -29227,7 +30579,7 @@
     },
     "522725": {
       "channel": "Iłów",
-      "checked_ts": 1797486919.85933,
+      "checked_ts": 1797802481.8016768,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "522725",
@@ -29236,7 +30588,7 @@
       "published": "2022-01-01",
       "title": "LIV Sesja Rady Gminy Iłów z dnia 23.05.2022r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "522744": {
       "channel": "Tomaszów Mazowiecki",
@@ -33060,6 +34412,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "526052": {
+      "channel": "Jadów",
+      "checked_ts": 1797802528.604803,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526052",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526052-xxxv-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia--2022-01-26-godz--15-00",
+      "published": "2022-01-26",
+      "title": "XXXV Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia: 2022-01-26 godz. 15:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "526057": {
       "channel": "Gorzkowice",
       "checked_ts": 1796754086.689325,
@@ -33255,6 +34620,84 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "526224": {
+      "channel": "Jadów",
+      "checked_ts": 1797802527.4071722,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526224",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526224-xxxvi-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-02-26-godz--15-00-cz-1",
+      "published": "2022-02-26",
+      "title": "XXXVI Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-02-26 godz. 15:00 cz.1",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "526225": {
+      "channel": "Jadów",
+      "checked_ts": 1797802526.2048047,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526225",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526225-xxxvi-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-02-26-godz--15-00-cz-2",
+      "published": "2022-02-26",
+      "title": "XXXVI Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-02-26 godz. 15:00 cz.2",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "526227": {
+      "channel": "Jadów",
+      "checked_ts": 1797802525.0224085,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526227",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526227-xxxvii-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-03-23-godz--15-30",
+      "published": "2022-03-23",
+      "title": "XXXVII Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-03-23 godz. 15:30",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "526235": {
+      "channel": "Jadów",
+      "checked_ts": 1797802522.605642,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526235",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526235-xxxviii-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-03-28-godz--14-00",
+      "published": "2022-03-28",
+      "title": "XXXVIII Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-03-28 godz. 14:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "526239": {
+      "channel": "Jadów",
+      "checked_ts": 1797802521.4052997,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526239",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526239-xxxix-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-04-27-godz--16-00",
+      "published": "2022-04-27",
+      "title": "XXXIX Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-04-27 godz. 16:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "526245": {
+      "channel": "Jadów",
+      "checked_ts": 1797802520.2056966,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526245",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526245-xl-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-04-27-godz--16-00",
+      "published": "2022-04-27",
+      "title": "XL Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-04-27 godz. 16:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "526247": {
       "channel": "Dynów",
       "checked_ts": 1797486587.1793568,
@@ -33280,6 +34723,45 @@
       "title": "XL sesja Rady Miasta Dynów VIII kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "526249": {
+      "channel": "Jadów",
+      "checked_ts": 1797802519.005137,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526249",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526249-xli-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-06-22-godz--14-00",
+      "published": "2022-06-22",
+      "title": "XLI Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-06-22 godz. 14:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "526252": {
+      "channel": "Jadów",
+      "checked_ts": 1797802517.8084433,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526252",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526252-xlii-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-06-22-godz--14-00",
+      "published": "2022-06-22",
+      "title": "XLII Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-06-22 godz. 14:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "526258": {
+      "channel": "Jadów",
+      "checked_ts": 1797802516.6039903,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "526258",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/526258-xliii-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia-2022-08-31-godz--14-00",
+      "published": "2022-08-31",
+      "title": "XLIII Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia 2022-08-31 godz. 14:00",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "526297": {
       "channel": "Miasto Leżajsk",
@@ -35558,7 +37040,7 @@
     },
     "528055": {
       "channel": "Kępice",
-      "checked_ts": 1797512621.6336336,
+      "checked_ts": 1797802778.3543458,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "528055",
@@ -35567,7 +37049,7 @@
       "published": "2022-01-01",
       "title": "Przystań Wiedzy",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "528077": {
       "channel": "Iłów",
@@ -37232,6 +38714,32 @@
       "title": "XLV sesja Rady Gminy Czerwin 24.11.2022",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "529262": {
+      "channel": "Jadów",
+      "checked_ts": 1797802515.4038591,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "529262",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/529262-xliv-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia--2022-10-05-godz--14-00",
+      "published": "2022-10-05",
+      "title": "XLIV Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia: 2022-10-05 godz. 14:00",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "529264": {
+      "channel": "Jadów",
+      "checked_ts": 1797802514.2071705,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "529264",
+      "media": "",
+      "page": "https://jadow.tv-polska.eu/film/529264-xlv-zwyczajna-sesja-rady-gminy-jadow-kadencja-2018-2023-data-posiedzenia--2022-10-19-godz--14-30",
+      "published": "2022-10-19",
+      "title": "XLV Zwyczajna Sesja Rady Gminy Jadów kadencja 2018-2023 data posiedzenia: 2022-10-19 godz. 14:30",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "529266": {
       "channel": "Łanięta",
@@ -46595,7 +48103,7 @@
     },
     "534586": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512408.7793784,
+      "checked_ts": 1797802570.6221898,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "534586",
@@ -46604,7 +48112,7 @@
       "published": "2023-01-01",
       "title": "Uroczystość uhonorowania par za długoletnie pożycie małżeńskie.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "534589": {
       "channel": "Kobylanka",
@@ -57136,6 +58644,32 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "539736": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802565.8091745,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539736",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539736-xxiii-sesja-rady-gminy-jaktorow---2020-03-09",
+      "published": "2020-03-09",
+      "title": "XXIII Sesja Rady Gminy Jaktorów - 2020-03-09",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539737": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802564.6089313,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539737",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539737-xxiv-sesja-rady-gminy-jaktorow---2020-04-23",
+      "published": "2020-04-23",
+      "title": "XXIV Sesja Rady Gminy Jaktorów - 2020-04-23",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "539739": {
       "channel": "Suchań",
       "checked_ts": 1796502608.4365134,
@@ -57174,6 +58708,19 @@
       "title": "LIV sesja Rady Miejskiej w Kamieniu Pomorskim",
       "tourism": false,
       "updated": "2026-11-30"
+    },
+    "539749": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802563.4098413,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539749",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539749-xxv-sesja-rady-gminy-jaktorow---2020-06-09",
+      "published": "2020-06-09",
+      "title": "XXV Sesja Rady Gminy Jaktorów - 2020-06-09",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "539750": {
       "channel": "Jadów",
@@ -57252,6 +58799,19 @@
       "title": "LV Zwyczajna Sesja Rady Miasta i Gminy Jadów kadencja 2018-2023 data posiedzenia: 2023-06-14 godz.14:00",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "539756": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802562.2102208,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539756",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539756-xxvi-sesja-rady-gminy-jaktorow---2020-06-30",
+      "published": "2020-06-30",
+      "title": "XXVI Sesja Rady Gminy Jaktorów - 2020-06-30",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "539757": {
       "channel": "Jadów",
@@ -57344,6 +58904,149 @@
       "tourism": false,
       "updated": "2026-12-08"
     },
+    "539768": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802561.0115097,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539768",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539768-xxvii-sesja-rady-gminy-jaktorow---2020-08-03",
+      "published": "2020-08-03",
+      "title": "XXVII Sesja Rady Gminy Jaktorów - 2020-08-03",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539769": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802559.80852,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539769",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539769-xxviii-sesja-rady-gminy-jaktorow---2020-08-26",
+      "published": "2020-08-26",
+      "title": "XXVIII Sesja Rady Gminy Jaktorów - 2020-08-26",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539770": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802558.6275752,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539770",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539770-xxix-sesja-rady-gminy-jaktorow---2020-09-07",
+      "published": "2020-09-07",
+      "title": "XXIX Sesja Rady Gminy Jaktorów - 2020-09-07",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539771": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802557.4069126,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539771",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539771-xxx-sesja-rady-gminy-jaktorow---2020-09-24",
+      "published": "2020-09-24",
+      "title": "XXX Sesja Rady Gminy Jaktorów - 2020-09-24",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539772": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802555.0057058,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539772",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539772-xxxi-sesja-rady-gminy-jaktorow---2020-11-26",
+      "published": "2020-11-26",
+      "title": "XXXI Sesja Rady Gminy Jaktorów - 2020-11-26",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539773": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802553.811451,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539773",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539773-xxxii-sesja-rady-gminy-jaktorow---2020-12-17",
+      "published": "2020-12-17",
+      "title": "XXXII Sesja Rady Gminy Jaktorów - 2020-12-17",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539774": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802552.6055076,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539774",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539774-xxxiii-sesja-rady-gminy-jaktorow---2021-01-14",
+      "published": "2021-01-14",
+      "title": "XXXIII Sesja Rady Gminy Jaktorów - 2021-01-14",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539775": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802551.409742,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539775",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539775-xxxiv-sesja-rady-gminy-jaktorow---2021-03-25",
+      "published": "2021-03-25",
+      "title": "XXXIV Sesja Rady Gminy Jaktorów - 2021-03-25",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539776": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802550.2073476,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539776",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539776-xxxv-sesja-rady-gminy-jaktorow---2021-05-06",
+      "published": "2021-05-06",
+      "title": "XXXV Sesja Rady Gminy Jaktorów - 2021-05-06",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539777": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802549.0240955,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539777",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539777-xxxvi-sesja-rady-gminy-jaktorow---2021-06-17",
+      "published": "2021-06-17",
+      "title": "XXXVI Sesja Rady Gminy Jaktorów - 2021-06-17",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "539778": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802547.806696,
+      "date_source": "data w tytule",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "539778",
+      "media": "",
+      "page": "https://jaktorow.tv-polska.eu/film/539778-xxxvii-sesja-rady-gminy-jaktorow---2021-06-30",
+      "published": "2021-06-30",
+      "title": "XXXVII Sesja Rady Gminy Jaktorów - 2021-06-30",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "539779": {
       "channel": "Pełczyce",
       "checked_ts": 1796282156.966023,
@@ -57359,7 +59062,7 @@
     },
     "539780": {
       "channel": "Jaktorów",
-      "checked_ts": 1797512403.9837084,
+      "checked_ts": 1797802546.6061356,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "539780",
@@ -57368,7 +59071,7 @@
       "published": "2021-07-29",
       "title": "XXXVIII Sesja Rady Gminy Jaktorów - 2021-07-29",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "539781": {
       "channel": "Jaktorów",
@@ -59645,6 +61348,19 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "540746": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802601.8143916,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "540746",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/540746-posiedzenie--komisji-gospodarki--budzetu-i-finansow--komisji-oswiaty--kultury--zdrowia-i-opieki-spolecznej--komisji-rolnictwa--ochrony-srodowiska--bezpieczenstwa-i-promocji-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie: Komisji Gospodarki, Budżetu i Finansów, Komisji Oświaty, Kultury, Zdrowia i Opieki Społecznej, Komisji Rolnictwa, Ochrony Środowiska, Bezpieczeństwa i Promocji Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "540752": {
       "channel": "Krokowa",
       "checked_ts": 1796815237.4555118,
@@ -59683,6 +61399,19 @@
       "title": "Nadzwyczajna LXVIII Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "540795": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802600.6135414,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "540795",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/540795-liii-sesja-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "LIII SESJA RADY MIEJSKIEJ W JANOWCU WIELKOPOLSKIM",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "540799": {
       "channel": "Piątek",
@@ -61296,6 +63025,32 @@
       "tourism": false,
       "updated": "2026-11-29"
     },
+    "541511": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802599.4141512,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "541511",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/541511-posiedzenie-komisji-rewizyjnej-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie Komisji Rewizyjnej Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "541512": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802598.2127807,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "541512",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/541512-posiedzenie--komisji-gospodarki--budzetu-i-finansow--komisji-rolnictwa--ochrony-srodowiska--bezpieczenstwa-i-promocji-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie: Komisji Gospodarki, Budżetu i Finansów, Komisji Rolnictwa, Ochrony Środowiska, Bezpieczeństwa i Promocji Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "541514": {
       "channel": "Strzelce",
       "checked_ts": 1796502541.2259588,
@@ -61503,6 +63258,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2024.03.22",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "541619": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802597.03078,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "541619",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/541619-liv-sesja-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "LIV SESJA RADY MIEJSKIEJ W JANOWCU WIELKOPOLSKIM",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "541620": {
       "channel": "Kiernozia",
@@ -63844,6 +65612,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "542604": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802595.8127482,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "542604",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/542604-i-sesja-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "I SESJA RADY MIEJSKIEJ W JANOWCU WIELKOPOLSKIM",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "542605": {
       "channel": "Jaktorów",
       "checked_ts": 1795984404.3234205,
@@ -64558,6 +66339,19 @@
       "title": "I.2024 Sesja Rady Miejskiej w Nowym Mieście Lubawskim",
       "tourism": false,
       "updated": "2026-11-25"
+    },
+    "542755": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802594.6158082,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "542755",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/542755-posiedzenie-komisji-rewizyjnej-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie Komisji Rewizyjnej Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "542756": {
       "channel": "Wicko",
@@ -65586,6 +67380,32 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "543083": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802593.41147,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "543083",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/543083-posiedzenie-komisji-rewizyjnej-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie Komisji Rewizyjnej Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "543084": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802591.0115232,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "543084",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/543084-posiedzenie-komisji-do-spraw-gminnych-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie Komisji do spraw Gminnych Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "543088": {
       "channel": "Dziwnów",
       "checked_ts": 1795937261.2701764,
@@ -65910,6 +67730,19 @@
       "title": "II Sesja Rady Gminy Rymań z dnia 27 maja 2024 roku",
       "tourism": false,
       "updated": "2026-11-27"
+    },
+    "543207": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802589.814813,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "543207",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/543207-ii-sesja-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "II SESJA RADY MIEJSKIEJ W JANOWCU WIELKOPOLSKIM",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "543233": {
       "channel": "Mielno",
@@ -68576,6 +70409,32 @@
       "tourism": false,
       "updated": "2026-12-04"
     },
+    "544132": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802588.609792,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "544132",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/544132-posiedzenie-komisji-rewizyjnej-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie Komisji Rewizyjnej Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "544133": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802587.4115543,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "544133",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/544133-posiedzenie-komisji-do-spraw-gminnych-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie Komisji do spraw Gminnych Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "544135": {
       "channel": "Recz",
       "checked_ts": 1796417599.3702562,
@@ -68666,6 +70525,19 @@
       "title": "III Sesja Rady Gminy Lewin Kłodzki",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "544178": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802586.212762,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "544178",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/544178-iii-sesja-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "III SESJA RADY MIEJSKIEJ W JANOWCU WIELKOPOLSKIM",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "544180": {
       "channel": "Gniewino",
@@ -69797,6 +71669,32 @@
       "title": "IV Sesja Rady Gminy Bierzwnik",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "544775": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802585.0129647,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "544775",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/544775-posiedzenie-komisji-do-spraw-gminnych-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie Komisji do spraw Gminnych Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "544776": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802583.8096533,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "544776",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/544776-iv-sesja-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "IV SESJA RADY MIEJSKIEJ W JANOWCU WIELKOPOLSKIM",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "544783": {
       "channel": "Mielno",
@@ -71994,6 +73892,19 @@
       "title": "VI Sesja Rady Gminy Bierzwnik",
       "tourism": false,
       "updated": "2026-12-06"
+    },
+    "546052": {
+      "channel": "Janowiec Wielkopolski",
+      "checked_ts": 1797802582.610143,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "546052",
+      "media": "",
+      "page": "https://janowiecwlkp.tv-polska.eu/film/546052-posiedzenie-komisji-rewizyjnej-rady-miejskiej-w-janowcu-wielkopolskim",
+      "published": "2024-01-01",
+      "title": "Posiedzenie Komisji Rewizyjnej Rady Miejskiej w Janowcu Wielkopolskim",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "546053": {
       "channel": "Janowiec Wielkopolski",
@@ -84997,7 +86908,7 @@
     },
     "552199": {
       "channel": "Karnice",
-      "checked_ts": 1797512595.2344174,
+      "checked_ts": 1797802753.0721593,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "552199",
@@ -85006,7 +86917,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 30-06-2025",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "552203": {
       "channel": "Puck Gmina",
@@ -86635,7 +88546,7 @@
     },
     "553026": {
       "channel": "Karnice",
-      "checked_ts": 1797512594.0313911,
+      "checked_ts": 1797802751.8757057,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "553026",
@@ -86644,7 +88555,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 06-08-2025",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "553061": {
       "channel": "Międzyzdroje",
@@ -88884,7 +90795,7 @@
     },
     "554203": {
       "channel": "Karnice",
-      "checked_ts": 1797512592.8282409,
+      "checked_ts": 1797802750.6723642,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "554203",
@@ -88893,7 +90804,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 30-09-2025",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "554207": {
       "channel": "Sobótka",
@@ -89573,7 +91484,7 @@
     },
     "554604": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512407.5833287,
+      "checked_ts": 1797802569.4112725,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "554604",
@@ -89582,7 +91493,7 @@
       "published": "2025-10-17",
       "title": "Spotkanie dot. możliwość przywrócenia ruchu pasażerskiego na linii kolejowej nr 281 od Gniezna do Kcyni.17.10.2025 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "554666": {
       "channel": "Siekierczyn",
@@ -90106,7 +92017,7 @@
     },
     "554859": {
       "channel": "Karnice",
-      "checked_ts": 1797512591.6401145,
+      "checked_ts": 1797802749.4753869,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "554859",
@@ -90115,7 +92026,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 30-10-2025",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "554860": {
       "channel": "Kamień Krajeński",
@@ -92290,7 +94201,7 @@
     },
     "555778": {
       "channel": "Karnice",
-      "checked_ts": 1797512590.42935,
+      "checked_ts": 1797802748.276385,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "555778",
@@ -92299,7 +94210,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 05-12-2025",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "555779": {
       "channel": "Lewin Kłodzki",
@@ -93577,7 +95488,7 @@
     },
     "556285": {
       "channel": "Karnice",
-      "checked_ts": 1797512589.2308857,
+      "checked_ts": 1797802747.0756276,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556285",
@@ -93586,7 +95497,7 @@
       "published": "2025-01-01",
       "title": "Sesja Rady Gminy Karnice 30-12-2025",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "556286": {
       "channel": "Osina",
@@ -94734,7 +96645,7 @@
     },
     "556925": {
       "channel": "Karnice",
-      "checked_ts": 1797512588.054576,
+      "checked_ts": 1797802745.8834925,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556925",
@@ -94743,7 +96654,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Karnice 02-02-2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "556926": {
       "channel": "Złocieniec",
@@ -95098,7 +97009,7 @@
     },
     "557108": {
       "channel": "Karnice",
-      "checked_ts": 1797512586.8368888,
+      "checked_ts": 1797802744.6859312,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557108",
@@ -95107,7 +97018,7 @@
       "published": "2026-01-01",
       "title": "Sesja Rady Gminy Karnice 11-02-2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "557117": {
       "channel": "Ilowo Osada",
@@ -96814,7 +98725,7 @@
     },
     "557905": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1797512560.4415245,
+      "checked_ts": 1797802723.0808835,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "557905",
@@ -96823,7 +98734,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "557913": {
       "channel": "Gniewino",
@@ -97126,7 +99037,7 @@
     },
     "558027": {
       "channel": "Kamień Krajeński",
-      "checked_ts": 1797512529.0090024,
+      "checked_ts": 1797802690.6305897,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "558027",
@@ -97135,7 +99046,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "558028": {
       "channel": "Dobra Gmina",
@@ -98491,7 +100402,7 @@
     },
     "558669": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1797512559.2488172,
+      "checked_ts": 1797802721.882529,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "558669",
@@ -98500,7 +100411,7 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "558674": {
       "channel": "Mieszkowice",
@@ -98894,7 +100805,7 @@
     },
     "558800": {
       "channel": "Kamień Krajeński",
-      "checked_ts": 1797512527.8076062,
+      "checked_ts": 1797802689.4313273,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "558800",
@@ -98903,7 +100814,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "558814": {
       "channel": "Jastarnia",
@@ -98946,7 +100857,7 @@
     },
     "558832": {
       "channel": "Jednorożec",
-      "checked_ts": 1797512483.302583,
+      "checked_ts": 1797802645.0269163,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "558832",
@@ -98955,7 +100866,7 @@
       "published": "2026-04-28",
       "title": "XXIV Sesja Rady Gminy Jednorożec 28.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "558835": {
       "channel": "Węgorzyno",
@@ -99765,7 +101676,7 @@
     },
     "559357": {
       "channel": "Kamień Krajeński",
-      "checked_ts": 1797512526.6076121,
+      "checked_ts": 1797802688.2300391,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559357",
@@ -99774,7 +101685,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "559359": {
       "channel": "Olszyna",
@@ -99908,7 +101819,7 @@
     },
     "559383": {
       "channel": "Jastarnia",
-      "checked_ts": 1797512449.5890017,
+      "checked_ts": 1797802612.6199782,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559383",
@@ -99917,7 +101828,7 @@
       "published": "2026-01-01",
       "title": "XXVI zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "559387": {
       "channel": "Drawno",
@@ -100051,7 +101962,7 @@
     },
     "559414": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1797512558.040976,
+      "checked_ts": 1797802720.6790955,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559414",
@@ -100060,7 +101971,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "559415": {
       "channel": "Kiernozia",
@@ -100181,7 +102092,7 @@
     },
     "559459": {
       "channel": "Jednorożec",
-      "checked_ts": 1797512482.0970898,
+      "checked_ts": 1797802643.8445034,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559459",
@@ -100190,7 +102101,7 @@
       "published": "2026-05-29",
       "title": "XXV Sesja Rady Gminy Jednorożec 29.05.2026 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "559460": {
       "channel": "Międzybórz",
@@ -101039,7 +102950,7 @@
     },
     "559839": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1797512556.8447464,
+      "checked_ts": 1797802719.4834993,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559839",
@@ -101048,7 +102959,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "559842": {
       "channel": "Puck Miasto",
@@ -101195,7 +103106,7 @@
     },
     "559939": {
       "channel": "Kępice",
-      "checked_ts": 1797512631.24486,
+      "checked_ts": 1797802787.9706874,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559939",
@@ -101204,7 +103115,7 @@
       "published": "2026-01-01",
       "title": "XXV sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "559949": {
       "channel": "Rymań",
@@ -101299,7 +103210,7 @@
     },
     "559988": {
       "channel": "Jednorożec",
-      "checked_ts": 1797512480.900288,
+      "checked_ts": 1797802642.6290355,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "559988",
@@ -101308,7 +103219,7 @@
       "published": "2026-06-19",
       "title": "XXVI Sesja Rady Gminy Jednorożec 19.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "559990": {
       "channel": "Zwierzyn",
@@ -101455,7 +103366,7 @@
     },
     "560023": {
       "channel": "Jastarnia",
-      "checked_ts": 1797512448.3885255,
+      "checked_ts": 1797802611.4217334,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560023",
@@ -101464,7 +103375,7 @@
       "published": "2026-01-01",
       "title": "XXVII zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560029": {
       "channel": "Powiat Łódzki Wschodni",
@@ -101624,7 +103535,7 @@
     },
     "560072": {
       "channel": "Kamień Krajeński",
-      "checked_ts": 1797512525.418475,
+      "checked_ts": 1797802687.0311034,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560072",
@@ -101633,7 +103544,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560074": {
       "channel": "Powiat Myśliborski",
@@ -101663,7 +103574,7 @@
     },
     "560086": {
       "channel": "Jaktorów",
-      "checked_ts": 1797512381.19521,
+      "checked_ts": 1797802544.2307055,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560086",
@@ -101672,7 +103583,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy Jaktorów",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560090": {
       "channel": "Złocieniec",
@@ -101988,7 +103899,7 @@
     },
     "560179": {
       "channel": "Iłów",
-      "checked_ts": 1797486906.6823514,
+      "checked_ts": 1797802479.4131873,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560179",
@@ -101997,7 +103908,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Iłów z dnia 25.06.2026r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560183": {
       "channel": "Sobótka",
@@ -102118,7 +104029,7 @@
     },
     "560218": {
       "channel": "Kępice",
-      "checked_ts": 1797512630.0474052,
+      "checked_ts": 1797802786.7709177,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560218",
@@ -102127,7 +104038,7 @@
       "published": "2026-01-01",
       "title": "XXVI sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560220": {
       "channel": "Suchań",
@@ -102573,7 +104484,7 @@
     },
     "560433": {
       "channel": "Jastarnia",
-      "checked_ts": 1797512447.190744,
+      "checked_ts": 1797802610.218357,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560433",
@@ -102582,7 +104493,7 @@
       "published": "2026-01-01",
       "title": "XXVIII nadzwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560437": {
       "channel": "Jadów",
@@ -102807,7 +104718,7 @@
     },
     "560566": {
       "channel": "Jaktorów",
-      "checked_ts": 1797512379.9948797,
+      "checked_ts": 1797802543.0186195,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560566",
@@ -102816,7 +104727,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy Jaktorów",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560567": {
       "channel": "Kiernozia",
@@ -102898,7 +104809,7 @@
     },
     "560605": {
       "channel": "Jednorożec",
-      "checked_ts": 1797512479.6971467,
+      "checked_ts": 1797802641.4286175,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560605",
@@ -102907,7 +104818,7 @@
       "published": "2026-07-16",
       "title": "XXVII Sesja Rady Gminy Jednorożec 16.07.2026 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560618": {
       "channel": "Zwierzyn",
@@ -103106,7 +105017,7 @@
     },
     "560692": {
       "channel": "Jastarnia",
-      "checked_ts": 1797512445.9877336,
+      "checked_ts": 1797802609.019428,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560692",
@@ -103115,7 +105026,7 @@
       "published": "2026-01-01",
       "title": "XXIX zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560694": {
       "channel": "Drawno",
@@ -103223,7 +105134,7 @@
     },
     "560735": {
       "channel": "Iłów",
-      "checked_ts": 1797486905.4704533,
+      "checked_ts": 1797802478.2135198,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560735",
@@ -103232,7 +105143,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Iłów z dnia 27.07.2026r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560743": {
       "channel": "Bierzwnik",
@@ -103366,7 +105277,7 @@
     },
     "560878": {
       "channel": "Jednorożec",
-      "checked_ts": 1797512478.5024297,
+      "checked_ts": 1797802640.2276907,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560878",
@@ -103375,7 +105286,7 @@
       "published": "2026-08-12",
       "title": "XXVIII Sesja Rady Gminy Jednorożec 12.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560880": {
       "channel": "Wicko",
@@ -103418,7 +105329,7 @@
     },
     "560925": {
       "channel": "Kępice",
-      "checked_ts": 1797512628.8419635,
+      "checked_ts": 1797802785.5702817,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560925",
@@ -103427,7 +105338,7 @@
       "published": "2026-01-01",
       "title": "XXVII sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "560929": {
       "channel": "Poświętne",
@@ -103951,7 +105862,7 @@
     },
     "561058": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1797512555.6416006,
+      "checked_ts": 1797802718.279896,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561058",
@@ -103960,7 +105871,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561064": {
       "channel": "Deszczno",
@@ -104042,7 +105953,7 @@
     },
     "561111": {
       "channel": "Kamień Krajeński",
-      "checked_ts": 1797512524.209008,
+      "checked_ts": 1797802685.8345933,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561111",
@@ -104051,7 +105962,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Miejskiej w Kamieniu Krajeńskim (Kadencja 2024 - 2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561112": {
       "channel": "Janowiec Wielkopolski",
@@ -104211,7 +106122,7 @@
     },
     "561149": {
       "channel": "Jastarnia",
-      "checked_ts": 1797512444.7934928,
+      "checked_ts": 1797802607.8212278,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561149",
@@ -104220,7 +106131,7 @@
       "published": "2026-01-01",
       "title": "XXX zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561150": {
       "channel": "Drawno",
@@ -104302,7 +106213,7 @@
     },
     "561173": {
       "channel": "Kępice",
-      "checked_ts": 1797512627.640997,
+      "checked_ts": 1797802784.3708248,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561173",
@@ -104311,7 +106222,7 @@
       "published": "2026-01-01",
       "title": "XXVIII sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561174": {
       "channel": "Puck Gmina",
@@ -104380,7 +106291,7 @@
     },
     "561197": {
       "channel": "Iłów",
-      "checked_ts": 1797486904.2654846,
+      "checked_ts": 1797802477.0199468,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561197",
@@ -104389,7 +106300,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy Iłów z dnia 27.08.2026r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561201": {
       "channel": "Miasto Turek",
@@ -104523,7 +106434,7 @@
     },
     "561245": {
       "channel": "Jaktorów",
-      "checked_ts": 1797512378.7876148,
+      "checked_ts": 1797802541.8187253,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561245",
@@ -104532,7 +106443,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Gminy Jaktorów",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561255": {
       "channel": "Krokowa",
@@ -104809,7 +106720,7 @@
     },
     "561406": {
       "channel": "Kiernozia",
-      "checked_ts": 1797512661.284282,
+      "checked_ts": 1797802816.7667403,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561406",
@@ -104818,7 +106729,7 @@
       "published": "2026-01-01",
       "title": "34 SESJA RADY MIASTA I GMINY KIERNOZIA 27-08-2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561407": {
       "channel": "Dolice",
@@ -104991,7 +106902,7 @@
     },
     "561499": {
       "channel": "Iłów",
-      "checked_ts": 1797486903.0649426,
+      "checked_ts": 1797802475.8229032,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561499",
@@ -105000,11 +106911,11 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Gminy Iłów z dnia 18.09.2026r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561521": {
       "channel": "Jaktorów",
-      "checked_ts": 1797512377.5918672,
+      "checked_ts": 1797802540.617786,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561521",
@@ -105013,7 +106924,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Jaktorów",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561526": {
       "channel": "Nowe Miasto Lubawskie",
@@ -105121,7 +107032,7 @@
     },
     "561572": {
       "channel": "Kamień Krajeński",
-      "checked_ts": 1797512523.0127087,
+      "checked_ts": 1797802684.6267679,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561572",
@@ -105130,7 +107041,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Miejskiej w Kamieniu Krajeńskim (Kadencja 2024 - 2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561577": {
       "channel": "Sokolniki",
@@ -105472,7 +107383,7 @@
     },
     "561656": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512418.403282,
+      "checked_ts": 1797802580.2305844,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561656",
@@ -105481,7 +107392,7 @@
       "published": "2026-09-28",
       "title": "XXIII SESJA RADY MIEJSKIEJ W JANOWCU WIELKOPOLSKIM - 28.09.2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561658": {
       "channel": "Miasto Leżajsk",
@@ -105797,7 +107708,7 @@
     },
     "561716": {
       "channel": "Kiernozia",
-      "checked_ts": 1797512660.0626912,
+      "checked_ts": 1797802815.5832584,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561716",
@@ -105806,7 +107717,7 @@
       "published": "2026-01-01",
       "title": "35 SESJA RADY MIASTA I GMINY KIERNOZIA 27-08-2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561718": {
       "channel": "Kutno Gmina",
@@ -106148,7 +108059,7 @@
     },
     "561785": {
       "channel": "Iłów",
-      "checked_ts": 1797486901.8631063,
+      "checked_ts": 1797802474.6114492,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561785",
@@ -106157,7 +108068,7 @@
       "published": "2026-01-01",
       "title": "XXXIV Uroczysta sesja Rady Gminy Iłów z dnia 02-10-2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561788": {
       "channel": "Miastko",
@@ -106174,7 +108085,7 @@
     },
     "561790": {
       "channel": "Jednorożec",
-      "checked_ts": 1797512477.2982955,
+      "checked_ts": 1797802639.0272846,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561790",
@@ -106183,7 +108094,7 @@
       "published": "2026-09-22",
       "title": "XXIX Sesja Rady Gminy Jednorożec 22.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561806": {
       "channel": "Pomorskie",
@@ -106304,7 +108215,7 @@
     },
     "561856": {
       "channel": "Kiernozia",
-      "checked_ts": 1797512658.8736002,
+      "checked_ts": 1797802814.3666964,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "561856",
@@ -106313,7 +108224,7 @@
       "published": "2026-01-01",
       "title": "36 SESJA RADY MIASTA I GMINY KIERNOZIA 06.10.26",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561861": {
       "channel": "Gniewino",
@@ -106343,7 +108254,7 @@
     },
     "561866": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1797512554.4558685,
+      "checked_ts": 1797802717.0979445,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561866",
@@ -106352,7 +108263,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561867": {
       "channel": "Ilowo Osada",
@@ -106382,7 +108293,7 @@
     },
     "561904": {
       "channel": "Kępice",
-      "checked_ts": 1797512626.4435062,
+      "checked_ts": 1797802783.1694183,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561904",
@@ -106391,7 +108302,7 @@
       "published": "2026-01-01",
       "title": "XXIX sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "561919": {
       "channel": "Mielno",
@@ -106759,7 +108670,7 @@
     },
     "562097": {
       "channel": "Iłów",
-      "checked_ts": 1797486900.6764383,
+      "checked_ts": 1797802473.4137766,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562097",
@@ -106768,7 +108679,7 @@
       "published": "2026-01-01",
       "title": "XXXV Sesja Rady Gminy Iłów z dnia 23.10.2026r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562098": {
       "channel": "Barwice",
@@ -106863,7 +108774,7 @@
     },
     "562109": {
       "channel": "Kępice",
-      "checked_ts": 1797512625.239983,
+      "checked_ts": 1797802781.9692602,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562109",
@@ -106872,7 +108783,7 @@
       "published": "2026-01-01",
       "title": "XXX sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562110": {
       "channel": "Czarnocin",
@@ -106980,7 +108891,7 @@
     },
     "562118": {
       "channel": "Kamień Krajeński",
-      "checked_ts": 1797512521.8168302,
+      "checked_ts": 1797802683.431863,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562118",
@@ -106989,7 +108900,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Miejskiej w Kamieniu Krajeńskim (Kadencja 2024 - 2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562119": {
       "channel": "Kutno Gmina",
@@ -107123,7 +109034,7 @@
     },
     "562130": {
       "channel": "Kępice",
-      "checked_ts": 1797512624.0439653,
+      "checked_ts": 1797802780.767138,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562130",
@@ -107132,7 +109043,7 @@
       "published": "2026-01-01",
       "title": "XXXI sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562131": {
       "channel": "Puck Miasto",
@@ -107201,7 +109112,7 @@
     },
     "562136": {
       "channel": "Jednorożec",
-      "checked_ts": 1797512476.1074674,
+      "checked_ts": 1797802637.8255098,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562136",
@@ -107210,11 +109121,11 @@
       "published": "2026-10-30",
       "title": "XXX Sesja Rady Gminy Jednorożec 30.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562137": {
       "channel": "Jastarnia",
-      "checked_ts": 1797512443.588677,
+      "checked_ts": 1797802606.6178133,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562137",
@@ -107223,7 +109134,7 @@
       "published": "2026-01-01",
       "title": "XXXI zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562138": {
       "channel": "Dygowo",
@@ -107539,7 +109450,7 @@
     },
     "562166": {
       "channel": "Jaktorów",
-      "checked_ts": 1797512376.3944056,
+      "checked_ts": 1797802539.4185572,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562166",
@@ -107548,11 +109459,11 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Jaktorów",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562167": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512417.1856706,
+      "checked_ts": 1797802579.028866,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562167",
@@ -107561,11 +109472,11 @@
       "published": "2026-11-03",
       "title": "Posiedzenie Komisji do spraw Skarg, Wniosków i Petycji Rady Miejskiej w Janowcu Wielkopolskim 03.11.2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562170": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512415.989595,
+      "checked_ts": 1797802577.8347929,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562170",
@@ -107574,7 +109485,7 @@
       "published": "2026-11-03",
       "title": "Posiedzenie Komisji do spraw Gminnych Rady Miejskiej w Janowcu Wielkopolskim 03.11.2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562172": {
       "channel": "Powiat Kutnowski",
@@ -108033,7 +109944,7 @@
     },
     "562220": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512414.7956145,
+      "checked_ts": 1797802576.6281905,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562220",
@@ -108042,7 +109953,7 @@
       "published": "2026-11-05",
       "title": "XXIV Sesja Rady Miejskiej w Janowcu Wielkopolskim 05.11.2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562222": {
       "channel": "Wicko",
@@ -108228,7 +110139,7 @@
     },
     "562262": {
       "channel": "Jaktorów",
-      "checked_ts": 1797512375.1823013,
+      "checked_ts": 1797802538.2088149,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562262",
@@ -108237,7 +110148,7 @@
       "published": "2025-01-01",
       "title": "XXI Sesja Rady Gminy Jaktorów",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562264": {
       "channel": "Smołdzino",
@@ -108527,7 +110438,7 @@
     },
     "562289": {
       "channel": "Kiernozia",
-      "checked_ts": 1797512657.6664505,
+      "checked_ts": 1797802813.1684735,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562289",
@@ -108536,7 +110447,7 @@
       "published": "2026-01-01",
       "title": "37 SESJA RADY MIASTA I GMINY KIERNOZIA 03.11.26",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562291": {
       "channel": "Dąbrowice",
@@ -109177,7 +111088,7 @@
     },
     "562360": {
       "channel": "Jadów",
-      "checked_ts": 1797512349.6751814,
+      "checked_ts": 1797802511.814574,
       "date_source": "data opisana",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562360",
@@ -109186,7 +111097,7 @@
       "published": "2026-05-20",
       "title": "XXVII Sesja Rady Miasta i Gminy Jadów kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562361": {
       "channel": "Brusy",
@@ -109203,7 +111114,7 @@
     },
     "562363": {
       "channel": "Jadów",
-      "checked_ts": 1797512348.4777393,
+      "checked_ts": 1797802510.6232088,
       "date_source": "data opisana",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562363",
@@ -109212,11 +111123,11 @@
       "published": "2026-06-17",
       "title": "XXVIII Sesja Rady Miasta i Gminy Jadów kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562365": {
       "channel": "Jadów",
-      "checked_ts": 1797512347.2736626,
+      "checked_ts": 1797802509.417046,
       "date_source": "data opisana",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562365",
@@ -109225,7 +111136,7 @@
       "published": "2026-07-15",
       "title": "XXIX Sesja Rady Miasta i Gminy Jadów kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562366": {
       "channel": "Deszczno",
@@ -109242,7 +111153,7 @@
     },
     "562367": {
       "channel": "Jadów",
-      "checked_ts": 1797512346.094726,
+      "checked_ts": 1797802508.2159102,
       "date_source": "data opisana",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562367",
@@ -109251,7 +111162,7 @@
       "published": "2026-09-23",
       "title": "XXX Sesja Rady Miasta i Gminy Jadów kadencja 2024-2029 część 1",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562369": {
       "channel": "Rogowo pow. Źniński",
@@ -109268,7 +111179,7 @@
     },
     "562372": {
       "channel": "Jadów",
-      "checked_ts": 1797512344.8724165,
+      "checked_ts": 1797802507.0176883,
       "date_source": "data opisana",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562372",
@@ -109277,11 +111188,11 @@
       "published": "2026-09-23",
       "title": "XXX Sesja Rady Miasta i Gminy Jadów kadencja 2024-2029 część 2",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562373": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512413.6045706,
+      "checked_ts": 1797802575.4230664,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562373",
@@ -109290,11 +111201,11 @@
       "published": "2026-11-24",
       "title": "Posiedzenie Komisji do spraw Skarg, Wniosków i Petycji Rady Miejskiej w Janowcu Wielkopolskim 24.11.2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562374": {
       "channel": "Jadów",
-      "checked_ts": 1797512343.6776729,
+      "checked_ts": 1797802505.8177392,
       "date_source": "data opisana",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562374",
@@ -109303,11 +111214,11 @@
       "published": "2026-10-21",
       "title": "XXXI Sesja Rady Miasta i Gminy Jadów kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562375": {
       "channel": "Jadów",
-      "checked_ts": 1797512342.4751272,
+      "checked_ts": 1797802504.6162484,
       "date_source": "data opisana",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562375",
@@ -109316,11 +111227,11 @@
       "published": "2026-11-18",
       "title": "XXXII Sesja Rady Miasta i Gminy Jadów kadencja 2024-2029 część 1",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562376": {
       "channel": "Jadów",
-      "checked_ts": 1797512341.2744246,
+      "checked_ts": 1797802503.4142358,
       "date_source": "data opisana",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562376",
@@ -109329,7 +111240,7 @@
       "published": "2026-11-18",
       "title": "XXXII Sesja Rady Miasta i Gminy Jadów kadencja 2024-2029 część 2",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562378": {
       "channel": "Łęki Szlacheckie",
@@ -109398,7 +111309,7 @@
     },
     "562387": {
       "channel": "Iłów",
-      "checked_ts": 1797486899.4674358,
+      "checked_ts": 1797802472.2118979,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562387",
@@ -109407,7 +111318,7 @@
       "published": "2026-01-01",
       "title": "XXXVI Sesja Rady Gminy Iłów z dnia 24.11.2026r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562388": {
       "channel": "Rzeczenica",
@@ -109476,7 +111387,7 @@
     },
     "562394": {
       "channel": "Kamień Krajeński",
-      "checked_ts": 1797512520.605266,
+      "checked_ts": 1797802682.2293074,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562394",
@@ -109485,7 +111396,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Miejskiej w Kamieniu Krajeńskim (Kadencja 2024 - 2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562395": {
       "channel": "Zwierzyn",
@@ -109632,7 +111543,7 @@
     },
     "562412": {
       "channel": "Jastarnia",
-      "checked_ts": 1797512442.4011898,
+      "checked_ts": 1797802605.4192283,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562412",
@@ -109641,7 +111552,7 @@
       "published": "2026-01-01",
       "title": "XXXII zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562413": {
       "channel": "Powiat Nowosolski",
@@ -109684,7 +111595,7 @@
     },
     "562416": {
       "channel": "Jaktorów",
-      "checked_ts": 1797512373.9945786,
+      "checked_ts": 1797802537.0189872,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562416",
@@ -109693,7 +111604,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy Jaktorów",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562417": {
       "channel": "Lębork",
@@ -109775,7 +111686,7 @@
     },
     "562426": {
       "channel": "Kamień Pomorski",
-      "checked_ts": 1797512553.2429476,
+      "checked_ts": 1797802715.879438,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "562426",
@@ -109784,7 +111695,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Miejskiej (2024-2029)",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562427": {
       "channel": "Dolice",
@@ -109918,7 +111829,7 @@
     },
     "562438": {
       "channel": "Kępice",
-      "checked_ts": 1797512622.839928,
+      "checked_ts": 1797802779.5738966,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562438",
@@ -109927,7 +111838,7 @@
       "published": "2026-01-01",
       "title": "XXXII sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562439": {
       "channel": "Przelewice",
@@ -110230,7 +112141,7 @@
     },
     "562480": {
       "channel": "Kiernozia",
-      "checked_ts": 1797512656.4647632,
+      "checked_ts": 1797802811.9645247,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562480",
@@ -110239,7 +112150,7 @@
       "published": "2026-01-01",
       "title": "38 SESJA RADY MIASTA I GMINY KIERNOZIA 30.11.26",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562481": {
       "channel": "Banie",
@@ -110269,7 +112180,7 @@
     },
     "562485": {
       "channel": "Iłów",
-      "checked_ts": 1797486898.2683418,
+      "checked_ts": 1797802471.0154262,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562485",
@@ -110278,11 +112189,11 @@
       "published": "2026-01-01",
       "title": "XXXVII Sesja Rady Gminy Iłów z dnia 01.12.2026r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562488": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512412.3974519,
+      "checked_ts": 1797802574.2378457,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562488",
@@ -110291,11 +112202,11 @@
       "published": "2026-12-01",
       "title": "Posiedzenie Komisji Rewizyjnej Rady Miejskiej w Janowcu Wielkopolskim 01.12.2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562489": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512411.193415,
+      "checked_ts": 1797802573.033793,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562489",
@@ -110304,7 +112215,7 @@
       "published": "2026-12-03",
       "title": "Posiedzenie Komisji ds. Gminnych Rady Miejskiej w Janowcu Wielkopolskim 3.12.2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562496": {
       "channel": "Gmina Miejska Szczytno",
@@ -110451,7 +112362,7 @@
     },
     "562519": {
       "channel": "Kiernozia",
-      "checked_ts": 1797512655.2653067,
+      "checked_ts": 1797802810.7718425,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562519",
@@ -110460,7 +112371,7 @@
       "published": "2026-01-01",
       "title": "39 SESJA RADY MIASTA I GMINY KIERNOZIA 07.12.26",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562520": {
       "channel": "Cisna",
@@ -110477,7 +112388,7 @@
     },
     "562523": {
       "channel": "Janowiec Wielkopolski",
-      "checked_ts": 1797512410.006197,
+      "checked_ts": 1797802571.831738,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562523",
@@ -110486,7 +112397,7 @@
       "published": "2026-12-08",
       "title": "XXV Sesja Rady Miejskiej w Janowcu Wielkopolskim 08.12.2026",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562526": {
       "channel": "Osiek Gmina",
@@ -110568,7 +112479,7 @@
     },
     "562551": {
       "channel": "Jednorożec",
-      "checked_ts": 1797512474.901533,
+      "checked_ts": 1797802636.626556,
       "date_source": "data w tytule",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562551",
@@ -110577,7 +112488,7 @@
       "published": "2026-11-27",
       "title": "XXXI Sesja Rady Gminy Jednorożec 27.11.2026 r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-20"
     },
     "562553": {
       "channel": "Dygowo",
@@ -110800,6 +112711,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "562585": {
+      "channel": "Kamień Pomorski",
+      "checked_ts": 1797802714.6771681,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "562585",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256151916.mp4",
+      "page": "https://kamienpomorski.tv-polska.eu/film/562585-xxix-sesja-rady-miejskiej--2024-2029-",
+      "published": "2026-01-01",
+      "title": "XXIX Sesja Rady Miejskiej (2024-2029)",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
     "562586": {
       "channel": "Stepnica",
       "checked_ts": 1797699717.1169703,
@@ -110862,6 +112786,19 @@
       "page": "https://barcin.tv-polska.eu/film/562592-gmina-barcin---xxxi-sesja-rady-miejskiej-w-barcinie---kadencja-2024-2029",
       "published": "2026-01-01",
       "title": "Gmina Barcin | XXXI sesja Rady Miejskiej w Barcinie | Kadencja 2024-2029",
+      "tourism": false,
+      "updated": "2026-12-20"
+    },
+    "562594": {
+      "channel": "Jastarnia",
+      "checked_ts": 1797802604.2202587,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "562594",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256409123.mp4",
+      "page": "https://jastarnia.tv-polska.eu/film/562594-xxxiii-zwyczajna-sesja-rady-miejskiej-jastarni",
+      "published": "2026-01-01",
+      "title": "XXXIII zwyczajna sesja Rady Miejskiej Jastarni",
       "tourism": false,
       "updated": "2026-12-20"
     },
@@ -110929,6 +112866,19 @@
       "title": "XXXVI sesja Rady Gminy Strzelce, IX kadencji 16.12.2026 r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "562605": {
+      "channel": "Jaktorów",
+      "checked_ts": 1797802535.8150003,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "562605",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256545463.mp4",
+      "page": "https://jaktorow.tv-polska.eu/film/562605-xxxiii-sesja-rady-gminy-jaktorow",
+      "published": "2026-01-01",
+      "title": "XXXIII Sesja Rady Gminy Jaktorów",
+      "tourism": false,
+      "updated": "2026-12-20"
     },
     "562606": {
       "channel": "Cisna",
@@ -111009,7 +112959,7 @@
       "updated": "2026-12-18"
     }
   },
-  "last_run": "2026-12-20T17:25:40.170674+00:00",
+  "last_run": "2026-12-20T21:40:16.766826+00:00",
   "page_cursors": {
     "alfatv": 4,
     "banie": 10,
@@ -111066,19 +113016,19 @@
     "gorzkowice": 12,
     "gorzow": 2,
     "gryfino": 2,
-    "ilow": 9,
+    "ilow": 11,
     "ilowoosada": 11,
-    "jadow": 8,
-    "jaktorow": 10,
-    "janowiecwlkp": 10,
-    "jastarnia": 10,
-    "jednorozec": 8,
+    "jadow": 10,
+    "jaktorow": 12,
+    "janowiecwlkp": 12,
+    "jastarnia": 12,
+    "jednorozec": 10,
     "kaczory": 2,
     "kaliszpomorski": 2,
-    "kamienkrajenski": 8,
-    "kamienpomorski": 10,
-    "karnice": 10,
-    "kepice": 10,
+    "kamienkrajenski": 10,
+    "kamienpomorski": 12,
+    "karnice": 12,
+    "kepice": 12,
     "kiernozia": 10,
     "kobylanka": 2,
     "kocierzew": 10,
