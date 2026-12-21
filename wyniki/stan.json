@@ -1,5 +1,5 @@
 {
-  "cursor": 82,
+  "cursor": 94,
   "items": {
     "119232": {
       "channel": "Złocieniec",
@@ -965,7 +965,7 @@
     },
     "13373": {
       "channel": "Łódź",
-      "checked_ts": 1797545270.295225,
+      "checked_ts": 1797865933.2282662,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "13373",
@@ -974,7 +974,7 @@
       "published": "1992-01-01",
       "title": "Łódź - 1992r.",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "13374": {
       "channel": "Stargard",
@@ -2382,7 +2382,7 @@
     },
     "13574": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571410.1276495,
+      "checked_ts": 1797866259.995105,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13574",
@@ -2391,7 +2391,7 @@
       "published": "2011-01-01",
       "title": "Muzyka i fale",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "13575": {
       "channel": "Widuchowa",
@@ -2655,7 +2655,7 @@
     },
     "13617": {
       "channel": "Manowo",
-      "checked_ts": 1797545275.57895,
+      "checked_ts": 1797865938.0342324,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13617",
@@ -2664,7 +2664,7 @@
       "published": "2012-01-01",
       "title": "Niecodzienne miejsca okolic Manowa",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "13619": {
       "channel": "Agrofirma Witkowo",
@@ -3435,7 +3435,7 @@
     },
     "148418": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571408.922184,
+      "checked_ts": 1797866258.7962842,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "148418",
@@ -3444,7 +3444,7 @@
       "published": "2014-01-01",
       "title": "Kwiaty - Międzyzdroje",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "151497": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -4267,7 +4267,7 @@
     },
     "19646": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571411.3225775,
+      "checked_ts": 1797866261.1892433,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "19646",
@@ -4276,7 +4276,7 @@
       "published": "2014-01-01",
       "title": "Poznawanie teatru natury",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "19930": {
       "channel": "Pyrzyce",
@@ -5216,7 +5216,7 @@
     },
     "384243": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571413.911474,
+      "checked_ts": 1797866263.670551,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "384243",
@@ -5225,7 +5225,7 @@
       "published": "2017-01-01",
       "title": "Gmina Międzyzdroje z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "387396": {
       "channel": "Drawno",
@@ -6592,6 +6592,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "443045": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866256.070236,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "443045",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/443045-sesja-wspolna-w-100-lecie-odzyskania-niepodleglosci-przez-polske---14-maja-2018-r-",
+      "published": "2018-01-01",
+      "title": "Sesja Wspólna w 100-lecie odzyskania niepodległości przez Polskę - 14 maja 2018 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "443393": {
       "channel": "Resko",
       "checked_ts": 1797657160.2866635,
@@ -6917,6 +6930,32 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "453131": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866254.87641,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "453131",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/453131-lxiv-sesja-rady-miejskiej-miedzychodu-2018-r--z-dnia-25-wrzesnia-2018-r-",
+      "published": "2018-01-01",
+      "title": "LXIV Sesja Rady Miejskiej Międzychodu 2018 r. z dnia 25 września 2018 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "453240": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866253.667377,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "453240",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/453240-lxv-sesja-rady-miejskiej-miedzychodu---30-pazdziernika-2018-r-",
+      "published": "2018-01-01",
+      "title": "LXV SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 30 października 2018 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "453437": {
       "channel": "Czerwin",
       "checked_ts": 1797768781.9058557,
@@ -7072,6 +7111,19 @@
       "title": "I Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "454535": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866252.4698067,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "454535",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/454535-i-sesja-rady-miejskiej-miedzychodu---22-11-2018-r-",
+      "published": "2018-11-22",
+      "title": "I Sesja Rady Miejskiej Międzychodu - 22.11.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "454605": {
       "channel": "Boleszkowice",
@@ -7241,6 +7293,19 @@
       "title": "II Sesja Rady Gminy Osiek",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "455190": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866251.2691646,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "455190",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/455190-ii-sesja-rady-miejskiej-miedzychodu-z-dnia-06-12-2018-r-",
+      "published": "2018-12-06",
+      "title": "II Sesja Rady Miejskiej Międzychodu z dnia 06.12.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "455199": {
       "channel": "Pełczyce",
@@ -7475,6 +7540,45 @@
       "title": "III Sesja Rady Miejskiej w Pełczycach",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "456296": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866034.0324621,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "456296",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/456296-iv-sesja-rady-miejskiej-w-maszewie-czesc-pierwsza",
+      "published": "2018-01-01",
+      "title": "IV Sesja Rady Miejskiej w Maszewie część pierwsza",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "456297": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866032.8461883,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "456297",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/456297-iv-sesja-rady-miejskiej-w-maszewie-czesc-druga",
+      "published": "2018-01-01",
+      "title": "IV Sesja Rady Miejskiej w Maszewie część druga",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "456298": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866031.6374478,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "456298",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/456298-iv-sesja-rady-miejskiej-w-maszewie-czesc-trzecia",
+      "published": "2018-01-01",
+      "title": "IV Sesja Rady Miejskiej w Maszewie część trzecia",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "456334": {
       "channel": "Gniewoszów",
@@ -7749,6 +7853,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "458357": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866030.4439325,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "458357",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/458357-v-sesja-rady-miejskiej-w-maszewie-2019-01-25",
+      "published": "2019-01-25",
+      "title": "V Sesja Rady Miejskiej w Maszewie 2019-01-25",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "458534": {
       "channel": "Siekierczyn",
       "checked_ts": 1797681765.9437618,
@@ -7787,6 +7904,19 @@
       "title": "III Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "458684": {
+      "channel": "Marianowo",
+      "checked_ts": 1797866001.6570933,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "458684",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/458684-iv-sesja-rady-gminy-marianowo-w-dniu-31-01-2019-r-",
+      "published": "2019-01-31",
+      "title": "IV sesja Rady Gminy Marianowo w dniu 31.01.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "458694": {
       "channel": "Karnice",
@@ -7839,6 +7969,19 @@
       "title": "IV Sesja VIII Kadencji Rady Miejskiej w Kepicach",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "458979": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866250.056772,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "458979",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/458979-iii-sesja-rady-miejskiej-miedzychodu---18-12-2018-r-",
+      "published": "2018-12-18",
+      "title": "III SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 18.12.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "458993": {
       "channel": "Łabiszyn",
@@ -8009,6 +8152,32 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "460456": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866029.2290938,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "460456",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/460456-vi-sesja-rady-miejskiej-w-maszewie-czesc-pierwsza-2019-02-26",
+      "published": "2019-02-26",
+      "title": "VI Sesja Rady Miejskiej w Maszewie część pierwsza 2019-02-26",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "460457": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866028.0330973,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "460457",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/460457-vi-sesja-rady-miejskiej-w-maszewie-czesc-druga-2019-02-26",
+      "published": "2019-02-26",
+      "title": "VI Sesja Rady Miejskiej w Maszewie część druga 2019-02-26",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "460676": {
       "channel": "Mrzeżyno",
       "checked_ts": 1797597672.4480834,
@@ -8125,6 +8294,19 @@
       "title": "V Sesja Rady Miejskiej w Dobrej",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "461504": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866026.8405447,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "461504",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/461504-vii-sesja-rady-miejskiej-w-maszewie-2019-03-12",
+      "published": "2019-03-12",
+      "title": "VII Sesja Rady Miejskiej w Maszewie 2019-03-12",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "461710": {
       "channel": "Banie",
@@ -8360,6 +8542,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "462928": {
+      "channel": "Marianowo",
+      "checked_ts": 1797866000.4314747,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "462928",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/462928-v-sesja-rady-gminy-marianowo-w-dniu-29-03-2019-r-",
+      "published": "2019-03-29",
+      "title": "V sesja Rady Gminy Marianowo w dniu 29.03.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "463222": {
       "channel": "Kiernozia",
       "checked_ts": 1797512678.0589607,
@@ -8372,6 +8567,19 @@
       "title": "V SESJA NADZWYCZAJNA RADY GMINY W KIERNOZI   09-04-2019",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "463268": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865999.2321024,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "463268",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/463268-i-sesja-rady-gminy-marianowo-w-dniu-23-11-2018-r-",
+      "published": "2018-11-23",
+      "title": "I sesja Rady Gminy Marianowo w dniu 23.11.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "463272": {
       "channel": "Krzynowłoga Mała",
@@ -8476,6 +8684,19 @@
       "title": "S3 od Świebodzina do Szczecina",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "464287": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866025.636859,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "464287",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/464287-viii-nadzwyczajna-sesja-rady-miejskiej-w-maszewie-2019-04-24",
+      "published": "2019-04-24",
+      "title": "VIII Nadzwyczajna Sesja Rady Miejskiej w Maszewie 2019-04-24",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "464379": {
       "channel": "Cewice",
@@ -8698,6 +8919,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "466122": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865998.0391886,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "466122",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/466122-vi-sesja-rady-gminy-marianowo-w-dniu-10-05-2019-r-",
+      "published": "2019-05-10",
+      "title": "VI sesja Rady Gminy Marianowo w dniu 10.05.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "466123": {
       "channel": "Suchań",
       "checked_ts": 1797699837.1925015,
@@ -8867,6 +9101,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "467003": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866023.2379546,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "467003",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/467003-ix-sesja-rady-miejskiej-w-maszewie-2019-05-30",
+      "published": "2019-05-30",
+      "title": "IX Sesja Rady Miejskiej w Maszewie 2019-05-30",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "467396": {
       "channel": "Dobra Gmina",
       "checked_ts": 1797768929.8881762,
@@ -8892,6 +9139,19 @@
       "title": "Słupsk z drona",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "467805": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865996.8332143,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "467805",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/467805-vii-sesja-rady-gminy-marianowo-w-dniu-10-06-2019-r-",
+      "published": "2019-06-10",
+      "title": "VII sesja Rady Gminy Marianowo w dniu 10.06.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "467921": {
       "channel": "Pełczyce",
@@ -9088,6 +9348,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "468778": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865995.6449382,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "468778",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/468778-viii-sesja-rady-gminy-marianowo-w-dniu-27-06-2019-r-",
+      "published": "2019-06-27",
+      "title": "VIII sesja Rady Gminy Marianowo w dniu 27.06.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "468806": {
       "channel": "Kamień Pomorski",
       "checked_ts": 1797802731.4693766,
@@ -9191,6 +9464,19 @@
       "title": "VII Sesja Rady Gminy Banie",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "469063": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866022.0449283,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "469063",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/469063-x-sesja-rady-miejskiej-w-maszewie-2019-06-27",
+      "published": "2019-06-27",
+      "title": "X Sesja Rady Miejskiej w Maszewie 2019-06-27",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "469076": {
       "channel": "Kępice",
@@ -9374,6 +9660,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "470780": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866020.8483307,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "470780",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/470780-xi-nadzwyczajna-sesja-rady-miejskiej-w-maszewie--dnia-30-lipca-2019-rok",
+      "published": "2019-01-01",
+      "title": "XI Nadzwyczajna Sesja Rady Miejskiej w Maszewie  dnia 30 lipca 2019 rok",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "470904": {
       "channel": "Gniewoszów",
       "checked_ts": 1797787439.881835,
@@ -9464,6 +9763,19 @@
       "title": "IX Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "471584": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865994.4329371,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "471584",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/471584-ix-sesja-rady-gminy-marianowo-w-dniu-14-08-2019-r-",
+      "published": "2019-08-14",
+      "title": "IX sesja Rady Gminy Marianowo w dniu 14.08.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "471626": {
       "channel": "Pełczyce",
@@ -9621,6 +9933,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "473253": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866019.62927,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "473253",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/473253-xii-nadzwyczajna-sesja-rady-miejskiej-w-maszewie",
+      "published": "2019-01-01",
+      "title": "XII Nadzwyczajna Sesja Rady Miejskiej w Maszewie",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "473299": {
       "channel": "Kocierzew Południowy",
       "checked_ts": 1797831422.936943,
@@ -9763,6 +10088,19 @@
       "title": "IX Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "474392": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865993.234879,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "474392",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/474392-x-sesja-rady-gminy-marianowo-w-dniu-27-09-2019-r-",
+      "published": "2019-09-27",
+      "title": "X sesja Rady Gminy Marianowo w dniu 27.09.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "474432": {
       "channel": "Kiernozia",
@@ -9932,6 +10270,19 @@
       "title": "X Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "476254": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866018.4389017,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "476254",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/476254-xiii-sesja-rady-miejskiej-w-maszewie-2019-10-24",
+      "published": "2019-10-24",
+      "title": "XIII Sesja Rady Miejskiej w Maszewie 2019-10-24",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "476334": {
       "channel": "Dygowo",
@@ -10114,6 +10465,19 @@
       "title": "XI sesja Rady Miejskiej w Węgorzynie",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "476825": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865990.8387616,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "476825",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/476825-xi-sesja-rady-gminy-marianowo-w-dniu-31-10-2019-r-",
+      "published": "2019-10-31",
+      "title": "XI sesja Rady Gminy Marianowo w dniu 31.10.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "476828": {
       "channel": "Studzienice",
@@ -10492,6 +10856,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "478569": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865989.63687,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "478569",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/478569-xii-sesja-rady-gminy-marianowo-w-dniu-29-11-2019-r-",
+      "published": "2019-11-29",
+      "title": "XII sesja Rady Gminy Marianowo w dniu 29.11.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "478667": {
       "channel": "Kępice",
       "checked_ts": 1797802793.9585853,
@@ -10569,6 +10946,19 @@
       "title": "XII sesja Rady Miejskiej w Węgorzynie",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "478996": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866017.2446008,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "478996",
+      "media": "",
+      "page": "https://maszewo.tv-polska.eu/film/478996-xiv-sesja-rady-miejskiej-w-maszewie",
+      "published": "2019-01-01",
+      "title": "XIV Sesja Rady Miejskiej w Maszewie",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "479064": {
       "channel": "Siemyśl",
@@ -10650,7 +11040,7 @@
     },
     "479748": {
       "channel": "Maszewo",
-      "checked_ts": 1797571153.2094154,
+      "checked_ts": 1797866004.057682,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "479748",
@@ -10659,7 +11049,7 @@
       "published": "2019-01-01",
       "title": "Sukcesy Poli w gimnastyce sportowej",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "479758": {
       "channel": "Studzienice",
@@ -10702,7 +11092,7 @@
     },
     "479977": {
       "channel": "Maszewo",
-      "checked_ts": 1797571184.4244523,
+      "checked_ts": 1797866016.0503232,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "479977",
@@ -10711,7 +11101,7 @@
       "published": "2019-12-17",
       "title": "XV Sesja Rady Miejskiej w Maszewie - 17.12.2019",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "480009": {
       "channel": "Osiek Gmina",
@@ -10829,6 +11219,19 @@
       "title": "X sesja Rady Powiatu w Żninie - 20.12.2019r.",
       "tourism": false,
       "updated": "2026-12-12"
+    },
+    "480296": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865988.4423115,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "480296",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/480296-xiii-sesja-rady-gminy-marianowo-w-dniu-20-12-2019-r-",
+      "published": "2019-12-20",
+      "title": "XIII sesja Rady Gminy Marianowo w dniu 20.12.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "480346": {
       "channel": "Choszczno",
@@ -11194,6 +11597,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "481593": {
+      "channel": "Manowo",
+      "checked_ts": 1797865969.255516,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "481593",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/481593-xiii-sesja-rady-gminy-manowo--20-01-2020-r-",
+      "published": "2020-01-20",
+      "title": "XIII Sesja Rady Gminy Manowo, 20.01.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "481663": {
       "channel": "Recz",
       "checked_ts": 1797657156.6888268,
@@ -11297,6 +11713,19 @@
       "title": "Sesja Rady Gminy Karnice 30.01.2020",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "482312": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865987.2382395,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "482312",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/482312-xiv-sesja-rady-gminy-marianowo-w-dniu-31-01-2020-r-",
+      "published": "2020-01-31",
+      "title": "XIV sesja Rady Gminy Marianowo w dniu 31.01.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "482313": {
       "channel": "Gorzkowice",
@@ -11649,6 +12078,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "483563": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866098.839229,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "483563",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/483563-xviii-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2020-01-01",
+      "title": "XVIII Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "483590": {
       "channel": "Kamień Pomorski",
       "checked_ts": 1797512580.8349051,
@@ -11779,6 +12221,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "483941": {
+      "channel": "Manowo",
+      "checked_ts": 1797865968.027565,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "483941",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/483941-xiv-sesja-rady-gminy-manowo--28-02-2020-r-",
+      "published": "2020-02-28",
+      "title": "XIV Sesja Rady Gminy Manowo, 28.02.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "483947": {
       "channel": "Stare Czarnowo",
       "checked_ts": 1797681948.4112895,
@@ -11908,6 +12363,19 @@
       "title": "Komunikat GZZK Czarna Dąbrówka",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "485393": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866097.6696405,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "485393",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/485393-xix-sesja-rady-miejskiej-w-lezajsku-",
+      "published": "2020-01-01",
+      "title": "XIX sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "485487": {
       "channel": "Dolice",
@@ -12143,6 +12611,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "487509": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866096.436533,
+      "date_source": "data w tytule",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "487509",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/487509-xx-sesja-rady-miejskiej-w-lezajsku-20-04-2020",
+      "published": "2020-04-20",
+      "title": "XX Sesja Rady Miejskiej w Leżajsku 20.04.2020",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "487626": {
       "channel": "Gniewoszów",
       "checked_ts": 1797787419.4780557,
@@ -12194,6 +12675,19 @@
       "title": "Sesja Nr XX Rady Miejskiej w Dziwnowie",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "487813": {
+      "channel": "Manowo",
+      "checked_ts": 1797865966.855699,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "487813",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/487813-xv-sesja-rady-gminy-manowo---zdalna--28-04-2020-r-",
+      "published": "2020-04-28",
+      "title": "XV Sesja Rady Gminy Manowo - zdalna, 28.04.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "487866": {
       "channel": "Siekierczyn",
@@ -12286,6 +12780,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "488409": {
+      "channel": "Manowo",
+      "checked_ts": 1797865965.637839,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "488409",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/488409-xvi-sesja-rady-gminy-manowo---zdalna--08-05-2020-r-",
+      "published": "2020-05-08",
+      "title": "XVI Sesja Rady Gminy Manowo - zdalna, 08.05.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "488536": {
       "channel": "Osina",
       "checked_ts": 1797597896.8648705,
@@ -12298,6 +12805,19 @@
       "title": "XII Sesja Rady Gminy Osina",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "488844": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865985.9910183,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "488844",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/488844-xv-sesja-rady-gminy-marianowo-w-dniu-15-05-2020-r-",
+      "published": "2020-05-15",
+      "title": "XV sesja Rady Gminy Marianowo w dniu 15.05.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "488875": {
       "channel": "Kępice",
@@ -12455,6 +12975,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "489616": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866095.2378104,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "489616",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/489616-xxi-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2020-01-01",
+      "title": "XXI Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "489640": {
       "channel": "Maszewo",
       "checked_ts": 1797571178.4169588,
@@ -12520,6 +13053,32 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "490302": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866094.0666995,
+      "date_source": "data w tytule",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "490302",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/490302-xxii-sesja-rady-miejskiej-w-lezajsku-08-06-2020",
+      "published": "2020-06-08",
+      "title": "XXII Sesja Rady Miejskiej w Leżajsku 08.06.2020",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "490383": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866198.4536748,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "490383",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/490383-sesja-nr-xiii-2020-rady-miejskiej-w-mieszkowicach",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XIII/2020 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "490394": {
       "channel": "Łabiszyn",
       "checked_ts": 1797545192.1824653,
@@ -12561,7 +13120,7 @@
     },
     "490609": {
       "channel": "Manowo",
-      "checked_ts": 1797545276.7754529,
+      "checked_ts": 1797865939.2553823,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "490609",
@@ -12570,7 +13129,7 @@
       "published": "2020-01-01",
       "title": "Podróżowanie na rowerze po Gminie Manowo",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "490624": {
       "channel": "Studzienice",
@@ -12741,6 +13300,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "491217": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865984.8331516,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "491217",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/491217-xvi-sesja-rady-gminy-marianowo-w-dniu-24-06-2020-r-",
+      "published": "2020-06-24",
+      "title": "XVI sesja Rady Gminy Marianowo w dniu 24.06.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "491273": {
       "channel": "Barcin",
       "checked_ts": 1797742717.080113,
@@ -12766,6 +13338,19 @@
       "title": "Pożegnanie absolwentów klas 8 Szkoły Podstawowej im. Stefana Czarnieckiego w Reczu",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "491339": {
+      "channel": "Manowo",
+      "checked_ts": 1797865964.4242039,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "491339",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/491339-xvii-sesja-rady-gminy-manowo--30-06-2020-r-",
+      "published": "2020-06-30",
+      "title": "XVII Sesja Rady Gminy Manowo, 30.06.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "491359": {
       "channel": "Dobra Gmina",
@@ -12844,6 +13429,19 @@
       "title": "XIX sesja Rady Gminy Siekierczyn VIII kadencji",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "491527": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866092.845322,
+      "date_source": "data w tytule",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "491527",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/491527-xxiii-sesja-rady-miejskiej-w-lezajsku-29-06-2020",
+      "published": "2020-06-29",
+      "title": "XXIII Sesja Rady Miejskiej w Leżajsku 29.06.2020",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "491547": {
       "channel": "Osina",
@@ -13026,6 +13624,19 @@
       "title": "Przewodnik Rowerowy po Pomorzu Zachodnim cz. 2",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "492270": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865983.6798131,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "492270",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/492270-xvii-sesja-rady-gminy-marianowo-w-dniu-10-07-2020-r-",
+      "published": "2020-07-10",
+      "title": "XVII sesja Rady Gminy Marianowo w dniu 10.07.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "492275": {
       "channel": "Stepnica",
@@ -13261,6 +13872,32 @@
       "tourism": false,
       "updated": "2026-12-03"
     },
+    "493219": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866091.6410642,
+      "date_source": "data w tytule",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "493219",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/493219-xxiv-sesja-rady-miejskiej-w-lezajsku-20-07-2020",
+      "published": "2020-07-20",
+      "title": "XXIV Sesja Rady Miejskiej w Leżajsku 20.07.2020",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "493220": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866090.4416313,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "493220",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/493220-xxv-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2020-01-01",
+      "title": "XXV Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "493272": {
       "channel": "Lewin Kłodzki",
       "checked_ts": 1797831618.9916153,
@@ -13403,6 +14040,19 @@
       "title": "Przykładowa sesja w Kamieniu Pomorskim",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "494281": {
+      "channel": "Manowo",
+      "checked_ts": 1797865963.230048,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "494281",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/494281-xviii-sesja-rady-gminy-manowo--27-08-2020--godz--9-30-",
+      "published": "2020-08-27",
+      "title": "XVIII Sesja Rady Gminy Manowo, 27.08.2020, godz. 9.30.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "494289": {
       "channel": "Karnice",
@@ -13599,6 +14249,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "495068": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866088.0519426,
+      "date_source": "data w tytule",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "495068",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/495068-xxvi-sesja-rady-miejskiej-w-lezajsku-09-09-2020-",
+      "published": "2020-09-09",
+      "title": "XXVI Sesja Rady Miejskiej w Lezajsku 09.09.2020",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "495103": {
       "channel": "Kocierzew Południowy",
       "checked_ts": 1797544959.1488364,
@@ -13755,6 +14418,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "495607": {
+      "channel": "Marianowo",
+      "checked_ts": 1797865982.4257276,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "495607",
+      "media": "",
+      "page": "https://marianowo.tv-polska.eu/film/495607-xviii-sesja-rady-gminy-marianowo-w-dniu-18-09-2020-r-",
+      "published": "2020-09-18",
+      "title": "XVIII sesja Rady Gminy Marianowo w dniu 18.09.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "495622": {
       "channel": "Rymań",
       "checked_ts": 1797197404.6552975,
@@ -13872,9 +14548,22 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "495769": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866197.2449944,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "495769",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/495769-sesja-nr-xiv-2020-rady-miejskiej-w-mieszkowicach",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XIV/2020 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "495817": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571251.701629,
+      "checked_ts": 1797866101.2436955,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "495817",
@@ -13883,7 +14572,7 @@
       "published": "2020-01-01",
       "title": "Turek z drona",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "495875": {
       "channel": "Dygowo",
@@ -14092,6 +14781,19 @@
       "title": "Stepnica",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "496380": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866248.8751588,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "496380",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/496380-xxvi-sesja-rady-miedzychodu---29-09-2020-r-",
+      "published": "2020-09-29",
+      "title": "XXVI Sesja Rady Międzychodu - 29.09.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "496389": {
       "channel": "Węgorzyno",
@@ -14522,6 +15224,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "497759": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866196.0601428,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "497759",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/497759-sesja-nr-xv-rady-miejskiej-w-mieszkowicach",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XV Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "497764": {
       "channel": "Karnice",
       "checked_ts": 1797512603.63212,
@@ -14534,6 +15249,19 @@
       "title": "Sesja Rady Gminy Karnice 29.10.2020",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "497778": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866246.4652398,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "497778",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/497778-xxvii-sesja-rady-miejskiej-miedzychodu---29-10-2020-r-",
+      "published": "2020-10-29",
+      "title": "XXVII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 29.10.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "497793": {
       "channel": "Widuchowa",
@@ -14586,6 +15314,19 @@
       "title": "XXII zwyczajna sesja Rady Gminy Jednorożec 24.09.2020",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "497872": {
+      "channel": "Manowo",
+      "checked_ts": 1797865962.044248,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "497872",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/497872-xix-sesja-rady-gminy-manowo--30-10-2020--godz--9-00-",
+      "published": "2020-10-30",
+      "title": "XIX Sesja Rady Gminy Manowo, 30.10.2020, godz. 9.00.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "497874": {
       "channel": "Tomaszów Mazowiecki",
@@ -14756,6 +15497,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "498349": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866230.85409,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "498349",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/498349-xxi-sesja-miedzyborz---29-10-2020",
+      "published": "2020-10-29",
+      "title": "XXI SESJA Międzybórz - 29.10.2020",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "498405": {
       "channel": "Pełczyce",
       "checked_ts": 1797001341.821492,
@@ -14821,6 +15575,58 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "498603": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866086.8503892,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "498603",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/498603-xxvii-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2020-01-01",
+      "title": "XXVII Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "498605": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866085.640026,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "498605",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/498605-xxviii-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2020-01-01",
+      "title": "XXVIII Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "498606": {
+      "channel": "Mielno",
+      "checked_ts": 1797866164.8563282,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "498606",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/498606-xxix-nadzwyczajna-sesja-rady-miejskiej-mielna-13-11-2020-r-",
+      "published": "2020-01-01",
+      "title": "XXIX Nadzwyczajna Sesja Rady Miejskiej Mielna 13-11-2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "498642": {
+      "channel": "Mielno",
+      "checked_ts": 1797866163.6557906,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "498642",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/498642-xxviii-nadzwyczajna-sesja-rady-miejskiej-mielna-10-11-2020-r-",
+      "published": "2020-01-01",
+      "title": "XXVIII Nadzwyczajna Sesja Rady Miejskiej Mielna 10-11-2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "498741": {
       "channel": "Marianowo",
       "checked_ts": 1797571150.7553864,
@@ -14859,6 +15665,19 @@
       "title": "XIX sesja VIII kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "498893": {
+      "channel": "Manowo",
+      "checked_ts": 1797865959.6462119,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "498893",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/498893-xx-sesja-rady-gminy-manowo--20-11-2020-r----godz--9-00",
+      "published": "2020-11-20",
+      "title": "XX Sesja Rady Gminy Manowo, 20.11.2020 r. , godz. 9.00",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "498937": {
       "channel": "Powiat Malborski",
@@ -14912,6 +15731,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "499056": {
+      "channel": "Mielno",
+      "checked_ts": 1797866162.4416916,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "499056",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/499056-xxvii-nadzwyczajna-sesja-rady-miejskiej-mielna-06-11-2020-r-",
+      "published": "2020-01-01",
+      "title": "XXVII Nadzwyczajna Sesja Rady Miejskiej Mielna 06-11-2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "499065": {
       "channel": "Dolice",
       "checked_ts": 1797455201.6458557,
@@ -14937,6 +15769,19 @@
       "title": "XXIV Sesja Rady Gminy Łanięta, powiat kutnowski - 20.11.2020 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "499074": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866194.8427792,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "499074",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/499074--nadzwyczajna-sesja-nr-xvi-2020-rady-miejskiej-w-mieszkowicach",
+      "published": "2020-01-01",
+      "title": "Nadzwyczajna Sesja Nr XVI/2020 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "499142": {
       "channel": "Łanięta",
@@ -15185,6 +16030,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "499565": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866245.257053,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "499565",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/499565-xxix-sesja-rady-miejskiej-miedzychodu---03-12-2020-r-",
+      "published": "2020-12-03",
+      "title": "XXIX SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 03.12.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "499598": {
       "channel": "Dąbrowice",
       "checked_ts": 1797768854.2175534,
@@ -15354,6 +16212,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "499858": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866084.4321783,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "499858",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/499858-xxix-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2020-01-01",
+      "title": "XXIX Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "499908": {
       "channel": "Choszczno",
       "checked_ts": 1795909330.8840933,
@@ -15392,6 +16263,19 @@
       "title": "XIV Sesja",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "499963": {
+      "channel": "Mielno",
+      "checked_ts": 1797866161.2654285,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "499963",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/499963-xxx-nadzwyczajna-sesja-rady-miejskiej-mielna-11-12-2020-r-",
+      "published": "2020-01-01",
+      "title": "XXX Nadzwyczajna Sesja Rady Miejskiej Mielna 11-12-2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "500016": {
       "channel": "Widuchowa",
@@ -15497,6 +16381,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "500271": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866083.2479043,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "500271",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/500271-xxx-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2020-01-01",
+      "title": "XXX Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "500287": {
       "channel": "Stepnica",
       "checked_ts": 1797699732.7105634,
@@ -15535,6 +16432,19 @@
       "title": "XX Sesja Rady Gminy Boleszkowice",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "500354": {
+      "channel": "Manowo",
+      "checked_ts": 1797865958.4331758,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "500354",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/500354-xxi-sesja-rady-gminy-manowo--18-12-2020--godz--9-00",
+      "published": "2020-12-18",
+      "title": "XXI Sesja Rady Gminy Manowo, 18.12.2020, godz. 9.00",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "500405": {
       "channel": "Czarna Dąbrowka",
@@ -15692,6 +16602,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "500576": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866244.0472395,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "500576",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/500576-xxx-sesja-rady-miejskiej-miedzychodu---22-12-2020-r-",
+      "published": "2020-12-22",
+      "title": "XXX SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 22.12.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "500595": {
       "channel": "Węgorzyno",
       "checked_ts": 1797714951.2427628,
@@ -15783,6 +16706,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "500756": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866193.6679068,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "500756",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/500756-sesja-nr-xvii-2020-rady-miejskiej-w-mieszkowicach",
+      "published": "2020-01-01",
+      "title": "Sesja Nr XVII/2020 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "500757": {
       "channel": "Maszewo",
       "checked_ts": 1797571171.2134252,
@@ -15809,6 +16745,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "500770": {
+      "channel": "Manowo",
+      "checked_ts": 1797865957.2524986,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "500770",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/500770-xxii-sesja-rady-gminy-manowo--29-12-2020--godz--7-45",
+      "published": "2020-12-29",
+      "title": "XXII Sesja Rady Gminy Manowo, 29.12.2020, godz. 7.45",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "500782": {
       "channel": "Banie",
       "checked_ts": 1797409953.8815358,
@@ -15821,6 +16770,19 @@
       "title": "XIX Sesja Rady Gminy Banie",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "500795": {
+      "channel": "Mielno",
+      "checked_ts": 1797866160.053374,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "500795",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/500795-xxxi-nadzwyczajna-sesja-rady-miejskiej-mielna-22-12-2020-r-",
+      "published": "2020-01-01",
+      "title": "XXXI Nadzwyczajna Sesja Rady Miejskiej Mielna 22-12-2020 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "500811": {
       "channel": "Gniew",
@@ -16199,6 +17161,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "501256": {
+      "channel": "Manowo",
+      "checked_ts": 1797865956.0174873,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "501256",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/501256-xxiii-sesja-rady-gminy-manowo--8-01-2021--godz--9-00",
+      "published": "2021-01-08",
+      "title": "XXIII Sesja Rady Gminy Manowo, 8.01.2021, godz. 9:00",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "501280": {
       "channel": "Barcin",
       "checked_ts": 1797742712.2793636,
@@ -16251,6 +17226,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "501588": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866242.8471835,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "501588",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/501588-wspolne-posiedzenie-komisji-stalych---14-01-2021-r-",
+      "published": "2021-01-14",
+      "title": "Wspólne posiedzenie Komisji Stałych - 14.01.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "501679": {
       "channel": "Węgorzyno",
       "checked_ts": 1797257142.3740647,
@@ -16264,6 +17252,45 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "501684": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866241.6702988,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "501684",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/501684-nadzwyczajna-xxxi-sesja-rady-miejskiej-miedzychodu---15-01-2021-r--",
+      "published": "2021-01-15",
+      "title": "Nadzwyczajna XXXI SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 15.01.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "501734": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866229.6424315,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "501734",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/501734-xxii-sesja-miedzyborz---26-11-2020",
+      "published": "2020-11-26",
+      "title": "XXII SESJA Międzybórz - 26.11.2020",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "501736": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866228.4536552,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "501736",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/501736-xxiii-sesja---miedzyborz-03-12-2020",
+      "published": "2020-12-03",
+      "title": "XXIII SESJA - Międzybórz 03.12.2020",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "501750": {
       "channel": "Choszczno",
       "checked_ts": 1795909329.6885471,
@@ -16276,6 +17303,19 @@
       "title": "Sesja XXIII Rady Miejskiej w Choszcznie",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "501786": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866082.0459905,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "501786",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/501786-xxxi-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2021-01-01",
+      "title": "XXXI Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "501791": {
       "channel": "Dziwnów",
@@ -16302,6 +17342,19 @@
       "title": "XXVII Sesja Rady Gminy Łanięta, powiat kutnowski - 19.01.2020 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "501808": {
+      "channel": "Mielno",
+      "checked_ts": 1797866158.872161,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "501808",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/501808-xxxii-nadzwyczajna-sesja-rady-miejskiej-mielna-19-01-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXII Nadzwyczajna Sesja Rady Miejskiej Mielna 19-01-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "501820": {
       "channel": "Nowe Warpno",
@@ -16745,6 +17798,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "502767": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866240.4452891,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "502767",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/502767-xxxiii-sesja-rady-miejskiej-miedzychodu---09-02-2021-r-",
+      "published": "2021-02-09",
+      "title": "XXXIII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 09.02.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "502824": {
       "channel": "Powiat Myśliborski",
       "checked_ts": 1797631348.0938177,
@@ -16770,6 +17836,19 @@
       "title": "XXX Sesja Rady Powiatu w Myśliborzu",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "502865": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866192.4578679,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "502865",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/502865-sesja-nr-xviii-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XVIII/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "502867": {
       "channel": "Lewin Kłodzki",
@@ -17057,6 +18136,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "503343": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866239.2602031,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "503343",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/503343-xxxiv-sesja-rady-miejskiej-miedzychodu---23-02-2021-r-",
+      "published": "2021-02-23",
+      "title": "XXXIV SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 23.02.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "503344": {
       "channel": "Dygowo",
       "checked_ts": 1797787195.5521686,
@@ -17199,6 +18291,32 @@
       "title": "XXIV Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "503500": {
+      "channel": "Manowo",
+      "checked_ts": 1797865954.8304026,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "503500",
+      "media": "",
+      "page": "https://manowo.tv-polska.eu/film/503500-xxiv-sesja-rady-gminy-manowo--26-02-2021--godz--9-00",
+      "published": "2021-02-26",
+      "title": "XXIV Sesja Rady Gminy Manowo, 26.02.2021, godz. 9:00",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "503503": {
+      "channel": "Mielno",
+      "checked_ts": 1797866157.6528566,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "503503",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/503503-xxxiii-nadzwyczajna-sesja-rady-miejskiej-mielna-26-02-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXIII Nadzwyczajna Sesja Rady Miejskiej Mielna 26-02-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "503521": {
       "channel": "Dolice",
@@ -17368,6 +18486,19 @@
       "title": "XXIII Sesja VIII Kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "504069": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866080.8345358,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "504069",
+      "media": "",
+      "page": "https://miastolezajsk.tv-polska.eu/film/504069-xxxii-sesja-rady-miejskiej-w-lezajsku",
+      "published": "2021-01-01",
+      "title": "XXXII Sesja Rady Miejskiej w Leżajsku",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "504110": {
       "channel": "test",
@@ -17850,6 +18981,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "504757": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866191.2705288,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "504757",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/504757-sesja-nr-xix-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XIX/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "504758": {
       "channel": "Dobra Gmina",
       "checked_ts": 1797455157.2572455,
@@ -17878,7 +19022,7 @@
     },
     "504803": {
       "channel": "Manowo",
-      "checked_ts": 1797545301.9805348,
+      "checked_ts": 1797865953.6422706,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "504803",
@@ -17887,7 +19031,7 @@
       "published": "2021-03-26",
       "title": "XXV Sesja Rady Gminy Manowo, 26.03.2021, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "504822": {
       "channel": "Żukowo",
@@ -18110,9 +19254,22 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "504979": {
+      "channel": "Mielno",
+      "checked_ts": 1797866156.454039,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "504979",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/504979-xxxiv-nadzwyczajna-sesja-rady-miejskiej-mielna-26-03-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXIV Nadzwyczajna Sesja Rady Miejskiej Mielna 26-03-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "504997": {
       "channel": "Miasto Leżajsk",
-      "checked_ts": 1797571249.2979343,
+      "checked_ts": 1797866079.6455219,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "504997",
@@ -18121,7 +19278,20 @@
       "published": "2021-01-01",
       "title": "XXXIII Sesja Rady Miejskiej w Leżajsku",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
+    },
+    "504999": {
+      "channel": "Międzychód",
+      "checked_ts": 1797866238.0712118,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "504999",
+      "media": "",
+      "page": "https://miedzychod.tv-polska.eu/film/504999-xxxv-sesja-rady-miejskiej-miedzychodu---30-03-2021-r-",
+      "published": "2021-03-30",
+      "title": "XXXV SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 30.03.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "505005": {
       "channel": "Łanięta",
@@ -18682,6 +19852,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "505928": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866190.0564394,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "505928",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/505928-sesja-nr-xx-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XX/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "505934": {
       "channel": "Dziwnów",
       "checked_ts": 1797486625.5785592,
@@ -19072,6 +20255,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "506412": {
+      "channel": "Mielno",
+      "checked_ts": 1797866154.0721602,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "506412",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/506412-xxxv-nadzwyczajna-sesja-rady-miejskiej-mielna-30-04-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXV Nadzwyczajna Sesja Rady Miejskiej Mielna 30-04-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "506418": {
       "channel": "Dolice",
       "checked_ts": 1797455194.4442446,
@@ -19256,7 +20452,7 @@
     },
     "506740": {
       "channel": "Manowo",
-      "checked_ts": 1797545300.776639,
+      "checked_ts": 1797865952.4184244,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "506740",
@@ -19265,7 +20461,7 @@
       "published": "2021-05-07",
       "title": "XXVI Sesja Rady Gminy Manowo, 2021-05-07, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "506770": {
       "channel": "Kamień Krajeński",
@@ -19357,6 +20553,19 @@
       "title": "XXXI Sesja Rady Gminy Czarnocin (Kadencja 2018-2023)",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "507060": {
+      "channel": "Mielno",
+      "checked_ts": 1797866152.8672657,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "507060",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/507060-xxxvi-nadzwyczajna-sesja-rady-miejskiej-mielna-14-05-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXVI Nadzwyczajna Sesja Rady Miejskiej Mielna 14-05-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "507064": {
       "channel": "Boleszkowice",
@@ -19787,6 +20996,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "507879": {
+      "channel": "Mielno",
+      "checked_ts": 1797866151.6616695,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "507879",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/507879-xxxvii-nadzwyczajna-sesja-rady-miejskiej-mielna-28-05-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXVII Nadzwyczajna Sesja Rady Miejskiej Mielna 28-05-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "507904": {
       "channel": "Bielice",
       "checked_ts": 1797410066.7579176,
@@ -19984,7 +21206,7 @@
     },
     "508301": {
       "channel": "Manowo",
-      "checked_ts": 1797545299.5816305,
+      "checked_ts": 1797865951.2279491,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "508301",
@@ -19993,7 +21215,7 @@
       "published": "2021-06-10",
       "title": "XXVII Sesja Rady Gminy Manowo, 2021-06-10, godz. 8:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "508308": {
       "channel": "Dziwnów",
@@ -20059,6 +21281,19 @@
       "title": "XXIV-2021 zdalna Sesja Rady Powiatu Malborskiego 10.06.2021",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "508410": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866187.6426442,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508410",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/508410-sesja-nr-xxi-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXI/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "508428": {
       "channel": "Kamień Krajeński",
@@ -20554,6 +21789,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "509269": {
+      "channel": "Miastko",
+      "checked_ts": 1797866066.4505987,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "509269",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/509269-xxxiv-sesja-rady-miejskiej-w-miastku-z-dnia-25-06-2021",
+      "published": "2021-06-25",
+      "title": "XXXIV Sesja Rady Miejskiej w Miastku z dnia 25.06.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "509276": {
       "channel": "Suchań",
       "checked_ts": 1797256871.1062293,
@@ -20645,6 +21893,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "509392": {
+      "channel": "Mielno",
+      "checked_ts": 1797866150.4577818,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "509392",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/509392-xxxviii-sesja-rady-miejskiej-mielna-29-06-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXVIII Sesja Rady Miejskiej Mielna 29-06-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "509395": {
       "channel": "Marianowo",
       "checked_ts": 1797571137.5529575,
@@ -20735,6 +21996,19 @@
       "title": "XXIV Sesja Rady Gminy Ręczno dn. 25.06.2021 r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "509567": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866186.4564075,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "509567",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/509567-nadzwyczajna-sesja-nr-xxii-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Nadzwyczajna Sesja Nr XXII/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "509568": {
       "channel": "Bielice",
@@ -21230,6 +22504,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "510417": {
+      "channel": "Mielno",
+      "checked_ts": 1797866149.2514932,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "510417",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/510417-xxxix-nadzwyczajna-sesja-rady-miejskiej-mielna-19-07-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXIX Nadzwyczajna Sesja Rady Miejskiej Mielna 19-07-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "510471": {
       "channel": "Deszczno",
       "checked_ts": 1797455115.2308123,
@@ -21320,6 +22607,19 @@
       "title": "XXXVII sesja Rady Miejskiej w Gniewie z dnia 30 czerwca 2021 r.",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "510562": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866185.259253,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "510562",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/510562-nadzwyczajna-sesja-nr-xxiii-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Nadzwyczajna Sesja Nr XXIII/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "510625": {
       "channel": "Łabiszyn",
@@ -21515,6 +22815,19 @@
       "title": "Stettin aus der Drohnenperspektive",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "510827": {
+      "channel": "Miastko",
+      "checked_ts": 1797866065.2456253,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "510827",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/510827-xxxv-sesja-rady-miejskiej-w-miastku-z-dnia-27-07-2021",
+      "published": "2021-07-27",
+      "title": "XXXV Sesja Rady Miejskiej w Miastku z dnia 27.07.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "510860": {
       "channel": "Rewal",
@@ -21802,6 +23115,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "511543": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866227.2395117,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511543",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511543-xxiv-sesja---miedzyborz-16-12-2020--cz--1",
+      "published": "2020-12-16",
+      "title": "XXIV SESJA - Międzybórz 16.12.2020  cz. 1",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "511544": {
       "channel": "Myślibórz",
       "checked_ts": 1797597697.64458,
@@ -21814,6 +23140,97 @@
       "title": "XXXIII SESJA Z 17.06.2021 cz.2",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "511550": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866226.0561733,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511550",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511550-xxiv-sesja---miedzyborz-16-12-2020-cz--2",
+      "published": "2020-12-16",
+      "title": "XXIV SESJA - Międzybórz 16.12.2020 cz. 2",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "511552": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866224.8544083,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511552",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511552-xxv-sesja---miedzyborz-16-02-2021-cz--1",
+      "published": "2021-02-16",
+      "title": "XXV SESJA - Międzybórz 16.02.2021 cz. 1",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "511559": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866223.6533544,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511559",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511559-xxv-sesja---miedzyborz-16-02-2021-cz--2",
+      "published": "2021-02-16",
+      "title": "XXV SESJA - Międzybórz 16.02.2021 cz. 2",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "511563": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866222.4823415,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511563",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511563-xxvi-sesja---miedzyborz-25-02-2021",
+      "published": "2021-02-25",
+      "title": "XXVI SESJA - Międzybórz 25.02.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "511584": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866220.052423,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511584",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511584-xxvii-sesja---miedzyborz-31-03-2021",
+      "published": "2021-03-31",
+      "title": "XXVII SESJA - Międzybórz 31.03.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "511586": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866218.8552802,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511586",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511586-xxviii-sesja---miedzyborz-28-04-2021",
+      "published": "2021-04-28",
+      "title": "XXVIII SESJA - Międzybórz 28.04.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "511587": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866217.660209,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511587",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511587-xxxix-sesja---miedzyborz-09-06-2021",
+      "published": "2021-06-09",
+      "title": "XXXIX SESJA - Międzybórz 09.06.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "511623": {
       "channel": "Dziwnów",
@@ -21945,6 +23362,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "511852": {
+      "channel": "Mielno",
+      "checked_ts": 1797866148.0659728,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "511852",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/511852-xl-sesja-rady-miejskiej-mielna-20-08-2021-r-",
+      "published": "2021-01-01",
+      "title": "XL Sesja Rady Miejskiej Mielna 20-08-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "511899": {
       "channel": "Krzynowłoga Mała",
       "checked_ts": 1797545053.2194,
@@ -21957,6 +23387,19 @@
       "title": "XXII Zwyczajna Sesja Rady Gminy w Krzynowłodze Małej",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "511900": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866216.458645,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "511900",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/511900-xxx-sesja---miedzyborz-23-06-2021",
+      "published": "2021-06-23",
+      "title": "XXX SESJA - Międzybórz 23.06.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "511903": {
       "channel": "Krzynowłoga Mała",
@@ -22061,6 +23504,19 @@
       "title": "XXV Nadzwyczajna Sesja Rady Gminy Ręczno dn. 27.08.2021 r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "511957": {
+      "channel": "Miastko",
+      "checked_ts": 1797866064.0462146,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "511957",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/511957-xxxvi-sesja-rady-miejskiej-w-miastku-z-dnia-27-08-2021",
+      "published": "2021-08-27",
+      "title": "XXXVI Sesja Rady Miejskiej w Miastku z dnia 27.08.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "511979": {
       "channel": "Dolice",
@@ -22480,7 +23936,7 @@
     },
     "512950": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571414.922888,
+      "checked_ts": 1797866264.784896,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "512950",
@@ -22489,7 +23945,7 @@
       "published": "2021-01-01",
       "title": "Zagospodarowanie terenów zieleni w Międzyzdrojach - Konferencja",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "512957": {
       "channel": "Kiernozia",
@@ -22633,6 +24089,19 @@
       "title": "Film promocyjny",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "513205": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866184.0616586,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "513205",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/513205-sesja-nr-xxiv-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXIV/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "513212": {
       "channel": "Piątek",
@@ -23102,6 +24571,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "513580": {
+      "channel": "Miastko",
+      "checked_ts": 1797866062.8418212,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "513580",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/513580-xxxvii-sesja-rady-miejskiej-w-miastku-z-dnia-01-10-2021",
+      "published": "2021-10-01",
+      "title": "XXXVII Sesja Rady Miejskiej w Miastku z dnia 01.10.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "513595": {
       "channel": "Banie",
       "checked_ts": 1797409946.6875274,
@@ -23310,6 +24792,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "513765": {
+      "channel": "Mielno",
+      "checked_ts": 1797866146.852593,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "513765",
+      "media": "",
+      "page": "https://gminamielno.tv-polska.eu/film/513765-xli-sesja-rady-miejskiej-mielna-01-10-2021-r-",
+      "published": "2021-01-01",
+      "title": "XLI Sesja Rady Miejskiej Mielna 01-10-2021 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "513816": {
       "channel": "Dąbrowice",
       "checked_ts": 1797768847.0236135,
@@ -23504,6 +24999,19 @@
       "title": "XXVIII Sesja Rady Gminy Gniewino Kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "514119": {
+      "channel": "Miastko",
+      "checked_ts": 1797866061.6495683,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "514119",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/514119-xxxviii-sesja-rady-miejskiej-w-miastku-z-dnia-08-10-2021",
+      "published": "2021-10-08",
+      "title": "XXXVIII Sesja Rady Miejskiej w Miastku z dnia 08.10.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "514139": {
       "channel": "Krokowa",
@@ -24090,6 +25598,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "514696": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866182.8577266,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "514696",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/514696-sesja-nr-xxv-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXV/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "514697": {
       "channel": "Barwice",
       "checked_ts": 1797742742.9757535,
@@ -24337,6 +25858,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "514834": {
+      "channel": "Miastko",
+      "checked_ts": 1797866060.4548662,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "514834",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/514834-xxxix-sesja-rady-miejskiej-w-miastku-z-dnia-29-10-2021",
+      "published": "2021-10-29",
+      "title": "XXXIX Sesja Rady Miejskiej w Miastku z dnia 29.10.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "514880": {
       "channel": "Lewin Kłodzki",
       "checked_ts": 1797831603.3891807,
@@ -24404,7 +25938,7 @@
     },
     "515046": {
       "channel": "Mielno",
-      "checked_ts": 1797571315.304346,
+      "checked_ts": 1797866145.6548705,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "515046",
@@ -24413,7 +25947,7 @@
       "published": "2021-01-01",
       "title": "XLII Sesja Rady Miejskiej Mielna 29-10-2021 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "515111": {
       "channel": "Strzelce",
@@ -24675,6 +26209,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "515253": {
+      "channel": "Miastko",
+      "checked_ts": 1797866059.2621167,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "515253",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/515253-xl-sesja-rady-miejskiej-w-miastku-z-dnia-08-11-2021",
+      "published": "2021-11-08",
+      "title": "XL Sesja Rady Miejskiej w Miastku z dnia 08.11.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "515256": {
       "channel": "Ręczno",
       "checked_ts": 1797136096.3303678,
@@ -24805,6 +26352,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "515438": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866215.2477393,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "515438",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/515438-xxxii-sesja---miedzyborz-15-09-2021",
+      "published": "2021-09-15",
+      "title": "XXXII SESJA - Międzybórz 15.09.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "515442": {
       "channel": "Suchań",
       "checked_ts": 1797256867.5059466,
@@ -24911,7 +26471,7 @@
     },
     "515702": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571412.5232894,
+      "checked_ts": 1797866262.390127,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "515702",
@@ -24920,7 +26480,7 @@
       "published": "2021-01-01",
       "title": "Bal Seniora 60 +",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "515707": {
       "channel": "Dygowo",
@@ -25962,6 +27522,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "516675": {
+      "channel": "Miastko",
+      "checked_ts": 1797866058.050129,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "516675",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/516675-xli-sesja-rady-miejskiej-w-miastku-z-dnia-10-12-2021",
+      "published": "2021-12-10",
+      "title": "XLI Sesja Rady Miejskiej w Miastku z dnia 10.12.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "516760": {
       "channel": "Czerwin",
       "checked_ts": 1797455034.823657,
@@ -26456,6 +28029,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "517138": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866181.6565425,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "517138",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/517138-sesja-nr-xxvi-2021-rady-miejskiej-w-mieszkowicach",
+      "published": "2021-01-01",
+      "title": "Sesja Nr XXVI/2021 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "517172": {
       "channel": "Jastarnia",
       "checked_ts": 1797512468.7881477,
@@ -26832,6 +28418,19 @@
       "title": "XXXIV sesja Rady Gminy Rogowo z dnia 30.12.2021r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "517403": {
+      "channel": "Miastko",
+      "checked_ts": 1797866055.6564164,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "517403",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/517403-xlii-sesja-rady-miejskiej-w-miastku-z-dnia-30-12-2021",
+      "published": "2021-12-30",
+      "title": "XLII Sesja Rady Miejskiej w Miastku z dnia 30.12.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "517404": {
       "channel": "Powiat Myśliborski",
@@ -27443,6 +29042,19 @@
       "title": "XXXII Sesja Rady Miejskiej w Dobrej",
       "tourism": false,
       "updated": "2026-12-08"
+    },
+    "518092": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866180.4472463,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "518092",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/518092--sesja-nr-xxvii-2022-rady-miejskiej-w-mieszkowicach",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XXVII/2022 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "518145": {
       "channel": "Kamień Pomorski",
@@ -28107,6 +29719,19 @@
       "tourism": false,
       "updated": "2026-12-06"
     },
+    "518850": {
+      "channel": "Miastko",
+      "checked_ts": 1797866054.4432933,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "518850",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/518850-xliii-sesja-rady-miejskiej-w-miastku-z-dnia-11-02-2022",
+      "published": "2022-02-11",
+      "title": "XLIII Sesja Rady Miejskiej w Miastku z dnia 11.02.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "518872": {
       "channel": "Powiat Malborski",
       "checked_ts": 1797068029.625786,
@@ -28250,6 +29875,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "519094": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866214.0468423,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "519094",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/519094-xxxiii-sesja---miedzyborz-27-10-2021",
+      "published": "2021-10-27",
+      "title": "XXXIII SESJA - Międzybórz 27.10.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "519109": {
       "channel": "Deszczno",
       "checked_ts": 1797455106.8348813,
@@ -28314,6 +29952,19 @@
       "title": "Gmina Strzelce – XLI Sesja Rady Gminy Strzelce powiat kutnowski 21.02.2022r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "519189": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866132.4620786,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "519189",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/519189-xlvi-sesja-rady-miejskiej-turku-w-dniu-17-lutego-2022",
+      "published": "2022-01-01",
+      "title": "XLVI Sesja Rady Miejskiej Turku w dniu 17 lutego 2022",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "519242": {
       "channel": "Połajewo",
@@ -28614,6 +30265,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "519474": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866212.8444474,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "519474",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/519474-xxxiv-sesja---miedzyborz-30-11-2021",
+      "published": "2021-11-30",
+      "title": "XXXIV SESJA - Międzybórz 30.11.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "519477": {
       "channel": "Dygowo",
       "checked_ts": 1796695200.9211402,
@@ -28887,6 +30551,19 @@
       "tourism": false,
       "updated": "2026-11-28"
     },
+    "519732": {
+      "channel": "Miastko",
+      "checked_ts": 1797866053.2672393,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "519732",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/519732-xliv-sesja-rady-miejskiej-w-miastku-z-dnia-04-03-2022",
+      "published": "2022-03-04",
+      "title": "XLIV sesja Rady Miejskiej w Miastku z dnia 04.03.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "519740": {
       "channel": "Trzcińsko-Zdrój",
       "checked_ts": 1797700009.7190654,
@@ -29081,6 +30758,19 @@
       "title": "XLV Sesja Rady Gminy Łanięta, powiat kutnowski - 10.03.2022 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-01"
+    },
+    "519985": {
+      "channel": "Mieszkowice",
+      "checked_ts": 1797866179.259915,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "519985",
+      "media": "",
+      "page": "https://mieszkowice.tv-polska.eu/film/519985-sesja-nr-xxviii-2022-rady-miejskiej-w-mieszkowicach",
+      "published": "2022-01-01",
+      "title": "Sesja Nr XXVIII/2022 Rady Miejskiej w Mieszkowicach",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "520025": {
       "channel": "Smołdzino",
@@ -29342,6 +31032,32 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "520558": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866131.248119,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "520558",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/520558-xlvii-sesja-rady-miejskiej-turku-z-dnia-16-17-marca-2022-r----czesc-1-z-4",
+      "published": "2022-01-01",
+      "title": "XLVII Sesja Rady Miejskiej Turku z dnia 16/17 marca 2022 r. - część 1 z 4",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "520559": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866130.0476255,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "520559",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/520559-xlvii-sesja-rady-miejskiej-turku-z-dnia-16-17-marca-2022-r----czesc-2-z-4",
+      "published": "2022-01-01",
+      "title": "XLVII Sesja Rady Miejskiej Turku z dnia 16/17 marca 2022 r. - część 2 z 4",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "520580": {
       "channel": "Powiat Łódzki Wschodni",
       "checked_ts": 1797631236.7878098,
@@ -29445,6 +31161,19 @@
       "title": "XXVII sesja Rady Gminy Banie",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "520628": {
+      "channel": "Miastko",
+      "checked_ts": 1797866052.053633,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "520628",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/520628-xlv-sesja-rady-miejskiej-w-miastku-z-dnia-25-03-2022",
+      "published": "2022-03-25",
+      "title": "XLV sesja Rady Miejskiej w Miastku z dnia 25.03.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "520638": {
       "channel": "Gmina Miejska Szczytno",
@@ -30252,6 +31981,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "521141": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866128.8469684,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "521141",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/521141-sesja-rady-miejskiej-turku-z-dnia-16-17-marca-2022-r--cz--3-4",
+      "published": "2022-01-01",
+      "title": "Sesja Rady Miejskiej Turku z dnia 16-17 marca 2022 r. cz. 3/4",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "521145": {
       "channel": "Deszczno",
       "checked_ts": 1797455104.4297142,
@@ -30290,6 +32032,19 @@
       "title": "XXXIX sesja Rady Gminy Kocierzew Południowy",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "521174": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866127.6693578,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "521174",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/521174--sesja-rady-miejskiej-turku-z-dnia-16-17-marca-2022-r--cz--4-4",
+      "published": "2022-01-01",
+      "title": "Sesja Rady Miejskiej Turku z dnia 16-17 marca 2022 r. cz. 4/4",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "521188": {
       "channel": "Warnice",
@@ -30563,6 +32318,19 @@
       "title": "LII Zwyczajna Sesja Rady Miasta Puck VIII Kadencji w latach 2018 - 2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "521516": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866126.4556024,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "521516",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/521516-xlviii-sesja-rady-miejskiej-turku-z-dnia-12-kwietnia-2022-roku",
+      "published": "2022-01-01",
+      "title": "XLVIII sesja Rady Miejskiej Turku z dnia 12 kwietnia 2022 roku",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "521533": {
       "channel": "Dynów",
@@ -31239,6 +33007,19 @@
       "title": "XXXIII sesja Rady Miejskiej w Węgorzynie - 28.04.2022 r.",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "522174": {
+      "channel": "Miastko",
+      "checked_ts": 1797866050.8429134,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "522174",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/522174-xlvi-sesja-rady-miejskiej-w-miastku-z-dnia-06-05-2022",
+      "published": "2022-05-06",
+      "title": "XLVI sesja Rady Miejskiej w Miastku z dnia 06.05.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "522185": {
       "channel": "Skąpe",
@@ -32839,6 +34620,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "523770": {
+      "channel": "Miastko",
+      "checked_ts": 1797866049.6411097,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "523770",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/523770-xlvii-sesja-rady-miejskiej-w-miastku-z-dnia-20-06-2022",
+      "published": "2022-06-20",
+      "title": "XLVII sesja Rady Miejskiej w Miastku z dnia 20.06.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "523772": {
       "channel": "Węgorzyno",
       "checked_ts": 1797257127.9733584,
@@ -33241,6 +35035,19 @@
       "title": "Sesja Rady Gminy Siemyśl 2022.06.27",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "524102": {
+      "channel": "Miastko",
+      "checked_ts": 1797866048.4703832,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "524102",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/524102-xlviii-sesja-rady-miejskiej-w-miastku-z-dnia-24-06-2022",
+      "published": "2022-06-24",
+      "title": "XLVIII sesja Rady Miejskiej w Miastku z dnia 24.06.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "524103": {
       "channel": "Kiernozia",
@@ -33736,6 +35543,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "524324": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866125.2639155,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "524324",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/524324-sesja-rady-miejskiej-miasta-turek-w-dniu-23-06-2022---24-06-2022",
+      "published": "2022-06-23",
+      "title": "Sesja Rady Miejskiej Miasta Turek w dniu 23.06.2022 - 24.06.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "524339": {
       "channel": "Kamień Krajeński",
       "checked_ts": 1797512545.7991247,
@@ -34021,6 +35841,71 @@
       "title": "LVI SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 12.07.2022 r.",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "524612": {
+      "channel": "Międzybórz",
+      "checked_ts": 1797866211.6312885,
+      "date_source": "data w tytule",
+      "group": "08 Dolny Śląsk i Opolskie",
+      "id": "524612",
+      "media": "",
+      "page": "https://miedzyborz.tv-polska.eu/film/524612-xxxv-sesja---miedzyborz-28-12-2021",
+      "published": "2021-12-28",
+      "title": "XXXV SESJA - Międzybórz 28.12.2021",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "524638": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866124.0452063,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "524638",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/524638-xlix-sesja-rady-miejskiej-turku-cz--i---23-24-06-2022-",
+      "published": "2022-06-24",
+      "title": "XLIX sesja Rady Miejskiej Turku cz. I - 23-24.06.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "524639": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866121.6713974,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "524639",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/524639-xlix-sesja-rady-miejskiej-turku-cz--ii---23-24-06-2022-",
+      "published": "2022-06-24",
+      "title": "XLIX sesja Rady Miejskiej Turku cz. II - 23-24.06.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "524640": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866120.462128,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "524640",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/524640-xlix-sesja-rady-miejskiej-turku-cz--iii---23-24-06-2022-",
+      "published": "2022-06-24",
+      "title": "XLIX sesja Rady Miejskiej Turku cz. III - 23-24.06.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "524641": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866119.2469387,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "524641",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/524641-l-sesja-rady-miejskiej-turku----1-lipca-2022-",
+      "published": "2022-01-01",
+      "title": "L sesja Rady Miejskiej Turku  - 1 lipca 2022",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "524642": {
       "channel": "Stepnica",
@@ -34528,6 +36413,19 @@
       "title": "XXXIX NADZWYCZAJNA SESJA - Międzybórz 12.04.2022",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "525044": {
+      "channel": "Miastko",
+      "checked_ts": 1797866047.2474272,
+      "date_source": "data w tytule",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "525044",
+      "media": "",
+      "page": "https://miastko.tv-polska.eu/film/525044-xlix-sesja-rady-miejskiej-w-miastku-z-dnia-25-07-2022",
+      "published": "2022-07-25",
+      "title": "XLIX sesja Rady Miejskiej w Miastku z dnia 25.07.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "525046": {
       "channel": "Miastko",
@@ -35790,6 +37688,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "526229": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866118.0434644,
+      "date_source": "data w tytule",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "526229",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/526229-li-sesja-rady-miejskiej-miasta-turku---24-08-2022",
+      "published": "2022-08-24",
+      "title": "LI Sesja Rady Miejskiej Miasta Turku - 24.08.2022",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "526235": {
       "channel": "Jadów",
       "checked_ts": 1797802522.605642,
@@ -37038,6 +38949,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "527165": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866116.8474917,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "527165",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/527165-sesja-rady-miejskiej-turku---wrzesien-2022-czesc-i-",
+      "published": "2022-01-01",
+      "title": "Sesja Rady Miejskiej Turku - wrzesień 2022 część I",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "527182": {
       "channel": "Recz",
       "checked_ts": 1797135985.9250412,
@@ -37492,6 +39416,19 @@
       "title": "XLIV sesja Rady Gminy Marianowo w dniu 30.09.2022 r.",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "527333": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866115.6490045,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "527333",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/527333-sesja-rady-miejskiej-turku---wrzesien-2022-czesc-ii-",
+      "published": "2022-01-01",
+      "title": "Sesja Rady Miejskiej Turku - wrzesień 2022 część II",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "527340": {
       "channel": "Trzcińsko-Zdrój",
@@ -37960,6 +39897,19 @@
       "title": "XXXIII Sesja",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "527755": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866114.456174,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "527755",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/527755-sesja-rady-miejskiej-turku---13-x-2022-",
+      "published": "2022-01-01",
+      "title": "Sesja Rady Miejskiej Turku - 13 X 2022",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "527770": {
       "channel": "Czarne",
@@ -39195,6 +41145,19 @@
       "title": "LI Nadzwyczajna Sesja Rady Gminy Deszczno 10.11.2022r. (2018-2023)",
       "tourism": false,
       "updated": "2026-12-07"
+    },
+    "528793": {
+      "channel": "Miasto Turek",
+      "checked_ts": 1797866113.243196,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "06 Kujawy i Wielkopolska",
+      "id": "528793",
+      "media": "",
+      "page": "https://miastoturek.tv-polska.eu/film/528793-sesja-rady-miejskiej-turku---8-xi-2022-",
+      "published": "2022-01-01",
+      "title": "Sesja Rady Miejskiej Turku - 8 XI 2022",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "528803": {
       "channel": "Recz",
@@ -85530,7 +87493,7 @@
     },
     "551006": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571318.9078722,
+      "checked_ts": 1797866168.4527683,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "551006",
@@ -85539,7 +87502,7 @@
       "published": "2025-01-01",
       "title": "Przed nami Odra",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "551007": {
       "channel": "Powiat Człuchowski",
@@ -101169,7 +103132,7 @@
     },
     "558464": {
       "channel": "Maszewo",
-      "checked_ts": 1797571161.6254582,
+      "checked_ts": 1797866013.6373541,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558464",
@@ -101178,7 +103141,7 @@
       "published": "2026-04-09",
       "title": "Sesja nr XXIV Rady Miejskiej w Maszewie 09.04.2026 - część 2",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "558502": {
       "channel": "Janowiec Wielkopolski",
@@ -101624,7 +103587,7 @@
     },
     "558686": {
       "channel": "Marianowo",
-      "checked_ts": 1797571129.1592958,
+      "checked_ts": 1797865980.050936,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558686",
@@ -101633,7 +103596,7 @@
       "published": "2026-01-01",
       "title": "XXI sesja Rady Gminy Marianowo w dniu 24 kwietnia 2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "558689": {
       "channel": "Przelewice",
@@ -102482,7 +104445,7 @@
     },
     "559177": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571261.3103364,
+      "checked_ts": 1797866110.851585,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559177",
@@ -102491,7 +104454,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja Rady Miejskiej Turku z dnia 20 maja 2026r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559201": {
       "channel": "Sokolniki",
@@ -102521,7 +104484,7 @@
     },
     "559208": {
       "channel": "Manowo",
-      "checked_ts": 1797545286.383815,
+      "checked_ts": 1797865948.8465989,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "559208",
@@ -102530,7 +104493,7 @@
       "published": "2026-05-22",
       "title": "XXI Sesja Rady Gminy Manowo, 2026-05-22, godz. 8:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "559222": {
       "channel": "Szczecinek Gmina",
@@ -102547,7 +104510,7 @@
     },
     "559224": {
       "channel": "Mielno",
-      "checked_ts": 1797571292.509557,
+      "checked_ts": 1797866143.2779574,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559224",
@@ -102556,7 +104519,7 @@
       "published": "2026-05-22",
       "title": "XXX Sesja Rady Miejskiej Mielna 22.05.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559232": {
       "channel": "Janowiec Wielkopolski",
@@ -103171,7 +105134,7 @@
     },
     "559444": {
       "channel": "Marianowo",
-      "checked_ts": 1797571127.9583168,
+      "checked_ts": 1797865978.8684776,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559444",
@@ -103180,7 +105143,7 @@
       "published": "2026-01-01",
       "title": "XXII sesja Rady Gminy Marianowo w dniu 29 maja 2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559453": {
       "channel": "Suchań",
@@ -103236,7 +105199,7 @@
     },
     "559460": {
       "channel": "Międzybórz",
-      "checked_ts": 1797571359.7191017,
+      "checked_ts": 1797866209.269848,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559460",
@@ -103245,11 +105208,11 @@
       "published": "2026-04-29",
       "title": "XXXI sesja Rady Miejskiej w Międzyborzu 29.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559461": {
       "channel": "Międzybórz",
-      "checked_ts": 1797571358.523179,
+      "checked_ts": 1797866208.0588913,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "559461",
@@ -103258,7 +105221,7 @@
       "published": "2026-05-27",
       "title": "XXXII sesja Rady Miejskiej w Międzyborzu 27.05.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559464": {
       "channel": "Brusy",
@@ -103301,7 +105264,7 @@
     },
     "559480": {
       "channel": "Maszewo",
-      "checked_ts": 1797571160.416224,
+      "checked_ts": 1797866012.4451327,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559480",
@@ -103310,7 +105273,7 @@
       "published": "2026-05-29",
       "title": "Sesja nr XXV Rady Miejskiej w Maszewie - 29.05.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559487": {
       "channel": "Mieszkowice",
@@ -103678,7 +105641,7 @@
     },
     "559718": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571320.1152005,
+      "checked_ts": 1797866169.6597888,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559718",
@@ -103687,7 +105650,7 @@
       "published": "2026-01-01",
       "title": "Zapraszamy na koncert!",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559725": {
       "channel": "Stare Czarnowo",
@@ -104133,7 +106096,7 @@
     },
     "559882": {
       "channel": "Miasto Leżajsk",
-      "checked_ts": 1797571226.5011182,
+      "checked_ts": 1797866077.2510169,
       "date_source": "data w tytule",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "559882",
@@ -104142,7 +106105,7 @@
       "published": "2026-06-19",
       "title": "XXVII Sesja Rady Miejskiej w Leżajsku. 19.06.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559897": {
       "channel": "Powiat Szczecinecki",
@@ -104185,7 +106148,7 @@
     },
     "559925": {
       "channel": "Marianowo",
-      "checked_ts": 1797571126.776272,
+      "checked_ts": 1797865977.6583545,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559925",
@@ -104194,7 +106157,7 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Gminy Marianowo w dniu 19 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559934": {
       "channel": "Deszczno",
@@ -104211,7 +106174,7 @@
     },
     "559936": {
       "channel": "Mielno",
-      "checked_ts": 1797571291.328822,
+      "checked_ts": 1797866142.0649223,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "559936",
@@ -104220,7 +106183,7 @@
       "published": "2026-06-19",
       "title": "XXXI Sesja Rady Miejskiej Mielna 19.06.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "559938": {
       "channel": "Krzynowłoga Mała",
@@ -104419,7 +106382,7 @@
     },
     "560003": {
       "channel": "Miasto Leżajsk",
-      "checked_ts": 1797571225.3010361,
+      "checked_ts": 1797866076.0479286,
       "date_source": "data w tytule",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "560003",
@@ -104428,11 +106391,11 @@
       "published": "2026-06-23",
       "title": "XXVIII Sesja Rady Miejskiej w Leżajsku. 23.06.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560013": {
       "channel": "Maszewo",
-      "checked_ts": 1797571159.229556,
+      "checked_ts": 1797866011.2440805,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560013",
@@ -104441,11 +106404,11 @@
       "published": "2026-06-10",
       "title": "Sesja Nadzwyczajna nr XXVI Rady Miejskiej w Maszewie - 10.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560014": {
       "channel": "Maszewo",
-      "checked_ts": 1797571158.0214293,
+      "checked_ts": 1797866010.0485358,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560014",
@@ -104454,11 +106417,11 @@
       "published": "2026-06-24",
       "title": "Sesja nr XXVII Rady Miejskiej w Maszewie - 24.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560015": {
       "channel": "Manowo",
-      "checked_ts": 1797545285.1854382,
+      "checked_ts": 1797865947.6416144,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560015",
@@ -104467,7 +106430,7 @@
       "published": "2026-06-25",
       "title": "XXII Sesja Rady Gminy Manowo, 2026-06-25, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "560017": {
       "channel": "Barwice",
@@ -104601,7 +106564,7 @@
     },
     "560057": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571327.3175862,
+      "checked_ts": 1797866176.8746574,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560057",
@@ -104610,7 +106573,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXI/2026 Rady Miejskiej w Mieszkowicach - Kadencja IX",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560058": {
       "channel": "Krokowa",
@@ -105121,7 +107084,7 @@
     },
     "560206": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571260.1087203,
+      "checked_ts": 1797866109.6575165,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560206",
@@ -105130,7 +107093,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Miejskiej Turku z dnia 24 czerwca 2026r. cz.1",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560208": {
       "channel": "Powiat Człuchowski",
@@ -105147,7 +107110,7 @@
     },
     "560211": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571258.9077175,
+      "checked_ts": 1797866108.4546268,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560211",
@@ -105156,7 +107119,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Miejskiej Turku z dnia 24 czerwca 2026r. cz.2",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560218": {
       "channel": "Kępice",
@@ -105199,7 +107162,7 @@
     },
     "560235": {
       "channel": "Międzychód",
-      "checked_ts": 1797571384.922255,
+      "checked_ts": 1797866235.6630318,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560235",
@@ -105208,7 +107171,7 @@
       "published": "2026-06-23",
       "title": "XXXIV SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 23.06.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560264": {
       "channel": "Brusy",
@@ -105225,7 +107188,7 @@
     },
     "560272": {
       "channel": "Międzybórz",
-      "checked_ts": 1797571357.320437,
+      "checked_ts": 1797866206.8551967,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "560272",
@@ -105234,7 +107197,7 @@
       "published": "2026-06-24",
       "title": "XXXIII Sesja Rady Miejskiej w Międzyborzu 24.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560280": {
       "channel": "Czarnocin",
@@ -105303,7 +107266,7 @@
     },
     "560305": {
       "channel": "Miastko",
-      "checked_ts": 1797571195.2334263,
+      "checked_ts": 1797866044.863703,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "560305",
@@ -105312,11 +107275,11 @@
       "published": "2026-07-09",
       "title": "XXXII Sesja Rady Miejskiej w Miastku 09.07.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560306": {
       "channel": "Manowo",
-      "checked_ts": 1797545283.9829655,
+      "checked_ts": 1797865946.4508462,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560306",
@@ -105325,7 +107288,7 @@
       "published": "2026-07-10",
       "title": "XXIII Sesja Rady Gminy Manowo, 2026-07-10, godz. 8:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "560307": {
       "channel": "Banie",
@@ -105758,7 +107721,7 @@
     },
     "560547": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571257.7093282,
+      "checked_ts": 1797866107.2481327,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560547",
@@ -105767,7 +107730,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Miejskiej Turku z dnia 21 lipca 2026r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560552": {
       "channel": "Sobótka",
@@ -105875,7 +107838,7 @@
     },
     "560572": {
       "channel": "Miasto Leżajsk",
-      "checked_ts": 1797571224.1000931,
+      "checked_ts": 1797866074.852073,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "560572",
@@ -105884,7 +107847,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Miejskiej w Leżajsku.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560582": {
       "channel": "Osiek Gmina",
@@ -106018,7 +107981,7 @@
     },
     "560648": {
       "channel": "Manowo",
-      "checked_ts": 1797545282.8009193,
+      "checked_ts": 1797865945.2510026,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560648",
@@ -106027,7 +107990,7 @@
       "published": "2026-07-29",
       "title": "XXIV Sesja Rady Gminy Manowo, 2026-07-29, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "560651": {
       "channel": "Gniewoszów",
@@ -106252,7 +108215,7 @@
     },
     "560717": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571416.1334708,
+      "checked_ts": 1797866266.0009267,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "560717",
@@ -106261,7 +108224,7 @@
       "published": "2026-01-01",
       "title": "83. Tour de Pologne - 2 etap",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560735": {
       "channel": "Iłów",
@@ -106317,7 +108280,7 @@
     },
     "560771": {
       "channel": "Manowo",
-      "checked_ts": 1797545281.5830543,
+      "checked_ts": 1797865944.0579765,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560771",
@@ -106326,11 +108289,11 @@
       "published": "2026-08-05",
       "title": "XXV Sesja Rady Gminy Manowo, 2026-08-05, godz. 7:30",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "560788": {
       "channel": "Marianowo",
-      "checked_ts": 1797571125.5668335,
+      "checked_ts": 1797865976.4452055,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560788",
@@ -106339,7 +108302,7 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Gminy Marianowo w dniu 17 lipca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560815": {
       "channel": "Czarne",
@@ -106382,7 +108345,7 @@
     },
     "560850": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571326.113801,
+      "checked_ts": 1797866175.667713,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560850",
@@ -106391,11 +108354,11 @@
       "published": "2026-01-01",
       "title": "W Czelinie ruszyła budowa drogi gminnej.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560851": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571317.713535,
+      "checked_ts": 1797866167.275514,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560851",
@@ -106404,7 +108367,7 @@
       "published": "2026-01-01",
       "title": "Powrót do natury!",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560878": {
       "channel": "Jednorożec",
@@ -106512,7 +108475,7 @@
     },
     "560932": {
       "channel": "Międzybórz",
-      "checked_ts": 1797571356.1157384,
+      "checked_ts": 1797866205.649362,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "560932",
@@ -106521,11 +108484,11 @@
       "published": "2026-07-21",
       "title": "XXXIV Sesja Rady Miejskiej w Międzyborzu 21.07.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560933": {
       "channel": "Międzybórz",
-      "checked_ts": 1797571354.9170449,
+      "checked_ts": 1797866204.4591238,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "560933",
@@ -106534,7 +108497,7 @@
       "published": "2026-08-11",
       "title": "XXXV Sesja Rady Miejskiej w Międzyborzu 11.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "560934": {
       "channel": "Poświętne",
@@ -106875,17 +108838,17 @@
       "updated": "2026-12-18"
     },
     "561039": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1797342905.2313528,
+      "channel": "Międzychód",
+      "checked_ts": 1797866234.452506,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561039",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1220739894.mp4",
-      "page": "https://wielkopolskie.tv-polska.eu/film/561039-xxxv-sesja-rady-miejskiej-miedzychodu---07-07-2026",
+      "page": "https://miedzychod.tv-polska.eu/film/561039-xxxv-sesja-rady-miejskiej-miedzychodu---07-07-2026",
       "published": "2026-07-07",
       "title": "XXXV SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 07.07.2026",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-21"
     },
     "561040": {
       "channel": "Wielkopolskie",
@@ -107071,7 +109034,7 @@
     },
     "561109": {
       "channel": "Mielno",
-      "checked_ts": 1797571290.106662,
+      "checked_ts": 1797866140.8644247,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561109",
@@ -107080,7 +109043,7 @@
       "published": "2026-08-26",
       "title": "XXXII Nadzwyczajna Sesja Rady Miejskiej Mielna 26.08.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561111": {
       "channel": "Kamień Krajeński",
@@ -107162,7 +109125,7 @@
     },
     "561123": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571420.9355736,
+      "checked_ts": 1797866272.0216432,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561123",
@@ -107171,7 +109134,7 @@
       "published": "2026-08-27",
       "title": "XXIX Sesja Rady Miejskiej w Międzyzdrojach IX kadencji - 27.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561129": {
       "channel": "Dobra Gmina",
@@ -107305,7 +109268,7 @@
     },
     "561158": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571324.9225454,
+      "checked_ts": 1797866174.4714406,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561158",
@@ -107314,7 +109277,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXII/2026 Rady Miejskiej w Mieszkowicach - Kadencja IX",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561164": {
       "channel": "Powiat Nowosolski",
@@ -107435,7 +109398,7 @@
     },
     "561201": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571256.5091717,
+      "checked_ts": 1797866106.0537026,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561201",
@@ -107444,7 +109407,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Miejskiej Turku z dnia 26 sierpnia 2026r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561205": {
       "channel": "Powiat Człuchowski",
@@ -107461,7 +109424,7 @@
     },
     "561207": {
       "channel": "Miasto Leżajsk",
-      "checked_ts": 1797571222.902914,
+      "checked_ts": 1797866073.6465678,
       "date_source": "data w tytule",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "561207",
@@ -107470,11 +109433,11 @@
       "published": "2026-08-31",
       "title": "XXX Sesja Rady Miejskiej w Leżajsku (31.08.2026)",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561212": {
       "channel": "Miastko",
-      "checked_ts": 1797571194.0176492,
+      "checked_ts": 1797866043.6563845,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "561212",
@@ -107483,7 +109446,7 @@
       "published": "2026-07-21",
       "title": "XXXIII sesja Rady Miejskiej w Miastku 21.07.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561218": {
       "channel": "Łęki Szlacheckie",
@@ -107513,7 +109476,7 @@
     },
     "561228": {
       "channel": "Miastko",
-      "checked_ts": 1797571192.8268924,
+      "checked_ts": 1797866042.4684672,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "561228",
@@ -107522,7 +109485,7 @@
       "published": "2026-08-28",
       "title": "XXXIV sesja Rady Miejskiej w Miastku 28.08.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561234": {
       "channel": "Gniewino",
@@ -107552,7 +109515,7 @@
     },
     "561236": {
       "channel": "Marianowo",
-      "checked_ts": 1797571124.3575685,
+      "checked_ts": 1797865975.2288744,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561236",
@@ -107561,7 +109524,7 @@
       "published": "2026-01-01",
       "title": "XXV sesja Rady Gminy Marianowo w dniu 28 sierpnia 2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561245": {
       "channel": "Jaktorów",
@@ -107747,7 +109710,7 @@
     },
     "561370": {
       "channel": "Maszewo",
-      "checked_ts": 1797571156.8175616,
+      "checked_ts": 1797866008.8588176,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561370",
@@ -107756,7 +109719,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr XXVIII Rady Miejskiej w Maszewie - 11 września 2026 rok.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561372": {
       "channel": "Cisna",
@@ -107981,7 +109944,7 @@
     },
     "561475": {
       "channel": "Miastko",
-      "checked_ts": 1797571191.6188557,
+      "checked_ts": 1797866041.2512662,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "561475",
@@ -107990,11 +109953,11 @@
       "published": "2026-09-04",
       "title": "XXXV sesja Rady Miejskiej w Miastku 04.09.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561476": {
       "channel": "Miastko",
-      "checked_ts": 1797571190.4169734,
+      "checked_ts": 1797866040.0560822,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "561476",
@@ -108003,7 +109966,7 @@
       "published": "2026-09-11",
       "title": "XXXVI sesja Rady Miejskiej w Miastku 11.09.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561485": {
       "channel": "Lewin Kłodzki",
@@ -108267,7 +110230,7 @@
     },
     "561605": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571419.7357829,
+      "checked_ts": 1797866270.811988,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561605",
@@ -108276,7 +110239,7 @@
       "published": "2026-09-24",
       "title": "XXX Sesja Rady Miejskiej w Międzyzdrojach IX kadencji - 24.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561606": {
       "channel": "Powiat Żniński",
@@ -108306,7 +110269,7 @@
     },
     "561608": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571323.7147882,
+      "checked_ts": 1797866173.233424,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561608",
@@ -108315,11 +110278,11 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXIII/2026 Rady Miejskiej w Mieszkowicach - Kadencja IX",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561613": {
       "channel": "Manowo",
-      "checked_ts": 1797545280.3845134,
+      "checked_ts": 1797865942.8513243,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561613",
@@ -108328,7 +110291,7 @@
       "published": "2026-09-25",
       "title": "XXVI Sesja Rady Gminy Manowo, 2026-09-25, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "561620": {
       "channel": "Powiat Łódzki Wschodni",
@@ -108527,7 +110490,7 @@
     },
     "561658": {
       "channel": "Miasto Leżajsk",
-      "checked_ts": 1797571221.7015707,
+      "checked_ts": 1797866072.4406133,
       "date_source": "data w tytule",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "561658",
@@ -108536,7 +110499,7 @@
       "published": "2026-09-25",
       "title": "XXXI Sesja Rady Miejskiej w Leżajsku. 25.09.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561664": {
       "channel": "Deszczno",
@@ -109164,7 +111127,7 @@
     },
     "561764": {
       "channel": "Marianowo",
-      "checked_ts": 1797571123.1582227,
+      "checked_ts": 1797865974.036632,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561764",
@@ -109173,7 +111136,7 @@
       "published": "2026-01-01",
       "title": "XXVI sesja Rady Gminy Marianowo w dniu 24 września 2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561767": {
       "channel": "Powiat Człuchowski",
@@ -109203,7 +111166,7 @@
     },
     "561788": {
       "channel": "Miastko",
-      "checked_ts": 1797571189.2240775,
+      "checked_ts": 1797866038.8670375,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "561788",
@@ -109212,7 +111175,7 @@
       "published": "2026-10-02",
       "title": "XXXVII sesja Rady Miejskiej w Miastku 02.10.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561790": {
       "channel": "Jednorożec",
@@ -109437,7 +111400,7 @@
     },
     "561919": {
       "channel": "Mielno",
-      "checked_ts": 1797571288.9090073,
+      "checked_ts": 1797866139.6627533,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "561919",
@@ -109446,7 +111409,7 @@
       "published": "2026-09-25",
       "title": "XXXIII Sesja Rady Miejskiej Mielna 25.09.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "561960": {
       "channel": "Osiek Gmina",
@@ -109697,7 +111660,7 @@
     },
     "562082": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571255.3077424,
+      "checked_ts": 1797866104.8682196,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562082",
@@ -109706,7 +111669,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Miejskiej Turku z dnia 21 października 2026r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562083": {
       "channel": "Powiat Łódzki Wschodni",
@@ -109736,7 +111699,7 @@
     },
     "562088": {
       "channel": "Mielno",
-      "checked_ts": 1797571287.7083802,
+      "checked_ts": 1797866138.4560783,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "562088",
@@ -109745,7 +111708,7 @@
       "published": "2026-10-23",
       "title": "XXXIV Sesja Rady Miejskiej Mielna 23.10.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562089": {
       "channel": "Puck Gmina",
@@ -109996,7 +111959,7 @@
     },
     "562116": {
       "channel": "Miasto Leżajsk",
-      "checked_ts": 1797571220.5146017,
+      "checked_ts": 1797866071.2462983,
       "date_source": "data w tytule",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "562116",
@@ -110005,7 +111968,7 @@
       "published": "2026-10-26",
       "title": "XXXII Sesja Rady Miejskiej w Leżajsku. 26.10.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562117": {
       "channel": "Przasnysz",
@@ -110230,7 +112193,7 @@
     },
     "562135": {
       "channel": "Manowo",
-      "checked_ts": 1797545279.1851294,
+      "checked_ts": 1797865941.660388,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562135",
@@ -110239,7 +112202,7 @@
       "published": "2026-10-30",
       "title": "XXVII Sesja Rady Gminy Manowo, 2026-10-30, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "562136": {
       "channel": "Jednorożec",
@@ -110308,7 +112271,7 @@
     },
     "562141": {
       "channel": "Miastko",
-      "checked_ts": 1797571188.026768,
+      "checked_ts": 1797866037.658137,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562141",
@@ -110317,7 +112280,7 @@
       "published": "2026-10-30",
       "title": "XXXVIII sesja Rady Miejskiej w Miastku 30.10.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562142": {
       "channel": "Rzeczenica",
@@ -110451,7 +112414,7 @@
     },
     "562153": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571322.5147657,
+      "checked_ts": 1797866172.0674949,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562153",
@@ -110460,7 +112423,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXIV/2026 Rady Miejskiej w Mieszkowicach - Kadencja IX",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562154": {
       "channel": "Powiat Nowosolski",
@@ -110490,7 +112453,7 @@
     },
     "562159": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571418.5317488,
+      "checked_ts": 1797866269.60723,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "562159",
@@ -110499,7 +112462,7 @@
       "published": "2026-10-29",
       "title": "XXXI Sesja Rady Miejskiej w Międzyzdrojach IX kadencji - 29.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562160": {
       "channel": "Krzynowłoga Mała",
@@ -110516,7 +112479,7 @@
     },
     "562161": {
       "channel": "Maszewo",
-      "checked_ts": 1797571155.6175108,
+      "checked_ts": 1797866007.6354468,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562161",
@@ -110525,7 +112488,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr XXIX Rady Miejskiej w Maszewie - 28 październik 2026 rok.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562162": {
       "channel": "Dąbrowice",
@@ -110555,7 +112518,7 @@
     },
     "562164": {
       "channel": "Marianowo",
-      "checked_ts": 1797571121.956202,
+      "checked_ts": 1797865972.8725076,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562164",
@@ -110564,7 +112527,7 @@
       "published": "2026-01-01",
       "title": "XXVII sesja Rady Gminy Marianowo w dniu 30 października 2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562165": {
       "channel": "Pomorskie",
@@ -111114,7 +113077,7 @@
     },
     "562233": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571254.1075473,
+      "checked_ts": 1797866103.6592662,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562233",
@@ -111123,7 +113086,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Miejskiej Turku z dnia 04 listopada 2026r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562235": {
       "channel": "Powiat Żniński",
@@ -112063,7 +114026,7 @@
     },
     "562334": {
       "channel": "Mielno",
-      "checked_ts": 1797571286.5148778,
+      "checked_ts": 1797866137.2750695,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "562334",
@@ -112072,7 +114035,7 @@
       "published": "2026-11-19",
       "title": "XXXV Sesja Rady Miejskiej Mielna 19.11.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562335": {
       "channel": "Stepnica",
@@ -112479,7 +114442,7 @@
     },
     "562391": {
       "channel": "Międzybórz",
-      "checked_ts": 1797571353.717748,
+      "checked_ts": 1797866203.260111,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562391",
@@ -112488,11 +114451,11 @@
       "published": "2026-08-27",
       "title": "XXXVI Sesja Rady Miejskiej w Międzyborzu 27.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562392": {
       "channel": "Międzybórz",
-      "checked_ts": 1797571352.5184212,
+      "checked_ts": 1797866202.0660005,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562392",
@@ -112501,11 +114464,11 @@
       "published": "2026-09-24",
       "title": "XXXVII Sesja Rady Miejskiej w Międzyborzu 24.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562393": {
       "channel": "Międzybórz",
-      "checked_ts": 1797571351.3166592,
+      "checked_ts": 1797866200.8628335,
       "date_source": "data w tytule",
       "group": "08 Dolny Śląsk i Opolskie",
       "id": "562393",
@@ -112514,7 +114477,7 @@
       "published": "2026-10-29",
       "title": "XXXVIII Sesja Rady Miejskiej w Międzyborzu 29.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562394": {
       "channel": "Kamień Krajeński",
@@ -112570,7 +114533,7 @@
     },
     "562400": {
       "channel": "Międzyzdroje",
-      "checked_ts": 1797571417.3316364,
+      "checked_ts": 1797866268.3955076,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "562400",
@@ -112579,7 +114542,7 @@
       "published": "2026-11-26",
       "title": "XXXII Sesja Rady Miejskiej w Międzyzdrojach IX kadencji - 26.11.2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562403": {
       "channel": "Powiat Międzychodzki",
@@ -112661,7 +114624,7 @@
     },
     "562411": {
       "channel": "Maszewo",
-      "checked_ts": 1797571154.4173186,
+      "checked_ts": 1797866006.451632,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562411",
@@ -112670,7 +114633,7 @@
       "published": "2026-01-01",
       "title": "Sesja nr XXX Rady Miejskiej w Maszewie - 26 listopad 2026 rok.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562412": {
       "channel": "Jastarnia",
@@ -112765,7 +114728,7 @@
     },
     "562419": {
       "channel": "Miastko",
-      "checked_ts": 1797571186.823483,
+      "checked_ts": 1797866036.4548724,
       "date_source": "data w tytule",
       "group": "04 Pomorskie i Żuławy",
       "id": "562419",
@@ -112774,7 +114737,7 @@
       "published": "2026-11-27",
       "title": "XXXIX sesja Rady Miejskiej w Miastku 27.11.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562421": {
       "channel": "Kutno Gmina",
@@ -112921,7 +114884,7 @@
     },
     "562435": {
       "channel": "Marianowo",
-      "checked_ts": 1797571120.7592392,
+      "checked_ts": 1797865971.6507857,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562435",
@@ -112930,7 +114893,7 @@
       "published": "2026-01-01",
       "title": "XXVIII sesja Rady Gminy Marianowo w dniu 27 listopada 2026 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562436": {
       "channel": "Gorzkowice",
@@ -113012,7 +114975,7 @@
     },
     "562443": {
       "channel": "Miasto Leżajsk",
-      "checked_ts": 1797571219.318951,
+      "checked_ts": 1797866070.0569024,
       "date_source": "rok produkcji (dolna granica)",
       "group": "11 Podkarpacie i Polska Wschodnia",
       "id": "562443",
@@ -113021,7 +114984,7 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Miejskiej w Leżajsku.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562448": {
       "channel": "Powiat Szczecinecki",
@@ -113077,7 +115040,7 @@
     },
     "562452": {
       "channel": "Mieszkowice",
-      "checked_ts": 1797571321.3127863,
+      "checked_ts": 1797866170.8708274,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562452",
@@ -113086,7 +115049,7 @@
       "published": "2026-01-01",
       "title": "Sesja Nr XXV/2026 Rady Miejskiej w Mieszkowicach - Kadencja IX",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562453": {
       "channel": "Przasnysz Gmina",
@@ -113155,7 +115118,7 @@
     },
     "562467": {
       "channel": "Miasto Turek",
-      "checked_ts": 1797571252.908412,
+      "checked_ts": 1797866102.4635382,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562467",
@@ -113164,7 +115127,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Miejskiej Turku z dnia 30 listopada 2026r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562468": {
       "channel": "Powiat Kutnowski",
@@ -113363,7 +115326,7 @@
     },
     "562501": {
       "channel": "Mielno",
-      "checked_ts": 1797571285.3132532,
+      "checked_ts": 1797866136.0727336,
       "date_source": "data w tytule",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "562501",
@@ -113372,7 +115335,7 @@
       "published": "2026-12-04",
       "title": "XXXVI Nadzwyczajan Sesja Rady Miejskiej Mielna 04.12.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562502": {
       "channel": "Olszyna",
@@ -113428,7 +115391,7 @@
     },
     "562507": {
       "channel": "Manowo",
-      "checked_ts": 1797545277.9964187,
+      "checked_ts": 1797865940.4433842,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562507",
@@ -113437,7 +115400,7 @@
       "published": "2026-12-04",
       "title": "XXVIII Sesja Rady Gminy Manowo, 2026-12-04, godz. 9:00",
       "tourism": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     "562509": {
       "channel": "Cisna",
@@ -113688,7 +115651,7 @@
     },
     "562568": {
       "channel": "Międzychód",
-      "checked_ts": 1797571383.7196367,
+      "checked_ts": 1797866233.2447112,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562568",
@@ -113697,7 +115660,7 @@
       "published": "2026-12-15",
       "title": "XLII SESJA RADY MIEJSKIEJ MIĘDZYCHODU - 15.12.2026",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "562569": {
       "channel": "Rzeczenica",
@@ -113985,6 +115948,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "562598": {
+      "channel": "Międzyzdroje",
+      "checked_ts": 1797866267.2173944,
+      "date_source": "data w tytule",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "562598",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256449639.mp4",
+      "page": "https://miedzyzdroje.tv-polska.eu/film/562598-xxxiii-sesja-rady-miejskiej-w-miedzyzdrojach-ix-kadencji---17-12-2026-r-",
+      "published": "2026-12-17",
+      "title": "XXXIII Sesja Rady Miejskiej w Międzyzdrojach IX kadencji - 17.12.2026 r.",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "562599": {
       "channel": "Skąpe",
       "checked_ts": 1797681804.406341,
@@ -114024,6 +116000,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "562604": {
+      "channel": "Mielno",
+      "checked_ts": 1797866134.8555696,
+      "date_source": "data w tytule",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "id": "562604",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256501543.mp4",
+      "page": "https://gminamielno.tv-polska.eu/film/562604-xxxviii-sesja-rady-miejskiej-mielna--18-12-2026",
+      "published": "2026-12-18",
+      "title": "XXXVIII Sesja Rady Miejskiej Mielna. 18.12.2026",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
     "562605": {
       "channel": "Jaktorów",
       "checked_ts": 1797802535.8150003,
@@ -114062,6 +116051,32 @@
       "title": "Sesja Rady Gminy Siemyśl 2026.12.18",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "562610": {
+      "channel": "Maszewo",
+      "checked_ts": 1797866005.2456138,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "562610",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256971947.mp4",
+      "page": "https://maszewo.tv-polska.eu/film/562610--sesja-nr-xxxi-rady-miejskiej-w-maszewie--data-posiedzenia--18-12-2026",
+      "published": "2026-01-01",
+      "title": "Sesja Nr XXXI Rady Miejskiej w Maszewie  Data posiedzenia  18-12-2026",
+      "tourism": false,
+      "updated": "2026-12-21"
+    },
+    "562613": {
+      "channel": "Miasto Leżajsk",
+      "checked_ts": 1797866068.8537333,
+      "date_source": "data w tytule",
+      "group": "11 Podkarpacie i Polska Wschodnia",
+      "id": "562613",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1256983862.mp4",
+      "page": "https://miastolezajsk.tv-polska.eu/film/562613-xxxiv-sesja-rady-miejskiej-w-lezajsku--17-12-2026-",
+      "published": "2026-12-17",
+      "title": "XXXIV Sesja Rady Miejskiej w Leżajsku (17.12.2026)",
+      "tourism": false,
+      "updated": "2026-12-21"
     },
     "56302": {
       "channel": "Zapiski Łazęgi",
@@ -114116,7 +116131,7 @@
       "updated": "2026-12-18"
     }
   },
-  "last_run": "2026-12-21T05:42:03.736830+00:00",
+  "last_run": "2026-12-21T15:17:52.021712+00:00",
   "page_cursors": {
     "alfatv": 4,
     "banie": 10,
@@ -114157,7 +116172,7 @@
     "gminacisna": 10,
     "gminadrawsko": 2,
     "gminakutno": 12,
-    "gminamielno": 10,
+    "gminamielno": 12,
     "gminaosiek": 10,
     "gminapiatek": 2,
     "gminaprzasnysz": 10,
@@ -114206,18 +116221,18 @@
     "lipiany": 2,
     "lodz": 2,
     "lodzkiwschodni": 10,
-    "manowo": 9,
-    "marianowo": 10,
-    "maszewo": 10,
-    "miastko": 9,
-    "miastolezajsk": 10,
+    "manowo": 11,
+    "marianowo": 12,
+    "maszewo": 12,
+    "miastko": 11,
+    "miastolezajsk": 12,
     "miastopuck": 10,
     "miastoszczytno": 12,
-    "miastoturek": 9,
-    "miedzyborz": 10,
-    "miedzychod": 10,
+    "miastoturek": 11,
+    "miedzyborz": 12,
+    "miedzychod": 12,
     "miedzyzdroje": 8,
-    "mieszkowice": 10,
+    "mieszkowice": 12,
     "mogilno": 8,
     "mrzezyno": 2,
     "mysliborz": 10,
