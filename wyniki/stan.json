@@ -1,5 +1,5 @@
 {
-  "cursor": 127,
+  "cursor": 141,
   "items": {
     "119232": {
       "channel": "Złocieniec",
@@ -80,17 +80,17 @@
       "updated": "2026-12-17"
     },
     "13257": {
-      "channel": "Stargard",
-      "checked_ts": 1797699705.010765,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1797980612.2201452,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "13257",
       "media": "",
-      "page": "https://stargard.tv-polska.eu/film/13257-bramy-i-basteje",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/13257-bramy-i-basteje",
       "published": "2008-01-01",
       "title": "Bramy i basteje",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13258": {
       "channel": "Nowogard",
@@ -198,7 +198,7 @@
     },
     "13270": {
       "channel": "Przelewice",
-      "checked_ts": 1797656979.9254744,
+      "checked_ts": 1797980758.2861502,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13270",
@@ -207,7 +207,7 @@
       "published": "2008-01-01",
       "title": "Ogród marzeń",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13272": {
       "channel": "Chojna",
@@ -483,17 +483,17 @@
       "updated": "2026-12-19"
     },
     "13313": {
-      "channel": "Sieja",
-      "checked_ts": 1797681738.275609,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1797980611.196271,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13313",
       "media": "",
-      "page": "https://sieja.tv-polska.eu/film/13313-berlinka",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/13313-berlinka",
       "published": "2009-01-01",
       "title": "Berlinka",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13314": {
       "channel": "Złocieniec",
@@ -679,7 +679,7 @@
     },
     "13337": {
       "channel": "Recz",
-      "checked_ts": 1797657124.2829304,
+      "checked_ts": 1797980905.3214486,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13337",
@@ -688,7 +688,7 @@
       "published": "1936-01-01",
       "title": "Recz 1936",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13340": {
       "channel": "Rewal",
@@ -835,7 +835,7 @@
     },
     "13355": {
       "channel": "Powiat Sławieński",
-      "checked_ts": 1797631384.2958512,
+      "checked_ts": 1797980596.250337,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13355",
@@ -844,11 +844,11 @@
       "published": "2002-01-01",
       "title": "Powiat Sławieński - 2002r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "13356": {
       "channel": "Poznań",
-      "checked_ts": 1797656907.6645944,
+      "checked_ts": 1797980685.1776497,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13356",
@@ -857,7 +857,7 @@
       "published": "1992-01-01",
       "title": "Poznań - 1992r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13359": {
       "channel": "Słupsk",
@@ -874,7 +874,7 @@
     },
     "13360": {
       "channel": "Poznań",
-      "checked_ts": 1797656908.8591993,
+      "checked_ts": 1797980686.3717537,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13360",
@@ -883,7 +883,7 @@
       "published": "1993-01-01",
       "title": "Światowa wystawa filatelistyczna Polska 1993r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13361": {
       "channel": "Trzcianka",
@@ -952,7 +952,7 @@
     },
     "13367": {
       "channel": "Pyrzyce",
-      "checked_ts": 1797657083.4870327,
+      "checked_ts": 1797980862.5716512,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13367",
@@ -961,7 +961,7 @@
       "published": "2008-01-01",
       "title": "Pyrzyce",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13369": {
       "channel": "Resko",
@@ -1238,7 +1238,7 @@
     },
     "13394": {
       "channel": "Pyrzyce",
-      "checked_ts": 1797657084.6741598,
+      "checked_ts": 1797980863.7710116,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13394",
@@ -1247,7 +1247,7 @@
       "published": "1999-01-01",
       "title": "Miasto i Gmina Pyrzyce - 1999r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13395": {
       "channel": "Piła",
@@ -1498,7 +1498,7 @@
     },
     "13438": {
       "channel": "Przelewice",
-      "checked_ts": 1797656981.1236145,
+      "checked_ts": 1797980759.4869163,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13438",
@@ -1507,7 +1507,7 @@
       "published": "2001-01-01",
       "title": "Gmina Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13439": {
       "channel": "Powiat Kamieński",
@@ -2356,7 +2356,7 @@
     },
     "13561": {
       "channel": "Recz",
-      "checked_ts": 1797657126.687731,
+      "checked_ts": 1797980907.729537,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13561",
@@ -2365,7 +2365,7 @@
       "published": "2011-01-01",
       "title": "Termomodernizacja budynków przedszkola i szkoły w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13562": {
       "channel": "Agrofirma Witkowo",
@@ -2499,7 +2499,7 @@
     },
     "13588": {
       "channel": "Resko",
-      "checked_ts": 1797657161.4891746,
+      "checked_ts": 1797980944.1569204,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13588",
@@ -2508,7 +2508,7 @@
       "published": "2011-01-01",
       "title": "Resko",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13589": {
       "channel": "Lasy",
@@ -2590,7 +2590,7 @@
     },
     "13601": {
       "channel": "Pyrzyce",
-      "checked_ts": 1797657085.8742852,
+      "checked_ts": 1797980864.9845784,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13601",
@@ -2599,7 +2599,7 @@
       "published": "2012-01-01",
       "title": "Pyrzyckie baszty",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13604": {
       "channel": "Zapiski Łazęgi",
@@ -3084,7 +3084,7 @@
     },
     "13661": {
       "channel": "Pyrzyce",
-      "checked_ts": 1797657081.075867,
+      "checked_ts": 1797980860.1784434,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13661",
@@ -3093,7 +3093,7 @@
       "published": "2013-01-01",
       "title": "750 lat Pyrzyc",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13665": {
       "channel": "Sieja",
@@ -3292,7 +3292,7 @@
     },
     "13690": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656857.1784894,
+      "checked_ts": 1797980618.5430102,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13690",
@@ -3301,7 +3301,7 @@
       "published": "2013-01-01",
       "title": "Nad jeziorem Trzesiecko",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "13691": {
       "channel": "Biały Bór",
@@ -3370,7 +3370,7 @@
     },
     "13698": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656855.9793603,
+      "checked_ts": 1797980617.3296008,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "13698",
@@ -3379,7 +3379,7 @@
       "published": "2013-01-01",
       "title": "Gmina wtopiona w przyrodę",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "137080": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -4046,7 +4046,7 @@
     },
     "19591": {
       "channel": "Powiat Sławieński",
-      "checked_ts": 1797631385.4937723,
+      "checked_ts": 1797980597.4360447,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "19591",
@@ -4055,7 +4055,7 @@
       "published": "2001-01-01",
       "title": "Marek Stachowicz",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "19592": {
       "channel": "Koszalin",
@@ -4306,7 +4306,7 @@
     },
     "19617": {
       "channel": "Powiat Stargardzki",
-      "checked_ts": 1797631395.098592,
+      "checked_ts": 1797980608.6334782,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "19617",
@@ -4315,7 +4315,7 @@
       "published": "2013-01-01",
       "title": "Sieja i koleżeństwo",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "19620": {
       "channel": "Na Rzecz Wybrzeża",
@@ -4397,7 +4397,7 @@
     },
     "19930": {
       "channel": "Pyrzyce",
-      "checked_ts": 1797657082.2763567,
+      "checked_ts": 1797980861.3860297,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "19930",
@@ -4406,7 +4406,7 @@
       "published": "2014-01-01",
       "title": "Sanktuarium w Brzesku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "207588": {
       "channel": "Złocieniec",
@@ -5372,7 +5372,7 @@
     },
     "391493": {
       "channel": "Recz",
-      "checked_ts": 1797657125.4863489,
+      "checked_ts": 1797980906.5177124,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "391493",
@@ -5381,7 +5381,7 @@
       "published": "2016-01-01",
       "title": "Recz z drona",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "395220": {
       "channel": "Zapiski Łazęgi",
@@ -5424,7 +5424,7 @@
     },
     "404029": {
       "channel": "Powiat Stargardzki",
-      "checked_ts": 1797631393.945541,
+      "checked_ts": 1797980607.5746708,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "404029",
@@ -5433,7 +5433,7 @@
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "405524": {
       "channel": "Cewice",
@@ -5476,7 +5476,7 @@
     },
     "405711": {
       "channel": "Powiat Stargardzki",
-      "checked_ts": 1797631392.740476,
+      "checked_ts": 1797980606.3369205,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "405711",
@@ -5485,7 +5485,7 @@
       "published": "2016-01-01",
       "title": "Agrofirma Witkowo Cooperative (English)",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "406300": {
       "channel": "Trzcińsko-Zdrój",
@@ -5502,7 +5502,7 @@
     },
     "406647": {
       "channel": "Powiat Stargardzki",
-      "checked_ts": 1797631391.5401924,
+      "checked_ts": 1797980605.1199327,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "406647",
@@ -5511,11 +5511,11 @@
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo (Deutsch Version)",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "410196": {
       "channel": "Powiat Stargardzki",
-      "checked_ts": 1797631390.2939272,
+      "checked_ts": 1797980603.8232472,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "410196",
@@ -5524,7 +5524,7 @@
       "published": "2016-01-01",
       "title": "Spółdzielcza Agrofirma Witkowo - Dożynki 2016",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "411132": {
       "channel": "Szczecin z drona",
@@ -5826,17 +5826,17 @@
       "updated": "2026-12-20"
     },
     "428376": {
-      "channel": "Pomorze Zachodnie z drona",
-      "checked_ts": 1797631063.2909482,
+      "channel": "Powiat Stargardzki",
+      "checked_ts": 1797980602.6330223,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "428376",
       "media": "",
-      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/428376-powodz-w-agrofirmie-witkowo-2017",
+      "page": "https://powiatstargardzki.tv-polska.eu/film/428376-powodz-w-agrofirmie-witkowo-2017",
       "published": "2017-01-01",
       "title": "Powódź w Agrofirmie Witkowo 2017",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "430313": {
       "channel": "Pomorze Zachodnie z drona",
@@ -6776,7 +6776,7 @@
     },
     "443393": {
       "channel": "Resko",
-      "checked_ts": 1797657160.2866635,
+      "checked_ts": 1797980942.982966,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "443393",
@@ -6785,7 +6785,7 @@
       "published": "2018-01-01",
       "title": "Bieg o Strzałę Widanta",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "443950": {
       "channel": "Szczecin",
@@ -7164,6 +7164,32 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "453799": {
+      "channel": "Recz",
+      "checked_ts": 1797980940.1211622,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "453799",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/453799-i-sesja-rady-miejskiej-w-reczu-cz-2",
+      "published": "2018-01-01",
+      "title": "I SESJA RADY MIEJSKIEJ W RECZU cz.2",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "453800": {
+      "channel": "Recz",
+      "checked_ts": 1797980938.9105508,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "453800",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/453800-i-sesja-rady-miejskiej-w-reczu-cz-1",
+      "published": "2018-01-01",
+      "title": "I SESJA RADY MIEJSKIEJ W RECZU cz.1",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "454062": {
       "channel": "Suchań",
       "checked_ts": 1797699841.9920468,
@@ -7541,6 +7567,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "455270": {
+      "channel": "Recz",
+      "checked_ts": 1797980937.7262504,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "455270",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/455270-ii-sesja-rady-miejskiej-w-reczu",
+      "published": "2018-01-01",
+      "title": "II SESJA RADY MIEJSKIEJ W RECZU",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "455493": {
       "channel": "Cewice",
       "checked_ts": 1797410211.5571012,
@@ -7787,6 +7826,19 @@
       "title": "III Sesja Rady Gminy",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "456339": {
+      "channel": "Recz",
+      "checked_ts": 1797980936.5148256,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "456339",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/456339-iii-sesja-rady-miejskiej-w-reczu",
+      "published": "2018-01-01",
+      "title": "III SESJA RADY MIEJSKIEJ W RECZU",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "456371": {
       "channel": "Kiernozia",
@@ -8178,6 +8230,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "458910": {
+      "channel": "Recz",
+      "checked_ts": 1797980935.3141782,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "458910",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/458910-iv-sesja-rady-miejskiej-w-reczu-",
+      "published": "2019-01-01",
+      "title": "IV Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "458939": {
       "channel": "Kępice",
       "checked_ts": 1797802804.7613533,
@@ -8412,6 +8477,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "460650": {
+      "channel": "Recz",
+      "checked_ts": 1797980934.1197057,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "460650",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/460650-v-sesja-rady-miejskiej-w-reczu",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "460676": {
       "channel": "Mrzeżyno",
       "checked_ts": 1797899539.7586365,
@@ -8515,6 +8593,19 @@
       "title": "Spółdzielcza Agrofirma Witkowo - Dożynki 2018",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "461368": {
+      "channel": "Recz",
+      "checked_ts": 1797980932.9109883,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "461368",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/461368-dzien-kobiet-2019",
+      "published": "2019-01-01",
+      "title": "Dzień Kobiet 2019",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "461422": {
       "channel": "Dobra Gmina",
@@ -8672,6 +8763,19 @@
       "tourism": false,
       "updated": "2026-12-22"
     },
+    "462384": {
+      "channel": "Recz",
+      "checked_ts": 1797980931.732746,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "462384",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/462384-vi-sesja-rady-miejskiej-w-reczu",
+      "published": "2019-01-01",
+      "title": "VI Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "462423": {
       "channel": "Suchań",
       "checked_ts": 1797699838.3969002,
@@ -8723,6 +8827,19 @@
       "title": "IV Sesja VIII kadencji Rady Miejskiej w Nowym Warpnie",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "462484": {
+      "channel": "Recz",
+      "checked_ts": 1797980929.319895,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "462484",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/462484-vii-sesja-rady-miejskiej-w-reczu-zwolana-w-trybie-nadzwyczajnym",
+      "published": "2019-01-01",
+      "title": "VII Sesja Rady Miejskiej w Reczu zwołana w trybie nadzwyczajnym",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "462639": {
       "channel": "Kamień Pomorski",
@@ -8931,6 +9048,19 @@
       "title": "S3 od Świebodzina do Szczecina",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "464134": {
+      "channel": "Recz",
+      "checked_ts": 1797980928.1191998,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "464134",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/464134-viii-sesja-rady-miejskiej-w-reczu",
+      "published": "2019-01-01",
+      "title": "VIII Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "464140": {
       "channel": "Powiat Malborski",
@@ -9582,6 +9712,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "468620": {
+      "channel": "Recz",
+      "checked_ts": 1797980926.9113002,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "468620",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/468620-x-sesja-rady-miejskiej-w-reczu",
+      "published": "2019-01-01",
+      "title": "X Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "468645": {
       "channel": "Rymań",
       "checked_ts": 1797681679.4704459,
@@ -10039,7 +10182,7 @@
     },
     "470725": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656854.7804604,
+      "checked_ts": 1797980616.129856,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "470725",
@@ -10048,7 +10191,7 @@
       "published": "2019-07-31",
       "title": "2019-07-31 Wywiad ze starostą Krzysztofem Lisem",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "470780": {
       "channel": "Maszewo",
@@ -10192,6 +10335,19 @@
       "title": "Sesja Rady Gminy Karnice 20 sierpnia 2019",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "472093": {
+      "channel": "Recz",
+      "checked_ts": 1797980925.7159119,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "472093",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/472093-xi-sesja-rady-miejskiej-w-reczu",
+      "published": "2019-01-01",
+      "title": "XI Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "472208": {
       "channel": "Kocierzew Południowy",
@@ -10427,6 +10583,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "474231": {
+      "channel": "Recz",
+      "checked_ts": 1797980924.5134547,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "474231",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/474231-xii-sesja-rady-miejskiej-w-reczu",
+      "published": "2019-01-01",
+      "title": "XII Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "474260": {
       "channel": "Powiat Żniński",
       "checked_ts": 1797068225.5338225,
@@ -10634,6 +10803,19 @@
       "title": "XII sesja Rady Gminy Czerwin",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "475536": {
+      "channel": "Recz",
+      "checked_ts": 1797980923.3021266,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "475536",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/475536-xiii-sesja-rady-miejskiej-w-reczu--zwolana-w-trybie-nadzwyczajnym-",
+      "published": "2019-01-01",
+      "title": "XIII Sesja Rady Miejskiej w Reczu (zwołana w trybie nadzwyczajnym)",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "475604": {
       "channel": "Osina",
@@ -10868,6 +11050,19 @@
       "title": "X Sesja Rady Miejskiej w Łabiszynie",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "476728": {
+      "channel": "Recz",
+      "checked_ts": 1797980922.1275306,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "476728",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/476728-xiv-sesja-rady-miejskiej-w-reczu",
+      "published": "2019-01-01",
+      "title": "XIV Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "476776": {
       "channel": "Powiat Malborski",
@@ -11271,6 +11466,19 @@
       "title": "XI Sesja Rady Gminy Boleszkowice w dniu 27 listopada 2019 r.",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "478460": {
+      "channel": "Recz",
+      "checked_ts": 1797980920.9223256,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "478460",
+      "media": "",
+      "page": "https://recz.tv-polska.eu/film/478460-xv-sesja-rady-miejskiej-w-reczu",
+      "published": "2019-01-01",
+      "title": "XV Sesja Rady Miejskiej w Reczu",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "478471": {
       "channel": "Stare Czarnowo",
@@ -13079,6 +13287,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "485602": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980791.8842113,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "485602",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/485602-xix-nadzwyczajna-sesja-rady-gminy",
+      "published": "2020-01-01",
+      "title": "XIX Nadzwyczajna Sesja Rady Gminy",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "485713": {
       "channel": "Powiat Malborski",
       "checked_ts": 1797948086.1225185,
@@ -13664,6 +13885,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "489390": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980790.6906855,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "489390",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/489390-xx-sesja-rady-gminy",
+      "published": "2020-01-01",
+      "title": "XX Sesja Rady Gminy",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "489486": {
       "channel": "Siekierczyn",
       "checked_ts": 1797197505.4666266,
@@ -14082,7 +14316,7 @@
     },
     "491286": {
       "channel": "Recz",
-      "checked_ts": 1797657123.0909922,
+      "checked_ts": 1797980904.1280017,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "491286",
@@ -14091,7 +14325,7 @@
       "published": "2020-01-01",
       "title": "Pożegnanie absolwentów klas 8 Szkoły Podstawowej im. Stefana Czarnieckiego w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "491339": {
       "channel": "Manowo",
@@ -14131,6 +14365,19 @@
       "title": "XVIII Absolutoryjna Sesja Rady Gminy Gorzkowice kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "491399": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980789.4827187,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "491399",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/491399-xxi-sesja-rady-gminy",
+      "published": "2020-01-01",
+      "title": "XXI Sesja Rady Gminy",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "491409": {
       "channel": "Stare Czarnowo",
@@ -14379,6 +14626,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "492241": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980754.1888156,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "492241",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/492241-xix-sesja-rady-gminy-przasnysz-w-dniu-15-07-2020r",
+      "published": "2020-01-01",
+      "title": "XIX Sesja Rady Gminy Przasnysz w dniu 15-07-2020r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "492249": {
       "channel": "Stepnica",
       "checked_ts": 1797699741.120787,
@@ -14626,6 +14886,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "492828": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980788.285614,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "492828",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/492828-xxii-nadzwyczajna-sesja-rady-gminy",
+      "published": "2020-01-01",
+      "title": "XXII Nadzwyczajna Sesja Rady Gminy",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "492831": {
       "channel": "Jednorożec",
       "checked_ts": 1797802666.6218443,
@@ -14821,6 +15094,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "493453": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980752.9857035,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "493453",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/493453-xx-sesja-rady-gminy-przasnysz-w-dniu-07-08-2020r",
+      "published": "2020-01-01",
+      "title": "XX Sesja Rady Gminy Przasnysz w dniu 07-08-2020r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "493454": {
       "channel": "Dobra Gmina",
       "checked_ts": 1797455166.8380516,
@@ -14846,6 +15132,32 @@
       "title": "XXV Nadzwyczajna Sesja Rady Gminy Deszczno 11.08.2020 r. (2018-2023)",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "493647": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980787.1065853,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "493647",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/493647-spotkanie-11-08-2020r-",
+      "published": "2020-01-01",
+      "title": "Spotkanie 11.08.2020r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "493648": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980785.879932,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "493648",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/493648-spotkanie-30-07-2020r-",
+      "published": "2020-01-01",
+      "title": "Spotkanie 30.07.2020r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "493664": {
       "channel": "Gorzkowice",
@@ -15003,6 +15315,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "494417": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980784.692916,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "494417",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/494417-wspolne-posiedzenie-komisji-25-08-2020r-",
+      "published": "2020-01-01",
+      "title": "Wspólne posiedzenie Komisji 25.08.2020r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "494573": {
       "channel": "Stare Czarnowo",
       "checked_ts": 1797681946.0113895,
@@ -15107,6 +15432,19 @@
       "tourism": false,
       "updated": "2026-12-07"
     },
+    "494743": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980783.4818842,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "494743",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/494743-wspolne-posiedzenie-komisji-02-09-2020r-",
+      "published": "2020-01-01",
+      "title": "Wspólne posiedzenie Komisji 02.09.2020r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "494752": {
       "channel": "Węgorzyno",
       "checked_ts": 1797714956.0413346,
@@ -15132,6 +15470,19 @@
       "title": "XXI zwyczajna sesja Rady Gminy 06.08.2020 r.",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "494866": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980781.084737,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "494866",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/494866-xxiii-nadzwyczajna-sesja-rady-gminy-przelewice-",
+      "published": "2020-01-01",
+      "title": "XXIII Nadzwyczajna Sesja Rady Gminy Przelewice",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "494884": {
       "channel": "Powiat Łódzki Wschodni",
@@ -15289,6 +15640,19 @@
       "tourism": false,
       "updated": "2026-12-11"
     },
+    "495559": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980751.7897298,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "495559",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/495559-xxi-sesja-rady-gminy-przasnysz-w-dniu-18-09-2020r",
+      "published": "2020-01-01",
+      "title": "XXI Sesja Rady Gminy Przasnysz w dniu 18-09-2020r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "495577": {
       "channel": "Dobra Gmina",
       "checked_ts": 1797455165.636201,
@@ -15405,6 +15769,19 @@
       "title": "XVII Sesja Rady Gminy Czarna Dąbrówka",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "495650": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980779.9000232,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "495650",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/495650-xxiv-nadzwyczajna-sesja-rady-gminy-przelewice",
+      "published": "2020-01-01",
+      "title": "XXIV Nadzwyczajna Sesja Rady Gminy Przelewice",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "495656": {
       "channel": "Poświętne",
@@ -15731,6 +16108,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "496352": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980778.6969793,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "496352",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/496352-xxv-sesja-rady-gminy-przelewice",
+      "published": "2020-01-01",
+      "title": "XXV Sesja Rady Gminy Przelewice",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "496380": {
       "channel": "Międzychód",
       "checked_ts": 1797866248.8751588,
@@ -15913,6 +16303,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "496724": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980857.4609752,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "496724",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/496724-xxxi-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2020-01-01",
+      "title": "XXXI Zwyczajna Sesja Rady Miasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "496742": {
       "channel": "Kamień Pomorski",
       "checked_ts": 1797512574.8406384,
@@ -16042,6 +16445,19 @@
       "title": "XVI Sesja Rady Gminy Ręczno dn. 16.10.2020 r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "497197": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980777.4733238,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "497197",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/497197-xxvi-nadzwyczajna-sesja-rady-gminy-przelewice",
+      "published": "2020-01-01",
+      "title": "XXVI Nadzwyczajna Sesja Rady Gminy Przelewice",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "497238": {
       "channel": "Smołdzino",
@@ -16498,6 +16914,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "498293": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980776.2943654,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "498293",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/498293-xxvii-nadzwyczajna-sesja-rady-gminy-przelewice-",
+      "published": "2020-01-01",
+      "title": "XXVII Nadzwyczajna Sesja Rady Gminy Przelewice",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "498349": {
       "channel": "Międzybórz",
       "checked_ts": 1797866230.85409,
@@ -16536,6 +16965,19 @@
       "title": "XXVI Sesja Rady Gminy Strzelce powiat kutnowski 05.11.2020r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "498417": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980775.0854921,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "498417",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/498417-xxviii-nadzwyczajna-sesja-rady-gminy-przelewice-",
+      "published": "2020-01-01",
+      "title": "XXVIII Nadzwyczajna Sesja Rady Gminy Przelewice",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "498469": {
       "channel": "Resko",
@@ -16627,6 +17069,19 @@
       "title": "XXVIII Nadzwyczajna Sesja Rady Miejskiej Mielna 10-11-2020 r.",
       "tourism": false,
       "updated": "2026-12-21"
+    },
+    "498693": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980856.282399,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "498693",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/498693-xxxii-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2020-01-01",
+      "title": "XXXII Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "498741": {
       "channel": "Marianowo",
@@ -17018,6 +17473,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "499370": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980773.9065008,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "499370",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/499370-xxix-nadzwyczajna-sesja-rady-gminy-przelewice",
+      "published": "2020-01-01",
+      "title": "XXIX Nadzwyczajna Sesja Rady Gminy Przelewice",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "499389": {
       "channel": "Lewin Kłodzki",
       "checked_ts": 1797831615.391377,
@@ -17134,6 +17602,19 @@
       "title": "XXVIII Zwyczajna Sesja Rady Gminy Deszczno 30.11.2020 r. (2018-2023)",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "499650": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980649.740417,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "499650",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/499650-2020-12-04---sesja-rady-powiatu-w-szczecinku",
+      "published": "2020-12-04",
+      "title": "2020-12-04 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "499665": {
       "channel": "Kamień Pomorski",
@@ -17694,6 +18175,32 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "500572": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980855.063559,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "500572",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/500572-xxxiii-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2020-01-01",
+      "title": "XXXIII Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "500575": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980853.86156,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "500575",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/500575-xxxiv-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2020-01-01",
+      "title": "XXXIV Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "500576": {
       "channel": "Międzychód",
       "checked_ts": 1797866244.0472395,
@@ -17758,6 +18265,19 @@
       "title": "XXIV sesja Rady Gminy Czerwin 18.12.2020",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "500698": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980901.3483922,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "500698",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/500698-sesja-nadzwyczajna-gminy-rabino-21-12-2020-r-",
+      "published": "2020-12-21",
+      "title": "Sesja Nadzwyczajna Gminy Rąbino 21.12.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "500718": {
       "channel": "Marianowo",
@@ -17902,6 +18422,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "500827": {
+      "channel": "Przelewice",
+      "checked_ts": 1797980772.6780305,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "500827",
+      "media": "",
+      "page": "https://przelewice.tv-polska.eu/film/500827-xxx-sesja-rady-gminy-przelewice",
+      "published": "2020-01-01",
+      "title": "XXX Sesja Rady Gminy Przelewice",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "500833": {
       "channel": "Powiat Malborski",
       "checked_ts": 1797631276.3872387,
@@ -17953,6 +18486,19 @@
       "title": "XXI Sesja VIII kadencji Rady Miejskiej w Kępicach 22_12_2020",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "500849": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980648.550061,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "500849",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/500849-2020-12-29---sesja-rady-powiatu-w-szczecinku",
+      "published": "2020-12-29",
+      "title": "2020-12-29 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "500873": {
       "channel": "Skąpe",
@@ -18071,6 +18617,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "500989": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980750.587073,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "500989",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/500989-xxii-sesja-rady-gminy-przasnysz-w-dniu-13-11-2020r",
+      "published": "2020-01-01",
+      "title": "XXII Sesja Rady Gminy Przasnysz w dniu 13-11-2020r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "501009": {
       "channel": "Boleszkowice",
       "checked_ts": 1797410143.2957246,
@@ -18109,6 +18668,19 @@
       "title": "Sesja Nr XXIV/2020 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "501049": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980749.3786838,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "501049",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/501049-xxiii-sesja-rady-gminy-przasnysz-w-dniu-29-12-2020r",
+      "published": "2020-01-01",
+      "title": "XXIII Sesja Rady Gminy Przasnysz w dniu 29-12-2020r",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "501058": {
       "channel": "Gmina Drawsko",
@@ -18187,6 +18759,19 @@
       "title": "XVI Sesja Rady Gminy Osina cz.2",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "501149": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980900.1487603,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "501149",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/501149-sesja-nadzwyczajna-gminy-rabino-30-12-2020-r-",
+      "published": "2020-12-30",
+      "title": "Sesja Nadzwyczajna Gminy Rąbino 30.12.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "501154": {
       "channel": "Osiek Gmina",
@@ -18408,6 +18993,19 @@
       "title": "Sesja XXIII Rady Miejskiej w Choszcznie",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "501783": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980852.6733534,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "501783",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/501783-xxxv-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XXXV Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "501786": {
       "channel": "Miasto Leżajsk",
@@ -18864,6 +19462,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "502478": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980851.4484997,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "502478",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/502478-xxxvi-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XXXVI Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "502506": {
       "channel": "Gorzkowice",
       "checked_ts": 1797787470.8963416,
@@ -18916,6 +19527,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "502556": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980824.7484567,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "502556",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/502556-xxix-sesja-rady-gminy-puck-04-02-2021",
+      "published": "2021-02-04",
+      "title": "XXIX Sesja Rady Gminy Puck 04.02.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "502614": {
       "channel": "Kępice",
       "checked_ts": 1797512645.6358793,
@@ -18928,6 +19552,19 @@
       "title": "XXII Sesja VIII Kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "502617": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980647.3528304,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "502617",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/502617-2021-02-05---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-02-05",
+      "title": "2021-02-05 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "502642": {
       "channel": "Cewice",
@@ -19163,6 +19800,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "502951": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980646.1544273,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "502951",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/502951-2021-02-12---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-02-12",
+      "title": "2021-02-12 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "502958": {
       "channel": "Osiek Gmina",
       "checked_ts": 1797001269.7915995,
@@ -19189,6 +19839,19 @@
       "tourism": false,
       "updated": "2026-12-16"
     },
+    "502991": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980748.1809998,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "502991",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/502991-xxiv-sesja-rady-gminy-przasnysz-w-dniu-10-02-2021r",
+      "published": "2021-01-01",
+      "title": "XXIV Sesja Rady Gminy Przasnysz w dniu 10-02-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "503002": {
       "channel": "test",
       "checked_ts": 1797699938.781109,
@@ -19202,6 +19865,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "503078": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980850.2591062,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "503078",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/503078-xxxvii-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XXXVII Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "503175": {
       "channel": "Gmina Miejska Szczytno",
       "checked_ts": 1797787335.1174934,
@@ -19214,6 +19890,19 @@
       "title": "XXVI Sesja Rady Miejskiej",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "503181": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980898.9296184,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "503181",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/503181-sesja-nadzwyczajna-gminy-rabino-17-02-2021-r-",
+      "published": "2021-02-17",
+      "title": "Sesja Nadzwyczajna Gminy Rąbino 17.02.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "503195": {
       "channel": "Stare Czarnowo",
@@ -19644,6 +20333,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "503651": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980823.5473058,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "503651",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/503651-xxx-sesja-rady-gminy-puck-25-02-2021",
+      "published": "2021-02-25",
+      "title": "XXX Sesja Rady Gminy Puck 25.02.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "503654": {
       "channel": "Przelewice",
       "checked_ts": 1797657013.527819,
@@ -19656,6 +20358,19 @@
       "title": "XXXI Sesja Rady Gminy Przelewice cz. 1",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "503784": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980849.1007843,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "503784",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/503784-xxxviii-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XXXVIII Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "503796": {
       "channel": "Nowe Miasto Lubawskie",
@@ -20255,6 +20970,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "504556": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980644.950826,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "504556",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/504556-2021-03-19---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-03-19",
+      "title": "2021-03-19 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "504576": {
       "channel": "Brusy",
       "checked_ts": 1797742889.1546297,
@@ -20697,6 +21425,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "505040": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980822.336882,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "505040",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/505040-xxxi-sesja-rady-gminy-puck-25-03-2021",
+      "published": "2021-03-25",
+      "title": "XXXI Sesja Rady Gminy Puck 25.03.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "505053": {
       "channel": "Powiat Malborski",
       "checked_ts": 1797631270.3874838,
@@ -20931,6 +21672,19 @@
       "tourism": false,
       "updated": "2026-12-22"
     },
+    "505306": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980897.7604115,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "505306",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/505306-sesja-gminy-rabino-31-03-2021-r-",
+      "published": "2021-03-31",
+      "title": "Sesja Gminy Rąbino 31.03.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "505312": {
       "channel": "Łabiszyn",
       "checked_ts": 1796871604.083344,
@@ -21073,6 +21827,19 @@
       "title": "XLII nadzwyczajna sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "505573": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980746.9856772,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "505573",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/505573-xxv-sesja-rady-gminy-przasnysz-w-dniu-29-03-2021r",
+      "published": "2021-01-01",
+      "title": "XXV Sesja Rady Gminy Przasnysz w dniu 29-03-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "505606": {
       "channel": "Połajewo",
@@ -21398,6 +22165,19 @@
       "title": "Sesja Nr XXVII/2021 Rady Gminy Widuchowa, kadencja 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "506101": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980643.7468274,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "506101",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/506101-2021-04-23---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-04-23",
+      "title": "2021-04-23 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "506110": {
       "channel": "Gniewino",
@@ -21828,6 +22608,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "506639": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980745.794163,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "506639",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/506639-xxvi-sesja-rady-gminy-przasnysz-w-dniu-29-04-2021r",
+      "published": "2021-01-01",
+      "title": "XXVI Sesja Rady Gminy Przasnysz w dniu 29-04-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "506675": {
       "channel": "Kutno Gmina",
       "checked_ts": 1797831569.5020301,
@@ -21879,6 +22672,19 @@
       "title": "Transmisja XXXI posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "506719": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980821.1495295,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "506719",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/506719-xxxii-sesja-rady-gminy-puck-29-04-2021",
+      "published": "2021-04-29",
+      "title": "XXXII Sesja Rady Gminy Puck 29.04.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "506740": {
       "channel": "Manowo",
@@ -22176,6 +22982,32 @@
       "page": "https://ugposwietne.tv-polska.eu/film/507459-xxiii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-27-kwietnia-2021-r--zoom",
       "published": "2021-01-01",
       "title": "XXIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 27 kwietnia 2021 r. Zoom",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "507471": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980896.5418494,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "507471",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/507471-sesja-gminy-rabino-20-05-2021-r-",
+      "published": "2021-05-20",
+      "title": "Sesja Gminy Rąbino 20.05.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "507485": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980642.5464015,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "507485",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/507485-2021-05-24---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-05-24",
+      "title": "2021-05-24 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
       "updated": "2026-12-22"
     },
@@ -22477,6 +23309,19 @@
       "title": "XXV SESJA RADY GMINY W KIERNOZI 27-05-2021",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "507827": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980819.9400673,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "507827",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/507827-xxxiii-sesja-rady-gminy-puck-27-05-2021",
+      "published": "2021-05-27",
+      "title": "XXXIII Sesja Rady Gminy Puck 27.05.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "507845": {
       "channel": "Powiat Łódzki Wschodni",
@@ -22842,6 +23687,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "508387": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980895.3577075,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "508387",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/508387-sesja-gminy-rabino-08-06-2021-r-",
+      "published": "2021-06-08",
+      "title": "Sesja Gminy Rąbino 08.06.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "508409": {
       "channel": "Powiat Malborski",
       "checked_ts": 1797631267.990884,
@@ -22867,6 +23725,19 @@
       "title": "Sesja Nr XXI/2021 Rady Miejskiej w Mieszkowicach",
       "tourism": false,
       "updated": "2026-12-21"
+    },
+    "508417": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980641.326632,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "508417",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/508417-2021-06-11---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-06-11",
+      "title": "2021-06-11 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "508428": {
       "channel": "Kamień Krajeński",
@@ -23075,6 +23946,19 @@
       "title": "XXXII Sesja Rady Gminy Łanięta, powiat kutnowski - 17.06.2021 r. - transmisja na żywo",
       "tourism": false,
       "updated": "2026-12-10"
+    },
+    "508833": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980818.7326398,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "508833",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/508833-xxxiv-sesja-rady-gminy-puck-17-06-2021",
+      "published": "2021-06-17",
+      "title": "XXXIV Sesja Rady Gminy Puck 17.06.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "508834": {
       "channel": "Pełczyce",
@@ -23296,6 +24180,19 @@
       "title": "XXVIII Sesja Rady Gminy Manowo, 2021-06-25, godz. 10:00",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "509200": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980894.1376448,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "509200",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/509200-sesja-gminy-rabino-17-06-2021-r-",
+      "published": "2021-06-17",
+      "title": "Sesja Gminy Rąbino 17.06.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "509204": {
       "channel": "Rogowo pow. Źniński",
@@ -23570,6 +24467,19 @@
       "tourism": false,
       "updated": "2026-12-22"
     },
+    "509434": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980638.9546065,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "509434",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/509434-2021-06-29---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-06-29",
+      "title": "2021-06-29 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "509460": {
       "channel": "Przelewice",
       "checked_ts": 1797657007.5299065,
@@ -23582,6 +24492,32 @@
       "title": "XXXIV Sesja Rady Gminy Przelewice",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "509461": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980743.3962119,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "509461",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/509461-xxvii-sesja-rady-gminy-przasnysz-w-dniu-29-06-2021r",
+      "published": "2021-01-01",
+      "title": "XXVII Sesja Rady Gminy Przasnysz w dniu 29-06-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "509468": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980721.4660869,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "509468",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/509468-xlii-sesja-rady-miejskiej-w-przasnyszu-29-06-2021-r-",
+      "published": "2021-06-29",
+      "title": "XLII Sesja Rady Miejskiej w Przasnyszu 29.06.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "509470": {
       "channel": "Czerwin",
@@ -23749,6 +24685,19 @@
       "page": "https://powiatkutnowski.tv-polska.eu/film/509578-xxxiii-sesja-rady-powiatu-kutnowskiego",
       "published": "2021-01-01",
       "title": "XXXIII sesja Rady Powiatu Kutnowskiego",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "509587": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980846.6717942,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "509587",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/509587-xxxix-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XXXIX Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
       "tourism": false,
       "updated": "2026-12-22"
     },
@@ -24389,6 +25338,32 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "510580": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980637.7370162,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "510580",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/510580-2021-07-21---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-07-21",
+      "title": "2021-07-21 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "510609": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980742.1863554,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "510609",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/510609-xxviii-sesja-rady-gminy-przasnysz-w-dniu-22-07-2021r",
+      "published": "2021-01-01",
+      "title": "XXVIII Sesja Rady Gminy Przasnysz w dniu 22-07-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "510625": {
       "channel": "Łabiszyn",
       "checked_ts": 1796871599.282695,
@@ -24858,17 +25833,30 @@
       "updated": "2026-12-20"
     },
     "511331": {
-      "channel": "Polska z drona",
-      "checked_ts": 1797597979.6796398,
+      "channel": "Resko",
+      "checked_ts": 1797980945.3733215,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "511331",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/511331-gmina-resko-z-drona-z-komentarzem-lektorskim",
+      "page": "https://resko.tv-polska.eu/film/511331-gmina-resko-z-drona-z-komentarzem-lektorskim",
       "published": "2017-01-01",
       "title": "Gmina Resko z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
+    },
+    "511366": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980817.5327394,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "511366",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/511366-xxxv-sesja-rady-gminy-puck-23-07-2021",
+      "published": "2021-07-23",
+      "title": "XXXV Sesja Rady Gminy Puck 23.07.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "511426": {
       "channel": "Strzelce",
@@ -24895,6 +25883,19 @@
       "title": "XXXV Nadzwyczajna Sesja Rady Gminy Iłowo-Osada",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "511516": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980720.2562144,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "511516",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/511516-xliii-sesja-rady-miejskiej-w-przasnyszu-27-07-2021-r-",
+      "published": "2021-07-27",
+      "title": "XLIII Sesja Rady Miejskiej w Przasnyszu 27.07.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "511543": {
       "channel": "Międzybórz",
@@ -24973,6 +25974,19 @@
       "title": "XXVI SESJA - Międzybórz 25.02.2021",
       "tourism": false,
       "updated": "2026-12-21"
+    },
+    "511583": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980719.0616426,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "511583",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/511583-xliv-sesja-rady-miejskiej-w-przasnyszu-17-08-2021-r-",
+      "published": "2021-08-17",
+      "title": "XLIV Sesja Rady Miejskiej w Przasnyszu 17.08.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "511584": {
       "channel": "Międzybórz",
@@ -25156,6 +26170,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "511860": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980892.9327993,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "511860",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/511860-sesja-gminy-rabino-23-08-2021-r-",
+      "published": "2021-08-23",
+      "title": "Sesja Gminy Rąbino 23.08.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "511899": {
       "channel": "Krzynowłoga Mała",
       "checked_ts": 1797545053.2194,
@@ -25299,6 +26326,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "511968": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980636.5333188,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "511968",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/511968-2021-08-27---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-08-27",
+      "title": "2021-08-27 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "511979": {
       "channel": "Dolice",
       "checked_ts": 1797455187.2569923,
@@ -25416,6 +26456,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "512203": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980740.9886494,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "512203",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/512203-xxix-sesja-rady-gminy-przasnysz-w-dniu-31-08-2021r",
+      "published": "2021-01-01",
+      "title": "XXIX Sesja Rady Gminy Przasnysz w dniu 31-08-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "512217": {
       "channel": "Tomaszów Mazowiecki",
       "checked_ts": 1797699970.115732,
@@ -25441,6 +26494,19 @@
       "title": "XXXIV Sesja Rady Miejskiej w Szczytnie",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "512238": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980816.3397756,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "512238",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/512238-xxxvi-sesja-rady-gminy-puck-20-08-2021",
+      "published": "2021-08-20",
+      "title": "XXXVI Sesja Rady Gminy Puck 20.08.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "512243": {
       "channel": "Myślibórz",
@@ -25546,6 +26612,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "512314": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980845.46387,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "512314",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/512314-xl-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XL Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "512315": {
       "channel": "Myślibórz",
       "checked_ts": 1797597691.660859,
@@ -25558,6 +26637,32 @@
       "title": "XXIX SESJA Z 02.03.2021",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "512316": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980844.2584379,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "512316",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/512316-xli-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XLI Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "512317": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980843.0671175,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "512317",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/512317-xlii-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XLII Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "512397": {
       "channel": "Gorzkowice",
@@ -25584,6 +26689,19 @@
       "title": "Bieg Malinowskiego",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "512538": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980635.3306057,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "512538",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/512538-2021-09-08---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-09-08",
+      "title": "2021-09-08 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "512604": {
       "channel": "Dobra Gmina",
@@ -26040,6 +27158,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "513313": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980739.7865093,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "513313",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/513313-xxx-sesja-rady-gminy-przasnysz-w-dniu-27-09-2021r",
+      "published": "2021-01-01",
+      "title": "XXX Sesja Rady Gminy Przasnysz w dniu 27-09-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "513327": {
       "channel": "Boleszkowice",
       "checked_ts": 1797410130.0920026,
@@ -26169,6 +27300,19 @@
       "title": "XXVI Sesja Rady Gminy Ręczno dn. 28.09.2021 r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "513447": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980717.851973,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "513447",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/513447-xlv-sesja-rady-miejskiej-w-przasnysz-28-09-2021-r-",
+      "published": "2021-09-28",
+      "title": "XLV Sesja Rady Miejskiej w Przasnysz 28.09.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "513450": {
       "channel": "Smołdzino",
@@ -26325,6 +27469,19 @@
       "title": "XXXI sesja Rady Miasta Dynów VIII kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "513543": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980634.155387,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "513543",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/513543-2021-09-30---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-09-30",
+      "title": "2021-09-30 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "513552": {
       "channel": "Kamień Pomorski",
@@ -26585,6 +27742,32 @@
       "title": "XXXIV Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "513737": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980813.928906,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "513737",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/513737-xxxvii-sesja-rady-gminy-puck-27-08-2021",
+      "published": "2021-08-27",
+      "title": "XXXVII Sesja Rady Gminy Puck 27.08.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "513738": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980812.7520432,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "513738",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/513738-xxxviii-sesja-rady-gminy-puck-30-09-2021",
+      "published": "2021-09-30",
+      "title": "XXXVIII Sesja Rady Gminy Puck 30.09.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "513746": {
       "channel": "Deszczno",
@@ -26963,6 +28146,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "514115": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980716.6518297,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "514115",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/514115-xlvi-sesja-rady-miejskiej-w-przasnyszu-13-10-2021-r-",
+      "published": "2021-10-13",
+      "title": "XLVI Sesja Rady Miejskiej w Przasnyszu 13.10.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "514119": {
       "channel": "Miastko",
       "checked_ts": 1797866061.6495683,
@@ -27157,6 +28353,19 @@
       "title": "XXXII sesja Rady Gminy Marianowo w dniu 14.10.2021 r.",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "514284": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980890.546977,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "514284",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/514284-sesja-gminy-rabino-12-10-2021-r-",
+      "published": "2021-10-12",
+      "title": "Sesja Gminy Rąbino 12.10.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "514328": {
       "channel": "Gniew",
@@ -27404,6 +28613,19 @@
       "title": "XXV Sesja Rady Gminy Cewice ósmej kadencji",
       "tourism": false,
       "updated": "2026-11-28"
+    },
+    "514617": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980715.464134,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "514617",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/514617-xlvii-sesja-rady-miejskiej-w-przasnyszu-26-10-2021-r-",
+      "published": "2021-10-26",
+      "title": "XLVII Sesja rady Miejskiej w Przasnyszu 26.10.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "514618": {
       "channel": "Karnice",
@@ -27691,6 +28913,19 @@
       "tourism": false,
       "updated": "2026-12-22"
     },
+    "514781": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980632.9540224,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "514781",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/514781-2021-10-29---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-10-29",
+      "title": "2021-10-29 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "514783": {
       "channel": "Ilowo Osada",
       "checked_ts": 1797787531.7703397,
@@ -27821,6 +29056,32 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "514813": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980811.5339189,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "514813",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/514813-xxxix-sesja-rady-gminy-puck-28-10-2021",
+      "published": "2021-10-28",
+      "title": "XXXIX Sesja Rady Gminy Puck 28.10.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "514816": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980841.8669958,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "514816",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/514816-xliii-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XLIII Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "514817": {
       "channel": "Barcin",
       "checked_ts": 1797742697.8756654,
@@ -27938,6 +29199,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "515051": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980738.6034946,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "515051",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/515051-xxxi-sesja-rady-gminy-przasnysz-w-dniu-29-10-2021r",
+      "published": "2021-01-01",
+      "title": "XXXI Sesja Rady Gminy Przasnysz w dniu 29-10-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "515111": {
       "channel": "Strzelce",
       "checked_ts": 1797699772.9606984,
@@ -27950,6 +29224,19 @@
       "title": "Gmina Strzelce – XXXV Sesja Rady Gminy Strzelce powiat kutnowski 28.10.2021r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "515131": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980840.6764493,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "515131",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/515131-xliv-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XLIV Zwyczajna Sesja Rady Miasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "515173": {
       "channel": "Jastarnia",
@@ -28458,6 +29745,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "515687": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980737.4060566,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "515687",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/515687-xxxii-sesja-rady-gminy-przasnysz-w-dniu-19-11-2021r",
+      "published": "2021-01-01",
+      "title": "XXXII Sesja Rady Gminy Przasnysz w dniu 19-11-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "515702": {
       "channel": "Międzyzdroje",
       "checked_ts": 1797866262.390127,
@@ -28665,6 +29965,19 @@
       "title": "XXXVI Sesja Rady Miejskiej w Barwicach",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "515924": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980631.736537,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "515924",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/515924-2021-11-25---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-11-25",
+      "title": "2021-11-25 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "515925": {
       "channel": "Nowe Miasto Lubawskie",
@@ -29017,6 +30330,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "516118": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980714.2566526,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516118",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/516118-xlviii-sesja-rady-miejskiej-w-przasnyszu-08-11-2021-r-",
+      "published": "2021-11-08",
+      "title": "XLVIII Sesja Rady Miejskiej w Przasnyszu 08.11.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "516121": {
       "channel": "Jadów",
       "checked_ts": 1797802531.0093966,
@@ -29082,6 +30408,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "516145": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980736.174511,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516145",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/516145-xxxiii-sesja-rady-gminy-przasnysz-w-dniu-30-11-2021r",
+      "published": "2021-01-01",
+      "title": "XXXIII Sesja Rady Gminy Przasnysz w dniu 30-11-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "516153": {
       "channel": "Strzelce",
       "checked_ts": 1797699771.7475216,
@@ -29094,6 +30433,32 @@
       "title": "Gmina Strzelce – XXXVI Sesja Rady Gminy Strzelce powiat kutnowski 30.11.2021r.",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "516217": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980810.3696828,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516217",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/516217-xl-sesja-rady-gminy-puck-30-11-2021",
+      "published": "2021-11-30",
+      "title": "XL Sesja Rady Gminy Puck 30.11.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "516218": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980889.3435092,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516218",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/516218-sesja-gminy-rabino-25-11-2021-r-",
+      "published": "2021-11-25",
+      "title": "Sesja Gminy Rąbino 25.11.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "516257": {
       "channel": "Mogilno",
@@ -29563,6 +30928,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "516575": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980809.1367862,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516575",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/516575-xli-sesja-rady-gminy-puck-09-12-2021",
+      "published": "2021-12-09",
+      "title": "XLI Sesja Rady Gminy Puck 09.12.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "516576": {
       "channel": "Warnice",
       "checked_ts": 1797700058.2655494,
@@ -29601,6 +30979,19 @@
       "title": "XXXIV nadzwyczajna sesja Rady Miasta Dynów VIII kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "516609": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980713.0548189,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516609",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/516609-xlix-sesja-rady-miejskiej-w-przasnyszu-30-11-2021-r-",
+      "published": "2021-11-30",
+      "title": "XLIX Sesja Rady Miejskiej w Przasnyszu 30.11.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "516620": {
       "channel": "Łęki Szlacheckie",
@@ -29784,6 +31175,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "516853": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980839.469752,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516853",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/516853-xlv-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XLV Zwyczajna Sesja Rady Miasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "516855": {
       "channel": "Skąpe",
       "checked_ts": 1797681818.8000693,
@@ -29796,6 +31200,19 @@
       "title": "Transmisja XXXIX posiedzenia Rady Gminy Skąpe w kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "516856": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980888.1559944,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516856",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/516856-sesja-nadzwyczajna-rady-gminy-rabino-09-12-2021-r-",
+      "published": "2021-12-09",
+      "title": "Sesja Nadzwyczajna Rady Gminy Rąbino 09.12.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "516858": {
       "channel": "Iłów",
@@ -29861,6 +31278,19 @@
       "title": "XXXVIII Sesja Rady Miejskiej w Czarnem",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "516892": {
+      "channel": "Puck Miasto",
+      "checked_ts": 1797980838.2810555,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "516892",
+      "media": "",
+      "page": "https://miastopuck.tv-polska.eu/film/516892-xlvi-zwyczajna-sesja-rady-miasta-puck-viii-kadencji-w-latach-2018---2023",
+      "published": "2021-01-01",
+      "title": "XLVI Zwyczajna Sesja Rady Miasta Puck VIII Kadencji w latach 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "516904": {
       "channel": "Powiat Kutnowski",
@@ -30004,6 +31434,19 @@
       "title": "XXIII Sesja Rady Miejskiej w Stepnicy w kadencji 2018-2023 z dnia 20.12.2021 r.",
       "tourism": false,
       "updated": "2026-12-05"
+    },
+    "517004": {
+      "channel": "Powiat Szczecinecki",
+      "checked_ts": 1797980630.538127,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "517004",
+      "media": "",
+      "page": "https://powiatszczecinecki.tv-polska.eu/film/517004-2021-12-20---sesja-rady-powiatu-w-szczecinku",
+      "published": "2021-12-20",
+      "title": "2021-12-20 - sesja Rady Powiatu w Szczecinku",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "517005": {
       "channel": "Strzelce",
@@ -30447,6 +31890,19 @@
       "tourism": false,
       "updated": "2026-12-13"
     },
+    "517351": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980886.9457839,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "517351",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/517351-sesja-gminy-rabino-22-12-2021-r-",
+      "published": "2021-12-22",
+      "title": "Sesja Gminy Rąbino 22.12.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "517356": {
       "channel": "Piątek",
       "checked_ts": 1797597936.4698813,
@@ -30720,6 +32176,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "517432": {
+      "channel": "Przasnysz Gmina",
+      "checked_ts": 1797980734.9784167,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "517432",
+      "media": "",
+      "page": "https://gminaprzasnysz.tv-polska.eu/film/517432-xxxiv-sesja-rady-gminy-przasnysz-w-dniu-31-12-2021r",
+      "published": "2021-01-01",
+      "title": "XXXIV Sesja Rady Gminy Przasnysz w dniu 31-12-2021r",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "517442": {
       "channel": "Powiat Myśliborski",
       "checked_ts": 1797631330.0926735,
@@ -30902,6 +32371,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "517582": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980807.9307709,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "517582",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/517582-xlii-sesja-rady-gminy-puck-30-12-2021",
+      "published": "2021-12-30",
+      "title": "XLII Sesja Rady Gminy Puck 30.12.2021",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "517587": {
       "channel": "Żukowo",
       "checked_ts": 1797343193.790369,
@@ -31031,6 +32513,19 @@
       "title": "XXVII Sesja Rady Gminy Stare Czarnowo z dnia 28 grudnia 2021 r.",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "517713": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980710.6532805,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "517713",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/517713-l-sesja-rady-miejskiej-w-przasnyszu-14-12-2021-r-",
+      "published": "2021-12-14",
+      "title": "L Sesja Rady Miejskiej w Przasnyszu 14.12.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "517748": {
       "channel": "Miasto Leżajsk",
@@ -31643,6 +33138,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "518443": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980885.7546506,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "518443",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/518443-sesja-gminy-rabino-27-01-2022-r-",
+      "published": "2022-01-27",
+      "title": "Sesja Gminy Rąbino 27.01.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "518457": {
       "channel": "Kocierzew Południowy",
       "checked_ts": 1797544943.54675,
@@ -32072,6 +33580,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "519018": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980806.742252,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "519018",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/519018-xliii-sesja-rady-gminy-puck-11-02-2022",
+      "published": "2022-02-11",
+      "title": "XLIII Sesja Rady Gminy Puck 11.02.2022",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "519020": {
       "channel": "Szczecin",
       "checked_ts": 1797699848.3642352,
@@ -32292,6 +33813,32 @@
       "title": "XXXIV Sesja Rady Miejskiej w Lęborku (18.02.2022)",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "519298": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980709.4431725,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "519298",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/519298-li-sesja-rady-miejskiej-w-przasnyszu-31-01-2022-r-",
+      "published": "2022-01-31",
+      "title": "LI Sesja Rady Miejskiej w Przasnyszu 31.01.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
+    "519299": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980708.2457616,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "519299",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/519299-lii-sesja-rady-miejskiej-w-przasnyszu-21-02-2022-r-",
+      "published": "2022-02-21",
+      "title": "LII Sesja Rady Miejskiej w Przasnyszu 21.02.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "519329": {
       "channel": "Dobra Gmina",
@@ -32553,6 +34100,19 @@
       "tourism": false,
       "updated": "2026-12-09"
     },
+    "519513": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980884.5418735,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "519513",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/519513-sesja-gminy-rabino-24-02-2022-r-",
+      "published": "2022-02-24",
+      "title": "Sesja Gminy Rąbino 24.02.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "519516": {
       "channel": "Ilowo Osada",
       "checked_ts": 1797787525.771018,
@@ -32724,7 +34284,7 @@
     },
     "519661": {
       "channel": "Resko",
-      "checked_ts": 1797657162.6928077,
+      "checked_ts": 1797980946.5697117,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "519661",
@@ -32733,7 +34293,7 @@
       "published": "2022-01-01",
       "title": "Projekt: Drzewo Pamięci Odcinek 3",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "519669": {
       "channel": "Powiat Malborski",
@@ -33580,6 +35140,19 @@
       "tourism": false,
       "updated": "2026-12-05"
     },
+    "520715": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980707.0560846,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "520715",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/520715-liii-sesja-rady-miejskiej-w-przasnyszu-28-03-2022-r-",
+      "published": "2022-03-28",
+      "title": "LIII Sesja Rady Miejskiej w Przasnyszu 28.03.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "520724": {
       "channel": "Cewice",
       "checked_ts": 1795909267.0203693,
@@ -33878,6 +35451,19 @@
       "title": "Zespół Szkół Nr 1 im. St. Staszica w Kutnie cz.2",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "520852": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980883.3640375,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "520852",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/520852-sesja-gminy-rabino-28-03-2022-r-",
+      "published": "2022-03-28",
+      "title": "Sesja Gminy Rąbino 28.03.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "520855": {
       "channel": "Powiat Kutnowski",
@@ -34256,6 +35842,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "521055": {
+      "channel": "Rąbino",
+      "checked_ts": 1797980882.1381283,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "521055",
+      "media": "",
+      "page": "https://rabino.tv-polska.eu/film/521055-sesja-gminy-rabino-05-04-2022-r-",
+      "published": "2022-04-05",
+      "title": "Sesja Gminy Rąbino 05.04.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "521081": {
       "channel": "Gniewoszów",
       "checked_ts": 1796754042.827738,
@@ -34281,6 +35880,19 @@
       "title": "XXXIII sesja VIII kadencji",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "521100": {
+      "channel": "Puck Gmina",
+      "checked_ts": 1797980805.5354834,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "521100",
+      "media": "",
+      "page": "https://gminapuck.tv-polska.eu/film/521100-xliv-sesja-rady-gminy-puck-31-03-2022",
+      "published": "2022-03-31",
+      "title": "XLIV Sesja Rady Gminy Puck 31.03.2022",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "521110": {
       "channel": "Przelewice",
@@ -34541,6 +36153,19 @@
       "title": "Sesja nr XLIII Rady Gminy Cisna z dnia 08.04.2022",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "521349": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980705.8526385,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "521349",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/521349-liv-sesja-rady-miejskiej-w-przasnyszu-12-04-2022-r-",
+      "published": "2022-04-12",
+      "title": "LIV Sesja Rady Miejskiej w Przasnyszu 12.04.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "521353": {
       "channel": "Czerwin",
@@ -35048,6 +36673,19 @@
       "title": "XXXVIII Sesja Rady Gminy Przasnysz w dniu 28-04-2022r",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "521902": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980704.6638045,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "521902",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/521902-lv-sesja-rady-miejskiej-w-przasnyszu-28-04-2022-r-",
+      "published": "2022-04-28",
+      "title": "LV Sesja Rady Miejskiej w Przasnyszu 28.04.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "521904": {
       "channel": "Żukowo",
@@ -36140,6 +37778,19 @@
       "title": "Sesja nr XLIV Rady Gminy Łęki Szlacheckie z dnia 30.05.2022 r.",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "523004": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980703.4527812,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "523004",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/523004-lvi-sesja-rady-miejskiej-w-przasnyszu-30-05-2022-r-",
+      "published": "2022-05-30",
+      "title": "LVI Sesja Rady Miejskiej w Przasnyszu 30.05.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "523012": {
       "channel": "Powiat Człuchowski",
@@ -37947,6 +39598,19 @@
       "title": "XXVII sesja Rady Powiatu w Żninie - 10.06.2022 r.",
       "tourism": false,
       "updated": "2026-12-04"
+    },
+    "524302": {
+      "channel": "Przasnysz",
+      "checked_ts": 1797980702.259647,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "524302",
+      "media": "",
+      "page": "https://przasnysz.tv-polska.eu/film/524302-lvii-sesja-rady-miejskiej-w-przasnyszu-27-06-2022-r-",
+      "published": "2022-06-27",
+      "title": "LVII Sesja rady Miejskiej w Przasnyszu 27.06.2022 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
     },
     "524308": {
       "channel": "Powiat Człuchowski",
@@ -55851,7 +57515,7 @@
     },
     "535740": {
       "channel": "Rąbino",
-      "checked_ts": 1797657090.6808896,
+      "checked_ts": 1797980870.1575155,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "535740",
@@ -55860,7 +57524,7 @@
       "published": "2023-01-01",
       "title": "Festyn \"Powitanie Lata\" w Rąbinie",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "535748": {
       "channel": "Łęki Szlacheckie",
@@ -62910,7 +64574,7 @@
     },
     "539343": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712068.8265057,
+      "checked_ts": 1797980682.496054,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "539343",
@@ -62919,7 +64583,7 @@
       "published": "2023-12-15",
       "title": "XXXVIII sesja Rady Powiatu w Żninie - 15.12.2023 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "539347": {
       "channel": "Manowo",
@@ -65640,7 +67304,7 @@
     },
     "540076": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712067.6209874,
+      "checked_ts": 1797980681.2949557,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "540076",
@@ -65649,7 +67313,7 @@
       "published": "2024-01-12",
       "title": "XXXIX sesja Rady Powiatu w Żninie - 12.01.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "540086": {
       "channel": "Mieszkowice",
@@ -67278,7 +68942,7 @@
     },
     "540905": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712066.4303737,
+      "checked_ts": 1797980680.0938969,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "540905",
@@ -67287,7 +68951,7 @@
       "published": "2024-02-23",
       "title": "XL sesja Rady Powiatu w Żninie - 23.02.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "540909": {
       "channel": "Krzynowłoga Mała",
@@ -69917,7 +71581,7 @@
     },
     "542047": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712065.2369297,
+      "checked_ts": 1797980678.8996587,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "542047",
@@ -69926,7 +71590,7 @@
       "published": "2024-04-05",
       "title": "XLI sesja Rady Powiatu w Żninie - 05.04.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "542067": {
       "channel": "Puck Miasto",
@@ -71646,7 +73310,7 @@
     },
     "542644": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712064.0250902,
+      "checked_ts": 1797980677.6993823,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "542644",
@@ -71655,7 +73319,7 @@
       "published": "2024-05-07",
       "title": "I sesja Rady Powiatu w Żninie - 07.05.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "542662": {
       "channel": "Maszewo",
@@ -74662,7 +76326,7 @@
     },
     "543727": {
       "channel": "Przelewice",
-      "checked_ts": 1797656978.7283645,
+      "checked_ts": 1797980757.0930152,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "543727",
@@ -74671,7 +76335,7 @@
       "published": "2024-01-01",
       "title": "VII SPOTKANIE Z WETERANAMI  \" SILNI W JEDNOŚCI Z BIAŁOCZERWONĄ. PATRIOTYZM WIDZIANY OCZAMI POKOLENIA BIAŁOCZERWONEJ\"",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "543741": {
       "channel": "Kutno Gmina",
@@ -75598,7 +77262,7 @@
     },
     "544026": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712062.8188338,
+      "checked_ts": 1797980676.4898365,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "544026",
@@ -75607,7 +77271,7 @@
       "published": "2024-06-26",
       "title": "II sesja Rady Powiatu w Żninie - 26.06.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "544027": {
       "channel": "Powiat Myśliborski",
@@ -78510,7 +80174,7 @@
     },
     "545699": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712061.633941,
+      "checked_ts": 1797980675.2992244,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "545699",
@@ -78519,7 +80183,7 @@
       "published": "2024-09-12",
       "title": "III sesja Rady Powiatu w Żninie - 12.09.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "545716": {
       "channel": "Barwice",
@@ -78978,7 +80642,7 @@
     },
     "545919": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712059.2219436,
+      "checked_ts": 1797980674.075677,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "545919",
@@ -78987,7 +80651,7 @@
       "published": "2024-09-23",
       "title": "IV sesja Rady Powiatu w Żninie - 23.09.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "545921": {
       "channel": "Powiat Kutnowski",
@@ -80993,7 +82657,7 @@
     },
     "546793": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712058.0222914,
+      "checked_ts": 1797980671.6944928,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "546793",
@@ -81002,7 +82666,7 @@
       "published": "2024-10-25",
       "title": "V sesja Rady Powiatu w Żninie - 25.10.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "546794": {
       "channel": "Przasnysz Gmina",
@@ -83710,7 +85374,7 @@
     },
     "547992": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712056.8278472,
+      "checked_ts": 1797980670.48971,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "547992",
@@ -83719,7 +85383,7 @@
       "published": "2024-12-19",
       "title": "VI sesja Rady Powiatu w Żninie - 19.12.2024 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "547994": {
       "channel": "Jadów",
@@ -87025,7 +88689,7 @@
     },
     "549464": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712055.6244342,
+      "checked_ts": 1797980669.287096,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "549464",
@@ -87034,7 +88698,7 @@
       "published": "2025-02-27",
       "title": "VII sesja Rady Powiatu w Żninie - 27.02.2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "549471": {
       "channel": "Osina",
@@ -89508,7 +91172,7 @@
     },
     "550742": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712054.4220505,
+      "checked_ts": 1797980668.1102579,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "550742",
@@ -89517,7 +91181,7 @@
       "published": "2025-04-24",
       "title": "VIII sesja Rady Powiatu w Żninie - 24.04.2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "550748": {
       "channel": "Dolice",
@@ -91848,7 +93512,7 @@
     },
     "551959": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712053.2445335,
+      "checked_ts": 1797980666.8814833,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "551959",
@@ -91857,7 +93521,7 @@
       "published": "2025-06-18",
       "title": "IX sesja Rady Powiatu w Żninie - 18.06.2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "551963": {
       "channel": "Mielno",
@@ -93642,7 +95306,7 @@
     },
     "552662": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712052.0195322,
+      "checked_ts": 1797980665.6838775,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "552662",
@@ -93651,7 +95315,7 @@
       "published": "2025-07-18",
       "title": "X sesja Rady Powiatu w Żninie - 18.07.2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "552663": {
       "channel": "Bierzwnik",
@@ -93759,7 +95423,7 @@
     },
     "552748": {
       "channel": "Recz",
-      "checked_ts": 1797657127.887355,
+      "checked_ts": 1797980908.9012756,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "552748",
@@ -93768,7 +95432,7 @@
       "published": "2025-01-01",
       "title": "Recz Info - czerwiec 2025",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "552756": {
       "channel": "Złocieniec",
@@ -95371,7 +97035,7 @@
     },
     "553726": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1795712050.8268194,
+      "checked_ts": 1797980664.4937346,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "553726",
@@ -95380,7 +97044,7 @@
       "published": "2025-09-09",
       "title": "XI sesja Rady Powiatu w Żninie - 9.09.2025 r.",
       "tourism": false,
-      "updated": "2026-11-26"
+      "updated": "2026-12-22"
     },
     "553738": {
       "channel": "Dobra Gmina",
@@ -97126,7 +98790,7 @@
     },
     "554587": {
       "channel": "Przelewice",
-      "checked_ts": 1797656982.3238714,
+      "checked_ts": 1797980760.700153,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "554587",
@@ -97135,7 +98799,7 @@
       "published": "2025-01-01",
       "title": "Informacja o zakresie działalności Urzędu Gminy",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "554604": {
       "channel": "Janowiec Wielkopolski",
@@ -97308,7 +98972,7 @@
     },
     "554760": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1797656898.068672,
+      "checked_ts": 1797980663.3095598,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "554760",
@@ -97317,7 +98981,7 @@
       "published": "2025-10-23",
       "title": "XII sesja Rady Powiatu w Żninie - 23.10.2025 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "554761": {
       "channel": "Kamień Pomorski",
@@ -100571,7 +102235,7 @@
     },
     "556126": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1797656896.8698542,
+      "checked_ts": 1797980660.9054165,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "556126",
@@ -100580,7 +102244,7 @@
       "published": "2025-12-22",
       "title": "XIII sesja Rady Powiatu w Żninie - 22.12.2025 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "556127": {
       "channel": "Drawno",
@@ -103327,7 +104991,7 @@
     },
     "557406": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1797656895.6679265,
+      "checked_ts": 1797980659.6825674,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "557406",
@@ -103336,7 +105000,7 @@
       "published": "2026-02-26",
       "title": "XIV sesja Rady Powiatu w Żninie - 26.02.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "557411": {
       "channel": "Dolice",
@@ -103795,7 +105459,7 @@
     },
     "557513": {
       "channel": "Rąbino",
-      "checked_ts": 1797657100.292468,
+      "checked_ts": 1797980879.7800148,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "557513",
@@ -103804,7 +105468,7 @@
       "published": "2026-03-02",
       "title": "Sesja Nadzwyczajna Gminy Rąbino 02.03.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "557514": {
       "channel": "Żnin",
@@ -105498,7 +107162,7 @@
     },
     "558328": {
       "channel": "Rąbino",
-      "checked_ts": 1797657099.0933897,
+      "checked_ts": 1797980878.5555115,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558328",
@@ -105507,7 +107171,7 @@
       "published": "2026-03-24",
       "title": "Sesja Gminy Rąbino 24.03.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "558349": {
       "channel": "Powiat Myśliborski",
@@ -106018,7 +107682,7 @@
     },
     "558654": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1797656894.4710786,
+      "checked_ts": 1797980658.506946,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558654",
@@ -106027,7 +107691,7 @@
       "published": "2026-04-23",
       "title": "XV sesja Rady Powiatu w Żninie - 23.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "558661": {
       "channel": "Mielno",
@@ -106486,7 +108150,7 @@
     },
     "558819": {
       "channel": "Przasnysz",
-      "checked_ts": 1797656922.3285365,
+      "checked_ts": 1797980699.8661706,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558819",
@@ -106495,7 +108159,7 @@
       "published": "2026-04-27",
       "title": "XXVI Sesja Rdy Miejskiej w Przasnyszu 27.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "558824": {
       "channel": "Powiat Łódzki Wschodni",
@@ -106551,7 +108215,7 @@
     },
     "558855": {
       "channel": "Rąbino",
-      "checked_ts": 1797657097.8945968,
+      "checked_ts": 1797980877.3496203,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558855",
@@ -106560,7 +108224,7 @@
       "published": "2026-04-21",
       "title": "Sesja Gminy Rąbino 21.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "558856": {
       "channel": "Miasto Turek",
@@ -106655,7 +108319,7 @@
     },
     "558917": {
       "channel": "Recz",
-      "checked_ts": 1797657137.4956317,
+      "checked_ts": 1797980918.513216,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "558917",
@@ -106664,7 +108328,7 @@
       "published": "2026-05-06",
       "title": "2026-05-06 - XX sesja Rady Miejskiej w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "558921": {
       "channel": "Gorzkowice",
@@ -107513,7 +109177,7 @@
     },
     "559389": {
       "channel": "Puck Miasto",
-      "checked_ts": 1797657056.8276944,
+      "checked_ts": 1797980835.862578,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559389",
@@ -107522,7 +109186,7 @@
       "published": "2026-01-01",
       "title": "XXVIII zwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559393": {
       "channel": "Sokolniki",
@@ -107721,7 +109385,7 @@
     },
     "559454": {
       "channel": "Przasnysz",
-      "checked_ts": 1797656921.1400905,
+      "checked_ts": 1797980698.6594293,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559454",
@@ -107730,7 +109394,7 @@
       "published": "2026-05-25",
       "title": "XXVII Sesja Rady Miejskiej w Przasnyszu 25.05.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559455": {
       "channel": "Lębork",
@@ -107903,7 +109567,7 @@
     },
     "559509": {
       "channel": "Przelewice",
-      "checked_ts": 1797656991.9366443,
+      "checked_ts": 1797980770.304242,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559509",
@@ -107912,7 +109576,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Gminy Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559515": {
       "channel": "Czarnocin",
@@ -108033,7 +109697,7 @@
     },
     "559613": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656866.81103,
+      "checked_ts": 1797980628.147486,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559613",
@@ -108042,7 +109706,7 @@
       "published": "2026-06-09",
       "title": "2026-06-09 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559621": {
       "channel": "Bielice",
@@ -108163,7 +109827,7 @@
     },
     "559687": {
       "channel": "Recz",
-      "checked_ts": 1797657136.2942984,
+      "checked_ts": 1797980917.349377,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559687",
@@ -108172,7 +109836,7 @@
       "published": "2026-06-12",
       "title": "2026-06-12 - XXI sesja Rady Miejskiej w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559709": {
       "channel": "Osina",
@@ -108475,7 +110139,7 @@
     },
     "559785": {
       "channel": "Przelewice",
-      "checked_ts": 1797656990.734719,
+      "checked_ts": 1797980769.0776286,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559785",
@@ -108484,7 +110148,7 @@
       "published": "2026-01-01",
       "title": "XXVI Nadzwyczajna Sesja Rady Gminy Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559797": {
       "channel": "Dynów",
@@ -108618,7 +110282,7 @@
     },
     "559842": {
       "channel": "Puck Miasto",
-      "checked_ts": 1797657055.6278136,
+      "checked_ts": 1797980834.6936383,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "559842",
@@ -108627,7 +110291,7 @@
       "published": "2026-01-01",
       "title": "XXIX zwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559853": {
       "channel": "Miastko",
@@ -108670,7 +110334,7 @@
     },
     "559897": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656865.5889208,
+      "checked_ts": 1797980626.9452786,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559897",
@@ -108679,7 +110343,7 @@
       "published": "2026-06-22",
       "title": "2026-06-22 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559912": {
       "channel": "Powiat Malborski",
@@ -108787,7 +110451,7 @@
     },
     "559958": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656864.3898878,
+      "checked_ts": 1797980625.7528596,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "559958",
@@ -108796,7 +110460,7 @@
       "published": "2026-06-24",
       "title": "2026-06-24 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "559964": {
       "channel": "Bielice",
@@ -109047,7 +110711,7 @@
     },
     "560030": {
       "channel": "Puck Miasto",
-      "checked_ts": 1797657054.432387,
+      "checked_ts": 1797980833.4730775,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560030",
@@ -109056,7 +110720,7 @@
       "published": "2026-01-01",
       "title": "XXX zwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560034": {
       "channel": "Dolice",
@@ -109099,7 +110763,7 @@
     },
     "560040": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1797656893.268436,
+      "checked_ts": 1797980657.2876346,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "560040",
@@ -109108,7 +110772,7 @@
       "published": "2026-06-25",
       "title": "XVI sesja Rady Powiatu w Żninie - 25.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560046": {
       "channel": "Siemyśl",
@@ -109164,7 +110828,7 @@
     },
     "560063": {
       "channel": "Puck Gmina",
-      "checked_ts": 1797657024.4273577,
+      "checked_ts": 1797980803.1596,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "560063",
@@ -109173,11 +110837,11 @@
       "published": "2026-06-25",
       "title": "XXXIX Sesja IX kadencji Rady Gminy Puck 25.06.2026",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560066": {
       "channel": "Przelewice",
-      "checked_ts": 1797656989.540298,
+      "checked_ts": 1797980767.8748472,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560066",
@@ -109186,7 +110850,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Gminy Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560072": {
       "channel": "Kamień Krajeński",
@@ -109463,7 +111127,7 @@
     },
     "560146": {
       "channel": "Przasnysz",
-      "checked_ts": 1797656919.9288824,
+      "checked_ts": 1797980697.4596696,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "560146",
@@ -109472,7 +111136,7 @@
       "published": "2026-06-29",
       "title": "XXVIII Sesja Rady Miejskiej w Przasnyszu 29.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560152": {
       "channel": "Powiat Nowosolski",
@@ -109801,7 +111465,7 @@
     },
     "560299": {
       "channel": "Puck Gmina",
-      "checked_ts": 1797657023.2477858,
+      "checked_ts": 1797980801.9327912,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "560299",
@@ -109810,7 +111474,7 @@
       "published": "2026-07-09",
       "title": "XL Sesja IX kadencji Rady Gminy Puck 09.07.2026",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560302": {
       "channel": "Krokowa",
@@ -110217,7 +111881,7 @@
     },
     "560530": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1797656892.067392,
+      "checked_ts": 1797980656.0956542,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "560530",
@@ -110226,7 +111890,7 @@
       "published": "2026-07-21",
       "title": "XVII sesja Rady Powiatu w Żninie - 21.07.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560533": {
       "channel": "Gniew",
@@ -110334,7 +111998,7 @@
     },
     "560558": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656863.1949282,
+      "checked_ts": 1797980624.5588098,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "560558",
@@ -110343,7 +112007,7 @@
       "published": "2026-07-23",
       "title": "2026-07-23 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560560": {
       "channel": "Dygowo",
@@ -110594,7 +112258,7 @@
     },
     "560669": {
       "channel": "Przasnysz",
-      "checked_ts": 1797656918.743799,
+      "checked_ts": 1797980696.260185,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "560669",
@@ -110603,7 +112267,7 @@
       "published": "2026-07-28",
       "title": "XXIX Sesja Rady Miejskiej w Przasnyszu 28.07.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560674": {
       "channel": "Drawno",
@@ -110815,7 +112479,7 @@
     },
     "560769": {
       "channel": "Przasnysz Gmina",
-      "checked_ts": 1797656954.7313337,
+      "checked_ts": 1797980732.5969486,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560769",
@@ -110824,11 +112488,11 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Przasnysz w dniu 17-07-2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560770": {
       "channel": "Przasnysz Gmina",
-      "checked_ts": 1797656953.5389857,
+      "checked_ts": 1797980731.3950028,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "560770",
@@ -110837,7 +112501,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy Przasnysz w dniu 04-08-2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "560771": {
       "channel": "Manowo",
@@ -111374,7 +113038,7 @@
     },
     "561030": {
       "channel": "Rąbino",
-      "checked_ts": 1797657096.7107387,
+      "checked_ts": 1797980876.1364343,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561030",
@@ -111383,7 +113047,7 @@
       "published": "2026-06-30",
       "title": "Sesja Gminy Rąbino 30.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561038": {
       "channel": "Powiat Malborski",
@@ -111452,7 +113116,7 @@
     },
     "561047": {
       "channel": "Puck Gmina",
-      "checked_ts": 1797657022.0282192,
+      "checked_ts": 1797980800.7595856,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561047",
@@ -111461,7 +113125,7 @@
       "published": "2026-08-20",
       "title": "XLI Sesja IX kadencji Rady Gminy Puck 20.08.2026",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561049": {
       "channel": "Barcin",
@@ -111491,7 +113155,7 @@
     },
     "561054": {
       "channel": "Recz",
-      "checked_ts": 1797657135.0920975,
+      "checked_ts": 1797980916.1179419,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561054",
@@ -111500,7 +113164,7 @@
       "published": "2026-08-24",
       "title": "2026-08-24 - XXII sesja Rady Miejskiej w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561057": {
       "channel": "Sobótka",
@@ -111582,7 +113246,7 @@
     },
     "561106": {
       "channel": "Przasnysz Gmina",
-      "checked_ts": 1797656952.3570037,
+      "checked_ts": 1797980730.2108853,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561106",
@@ -111591,7 +113255,7 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Gminy Przasnysz w dniu 26-08-2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561109": {
       "channel": "Mielno",
@@ -111712,7 +113376,7 @@
     },
     "561134": {
       "channel": "Puck Miasto",
-      "checked_ts": 1797657053.228861,
+      "checked_ts": 1797980832.2895024,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561134",
@@ -111721,7 +113385,7 @@
       "published": "2026-01-01",
       "title": "XXXI zwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561139": {
       "channel": "Strzelce",
@@ -111881,7 +113545,7 @@
     },
     "561174": {
       "channel": "Puck Gmina",
-      "checked_ts": 1797657020.8275142,
+      "checked_ts": 1797980799.5535061,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561174",
@@ -111890,7 +113554,7 @@
       "published": "2026-08-28",
       "title": "XLII Sesja IX kadencji Rady Gminy Puck 28.08.2026",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561177": {
       "channel": "Ręczno",
@@ -111920,7 +113584,7 @@
     },
     "561191": {
       "channel": "Przelewice",
-      "checked_ts": 1797656988.3438432,
+      "checked_ts": 1797980766.6853967,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561191",
@@ -111929,7 +113593,7 @@
       "published": "2026-01-01",
       "title": "XXIX Nadzwyczajna Sesja Rady Gminy Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561194": {
       "channel": "Siekierczyn",
@@ -112024,7 +113688,7 @@
     },
     "561223": {
       "channel": "Przelewice",
-      "checked_ts": 1797656987.1341887,
+      "checked_ts": 1797980765.4833276,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561223",
@@ -112033,7 +113697,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Gminy Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561228": {
       "channel": "Miastko",
@@ -112063,7 +113727,7 @@
     },
     "561235": {
       "channel": "Recz",
-      "checked_ts": 1797657133.8987572,
+      "checked_ts": 1797980914.9105086,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561235",
@@ -112072,7 +113736,7 @@
       "published": "2026-09-02",
       "title": "2026-09-02 - XXIII sesja Rady Miejskiej w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561236": {
       "channel": "Marianowo",
@@ -112141,7 +113805,7 @@
     },
     "561269": {
       "channel": "Rąbino",
-      "checked_ts": 1797657095.4918423,
+      "checked_ts": 1797980874.953421,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561269",
@@ -112150,7 +113814,7 @@
       "published": "2026-08-25",
       "title": "Sesja Gminy Rąbino 25.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561270": {
       "channel": "Barwice",
@@ -112258,7 +113922,7 @@
     },
     "561369": {
       "channel": "Przasnysz",
-      "checked_ts": 1797656917.528137,
+      "checked_ts": 1797980695.0497108,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561369",
@@ -112267,7 +113931,7 @@
       "published": "2026-08-31",
       "title": "XXX Sesja Rady Miejskiej w Przasnyszu 31.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561370": {
       "channel": "Maszewo",
@@ -112427,7 +114091,7 @@
     },
     "561421": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656861.9968143,
+      "checked_ts": 1797980623.3625124,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561421",
@@ -112436,7 +114100,7 @@
       "published": "2026-09-15",
       "title": "2026-09-15 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561428": {
       "channel": "Ilowo Osada",
@@ -112804,7 +114468,7 @@
     },
     "561606": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1797656890.8699791,
+      "checked_ts": 1797980654.891488,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561606",
@@ -112813,7 +114477,7 @@
       "published": "2026-09-24",
       "title": "XVIII sesja Rady Powiatu w Żninie - 24.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561607": {
       "channel": "Złocieniec",
@@ -112869,7 +114533,7 @@
     },
     "561630": {
       "channel": "Przelewice",
-      "checked_ts": 1797656985.939422,
+      "checked_ts": 1797980764.3405685,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561630",
@@ -112878,7 +114542,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Gminy Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561631": {
       "channel": "Sobótka",
@@ -112921,7 +114585,7 @@
     },
     "561636": {
       "channel": "Przasnysz Gmina",
-      "checked_ts": 1797656951.130572,
+      "checked_ts": 1797980728.987399,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561636",
@@ -112930,11 +114594,11 @@
       "published": "2026-01-01",
       "title": "XXXIV Sesja Rady Gminy Przasnysz w dniu 25-09-2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561638": {
       "channel": "Puck Gmina",
-      "checked_ts": 1797657019.6280317,
+      "checked_ts": 1797980798.3626888,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561638",
@@ -112943,7 +114607,7 @@
       "published": "2026-09-24",
       "title": "XLIII Sesja IX kadencji Rady Gminy Puck 24.09.2026",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561642": {
       "channel": "Lębork",
@@ -112973,7 +114637,7 @@
     },
     "561647": {
       "channel": "Przasnysz",
-      "checked_ts": 1797656916.332146,
+      "checked_ts": 1797980693.863352,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561647",
@@ -112982,7 +114646,7 @@
       "published": "2026-09-21",
       "title": "XXXI Sesja Rady Miejskiej w Przasnyszu 21.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561651": {
       "channel": "Zwierzyn",
@@ -113519,7 +115183,7 @@
     },
     "561738": {
       "channel": "Recz",
-      "checked_ts": 1797657132.6927686,
+      "checked_ts": 1797980913.7373264,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "561738",
@@ -113528,7 +115192,7 @@
       "published": "2026-09-30",
       "title": "2026-09-30 - XXIV sesja Rady Miejskiej w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561739": {
       "channel": "Lewin Kłodzki",
@@ -113662,7 +115326,7 @@
     },
     "561760": {
       "channel": "Puck Miasto",
-      "checked_ts": 1797657052.0354068,
+      "checked_ts": 1797980831.0599277,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561760",
@@ -113671,7 +115335,7 @@
       "published": "2026-01-01",
       "title": "XXXII zwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "561762": {
       "channel": "Cisna",
@@ -114052,7 +115716,7 @@
     },
     "562015": {
       "channel": "Przasnysz Gmina",
-      "checked_ts": 1797656949.9364972,
+      "checked_ts": 1797980727.811073,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562015",
@@ -114061,7 +115725,7 @@
       "published": "2026-01-01",
       "title": "XXXV Sesja Rady Gminy Przasnysz w dniu 19-10-2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562018": {
       "channel": "Kutno Gmina",
@@ -114078,7 +115742,7 @@
     },
     "562028": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656860.7885473,
+      "checked_ts": 1797980622.1415174,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562028",
@@ -114087,7 +115751,7 @@
       "published": "2026-10-19",
       "title": "2026-10-19 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562040": {
       "channel": "Kocierzew Południowy",
@@ -114247,7 +115911,7 @@
     },
     "562086": {
       "channel": "Rąbino",
-      "checked_ts": 1797657094.2904136,
+      "checked_ts": 1797980873.7445734,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562086",
@@ -114256,7 +115920,7 @@
       "published": "2026-09-22",
       "title": "Sesja Gminy Rąbino 22.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562088": {
       "channel": "Mielno",
@@ -114273,7 +115937,7 @@
     },
     "562089": {
       "channel": "Puck Gmina",
-      "checked_ts": 1797657018.4268153,
+      "checked_ts": 1797980797.1517243,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562089",
@@ -114282,7 +115946,7 @@
       "published": "2026-10-22",
       "title": "XLIV Sesja IX kadencji Rady Gminy Puck 22.10.2026",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562094": {
       "channel": "Deszczno",
@@ -114507,7 +116171,7 @@
     },
     "562115": {
       "channel": "Recz",
-      "checked_ts": 1797657131.4906278,
+      "checked_ts": 1797980912.5246646,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562115",
@@ -114516,7 +116180,7 @@
       "published": "2026-10-28",
       "title": "2026-10-28 - XXV sesja Rady Miejskiej w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562116": {
       "channel": "Miasto Leżajsk",
@@ -114533,7 +116197,7 @@
     },
     "562117": {
       "channel": "Przasnysz",
-      "checked_ts": 1797656915.1274638,
+      "checked_ts": 1797980692.6598418,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562117",
@@ -114542,7 +116206,7 @@
       "published": "2026-10-26",
       "title": "XXXII Sesja Rady Miejskiej w Przasnyszu 26.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562118": {
       "channel": "Kamień Krajeński",
@@ -114702,7 +116366,7 @@
     },
     "562131": {
       "channel": "Puck Miasto",
-      "checked_ts": 1797657050.8285403,
+      "checked_ts": 1797980829.877205,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562131",
@@ -114711,7 +116375,7 @@
       "published": "2026-01-01",
       "title": "XXXIII zwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562132": {
       "channel": "Krokowa",
@@ -114819,7 +116483,7 @@
     },
     "562140": {
       "channel": "Przasnysz Gmina",
-      "checked_ts": 1797656948.7292867,
+      "checked_ts": 1797980726.583812,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562140",
@@ -114828,7 +116492,7 @@
       "published": "2026-01-01",
       "title": "XXXVI Sesja Rady Gminy Przasnysz w dniu 30-10-2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562141": {
       "channel": "Miastko",
@@ -115157,7 +116821,7 @@
     },
     "562173": {
       "channel": "Przelewice",
-      "checked_ts": 1797656984.7472374,
+      "checked_ts": 1797980763.0970154,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562173",
@@ -115166,7 +116830,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Gminy Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562174": {
       "channel": "Nowe Miasto Lubawskie",
@@ -115651,7 +117315,7 @@
     },
     "562235": {
       "channel": "Powiat Żniński",
-      "checked_ts": 1797656889.6681454,
+      "checked_ts": 1797980653.7015722,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562235",
@@ -115660,7 +117324,7 @@
       "published": "2026-11-05",
       "title": "XIX sesja Rady Powiatu w Żninie - 5.11.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562241": {
       "channel": "Rogowo pow. Źniński",
@@ -115690,7 +117354,7 @@
     },
     "562245": {
       "channel": "Rąbino",
-      "checked_ts": 1797657093.0930076,
+      "checked_ts": 1797980872.5412393,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562245",
@@ -115699,7 +117363,7 @@
       "published": "2026-10-27",
       "title": "Sesja Rady Gminy Rąbino 27.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562247": {
       "channel": "Czerwin",
@@ -116704,7 +118368,7 @@
     },
     "562352": {
       "channel": "Przasnysz Gmina",
-      "checked_ts": 1797656947.532696,
+      "checked_ts": 1797980725.3917148,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562352",
@@ -116713,7 +118377,7 @@
       "published": "2026-01-01",
       "title": "XXXVII Sesja Rady Gminy Przasnysz w dniu 23-11-2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562353": {
       "channel": "Gniewoszów",
@@ -116990,7 +118654,7 @@
     },
     "562389": {
       "channel": "Recz",
-      "checked_ts": 1797657130.2932081,
+      "checked_ts": 1797980911.3284824,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562389",
@@ -116999,7 +118663,7 @@
       "published": "2026-11-25",
       "title": "2026-11-25 - XXVI sesja Rady Miejskiej w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562391": {
       "channel": "Międzybórz",
@@ -117146,7 +118810,7 @@
     },
     "562406": {
       "channel": "Puck Miasto",
-      "checked_ts": 1797657049.651072,
+      "checked_ts": 1797980828.6654458,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562406",
@@ -117155,7 +118819,7 @@
       "published": "2026-01-01",
       "title": "XXXIV zwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562408": {
       "channel": "Barcin",
@@ -117497,7 +119161,7 @@
     },
     "562439": {
       "channel": "Przelewice",
-      "checked_ts": 1797656983.5325358,
+      "checked_ts": 1797980761.8951085,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562439",
@@ -117506,7 +119170,7 @@
       "published": "2026-01-01",
       "title": "XXXII Nadzwyczajna Sesja Rady Gminy Przelewice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562441": {
       "channel": "Łabiszyn",
@@ -117523,7 +119187,7 @@
     },
     "562442": {
       "channel": "Puck Gmina",
-      "checked_ts": 1797657017.2289925,
+      "checked_ts": 1797980795.9497166,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562442",
@@ -117532,7 +119196,7 @@
       "published": "2026-11-26",
       "title": "XLV Sesja IX kadencji Rady Gminy Puck 26.11.2026",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562443": {
       "channel": "Miasto Leżajsk",
@@ -117549,7 +119213,7 @@
     },
     "562448": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656859.6022062,
+      "checked_ts": 1797980620.9349759,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562448",
@@ -117558,7 +119222,7 @@
       "published": "2026-11-30",
       "title": "2026-11-30 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562449": {
       "channel": "Lewin Kłodzki",
@@ -117614,7 +119278,7 @@
     },
     "562453": {
       "channel": "Przasnysz Gmina",
-      "checked_ts": 1797656946.331692,
+      "checked_ts": 1797980724.2073133,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562453",
@@ -117623,7 +119287,7 @@
       "published": "2026-01-01",
       "title": "XXXVIII Sesja Rady Gminy Przasnysz w dniu 30-11-2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562454": {
       "channel": "Czarne",
@@ -117939,7 +119603,7 @@
     },
     "562506": {
       "channel": "Rąbino",
-      "checked_ts": 1797657091.891814,
+      "checked_ts": 1797980871.3380945,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562506",
@@ -117948,7 +119612,7 @@
       "published": "2026-11-24",
       "title": "Sesja Rady Gminy Rąbino 24.11.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562507": {
       "channel": "Manowo",
@@ -117978,7 +119642,7 @@
     },
     "562510": {
       "channel": "Przasnysz",
-      "checked_ts": 1797656913.9297783,
+      "checked_ts": 1797980691.4747715,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562510",
@@ -117987,7 +119651,7 @@
       "published": "2026-11-30",
       "title": "XXXIII Sesja Rady Miejskiej w Przasnyszu 30.11.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562511": {
       "channel": "Dąbrowice",
@@ -118069,7 +119733,7 @@
     },
     "562535": {
       "channel": "Puck Gmina",
-      "checked_ts": 1797657016.0408964,
+      "checked_ts": 1797980794.7224753,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562535",
@@ -118078,7 +119742,7 @@
       "published": "2026-12-10",
       "title": "XLVI Sesja IX kadencji Rady Gminy Puck 10.12.2026",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562539": {
       "channel": "Wielkopolskie",
@@ -118186,7 +119850,7 @@
     },
     "562561": {
       "channel": "Powiat Szczecinecki",
-      "checked_ts": 1797656858.4107633,
+      "checked_ts": 1797980619.758012,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562561",
@@ -118195,11 +119859,11 @@
       "published": "2026-12-15",
       "title": "2026-12-15 - sesja Rady Powiatu w Szczecinku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562567": {
       "channel": "Recz",
-      "checked_ts": 1797657129.0962157,
+      "checked_ts": 1797980910.1343284,
       "date_source": "data w tytule",
       "group": "12 Kanały tematyczne i inne",
       "id": "562567",
@@ -118208,7 +119872,7 @@
       "published": "2026-12-17",
       "title": "2026-12-17 - XXVII sesja Rady Miejskiej w Reczu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562568": {
       "channel": "Międzychód",
@@ -118485,7 +120149,7 @@
     },
     "562596": {
       "channel": "Puck Miasto",
-      "checked_ts": 1797657048.4262922,
+      "checked_ts": 1797980827.4645429,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562596",
@@ -118494,7 +120158,7 @@
       "published": "2026-01-01",
       "title": "XXXV zwyczajna Sesja Rady Miasta Puck IX Kadencji w latach 2024 - 2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     "562597": {
       "channel": "Powiat Nowosolski",
@@ -118652,6 +120316,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "562620": {
+      "channel": "Powiat Żniński",
+      "checked_ts": 1797980652.4965482,
+      "date_source": "data w tytule",
+      "group": "12 Kanały tematyczne i inne",
+      "id": "562620",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1257017985.mp4",
+      "page": "https://powiatzninski.tv-polska.eu/film/562620-xx-sesja-rady-powiatu-w-zninie-w-dniu-21-12-2026-r-",
+      "published": "2026-12-21",
+      "title": "XX sesja Rady Powiatu w Żninie w dniu 21.12.2026 r.",
+      "tourism": false,
+      "updated": "2026-12-22"
+    },
     "562623": {
       "channel": "Powiat Malborski",
       "checked_ts": 1797948075.342411,
@@ -118718,7 +120395,7 @@
       "updated": "2026-12-22"
     }
   },
-  "last_run": "2026-12-22T14:03:16.307517+00:00",
+  "last_run": "2026-12-22T23:09:06.569728+00:00",
   "page_cursors": {
     "alfatv": 4,
     "banie": 10,
@@ -118762,8 +120439,8 @@
     "gminamielno": 12,
     "gminaosiek": 2,
     "gminapiatek": 4,
-    "gminaprzasnysz": 10,
-    "gminapuck": 10,
+    "gminaprzasnysz": 12,
+    "gminapuck": 12,
     "gminaslupsk": 2,
     "gminastargard": 4,
     "gminaszczecinek": 10,
@@ -118813,7 +120490,7 @@
     "maszewo": 12,
     "miastko": 11,
     "miastolezajsk": 12,
-    "miastopuck": 10,
+    "miastopuck": 12,
     "miastoszczytno": 12,
     "miastoturek": 11,
     "miedzyborz": 12,
@@ -118849,15 +120526,15 @@
     "powiatmysliborski": 12,
     "powiatnowosolski": 11,
     "powiatslawienski": 2,
-    "powiatstargardzki": 6,
-    "powiatszczecinecki": 10,
-    "powiatzninski": 2,
+    "powiatstargardzki": 2,
+    "powiatszczecinecki": 12,
+    "powiatzninski": 4,
     "poznan": 2,
-    "przasnysz": 8,
-    "przelewice": 10,
+    "przasnysz": 10,
+    "przelewice": 12,
     "pyrzyce": 2,
-    "rabino": 8,
-    "recz": 10,
+    "rabino": 10,
+    "recz": 12,
     "reczno": 10,
     "resko": 2,
     "rewal": 6,
