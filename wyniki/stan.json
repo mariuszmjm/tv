@@ -1,6 +1,19 @@
 {
-  "cursor": 156,
+  "cursor": 176,
   "items": {
+    "100505": {
+      "channel": "Suchań",
+      "checked_ts": 1798033632.7411177,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "100505",
+      "media": "",
+      "page": "https://suchan.tv-polska.eu/film/100505-wapnica---zdjecia-z-drona",
+      "published": "2014-01-01",
+      "title": "Wapnica - zdjęcia z drona",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "119232": {
       "channel": "Złocieniec",
       "checked_ts": 1797343061.5453916,
@@ -27,9 +40,35 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "130105": {
+      "channel": "Suchań",
+      "checked_ts": 1798033631.550709,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "130105",
+      "media": "",
+      "page": "https://suchan.tv-polska.eu/film/130105-zespol-szkol-publicznych-w-suchaniu--zdjecia-z-drona",
+      "published": "2014-01-01",
+      "title": "Zespół Szkół Publicznych w Suchaniu -zdjęcia z drona",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "130725": {
+      "channel": "Suchań",
+      "checked_ts": 1798033630.3511014,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "130725",
+      "media": "",
+      "page": "https://suchan.tv-polska.eu/film/130725-stadion-miejski-w-suchaniu---zdjecia-z-drona",
+      "published": "2014-01-01",
+      "title": "Stadion Miejski w Suchaniu - zdjęcia z drona",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "130726": {
       "channel": "Suchań",
-      "checked_ts": 1797699811.9913232,
+      "checked_ts": 1798033617.1611128,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "130726",
@@ -38,7 +77,7 @@
       "published": "2014-01-01",
       "title": "Dożynki Gminne - Suchań 2014 - zdjęcia z drona",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13253": {
       "channel": "ZWIK Szczecin",
@@ -120,7 +159,7 @@
     },
     "13261": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699918.3883102,
+      "checked_ts": 1798033713.158549,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13261",
@@ -129,7 +168,7 @@
       "published": "2009-01-01",
       "title": "Kanał Piastowski",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13262": {
       "channel": "Dolice",
@@ -185,7 +224,7 @@
     },
     "13269": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699933.9993367,
+      "checked_ts": 1798033728.7482579,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13269",
@@ -194,7 +233,7 @@
       "published": "2008-01-01",
       "title": "Niezwykłe światlo",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13270": {
       "channel": "Przelewice",
@@ -315,7 +354,7 @@
     },
     "13284": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699986.9167113,
+      "checked_ts": 1798033777.978333,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13284",
@@ -324,7 +363,7 @@
       "published": "2008-01-01",
       "title": "Zbawienne zgniłe bagna",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13290": {
       "channel": "Powiat Drawski",
@@ -341,7 +380,7 @@
     },
     "13292": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699932.7901032,
+      "checked_ts": 1798033727.5732045,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13292",
@@ -350,7 +389,7 @@
       "published": "2005-01-01",
       "title": "Port Szczecin - Świnoujście",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13293": {
       "channel": "ZWIK Szczecin",
@@ -510,7 +549,7 @@
     },
     "13317": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699920.7891834,
+      "checked_ts": 1798033715.5519583,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13317",
@@ -519,7 +558,7 @@
       "published": "2009-01-01",
       "title": "Warszów",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13322": {
       "channel": "Police",
@@ -549,7 +588,7 @@
     },
     "13324": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699931.588715,
+      "checked_ts": 1798033726.3645477,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13324",
@@ -558,7 +597,7 @@
       "published": "2004-01-01",
       "title": "Morska Stocznia Remontowa Świnoujście - 2004r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13326": {
       "channel": "Goleniów",
@@ -575,7 +614,7 @@
     },
     "13328": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699924.3885055,
+      "checked_ts": 1798033719.1718783,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13328",
@@ -584,7 +623,7 @@
       "published": "2005-01-01",
       "title": "Świnoujście kurort na wyspach",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13330": {
       "channel": "Powiat Kamieński",
@@ -627,7 +666,7 @@
     },
     "13333": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699929.2092226,
+      "checked_ts": 1798033723.969294,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13333",
@@ -636,7 +675,7 @@
       "published": "2008-01-01",
       "title": "Latarnia morska w Świnoujściu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13334": {
       "channel": "Powiat Kamieński",
@@ -666,7 +705,7 @@
     },
     "13336": {
       "channel": "Trzebiatów",
-      "checked_ts": 1797700029.3582492,
+      "checked_ts": 1798033819.9603405,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13336",
@@ -675,7 +714,7 @@
       "published": "2002-01-01",
       "title": "725 lat Trzebiatowa",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13337": {
       "channel": "Recz",
@@ -887,7 +926,7 @@
     },
     "13361": {
       "channel": "Trzcianka",
-      "checked_ts": 1797699978.5116353,
+      "checked_ts": 1798033769.5645442,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13361",
@@ -896,7 +935,7 @@
       "published": "1999-01-01",
       "title": "Trzcianka i okolice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13362": {
       "channel": "Włocławek",
@@ -1030,7 +1069,7 @@
     },
     "13374": {
       "channel": "Stargard",
-      "checked_ts": 1797699702.6085982,
+      "checked_ts": 1798033535.2915063,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13374",
@@ -1039,7 +1078,7 @@
       "published": "1996-01-01",
       "title": "Stargard Szczeciński - 1996r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13375": {
       "channel": "Ciechocinek",
@@ -1186,7 +1225,7 @@
     },
     "13389": {
       "channel": "Stargard",
-      "checked_ts": 1797699693.053149,
+      "checked_ts": 1798033525.769808,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13389",
@@ -1195,7 +1234,7 @@
       "published": "2007-01-01",
       "title": "Starówka Stargardzka",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13390": {
       "channel": "Gryfino",
@@ -1264,7 +1303,7 @@
     },
     "13396": {
       "channel": "Stargard",
-      "checked_ts": 1797699701.4077773,
+      "checked_ts": 1798033534.0825346,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13396",
@@ -1273,7 +1312,7 @@
       "published": "1992-01-01",
       "title": "Stargard i okolice - 1992r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13397": {
       "channel": "Piła",
@@ -1303,7 +1342,7 @@
     },
     "13399": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699927.9877863,
+      "checked_ts": 1798033722.7621205,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13399",
@@ -1312,11 +1351,11 @@
       "published": "1992-01-01",
       "title": "Świnoujście - 1992r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13400": {
       "channel": "Trzebiatów",
-      "checked_ts": 1797700028.1567824,
+      "checked_ts": 1798033818.7931652,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13400",
@@ -1325,7 +1364,7 @@
       "published": "1992-01-01",
       "title": "Trzebiatów - 1992r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13401": {
       "channel": "Koszalin",
@@ -1342,7 +1381,7 @@
     },
     "13402": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699988.1309018,
+      "checked_ts": 1798033779.1830018,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13402",
@@ -1351,7 +1390,7 @@
       "published": "2007-01-01",
       "title": "Trzcińsko-Zdrój",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13403": {
       "channel": "Police",
@@ -1368,7 +1407,7 @@
     },
     "13406": {
       "channel": "Stargard",
-      "checked_ts": 1797699700.2169187,
+      "checked_ts": 1798033532.8808653,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13406",
@@ -1377,7 +1416,7 @@
       "published": "1991-01-01",
       "title": "Stargard Szczeciński  - 1991r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13408": {
       "channel": "Kalisz Pomorski",
@@ -1524,7 +1563,7 @@
     },
     "13442": {
       "channel": "Stargard",
-      "checked_ts": 1797699694.2082076,
+      "checked_ts": 1798033526.8714764,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13442",
@@ -1533,7 +1572,7 @@
       "published": "2002-01-01",
       "title": "Stargard Szczeciński - Miasto na dziś i jutro 2002r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13443": {
       "channel": "Police",
@@ -1550,7 +1589,7 @@
     },
     "13444": {
       "channel": "Trzcianka",
-      "checked_ts": 1797699979.7116787,
+      "checked_ts": 1798033770.7577822,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13444",
@@ -1559,7 +1598,7 @@
       "published": "1992-01-01",
       "title": "Trzcianka - 1992r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13445": {
       "channel": "Włocławek",
@@ -1641,7 +1680,7 @@
     },
     "13459": {
       "channel": "Stargard",
-      "checked_ts": 1797699699.0076418,
+      "checked_ts": 1798033531.6870172,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13459",
@@ -1650,7 +1689,7 @@
       "published": "1991-01-01",
       "title": "OSM Stargard Szczeciński - 1991r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13461": {
       "channel": "Wronki",
@@ -1732,7 +1771,7 @@
     },
     "13469": {
       "channel": "Stargard",
-      "checked_ts": 1797699697.8078382,
+      "checked_ts": 1798033530.4852607,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13469",
@@ -1741,7 +1780,7 @@
       "published": "1998-01-01",
       "title": "Stargard Szczeciński - Inwestycje - 1998r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13471": {
       "channel": "ZWIK Szczecin",
@@ -1758,7 +1797,7 @@
     },
     "13473": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699926.8316848,
+      "checked_ts": 1798033721.6443584,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13473",
@@ -1767,7 +1806,7 @@
       "published": "2000-01-01",
       "title": "A. Kwaśniewski w Szczecinie i Świnoujściu - 2000r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13474": {
       "channel": "Gmina Słupsk",
@@ -1862,7 +1901,7 @@
     },
     "13490": {
       "channel": "Stargard",
-      "checked_ts": 1797699696.6079438,
+      "checked_ts": 1798033529.267306,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13490",
@@ -1871,7 +1910,7 @@
       "published": "1992-01-01",
       "title": "Pollena Stargard Szczeciński",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13491": {
       "channel": "Nowogard",
@@ -1901,7 +1940,7 @@
     },
     "13498": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699925.5887241,
+      "checked_ts": 1798033720.3556674,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13498",
@@ -1910,7 +1949,7 @@
       "published": "1993-01-01",
       "title": "Port Szczecin - Świnoujście 1993",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13499": {
       "channel": "ZWIK Szczecin",
@@ -2408,7 +2447,7 @@
     },
     "13569": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699919.5885036,
+      "checked_ts": 1798033714.3584502,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13569",
@@ -2417,7 +2456,7 @@
       "published": "2011-01-01",
       "title": "Promy Świnoujścia",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13571": {
       "channel": "Powiat Kamieński",
@@ -2460,7 +2499,7 @@
     },
     "13576": {
       "channel": "Trzebiatów",
-      "checked_ts": 1797700026.9796503,
+      "checked_ts": 1798033817.5649314,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13576",
@@ -2469,7 +2508,7 @@
       "published": "2011-01-01",
       "title": "Szlak Słonia",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13585": {
       "channel": "Powiat Kamieński",
@@ -2551,7 +2590,7 @@
     },
     "13594": {
       "channel": "Stepnica",
-      "checked_ts": 1797699711.1082184,
+      "checked_ts": 1798033542.5541146,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13594",
@@ -2560,7 +2599,7 @@
       "published": "2011-01-01",
       "title": "Trzy porty Stepnicy",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13597": {
       "channel": "Na Rzecz Wybrzeża",
@@ -2577,7 +2616,7 @@
     },
     "13600": {
       "channel": "Trzebiatów",
-      "checked_ts": 1797700024.55952,
+      "checked_ts": 1798033815.1693363,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13600",
@@ -2586,7 +2625,7 @@
       "published": "2012-01-01",
       "title": "Cztery kościoły",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13601": {
       "channel": "Pyrzyce",
@@ -2602,17 +2641,17 @@
       "updated": "2026-12-22"
     },
     "13604": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1797715133.4658377,
+      "channel": "Suchań",
+      "checked_ts": 1798033633.9587233,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13604",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/13604-suchan",
+      "page": "https://suchan.tv-polska.eu/film/13604-suchan",
       "published": "2012-01-01",
       "title": "Suchań",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13606": {
       "channel": "Na Rzecz Wybrzeża",
@@ -2863,7 +2902,7 @@
     },
     "13630": {
       "channel": "Suchań",
-      "checked_ts": 1797699810.7903636,
+      "checked_ts": 1798033615.9596727,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13630",
@@ -2872,7 +2911,7 @@
       "published": "2012-01-01",
       "title": "Zielony Suchań",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "13631": {
       "channel": "Cewice",
@@ -4007,7 +4046,7 @@
     },
     "19588": {
       "channel": "Szczecinek",
-      "checked_ts": 1797699877.2465017,
+      "checked_ts": 1798033672.365337,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "19588",
@@ -4016,11 +4055,11 @@
       "published": "2001-01-01",
       "title": "Witold Gładkowski - 2001r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "19589": {
       "channel": "Stargard",
-      "checked_ts": 1797699695.409769,
+      "checked_ts": 1798033528.0927172,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19589",
@@ -4029,11 +4068,11 @@
       "published": "2001-01-01",
       "title": "Stanisław Kopeć - 2001 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "19590": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699921.9899845,
+      "checked_ts": 1798033716.7516677,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "19590",
@@ -4042,7 +4081,7 @@
       "published": "2002-01-01",
       "title": "Lechosław Goździk",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "19591": {
       "channel": "Powiat Sławieński",
@@ -4358,7 +4397,7 @@
     },
     "19625": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699985.7141914,
+      "checked_ts": 1798033776.7717776,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19625",
@@ -4367,7 +4406,7 @@
       "published": "2013-01-01",
       "title": "Gmina Trzcińsko-Zdrój - zdjęcia z drona",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "19627": {
       "channel": "Zapiski Łazęgi",
@@ -4800,7 +4839,7 @@
     },
     "256860": {
       "channel": "Stepnica",
-      "checked_ts": 1797699713.507048,
+      "checked_ts": 1798033544.9533224,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "256860",
@@ -4809,7 +4848,7 @@
       "published": "2014-01-01",
       "title": "Stepnica - Ludzie z pasją - Część I",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "262028": {
       "channel": "Zapiski Łazęgi",
@@ -5060,7 +5099,7 @@
     },
     "299483": {
       "channel": "Wałcz",
-      "checked_ts": 1797700035.8908298,
+      "checked_ts": 1798033826.0535743,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "299483",
@@ -5069,7 +5108,7 @@
       "published": "2015-01-01",
       "title": "Oblicza Wałcza",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "300822": {
       "channel": "Zapiski Łazęgi",
@@ -5112,7 +5151,7 @@
     },
     "304954": {
       "channel": "Szczecin z drona",
-      "checked_ts": 1797699860.5710247,
+      "checked_ts": 1798033659.404117,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "304954",
@@ -5121,11 +5160,11 @@
       "published": "2015-01-01",
       "title": "Cmentarz Centralny w Szczecinie z drona",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "308326": {
       "channel": "Szczecin z drona",
-      "checked_ts": 1797699861.769373,
+      "checked_ts": 1798033660.5917025,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "308326",
@@ -5134,11 +5173,11 @@
       "published": "2015-01-01",
       "title": "Jesienne barwy Szczecina z drona",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "311692": {
       "channel": "Szczecin z drona",
-      "checked_ts": 1797699864.1247067,
+      "checked_ts": 1798033662.91174,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "311692",
@@ -5147,20 +5186,20 @@
       "published": "2015-01-01",
       "title": "Obiekty Sportowe Szczecina z drona",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "312151": {
-      "channel": "Polska z drona",
-      "checked_ts": 1797597976.215552,
+      "channel": "Szczecin",
+      "checked_ts": 1798033652.2209098,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "312151",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/312151-wszystkich-swietych-na-cmentarzu-centralnym-w-szczecinie-z-drona",
+      "page": "https://szczecin.tv-polska.eu/film/312151-wszystkich-swietych-na-cmentarzu-centralnym-w-szczecinie-z-drona",
       "published": "2017-01-01",
       "title": "Wszystkich Świętych na Cmentarzu Centralnym w Szczecinie z drona",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-23"
     },
     "31911": {
       "channel": "Kuźnia Raciborska",
@@ -5203,7 +5242,7 @@
     },
     "326099": {
       "channel": "Szczecin z drona",
-      "checked_ts": 1797699862.8167813,
+      "checked_ts": 1798033661.6438634,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "326099",
@@ -5212,7 +5251,7 @@
       "published": "2015-01-01",
       "title": "Świąteczny Szczecin z drona 2015",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "338159": {
       "channel": "Polska z drona",
@@ -5229,7 +5268,7 @@
     },
     "343227": {
       "channel": "Szczecin z drona",
-      "checked_ts": 1797699867.5702348,
+      "checked_ts": 1798033665.1485772,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "343227",
@@ -5238,7 +5277,7 @@
       "published": "2017-01-01",
       "title": "Dzielnice Szczecina z drona - Dąbie",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "354603": {
       "channel": "Dębno",
@@ -5294,7 +5333,7 @@
     },
     "369904": {
       "channel": "Wałcz",
-      "checked_ts": 1797700034.652239,
+      "checked_ts": 1798033824.764225,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "369904",
@@ -5303,7 +5342,7 @@
       "published": "2016-01-01",
       "title": "Wałcz z drona",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "374171": {
       "channel": "Cewice",
@@ -5411,7 +5450,7 @@
     },
     "400170": {
       "channel": "Szczecin z drona",
-      "checked_ts": 1797699866.3693357,
+      "checked_ts": 1798033663.9378386,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "400170",
@@ -5420,7 +5459,7 @@
       "published": "2017-01-01",
       "title": "Dzielnice Szczecina z drona - Kijewo",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "404029": {
       "channel": "Powiat Stargardzki",
@@ -5489,7 +5528,7 @@
     },
     "406300": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699984.5183222,
+      "checked_ts": 1798033775.5596623,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "406300",
@@ -5498,7 +5537,7 @@
       "published": "2016-01-01",
       "title": "GMINNE OBCHODY ODZYSKANIA NIEPODLEGŁOŚCI - 10 LISTOPADA 2016r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "406647": {
       "channel": "Powiat Stargardzki",
@@ -5528,7 +5567,7 @@
     },
     "411132": {
       "channel": "Szczecin z drona",
-      "checked_ts": 1797699873.5689175,
+      "checked_ts": 1798033668.7499056,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "411132",
@@ -5537,46 +5576,46 @@
       "published": "2017-01-01",
       "title": "Czysta Odra w Szczecinie",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "416547": {
-      "channel": "Szczecin z drona",
-      "checked_ts": 1797699871.168867,
+      "channel": "Szczecin",
+      "checked_ts": 1798033656.792182,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "416547",
       "media": "",
-      "page": "https://szczecinzdrona.tv-polska.eu/film/416547-zwiastun-filmu--szczecin-z-drona-",
+      "page": "https://szczecin.tv-polska.eu/film/416547-zwiastun-filmu--szczecin-z-drona-",
       "published": "2017-01-01",
       "title": "Zwiastun filmu \"Szczecin z drona\"",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "416675": {
-      "channel": "Szczecin z drona",
-      "checked_ts": 1797699869.9688883,
+      "channel": "Szczecin",
+      "checked_ts": 1798033655.5578892,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "416675",
       "media": "",
-      "page": "https://szczecinzdrona.tv-polska.eu/film/416675-szczecin-aus-der-drohnenperspektive---teaser-video",
+      "page": "https://szczecin.tv-polska.eu/film/416675-szczecin-aus-der-drohnenperspektive---teaser-video",
       "published": "2017-01-01",
       "title": "Szczecin aus der Drohnenperspektive - Teaser-Video",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "416676": {
-      "channel": "Szczecin z drona",
-      "checked_ts": 1797699865.1694636,
+      "channel": "Szczecin",
+      "checked_ts": 1798033653.1707013,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "416676",
       "media": "",
-      "page": "https://szczecinzdrona.tv-polska.eu/film/416676-szczecin-from-a-drone---teaser",
+      "page": "https://szczecin.tv-polska.eu/film/416676-szczecin-from-a-drone---teaser",
       "published": "2017-01-01",
       "title": "Szczecin from a drone - teaser",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "418555": {
       "channel": "Pomorskie z drona",
@@ -5709,17 +5748,17 @@
       "updated": "2026-12-18"
     },
     "420812": {
-      "channel": "Polska z drona",
-      "checked_ts": 1797597984.5201616,
+      "channel": "Warnice",
+      "checked_ts": 1798033834.4654486,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "12 Kanały tematyczne i inne",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "420812",
       "media": "",
-      "page": "https://polskazdrona.tv-polska.eu/film/420812-gmina-warnice-z-drona---zaborsko",
+      "page": "https://warnice.tv-polska.eu/film/420812-gmina-warnice-z-drona---zaborsko",
       "published": "2017-01-01",
       "title": "Gmina Warnice z drona - Zaborsko",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-23"
     },
     "421382": {
       "channel": "Polska z drona",
@@ -6529,7 +6568,7 @@
     },
     "440409": {
       "channel": "Szczecin",
-      "checked_ts": 1797699845.9615493,
+      "checked_ts": 1798033638.7446568,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "440409",
@@ -6538,7 +6577,7 @@
       "published": "2018-01-01",
       "title": "Gala XXVII Edycji Konkursu Dziennikarz Roku",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "440474": {
       "channel": "alfaTV",
@@ -6789,7 +6828,7 @@
     },
     "443950": {
       "channel": "Szczecin",
-      "checked_ts": 1797256893.95009,
+      "checked_ts": 1798033650.780666,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "443950",
@@ -6798,7 +6837,7 @@
       "published": "2018-01-01",
       "title": "PUM Mieszkańcom Szczecina",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-23"
     },
     "443953": {
       "channel": "alfaTV",
@@ -7060,6 +7099,32 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "449808": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033577.3622315,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "449808",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/449808-wspolne-posiedzenie-komisji-ds--spolecznych-i-gospodarki-i-budzetu-rady-miejskiej-w-stepnicy-z-dnia-7-08-2018-r-",
+      "published": "2018-08-07",
+      "title": "Wspólne posiedzenie Komisji ds. Społecznych i Gospodarki i Budżetu Rady Miejskiej w Stepnicy z dnia 7.08.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "449809": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033576.1590567,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "449809",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/449809-xxvii-sesja-rady-miejskiej-w-stepnicy-z-dnia-08-08-2018-r-",
+      "published": "2018-08-08",
+      "title": "XXVII Sesja Rady Miejskiej w Stepnicy z dnia 08.08.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "449886": {
       "channel": "Rewal",
       "checked_ts": 1798005476.3484175,
@@ -7070,6 +7135,32 @@
       "page": "https://rewal.tv-polska.eu/film/449886-komisja-rewizyjna-rady-gminy-rewal-18-09-2018-r-",
       "published": "2018-01-01",
       "title": "Komisja Rewizyjna Rady Gminy Rewal 18-09-2018 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "451549": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033574.9701283,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "451549",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/451549-wspolne-posiedzenie-komisji-ds--spolecznych-i-gospodarki-i-budzetu-rady-miejskiej-w-stepnicy-z-dnia-8-10-2018-r-",
+      "published": "2018-10-08",
+      "title": "Wspólne posiedzenie Komisji ds. Społecznych i Gospodarki i Budżetu Rady Miejskiej w Stepnicy z dnia 8.10.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "451562": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033573.7608757,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "451562",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/451562-xxviii-sesja-rady-miejskiej-w-stepnicy-z-dnia-10-10-2018-r-",
+      "published": "2018-10-10",
+      "title": "XXVIII Sesja Rady Miejskiej w Stepnicy z dnia 10.10.2018 r.",
       "tourism": false,
       "updated": "2026-12-23"
     },
@@ -7215,6 +7306,19 @@
       "title": "I Sesja Rady Miejskiej w Suchaniu - 20.11.2018",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "454185": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033572.5584927,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "454185",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/454185-i-sesja-rady-miejskiej-z-22-11-2018-r-",
+      "published": "2018-11-22",
+      "title": "I Sesja Rady Miejskiej z 22.11.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "454190": {
       "channel": "Kamień Pomorski",
@@ -7699,7 +7803,7 @@
     },
     "455881": {
       "channel": "Szczecin",
-      "checked_ts": 1797256892.7470057,
+      "checked_ts": 1798033649.5620866,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "455881",
@@ -7708,7 +7812,7 @@
       "published": "2018-01-01",
       "title": "70 lat Pomorskiego Uniwersytetu Medycznego",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-23"
     },
     "455882": {
       "channel": "alfaTV",
@@ -7764,7 +7868,7 @@
     },
     "455963": {
       "channel": "Studzienice",
-      "checked_ts": 1797699808.1307998,
+      "checked_ts": 1798033612.266274,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "455963",
@@ -7773,11 +7877,11 @@
       "published": "2018-01-01",
       "title": "I Sesja Rady Gminy Studzienice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "455996": {
       "channel": "Studzienice",
-      "checked_ts": 1797699806.9233732,
+      "checked_ts": 1798033611.0771477,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "455996",
@@ -7786,7 +7890,7 @@
       "published": "2018-01-01",
       "title": "II Sesja Rady Gminy Studzienice",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "456038": {
       "channel": "Banie",
@@ -8047,6 +8151,19 @@
       "title": "II Sesja Rady Miejskiej w Suchaniu - 19.12.2018",
       "tourism": false,
       "updated": "2026-12-19"
+    },
+    "456718": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033571.3753219,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "456718",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/456718-ii-sesja-rady-miejskiej-w-stepnicy-z-dnia-19-12-2018-r-",
+      "published": "2018-12-19",
+      "title": "II Sesja Rady Miejskiej w Stepnicy z dnia 19.12.2018 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "456770": {
       "channel": "Powiat Żniński",
@@ -8362,7 +8479,7 @@
     },
     "459082": {
       "channel": "Studzienice",
-      "checked_ts": 1797699805.7250564,
+      "checked_ts": 1798033609.8731074,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "459082",
@@ -8371,7 +8488,7 @@
       "published": "2019-01-01",
       "title": "III Sesja",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "459159": {
       "channel": "Gniewoszów",
@@ -8596,7 +8713,7 @@
     },
     "460763": {
       "channel": "Trzebiatów",
-      "checked_ts": 1797700025.816847,
+      "checked_ts": 1798033816.4529397,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "460763",
@@ -8605,7 +8722,7 @@
       "published": "1995-01-01",
       "title": "Ułan z Trzebiatowa",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "461005": {
       "channel": "Cewice",
@@ -8711,6 +8828,32 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "461657": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033523.2306852,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "461657",
+      "media": "",
+      "page": "https://stareczarnowo.tv-polska.eu/film/461657-iii-sesja-rady-gminy-stare-czarnowo-z-dnia-29-stycznia-2019-r-",
+      "published": "2019-01-01",
+      "title": "III Sesja Rady Gminy Stare Czarnowo z dnia 29 stycznia 2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "461658": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033522.0326133,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "461658",
+      "media": "",
+      "page": "https://stareczarnowo.tv-polska.eu/film/461658-iv-sesja-rady-gminy-stare-czarnowo-z-dnia-26-lutego-2019-r-",
+      "published": "2019-01-01",
+      "title": "IV Sesja Rady Gminy Stare Czarnowo z dnia 26 lutego 2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "461710": {
       "channel": "Banie",
       "checked_ts": 1797742678.675843,
@@ -8765,7 +8908,7 @@
     },
     "462135": {
       "channel": "Świnoujście",
-      "checked_ts": 1797699923.1905267,
+      "checked_ts": 1798033717.937119,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "462135",
@@ -8774,7 +8917,7 @@
       "published": "1991-01-01",
       "title": "Morska Stocznia Remontowa w Świnoujściu. Spotkanie z Przew. NSZZ Solidarność Marianem Krzaklewskim 10.1991 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "462241": {
       "channel": "Osiek Gmina",
@@ -8908,7 +9051,7 @@
     },
     "462444": {
       "channel": "Studzienice",
-      "checked_ts": 1797699804.5289278,
+      "checked_ts": 1798033608.6654553,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "462444",
@@ -8917,7 +9060,7 @@
       "published": "2019-01-01",
       "title": "IV Sesja",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "462458": {
       "channel": "Nowe Warpno",
@@ -9140,6 +9283,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "463792": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033520.8078089,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "463792",
+      "media": "",
+      "page": "https://stareczarnowo.tv-polska.eu/film/463792-v-sesja-rady-gminy-stare-czarnowo-z-dnia-16-kwietnia-2019-r-",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Gminy Stare Czarnowo z dnia 16 kwietnia 2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "463799": {
       "channel": "Gorzów Wlkp.",
       "checked_ts": 1797787494.0087342,
@@ -9244,6 +9400,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "464516": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033570.162283,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "464516",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/464516-iii-sesja-rady-miejskiej-w-stepnicy-z-dnia-19-03-2019-r-",
+      "published": "2019-03-19",
+      "title": "III Sesja Rady Miejskiej w Stepnicy z dnia 19.03.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "464545": {
       "channel": "Rymań",
       "checked_ts": 1797681680.669801,
@@ -9311,7 +9480,7 @@
     },
     "465199": {
       "channel": "Szczecin",
-      "checked_ts": 1797699854.3610857,
+      "checked_ts": 1798033647.1662993,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "465199",
@@ -9320,7 +9489,20 @@
       "published": "1968-01-01",
       "title": "Stocznia Szczecińska im. Adolfa Warskiego",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
+    },
+    "465262": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033568.9693596,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "465262",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/465262-iv-sesja-rady-miejskiej-w-stepnicy",
+      "published": "2019-01-01",
+      "title": "IV Sesja Rady Miejskiej w Stepnicy",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "465496": {
       "channel": "Kępice",
@@ -9363,7 +9545,7 @@
     },
     "465587": {
       "channel": "Studzienice",
-      "checked_ts": 1797699803.3241754,
+      "checked_ts": 1798033607.4603844,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "465587",
@@ -9372,7 +9554,7 @@
       "published": "2019-01-01",
       "title": "V Sesja",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "465686": {
       "channel": "Banie",
@@ -9389,7 +9571,7 @@
     },
     "465699": {
       "channel": "Szczecin",
-      "checked_ts": 1797699853.1617494,
+      "checked_ts": 1798033645.946723,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "465699",
@@ -9398,7 +9580,7 @@
       "published": "1958-01-01",
       "title": "Stocznia Szczecińska 1958 (wersja angielska)",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "465846": {
       "channel": "Siemyśl",
@@ -9532,7 +9714,7 @@
     },
     "466455": {
       "channel": "Szczecin",
-      "checked_ts": 1797699851.9601605,
+      "checked_ts": 1798033644.7299702,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "466455",
@@ -9541,7 +9723,7 @@
       "published": "1968-01-01",
       "title": "Szczecin - Stocznia im. Adolfa Warskiego 1968",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "466490": {
       "channel": "Boleszkowice",
@@ -9618,6 +9800,19 @@
       "page": "https://reczno.tv-polska.eu/film/466855-vi-sesja-rady-gminy-reczno-dn--30-05-2019-r-",
       "published": "2019-05-30",
       "title": "VI Sesja Rady Gminy Ręczno dn. 30.05.2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "466907": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033519.6267624,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "466907",
+      "media": "",
+      "page": "https://stareczarnowo.tv-polska.eu/film/466907-vi-sesja-rady-gminy-stare-czarnowo-z-dnia-28-maja-2019-r-",
+      "published": "2019-01-01",
+      "title": "VI Sesja Rady Gminy Stare Czarnowo z dnia 28 maja 2019 r.",
       "tourism": false,
       "updated": "2026-12-23"
     },
@@ -9985,6 +10180,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "468845": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033518.4399567,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "468845",
+      "media": "",
+      "page": "https://stareczarnowo.tv-polska.eu/film/468845-vii-sesja-rady-gminy-stare-czarnowo-z-dnia-25-czerwca-2019-r-",
+      "published": "2019-01-01",
+      "title": "VII Sesja Rady Gminy Stare Czarnowo z dnia 25 czerwca 2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "468869": {
       "channel": "Nowe Warpno",
       "checked_ts": 1796942564.5969148,
@@ -10232,6 +10440,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "469417": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033566.56314,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "469417",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/469417-v-sesja-rady-miejskiej-w-stepnicy",
+      "published": "2019-01-01",
+      "title": "V Sesja Rady Miejskiej w Stepnicy",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "469655": {
       "channel": "Czarna Dąbrowka",
       "checked_ts": 1797454937.6155984,
@@ -10286,7 +10507,7 @@
     },
     "469862": {
       "channel": "Studzienice",
-      "checked_ts": 1797699802.12377,
+      "checked_ts": 1798033606.2712777,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "469862",
@@ -10295,7 +10516,20 @@
       "published": "2019-01-01",
       "title": "VI Sesja",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
+    },
+    "469982": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033565.3690553,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "469982",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/469982-regaty-stepnica-2019",
+      "published": "2019-01-01",
+      "title": "Regaty Stepnica 2019",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "470139": {
       "channel": "Łabiszyn",
@@ -10518,6 +10752,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "471719": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033517.2214134,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "471719",
+      "media": "",
+      "page": "https://stareczarnowo.tv-polska.eu/film/471719-viii-nadzwyczajna-sesja-rady-gminy-stare-czarnowo-z-dnia-15-lipca-2019-r-",
+      "published": "2019-01-01",
+      "title": "VIII Nadzwyczajna Sesja Rady Gminy Stare Czarnowo z dnia 15 lipca 2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "472093": {
       "channel": "Recz",
       "checked_ts": 1797980925.7159119,
@@ -10713,6 +10960,32 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "473312": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033564.1626673,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "473312",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/473312-vi-sesja-rady-miejskiej-w-stepnicy",
+      "published": "2019-01-01",
+      "title": "VI Sesja Rady Miejskiej w Stepnicy",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "473730": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033516.0239215,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "473730",
+      "media": "",
+      "page": "https://stareczarnowo.tv-polska.eu/film/473730-ix-sesja-rady-gminy-stare-czarnowo-z-dnia-17-wrzesnia-2019-r-",
+      "published": "2019-01-01",
+      "title": "IX Sesja Rady Gminy Stare Czarnowo z dnia 17 września 2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "473932": {
       "channel": "Rymań",
       "checked_ts": 1797681678.2706556,
@@ -10832,7 +11105,7 @@
     },
     "474335": {
       "channel": "Studzienice",
-      "checked_ts": 1797699799.7239451,
+      "checked_ts": 1798033605.0703146,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "474335",
@@ -10841,7 +11114,7 @@
       "published": "2019-01-01",
       "title": "VII Sesja",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "474372": {
       "channel": "Kamień Pomorski",
@@ -11415,6 +11688,19 @@
       "tourism": false,
       "updated": "2026-12-10"
     },
+    "476960": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033562.960863,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "476960",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/476960-vii-sesja-rady-miejskiej-w-stepnicy",
+      "published": "2019-01-01",
+      "title": "VII Sesja Rady Miejskiej w Stepnicy",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "477054": {
       "channel": "Kocierzew Południowy",
       "checked_ts": 1797831420.535387,
@@ -11480,6 +11766,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "477503": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033514.8391628,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "477503",
+      "media": "",
+      "page": "https://stareczarnowo.tv-polska.eu/film/477503-x-sesja-rady-gminy-stare-czarnowo-z-dnia-29-pazdziernika-2019-r-",
+      "published": "2019-01-01",
+      "title": "X Sesja Rady Gminy Stare Czarnowo z dnia 29 października 2019 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "477722": {
       "channel": "Kamień Pomorski",
       "checked_ts": 1797802727.8696465,
@@ -11492,6 +11791,19 @@
       "title": "XI Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "477831": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033561.7751207,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "477831",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/477831-viii-sesja-rady-miejskiej-w-stepnicy-z-dnia-18-11-2019-r--w-kadencji-2018---2023",
+      "published": "2019-11-18",
+      "title": "VIII Sesja Rady Miejskiej w Stepnicy z dnia 18.11.2019 r. w kadencji 2018 - 2023",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "477891": {
       "channel": "Osiek Gmina",
@@ -11534,7 +11846,7 @@
     },
     "478060": {
       "channel": "Stepnica",
-      "checked_ts": 1797699709.905182,
+      "checked_ts": 1798033541.361813,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "478060",
@@ -11543,7 +11855,7 @@
       "published": "2019-01-01",
       "title": "Nadleśnictwo Goleniów",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "478127": {
       "channel": "Suchań",
@@ -11716,7 +12028,7 @@
     },
     "478471": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681953.2151604,
+      "checked_ts": 1798033512.4432788,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "478471",
@@ -11725,7 +12037,7 @@
       "published": "2019-01-01",
       "title": "XI Sesja Rady Gminy Stare Czarnowo z dnia 26 listopada 2019 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "478502": {
       "channel": "Karnice",
@@ -12026,6 +12338,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "479976": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033560.5653045,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "479976",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/479976-ix-sesja-rady-miejskiej-w-stepnicy-w-kadencji-2018-2023",
+      "published": "2019-01-01",
+      "title": "IX Sesja Rady Miejskiej w Stepnicy w kadencji 2018-2023",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "479977": {
       "channel": "Maszewo",
       "checked_ts": 1797866016.0503232,
@@ -12106,7 +12431,7 @@
     },
     "480088": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681952.0098999,
+      "checked_ts": 1798033511.2324128,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "480088",
@@ -12115,7 +12440,7 @@
       "published": "2019-01-01",
       "title": "XII Sesja Rady Gminy Stare Czarnowo z dnia 16 grudnia 2019 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "480092": {
       "channel": "Nowe Warpno",
@@ -12444,7 +12769,7 @@
     },
     "480678": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681950.811139,
+      "checked_ts": 1798033510.028708,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "480678",
@@ -12453,7 +12778,7 @@
       "published": "2020-01-01",
       "title": "XIII Nadzwyczajna Sesja Rady Gminy Stare Czarnowo z dnia 30 grudnia 2019 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "480680": {
       "channel": "Boleszkowice",
@@ -12899,7 +13224,7 @@
     },
     "482493": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681949.6094718,
+      "checked_ts": 1798033508.8480604,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "482493",
@@ -12908,7 +13233,7 @@
       "published": "2020-01-01",
       "title": "XIV Sesja Rady Gminy Stare Czarnowo z dnia 28 stycznia 2020 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "482509": {
       "channel": "Krzynowłoga Mała",
@@ -13274,6 +13599,19 @@
       "tourism": false,
       "updated": "2026-12-19"
     },
+    "483789": {
+      "channel": "Stepnica",
+      "checked_ts": 1798033559.3660312,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "483789",
+      "media": "",
+      "page": "https://stepnica.tv-polska.eu/film/483789-x-sesja-rady-miejskiej-w-stepnicy-w-kadencji-2018---2023-z-07-02-2020-r-",
+      "published": "2020-02-07",
+      "title": "X Sesja Rady Miejskiej w Stepnicy w kadencji 2018 - 2023 z 07.02.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "483859": {
       "channel": "Karnice",
       "checked_ts": 1797512613.233599,
@@ -13341,7 +13679,7 @@
     },
     "483947": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681948.4112895,
+      "checked_ts": 1798033507.6294534,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "483947",
@@ -13350,7 +13688,7 @@
       "published": "2020-01-01",
       "title": "XV Sesja Rady Gminy Stare Czarnowo z dnia 25 lutego 2020 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "483961": {
       "channel": "Studzienice",
@@ -14875,7 +15213,7 @@
     },
     "491409": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681947.209661,
+      "checked_ts": 1798033506.4252753,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "491409",
@@ -14884,7 +15222,7 @@
       "published": "2020-01-01",
       "title": "XVI Sesja Rady Gminy Stare Czarnowo z dnia 30 czerwca 2020 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "491446": {
       "channel": "Dolice",
@@ -15174,7 +15512,7 @@
     },
     "492275": {
       "channel": "Stepnica",
-      "checked_ts": 1797699712.3051143,
+      "checked_ts": 1798033543.7632365,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "492275",
@@ -15183,7 +15521,7 @@
       "published": "2020-01-01",
       "title": "Przewodnik Rowerowy po Pomorzu Zachodnim cz. 3",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "492298": {
       "channel": "Kiernozia",
@@ -15928,7 +16266,7 @@
     },
     "494573": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681946.0113895,
+      "checked_ts": 1798033505.224712,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "494573",
@@ -15937,7 +16275,7 @@
       "published": "2020-01-01",
       "title": "XVII Sesja Rady Gminy Stare Czarnowo z dnia 31 sierpnia 2020 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "494574": {
       "channel": "Ręczno",
@@ -16539,7 +16877,7 @@
     },
     "495901": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797257001.956656,
+      "checked_ts": 1798033767.1699634,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "495901",
@@ -16548,7 +16886,7 @@
       "published": "2020-01-01",
       "title": "XXXIII sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-23"
     },
     "495908": {
       "channel": "Barcin",
@@ -17150,7 +17488,7 @@
     },
     "496857": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797197719.0895338,
+      "checked_ts": 1798033504.0378387,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "496857",
@@ -17159,7 +17497,7 @@
       "published": "2020-01-01",
       "title": "XVIII Sesja Rady Gminy Stare Czarnowo z dnia 6 października 2020 r.",
       "tourism": false,
-      "updated": "2026-12-13"
+      "updated": "2026-12-23"
     },
     "496925": {
       "channel": "Barcin",
@@ -17553,7 +17891,7 @@
     },
     "497874": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797257000.759111,
+      "checked_ts": 1798033765.9575858,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "497874",
@@ -17562,7 +17900,7 @@
       "published": "2020-01-01",
       "title": "XXXIV sesja Rady Miejskiej Tomaszowa Maz.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-23"
     },
     "497940": {
       "channel": "Kamień Krajeński",
@@ -17722,7 +18060,7 @@
     },
     "498202": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797256999.5559328,
+      "checked_ts": 1798033764.7643127,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "498202",
@@ -17731,7 +18069,7 @@
       "published": "2020-01-01",
       "title": "XXXV nadzwyczajna sesja Rady Miejskiej Tomaszowa Maz.",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-23"
     },
     "498293": {
       "channel": "Przelewice",
@@ -17774,7 +18112,7 @@
     },
     "498408": {
       "channel": "Strzelce",
-      "checked_ts": 1797699748.9436805,
+      "checked_ts": 1798033579.7969203,
       "date_source": "rok produkcji (dolna granica)",
       "group": "10 Lubuskie",
       "id": "498408",
@@ -17783,7 +18121,7 @@
       "published": "2020-01-01",
       "title": "XXVI Sesja Rady Gminy Strzelce powiat kutnowski 05.11.2020r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "498417": {
       "channel": "Przelewice",
@@ -17797,6 +18135,19 @@
       "title": "XXVIII Nadzwyczajna Sesja Rady Gminy Przelewice",
       "tourism": false,
       "updated": "2026-12-22"
+    },
+    "498458": {
+      "channel": "Warnice",
+      "checked_ts": 1798033863.1877003,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "498458",
+      "media": "",
+      "page": "https://warnice.tv-polska.eu/film/498458-akademia-z-okazji-narodowego-swieta-niepodleglosci",
+      "published": "2020-01-01",
+      "title": "Akademia z okazji Narodowego Święta Niepodległości",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "498469": {
       "channel": "Resko",
@@ -17940,6 +18291,19 @@
       "title": "XIX sesja VIII kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "498880": {
+      "channel": "Warnice",
+      "checked_ts": 1798033861.9576645,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "498880",
+      "media": "",
+      "page": "https://warnice.tv-polska.eu/film/498880-xxi-sesja-rady-gminy-warnice---13-11-2020-r-",
+      "published": "2020-11-13",
+      "title": "XXI sesja Rady Gminy Warnice - 13.11.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "498893": {
       "channel": "Manowo",
@@ -18567,7 +18931,7 @@
     },
     "499734": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797256998.3544028,
+      "checked_ts": 1798033763.5378,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "499734",
@@ -18576,11 +18940,11 @@
       "published": "2020-01-01",
       "title": "XXXVI sesja Rady Miejskiej Tomaszowa Maz cz. 1",
       "tourism": false,
-      "updated": "2026-12-14"
+      "updated": "2026-12-23"
     },
     "499735": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1796502746.697163,
+      "checked_ts": 1798033761.1737657,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "499735",
@@ -18589,7 +18953,7 @@
       "published": "2020-01-01",
       "title": "XXXVI sesja Rady Miejskiej Tomaszowa Maz cz. 2",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-23"
     },
     "499850": {
       "channel": "Marianowo",
@@ -18736,7 +19100,7 @@
     },
     "500089": {
       "channel": "Szczecin",
-      "checked_ts": 1797699847.3596303,
+      "checked_ts": 1798033640.1986191,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "500089",
@@ -18745,7 +19109,7 @@
       "published": "2020-01-01",
       "title": "Plac Hołdu Pruskiego i Plac Solidarności w Szczecinie – Dawniej i Dziś",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "500097": {
       "channel": "Kocierzew Południowy",
@@ -18762,7 +19126,7 @@
     },
     "500171": {
       "channel": "test",
-      "checked_ts": 1797699941.1797972,
+      "checked_ts": 1798033735.959743,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "500171",
@@ -18771,7 +19135,7 @@
       "published": "2020-01-01",
       "title": "test",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "500267": {
       "channel": "Smołdzino",
@@ -18892,7 +19256,7 @@
     },
     "500406": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1796502745.4954906,
+      "checked_ts": 1798033759.9643598,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "500406",
@@ -18901,11 +19265,11 @@
       "published": "2020-01-01",
       "title": "XXXVII nadzyczajna sesja Rady Miejskiej Tomaszowa Maz.",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-23"
     },
     "500407": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1796502744.288199,
+      "checked_ts": 1798033758.7737415,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "500407",
@@ -18914,11 +19278,11 @@
       "published": "2020-01-01",
       "title": "XXXVIII nadzwyczajna sesja Rady Miejskiej Tomaszowa Maz cz. 1",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-23"
     },
     "500409": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1796502743.0908844,
+      "checked_ts": 1798033757.5587804,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "500409",
@@ -18927,7 +19291,7 @@
       "published": "2020-01-01",
       "title": "XXXVIII nadzwyczajna sesja Rady Miejskiej Tomaszowa Maz cz. 2",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-23"
     },
     "500424": {
       "channel": "Dąbrowice",
@@ -19032,6 +19396,19 @@
       "title": "XV Sesja Rady Miejskiej w Suchaniu - 2020-12-22",
       "tourism": false,
       "updated": "2026-12-14"
+    },
+    "500562": {
+      "channel": "Warnice",
+      "checked_ts": 1798033860.7830606,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "500562",
+      "media": "",
+      "page": "https://warnice.tv-polska.eu/film/500562-zyczenia-swiateczne",
+      "published": "2020-01-01",
+      "title": "Życzenia świąteczne",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "500568": {
       "channel": "Łanięta",
@@ -19360,7 +19737,7 @@
     },
     "500846": {
       "channel": "test",
-      "checked_ts": 1797699939.9841256,
+      "checked_ts": 1798033734.7607381,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "500846",
@@ -19369,7 +19746,7 @@
       "published": "2020-01-01",
       "title": "test 2",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "500848": {
       "channel": "Kępice",
@@ -19592,6 +19969,19 @@
       "tourism": false,
       "updated": "2026-12-20"
     },
+    "501068": {
+      "channel": "Strzelce",
+      "checked_ts": 1798033593.0175488,
+      "date_source": "data w tytule",
+      "group": "10 Lubuskie",
+      "id": "501068",
+      "media": "",
+      "page": "https://strzelce.tv-polska.eu/film/501068-gmina-strzelce---xxvii-sesja-rady-gminy-strzelce-powiat-kutnowski-29-12-2020-",
+      "published": "2020-12-29",
+      "title": "Gmina Strzelce – XXVII Sesja Rady Gminy Strzelce powiat kutnowski 29.12.2020.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "501075": {
       "channel": "Połajewo",
       "checked_ts": 1797001445.1366742,
@@ -19630,6 +20020,19 @@
       "title": "XXII Sesja Rady Miejskiej (2018-2023)",
       "tourism": false,
       "updated": "2026-12-17"
+    },
+    "501094": {
+      "channel": "Warnice",
+      "checked_ts": 1798033859.5828936,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "501094",
+      "media": "",
+      "page": "https://warnice.tv-polska.eu/film/501094-xxii-sesja-rady-gminy-warnice---30-12-2020-r-",
+      "published": "2020-12-30",
+      "title": "XXII sesja Rady Gminy Warnice - 30.12.2020 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "501132": {
       "channel": "Osina",
@@ -20463,6 +20866,19 @@
       "tourism": false,
       "updated": "2026-12-22"
     },
+    "502562": {
+      "channel": "Strzelce",
+      "checked_ts": 1798033591.8056026,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "10 Lubuskie",
+      "id": "502562",
+      "media": "",
+      "page": "https://strzelce.tv-polska.eu/film/502562-xxviii-sesja-rady-gminy-strzelce-powiat-kutnowski-04-02-2021r-",
+      "published": "2021-01-01",
+      "title": "XXVIII Sesja Rady Gminy Strzelce powiat kutnowski 04.02.2021r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "502563": {
       "channel": "Rogowo pow. Źniński",
       "checked_ts": 1798005555.5636077,
@@ -20790,7 +21206,7 @@
     },
     "503002": {
       "channel": "test",
-      "checked_ts": 1797699938.781109,
+      "checked_ts": 1798033733.567769,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "503002",
@@ -20799,7 +21215,7 @@
       "published": "2021-01-01",
       "title": "Testowe wideo",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "503078": {
       "channel": "Puck Miasto",
@@ -20813,6 +21229,19 @@
       "title": "XXXVII Zwyczajna Sesja Rady MIasta Puck VIII Kadencji w latach 2018 - 2023",
       "tourism": false,
       "updated": "2026-12-22"
+    },
+    "503123": {
+      "channel": "Warnice",
+      "checked_ts": 1798033859.0609782,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "503123",
+      "media": "",
+      "page": "https://warnice.tv-polska.eu/film/503123-xxiii-sesja-rady-gminy-warnice---12-02-2021-r-",
+      "published": "2021-02-12",
+      "title": "XXIII sesja Rady Gminy Warnice - 12.02.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "503175": {
       "channel": "Gmina Miejska Szczytno",
@@ -21453,7 +21882,7 @@
     },
     "504110": {
       "channel": "test",
-      "checked_ts": 1797699937.581523,
+      "checked_ts": 1798033732.3527544,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "504110",
@@ -21462,7 +21891,7 @@
       "published": "2021-01-01",
       "title": "Testowy_film",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "504113": {
       "channel": "Dąbrowice",
@@ -21895,7 +22324,7 @@
     },
     "504489": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1796502741.8952312,
+      "checked_ts": 1798033756.3763168,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "504489",
@@ -21904,11 +22333,11 @@
       "published": "2021-01-01",
       "title": "XXXIX sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-23"
     },
     "504492": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1796502740.6892483,
+      "checked_ts": 1798033755.151763,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "504492",
@@ -21917,7 +22346,7 @@
       "published": "2021-01-01",
       "title": "XL sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-23"
     },
     "504556": {
       "channel": "Powiat Szczecinecki",
@@ -22584,7 +23013,7 @@
     },
     "505228": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1796502739.492476,
+      "checked_ts": 1798033753.9658644,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "505228",
@@ -22593,11 +23022,11 @@
       "published": "2021-01-01",
       "title": "XLI sesja Rady Miejskiej Tomaszowa Mazowieckiego cz. I",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-23"
     },
     "505229": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1796502738.2877817,
+      "checked_ts": 1798033752.7892644,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "505229",
@@ -22606,7 +23035,7 @@
       "published": "2021-01-01",
       "title": "XLI sesja Rady Miejskiej Tomaszowa Mazowieckiego cz. II",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-23"
     },
     "505243": {
       "channel": "Nowe Miasto Lubawskie",
@@ -22724,6 +23153,19 @@
       "title": "Sesja nr 30 Rady Gminy Kutno",
       "tourism": false,
       "updated": "2026-12-21"
+    },
+    "505433": {
+      "channel": "Warnice",
+      "checked_ts": 1798033855.9856832,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "505433",
+      "media": "",
+      "page": "https://warnice.tv-polska.eu/film/505433-xxiv-sesja-rady-gminy-warnice---31-03-2021-r-",
+      "published": "2021-03-31",
+      "title": "XXIV sesja Rady Gminy Warnice - 31.03.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "505438": {
       "channel": "Brusy",
@@ -23141,6 +23583,19 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "506116": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033812.7890046,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506116",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/506116-xxx-sesja-rady-miejskiej-w-trzcinsku---zdroju-23-kwietnia-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXX Sesja Rady Miejskiej w Trzcińsku - Zdroju 23 kwietnia 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "506165": {
       "channel": "Jednorożec",
       "checked_ts": 1797802654.6186335,
@@ -23520,7 +23975,7 @@
     },
     "506624": {
       "channel": "Szczecin z drona",
-      "checked_ts": 1797699868.7722998,
+      "checked_ts": 1798033666.348927,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "506624",
@@ -23529,7 +23984,7 @@
       "published": "2017-01-01",
       "title": "Dzielnice Szczecina z drona - Majowe",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "506633": {
       "channel": "Powiat Malborski",
@@ -23580,6 +24035,19 @@
       "page": "https://rogowopaluki.tv-polska.eu/film/506642-xxvii-sesja-rady-gminy-rogowo-z-dnia-6-maja-2021-r-",
       "published": "2021-01-01",
       "title": "XXVII Sesja Rady Gminy Rogowo z dnia 6 maja 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "506653": {
+      "channel": "Warnice",
+      "checked_ts": 1798033854.7753272,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506653",
+      "media": "",
+      "page": "https://warnice.tv-polska.eu/film/506653-xxv-sesja-rady-gminy-warnice---30-04-2021-r-",
+      "published": "2021-04-30",
+      "title": "XXV sesja Rady Gminy Warnice - 30.04.2021 r.",
       "tourism": false,
       "updated": "2026-12-23"
     },
@@ -23673,6 +24141,19 @@
       "title": "XXVII Sesja Rady Miejskiej w Kamieniu Krajeńskim",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "506859": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033811.583638,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "506859",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/506859-kosciol-w-trzcinsku-zdroju---audioprzewodnik",
+      "published": "2021-01-01",
+      "title": "Kościół w Trzcińsku-Zdroju - audioprzewodnik",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "506870": {
       "channel": "Dziwnów",
@@ -24311,6 +24792,19 @@
       "tourism": false,
       "updated": "2026-12-22"
     },
+    "507852": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033810.3707106,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "507852",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/507852-xxxi-sesja-rady-miejskiej-w-trzcinsku---zdroju-28-maja-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXI Sesja Rady Miejskiej w Trzcińsku - Zdroju 28 maja 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "507855": {
       "channel": "Karnice",
       "checked_ts": 1796815056.3654377,
@@ -24401,6 +24895,19 @@
       "title": "XXVIII sesja Rady Miejskiej w Maszewie 27 maja 2021 rok",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "507940": {
+      "channel": "Warnice",
+      "checked_ts": 1798033853.5762286,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "507940",
+      "media": "",
+      "page": "https://warnice.tv-polska.eu/film/507940-xxvi-sesja-rady-gminy-warnice---28-05-2021-r-",
+      "published": "2021-05-28",
+      "title": "XXVI sesja Rady Gminy Warnice - 28.05.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "508065": {
       "channel": "Powiat Myśliborski",
@@ -24596,6 +25103,71 @@
       "title": "XXXIV sesja Rady Miejskiej w Gniewie z dnia 28 kwietnia 2021 r.",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "508266": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033809.1835742,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508266",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508266-ratusz-w-trzcinsku-zdroju---audioprzewodnik-1",
+      "published": "2021-01-01",
+      "title": "Ratusz w Trzcińsku-Zdroju - audioprzewodnik 1",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "508273": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033807.9738162,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508273",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508273-kosciol-w-trzcinsku-zdroju---audioprzewodnik-2",
+      "published": "2021-01-01",
+      "title": "Kościół w Trzcińsku-Zdroju - audioprzewodnik 2",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "508274": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033806.7769058,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508274",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508274-baszta-bociania-w-trzcinsku-zdroju---audioprzewodnik-5",
+      "published": "2021-01-01",
+      "title": "Baszta Bociania w Trzcińsku-Zdroju - audioprzewodnik 5",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "508276": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033805.581248,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508276",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508276-brama-wodna-w-trzcinsku-zdroju---audioprzewodnik-3",
+      "published": "2021-01-01",
+      "title": "Brama Wodna w Trzcińsku-Zdroju - audioprzewodnik 3",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "508277": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033804.372556,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508277",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508277-park-w-trzcinsku-zdroju---audioprzewodnik-4",
+      "published": "2021-01-01",
+      "title": "Park w Trzcińsku-Zdroju - audioprzewodnik 4",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "508301": {
       "channel": "Manowo",
@@ -24843,6 +25415,71 @@
       "title": "XXX Sesja Rady Gminy Dolice",
       "tourism": false,
       "updated": "2026-12-16"
+    },
+    "508725": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033801.986517,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508725",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508725-izba-pamieci---audioprzewodnik-6",
+      "published": "2021-01-01",
+      "title": "Izba Pamięci - audioprzewodnik 6",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "508729": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033800.7837446,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508729",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508729-brama-strzeszowska---audioprzewodnik-7-",
+      "published": "2021-01-01",
+      "title": "Brama Strzeszowska - audioprzewodnik 7",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "508731": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033799.574464,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508731",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508731-baszta-prochowa---audioprzewodnik-8",
+      "published": "2021-01-01",
+      "title": "Baszta Prochowa - audioprzewodnik 8",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "508733": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033798.3649774,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508733",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508733-brama-chojenska---audioprzewodnik-9",
+      "published": "2021-01-01",
+      "title": "Brama Chojeńska - audioprzewodnik 9",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "508734": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033797.1719038,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "508734",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/508734-brama-mysliborska---audioprzewodnik-10",
+      "published": "2021-01-01",
+      "title": "Brama Myśliborska - audioprzewodnik 10",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "508774": {
       "channel": "Dynów",
@@ -25702,6 +26339,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "509616": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033795.9890447,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "509616",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/509616-xxxii-sesja-rady-miejskiej-w-trzcinsku---zdroju-18-czerwca-2021-r-",
+      "published": "2021-01-01",
+      "title": "XXXII Sesja Rady Miejskiej w Trzcińsku - Zdroju 18 czerwca 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "509632": {
       "channel": "Bielice",
       "checked_ts": 1797410063.16633,
@@ -26092,9 +26742,22 @@
       "tourism": false,
       "updated": "2026-12-17"
     },
+    "510092": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033794.7707636,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "510092",
+      "media": "",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/510092-uroczysta-xxxiii-sesja-rady-miejskiej-w-trzcinsku-zdroju-25-czerwca-2021-r-",
+      "published": "2021-01-01",
+      "title": "Uroczysta XXXIII Sesja Rady Miejskiej w Trzcińsku-Zdroju 25 czerwca 2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "510097": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797700021.72,
+      "checked_ts": 1798033793.5815163,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "510097",
@@ -26103,7 +26766,7 @@
       "published": "2021-01-01",
       "title": "Sesja referatowa - 740 lecie nadania praw miejskich - Urząd Miejski Trzcińsko-Zdrój",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "510103": {
       "channel": "Powiat Myśliborski",
@@ -26510,7 +27173,7 @@
     },
     "510814": {
       "channel": "Szczecin",
-      "checked_ts": 1797699851.0845382,
+      "checked_ts": 1798033643.9108248,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "510814",
@@ -26519,11 +27182,11 @@
       "published": "2021-01-01",
       "title": "Szczecin z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "510815": {
       "channel": "Szczecin",
-      "checked_ts": 1797699849.8796525,
+      "checked_ts": 1798033642.7099166,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "510815",
@@ -26532,11 +27195,11 @@
       "published": "2021-01-01",
       "title": "Szczecin from a drone",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "510816": {
       "channel": "Szczecin",
-      "checked_ts": 1797699845.094829,
+      "checked_ts": 1798033637.910106,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "510816",
@@ -26545,7 +27208,7 @@
       "published": "2021-01-01",
       "title": "Stettin aus der Drohnenperspektive",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "510827": {
       "channel": "Miastko",
@@ -26718,7 +27381,7 @@
     },
     "511093": {
       "channel": "Warnice",
-      "checked_ts": 1797700061.8657653,
+      "checked_ts": 1798033852.3824108,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "511093",
@@ -26727,7 +27390,7 @@
       "published": "2021-06-25",
       "title": "XXVII sesja Rady Gminy Warnice - 25.06.2021 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "511123": {
       "channel": "Brusy",
@@ -27654,7 +28317,7 @@
     },
     "512472": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699946.1248279,
+      "checked_ts": 1798033740.7686336,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "512472",
@@ -27663,7 +28326,20 @@
       "published": "2021-01-01",
       "title": "Bieg Malinowskiego",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
+    },
+    "512517": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033707.1647851,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "512517",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/512517-xxxix-sesja-rady-gminy-z-dnia-03-09-2021r",
+      "published": "2021-01-01",
+      "title": "XXXIX Sesja Rady Gminy z dnia 03.09.2021r",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "512538": {
       "channel": "Powiat Szczecinecki",
@@ -28821,6 +29497,19 @@
       "title": "XLI Sesja Rady Miejskiej Mielna 01-10-2021 r.",
       "tourism": false,
       "updated": "2026-12-21"
+    },
+    "513782": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033705.9777842,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "513782",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/513782-xl-sesja-rady-gminy-z-dnia-30-09-2021r",
+      "published": "2021-01-01",
+      "title": "XL Sesja Rady Gminy z dnia 30.09.2021r",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "513816": {
       "channel": "Dąbrowice",
@@ -30748,7 +31437,7 @@
     },
     "515663": {
       "channel": "Warnice",
-      "checked_ts": 1797700060.6662583,
+      "checked_ts": 1798033851.1805363,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "515663",
@@ -30757,11 +31446,11 @@
       "published": "2021-09-30",
       "title": "XXVIII sesja Rady Gminy Warnice - 30.09.2021 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "515664": {
       "channel": "Warnice",
-      "checked_ts": 1797700059.4673507,
+      "checked_ts": 1798033850.3305418,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "515664",
@@ -30770,7 +31459,7 @@
       "published": "2021-11-10",
       "title": "XXIX sesja Rady Gminy Warnice - 10.11.2021 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "515687": {
       "channel": "Przasnysz Gmina",
@@ -31853,7 +32542,7 @@
     },
     "516430": {
       "channel": "Stepnica",
-      "checked_ts": 1797699708.7075024,
+      "checked_ts": 1798033540.1586573,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "516430",
@@ -31862,7 +32551,7 @@
       "published": "2021-01-01",
       "title": "Polska jest w nas",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "516432": {
       "channel": "Przelewice",
@@ -31983,7 +32672,7 @@
     },
     "516576": {
       "channel": "Warnice",
-      "checked_ts": 1797700058.2655494,
+      "checked_ts": 1798033848.764985,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "516576",
@@ -31992,7 +32681,7 @@
       "published": "2021-11-30",
       "title": "XXX Nadzwyczajna Sesja Rady Gminy Warnice - 30.11.2021 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "516582": {
       "channel": "Marianowo",
@@ -32215,6 +32904,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "516837": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033704.776322,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "516837",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/516837-xli-sesja-rady-gminy-z-dnia-29-11-2021r",
+      "published": "2021-01-01",
+      "title": "XLI Sesja Rady Gminy z dnia 29.11.2021r",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "516853": {
       "channel": "Puck Miasto",
       "checked_ts": 1797980839.469752,
@@ -32342,6 +33044,19 @@
       "page": "https://sobotka.tv-polska.eu/film/516896-nadzwyczajna-xl-sesja-rady-miejskiej-w-sobotce---16-12-2021-r-",
       "published": "2021-12-16",
       "title": "Nadzwyczajna XL sesja Rady Miejskiej w Sobótce - 16.12.2021 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "516897": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033703.5751216,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "516897",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/516897-xlii-sesja-rady-gminy-z-dnia-14-12-2021r",
+      "published": "2021-01-01",
+      "title": "XLII Sesja Rady Gminy z dnia 14.12.2021r",
       "tourism": false,
       "updated": "2026-12-23"
     },
@@ -32555,7 +33270,7 @@
     },
     "517040": {
       "channel": "Warnice",
-      "checked_ts": 1797700057.0646276,
+      "checked_ts": 1798033847.5789018,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "517040",
@@ -32564,7 +33279,7 @@
       "published": "2021-12-16",
       "title": "XXXI sesja Rady Gminy Warnice - 16.12.2021 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "517046": {
       "channel": "Powiat Człuchowski",
@@ -33853,6 +34568,19 @@
       "tourism": false,
       "updated": "2026-12-21"
     },
+    "518111": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033702.3628182,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "518111",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/518111-xliii-sesja-rady-gminy-z-dnia-29-12-2021r",
+      "published": "2022-01-01",
+      "title": "XLIII Sesja Rady Gminy z dnia 29.12.2021r",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "518145": {
       "channel": "Kamień Pomorski",
       "checked_ts": 1796815017.6870477,
@@ -34255,6 +34983,19 @@
       "title": "Sesja Gminy Rąbino 27.01.2022 r.",
       "tourism": false,
       "updated": "2026-12-22"
+    },
+    "518444": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033701.164867,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "518444",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/518444-xliv-sesja-rady-gminy-z-dnia-30-12-2021r",
+      "published": "2021-01-01",
+      "title": "XLIV Sesja Rady Gminy z dnia 30.12.2021r",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "518457": {
       "channel": "Kocierzew Południowy",
@@ -34672,6 +35413,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "518966": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033699.9646907,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "518966",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/518966-xlv-sesja-rady-gminy-z-dnia-10-02-2022r",
+      "published": "2022-01-01",
+      "title": "XLV Sesja Rady Gminy z dnia 10.02.2022r",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "518991": {
       "channel": "Rogowo pow. Źniński",
       "checked_ts": 1797681657.8690953,
@@ -34713,7 +35467,7 @@
     },
     "519020": {
       "channel": "Szczecin",
-      "checked_ts": 1797699848.3642352,
+      "checked_ts": 1798033641.1636066,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "519020",
@@ -34722,7 +35476,7 @@
       "published": "2022-01-01",
       "title": "Wiosna na szczecińskich Jasnych Błoniach - 14 lutego 2022",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "519032": {
       "channel": "Łanięta",
@@ -36674,6 +37428,19 @@
       "tourism": false,
       "updated": "2026-12-12"
     },
+    "520841": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033698.7547345,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "520841",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/520841-xlvi-sesja-rady-gminy-z-dnia-29-03-2022r",
+      "published": "2022-01-01",
+      "title": "XLVI Sesja Rady Gminy z dnia 29.03.2022r",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "520845": {
       "channel": "Powiat Kutnowski",
       "checked_ts": 1797631215.17603,
@@ -37466,6 +38233,19 @@
       "title": "Sesja Rady Gminy Karnice 12.04.2022",
       "tourism": false,
       "updated": "2026-12-09"
+    },
+    "521370": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033696.3481693,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "521370",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/521370-xlvii-sesja-rady-gminy-z-dnia-13-04-2022r",
+      "published": "2022-01-01",
+      "title": "XLVII Sesja Rady Gminy z dnia 13.04.2022r",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "521394": {
       "channel": "Ilowo Osada",
@@ -38834,7 +39614,7 @@
     },
     "522759": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699955.7182868,
+      "checked_ts": 1798033750.360338,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "522759",
@@ -38843,7 +39623,7 @@
       "published": "2022-01-01",
       "title": "LVI sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "522764": {
       "channel": "Kępice",
@@ -39039,6 +39819,19 @@
       "title": "LI Sesja Rady Miejskiej Mielna 27-05-2022 r.",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "522947": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033695.1684587,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "522947",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/522947-xlviii-sesja-rady-gminy-z-dnia-26-05-2022r",
+      "published": "2022-01-01",
+      "title": "XLVIII Sesja Rady Gminy z dnia 26.05.2022r",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "522973": {
       "channel": "Lębork",
@@ -39884,6 +40677,19 @@
       "title": "XLV sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "523642": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033693.9651434,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "523642",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/523642-xlix-sesja-rady-gminy-z-dnia-13-06-2022r",
+      "published": "2022-01-01",
+      "title": "XLIX Sesja Rady Gminy z dnia 13.06.2022r",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "523714": {
       "channel": "Kocierzew Południowy",
@@ -41369,7 +42175,7 @@
     },
     "524643": {
       "channel": "Stepnica",
-      "checked_ts": 1797699715.9075913,
+      "checked_ts": 1798033547.3603377,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "524643",
@@ -41378,7 +42184,7 @@
       "published": "2022-01-01",
       "title": "Stepnica - Investment film",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "524656": {
       "channel": "Puck Miasto",
@@ -41731,6 +42537,19 @@
       "tourism": false,
       "updated": "2026-12-18"
     },
+    "524943": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033692.769102,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "524943",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/524943-l-sesja-rady-gminy-z-dnia-21-07-2022r",
+      "published": "2022-01-01",
+      "title": "L Sesja Rady Gminy z dnia 21.07.2022r",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "524951": {
       "channel": "Międzybórz",
       "checked_ts": 1797571381.3127093,
@@ -42003,6 +42822,19 @@
       "title": "XLI SESJA - Międzybórz 26.05.2022",
       "tourism": false,
       "updated": "2026-12-18"
+    },
+    "525133": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033691.5559893,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "525133",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/525133-li-sesja-rady-gminy-z-dnia-29-07-2022r",
+      "published": "2022-01-01",
+      "title": "LI Sesja Rady Gminy z dnia 29.07.2022r",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "525137": {
       "channel": "Łanięta",
@@ -42783,6 +43615,19 @@
       "title": "XLVIII sesja Rady Powiatu Kutnowskiego",
       "tourism": false,
       "updated": "2026-12-12"
+    },
+    "525954": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033690.3455853,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "525954",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/525954-lii-sesja-rady-gminy-z-dnia-26-08-2022",
+      "published": "2022-08-26",
+      "title": "LII Sesja Rady Gminy z dnia 26.08.2022",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "525955": {
       "channel": "Rzeczenica",
@@ -44123,6 +44968,19 @@
       "tourism": false,
       "updated": "2026-12-14"
     },
+    "527003": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033689.1673543,
+      "date_source": "data w tytule",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "527003",
+      "media": "",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/527003-liii-sesja-rady-gminy-z-dnia-23-09-2022",
+      "published": "2022-09-23",
+      "title": "LIII Sesja Rady Gminy z dnia 23.09.2022",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "527013": {
       "channel": "Stepnica",
       "checked_ts": 1796502508.8273582,
@@ -45399,7 +46257,7 @@
     },
     "527657": {
       "channel": "Szczecinek Gmina",
-      "checked_ts": 1797699912.247954,
+      "checked_ts": 1798033687.9618182,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "527657",
@@ -45408,7 +46266,7 @@
       "published": "2022-10-11",
       "title": "LIV Sesja Rady Gminy z dnia 11.10.2022",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "527697": {
       "channel": "Dobra Gmina",
@@ -54044,7 +54902,7 @@
     },
     "532900": {
       "channel": "Stepnica",
-      "checked_ts": 1797699714.7083247,
+      "checked_ts": 1798033546.1501894,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "532900",
@@ -54053,7 +54911,7 @@
       "published": "2023-01-01",
       "title": "Polsko - Ukraiński Zalew Szczeciński 2022",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "532901": {
       "channel": "Powiat Łódzki Wschodni",
@@ -55123,7 +55981,7 @@
     },
     "533519": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699954.536083,
+      "checked_ts": 1798033749.1682968,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "533519",
@@ -55132,7 +55990,7 @@
       "published": "2022-01-01",
       "title": "LVII sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "533532": {
       "channel": "Ręczno",
@@ -55864,7 +56722,7 @@
     },
     "534019": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699953.316479,
+      "checked_ts": 1798033747.9577913,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "534019",
@@ -55873,11 +56731,11 @@
       "published": "2023-01-01",
       "title": "LVIII  sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "534020": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699952.1175563,
+      "checked_ts": 1798033746.7522051,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "534020",
@@ -55886,7 +56744,7 @@
       "published": "2023-01-01",
       "title": "LIX  sesja Rady Miejskiej Tomaszowa Mazowieckiego cz.1",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "534021": {
       "channel": "Szczecinek Gmina",
@@ -55916,7 +56774,7 @@
     },
     "534023": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699950.920326,
+      "checked_ts": 1798033745.576395,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "534023",
@@ -55925,11 +56783,11 @@
       "published": "2023-01-01",
       "title": "LIX sesja Rady Miejskiej Tomaszowa Mazowieckiego cz.2",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "534024": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699949.7168274,
+      "checked_ts": 1798033744.3483303,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "534024",
@@ -55938,7 +56796,7 @@
       "published": "2023-01-01",
       "title": "LX  nadzwyczajna sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "534025": {
       "channel": "Mieszkowice",
@@ -55981,7 +56839,7 @@
     },
     "534030": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699948.523781,
+      "checked_ts": 1798033743.1613061,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "534030",
@@ -55990,7 +56848,7 @@
       "published": "2023-01-01",
       "title": "LXI  sesja Rady Miejskiej Tomaszowa Mazowieckiego",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "534033": {
       "channel": "Ręczno",
@@ -56020,7 +56878,7 @@
     },
     "534036": {
       "channel": "Tomaszów Mazowiecki",
-      "checked_ts": 1797699947.3187819,
+      "checked_ts": 1798033741.960313,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "534036",
@@ -56029,7 +56887,7 @@
       "published": "2023-01-01",
       "title": "LXII sesja Rady Miejskiej Tomaszowa Mazowieckiego cz. I",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "534039": {
       "channel": "Kobylanka",
@@ -70658,7 +71516,7 @@
     },
     "541003": {
       "channel": "Suchań",
-      "checked_ts": 1797699813.1935544,
+      "checked_ts": 1798033618.3557737,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "541003",
@@ -70667,7 +71525,7 @@
       "published": "2024-01-01",
       "title": "Działania inwestycyjne Gminy Suchań w kadencji 2018-2023",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "541004": {
       "channel": "Krzynowłoga Mała",
@@ -70931,7 +71789,7 @@
     },
     "541058": {
       "channel": "Warnice",
-      "checked_ts": 1797700045.061988,
+      "checked_ts": 1798033835.5754924,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "541058",
@@ -70940,7 +71798,7 @@
       "published": "2024-01-01",
       "title": "Gazeta Gminna - 1/2024",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "541059": {
       "channel": "Kamień Pomorski",
@@ -73232,7 +74090,7 @@
     },
     "542194": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699989.3172004,
+      "checked_ts": 1798033780.3631136,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "542194",
@@ -73241,7 +74099,7 @@
       "published": "2024-01-01",
       "title": "Prace inwestycyjne przebudowy drogi w Dobropolu",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "542206": {
       "channel": "Olszyna",
@@ -100597,7 +101455,7 @@
     },
     "554833": {
       "channel": "Stepnica",
-      "checked_ts": 1797699725.50832,
+      "checked_ts": 1798033556.9638445,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "554833",
@@ -100606,7 +101464,7 @@
       "published": "2025-01-01",
       "title": "XI Nadzwyczajna Sesja Rady Miejskiej w Stepnicy w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "554838": {
       "channel": "Zwierzyn",
@@ -102859,7 +103717,7 @@
     },
     "555755": {
       "channel": "Stepnica",
-      "checked_ts": 1797699724.3088791,
+      "checked_ts": 1798033555.756943,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "555755",
@@ -102868,7 +103726,7 @@
       "published": "2025-01-01",
       "title": "XII Sesja Rady Miejskiej w Stepnicy w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "555757": {
       "channel": "Dziwnów",
@@ -103743,7 +104601,7 @@
     },
     "556152": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699990.5147083,
+      "checked_ts": 1798033781.56854,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556152",
@@ -103752,7 +104610,7 @@
       "published": "2025-01-01",
       "title": "Świąteczne życzenia - 2025",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "556155": {
       "channel": "Resko",
@@ -106057,7 +106915,7 @@
     },
     "557250": {
       "channel": "Stepnica",
-      "checked_ts": 1797699723.1155326,
+      "checked_ts": 1798033554.5721636,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557250",
@@ -106066,7 +106924,7 @@
       "published": "2026-01-01",
       "title": "XIII Sesja Rady Miejskiej w Stepnicy w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "557256": {
       "channel": "Maszewo",
@@ -106356,7 +107214,7 @@
     },
     "557403": {
       "channel": "Studzienice",
-      "checked_ts": 1797699787.7419522,
+      "checked_ts": 1798033602.6799066,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "557403",
@@ -106365,7 +107223,7 @@
       "published": "2026-01-01",
       "title": "XVI Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "557404": {
       "channel": "Dziwnów",
@@ -107786,7 +108644,7 @@
     },
     "558034": {
       "channel": "Stepnica",
-      "checked_ts": 1797699721.9308681,
+      "checked_ts": 1798033553.3641675,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558034",
@@ -107795,7 +108653,7 @@
       "published": "2026-01-01",
       "title": "XIV Sesja Rady Miejskiej w Stepnicy w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "558043": {
       "channel": "Barwice",
@@ -107864,7 +108722,7 @@
     },
     "558054": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681942.4338238,
+      "checked_ts": 1798033501.6419153,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558054",
@@ -107873,7 +108731,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja IX kadencji Rady Gminy Stare Czarnowo z dnia 26 marca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "558055": {
       "channel": "Powiat Łódzki Wschodni",
@@ -107955,7 +108813,7 @@
     },
     "558085": {
       "channel": "Studzienice",
-      "checked_ts": 1797699786.5277486,
+      "checked_ts": 1798033601.475006,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "558085",
@@ -107964,7 +108822,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "558089": {
       "channel": "Lębork",
@@ -108826,7 +109684,7 @@
     },
     "558547": {
       "channel": "Studzienice",
-      "checked_ts": 1797699785.330711,
+      "checked_ts": 1798033600.2720387,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "558547",
@@ -108835,7 +109693,7 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Gminy Studzienice - nadzwyczajna (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "558549": {
       "channel": "Zwierzyn",
@@ -109047,7 +109905,7 @@
     },
     "558644": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681941.2180521,
+      "checked_ts": 1798033500.424879,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558644",
@@ -109056,7 +109914,7 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja IX kadencji Rady Gminy Stare Czarnowo z dnia 23 kwietnia 2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "558651": {
       "channel": "Manowo",
@@ -109255,7 +110113,7 @@
     },
     "558699": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699998.9221373,
+      "checked_ts": 1798033791.1900637,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558699",
@@ -109264,11 +110122,11 @@
       "published": "2026-03-27",
       "title": "XIX - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 27.03.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "558700": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699997.722884,
+      "checked_ts": 1798033789.970121,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558700",
@@ -109277,7 +110135,7 @@
       "published": "2026-04-24",
       "title": "XX - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 24.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "558711": {
       "channel": "Ilowo Osada",
@@ -109918,7 +110776,7 @@
     },
     "559070": {
       "channel": "Warnice",
-      "checked_ts": 1797700054.6710382,
+      "checked_ts": 1798033845.1815586,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559070",
@@ -109927,7 +110785,7 @@
       "published": "2026-04-30",
       "title": "XXIV Sesja Rady Gminy Warnice - 30.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559076": {
       "channel": "Strzelce",
@@ -109944,7 +110802,7 @@
     },
     "559077": {
       "channel": "Strzelce",
-      "checked_ts": 1797699758.5529299,
+      "checked_ts": 1798033589.4219532,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "559077",
@@ -109953,7 +110811,7 @@
       "published": "2026-04-30",
       "title": "XXVIII SESJA RADY GMINY STRZELCE, IX KADENCJI,  30.04.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559112": {
       "channel": "Janowiec Wielkopolski",
@@ -110204,7 +111062,7 @@
     },
     "559276": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681940.0211732,
+      "checked_ts": 1798033499.2322867,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559276",
@@ -110213,7 +111071,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja IX kadencji Rady Gminy Stare Czarnowo z dnia 22 maja 2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559290": {
       "channel": "Nowe Warpno",
@@ -110464,7 +111322,7 @@
     },
     "559373": {
       "channel": "Studzienice",
-      "checked_ts": 1797699784.1315293,
+      "checked_ts": 1798033599.0750873,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559373",
@@ -110473,7 +111331,7 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559375": {
       "channel": "Barwice",
@@ -111049,7 +111907,7 @@
     },
     "559562": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699996.5231302,
+      "checked_ts": 1798033788.773519,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559562",
@@ -111058,7 +111916,7 @@
       "published": "2026-05-29",
       "title": "XXI - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 29.05.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559611": {
       "channel": "Czerwin",
@@ -111244,7 +112102,7 @@
     },
     "559713": {
       "channel": "Strzelce",
-      "checked_ts": 1797699757.3488686,
+      "checked_ts": 1798033588.192391,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "559713",
@@ -111253,7 +112111,7 @@
       "published": "2026-06-12",
       "title": "XXX NADZWYCZAJNA SESJA RADY GMINY STRZELCE, IX KADENCJI - 12.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559718": {
       "channel": "Mieszkowice",
@@ -111270,7 +112128,7 @@
     },
     "559725": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681938.8178785,
+      "checked_ts": 1798033498.0565712,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559725",
@@ -111279,7 +112137,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja IX kadencji Rady Gminy Stare Czarnowo z dnia 12 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559735": {
       "channel": "Banie",
@@ -111322,7 +112180,7 @@
     },
     "559747": {
       "channel": "Warnice",
-      "checked_ts": 1797700053.474627,
+      "checked_ts": 1798033844.0015163,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559747",
@@ -111331,7 +112189,7 @@
       "published": "2026-05-29",
       "title": "XXV Sesja Rady Gminy Warnice - 29.05.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559748": {
       "channel": "Kocierzew Południowy",
@@ -111751,7 +112609,7 @@
     },
     "559922": {
       "channel": "Warnice",
-      "checked_ts": 1797700052.2782803,
+      "checked_ts": 1798033842.7861726,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559922",
@@ -111760,7 +112618,7 @@
       "published": "2026-06-19",
       "title": "XXVI Sesja Rady Gminy Warnice - 19.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559925": {
       "channel": "Marianowo",
@@ -111972,7 +112830,7 @@
     },
     "559997": {
       "channel": "Studzienice",
-      "checked_ts": 1797699782.9311635,
+      "checked_ts": 1798033597.8780336,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559997",
@@ -111981,11 +112839,11 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "559998": {
       "channel": "Stepnica",
-      "checked_ts": 1797699720.7173781,
+      "checked_ts": 1798033552.1730106,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559998",
@@ -111994,7 +112852,7 @@
       "published": "2026-01-01",
       "title": "XV Sesja Rady Miejskiej w Stepnicy w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "560003": {
       "channel": "Miasto Leżajsk",
@@ -112453,7 +113311,7 @@
     },
     "560129": {
       "channel": "Warnice",
-      "checked_ts": 1797700051.0720546,
+      "checked_ts": 1798033841.5829353,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560129",
@@ -112462,7 +113320,7 @@
       "published": "2026-06-30",
       "title": "XXVII Nadzwyczajna Sesja Rady Gminy Warnice - 30.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "560130": {
       "channel": "Piątek",
@@ -112674,7 +113532,7 @@
     },
     "560192": {
       "channel": "Strzelce",
-      "checked_ts": 1797699756.1506703,
+      "checked_ts": 1798033587.0025983,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "560192",
@@ -112683,7 +113541,7 @@
       "published": "2026-07-01",
       "title": "XXXI NADZWYCZAJNA SESJA RADY GMINY STRZELCE 1.07.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "560202": {
       "channel": "Nowe Warpno",
@@ -113116,7 +113974,7 @@
     },
     "560416": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681937.6175027,
+      "checked_ts": 1798033496.8365612,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560416",
@@ -113125,7 +113983,7 @@
       "published": "2026-01-01",
       "title": "XXVI Sesja IX kadencji Rady Gminy Stare Czarnowo z dnia 14 lipca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "560417": {
       "channel": "Jadów",
@@ -113506,7 +114364,7 @@
     },
     "560596": {
       "channel": "Suchań",
-      "checked_ts": 1797699822.7992742,
+      "checked_ts": 1798033627.961772,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560596",
@@ -113515,7 +114373,7 @@
       "published": "2026-07-16",
       "title": "XXII Sesja Rady Miejskiej w Suchaniu - 2026-07-16",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "560605": {
       "channel": "Jednorożec",
@@ -114338,7 +115196,7 @@
     },
     "560963": {
       "channel": "Szczecinek Gmina",
-      "checked_ts": 1797699889.4522188,
+      "checked_ts": 1798033685.5649745,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "560963",
@@ -114347,7 +115205,7 @@
       "published": "2026-01-01",
       "title": "XXXVIII Sesja Rady Gminy z dnia 13.08.2026r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "560964": {
       "channel": "Poświętne",
@@ -114403,7 +115261,7 @@
     },
     "561005": {
       "channel": "Suchań",
-      "checked_ts": 1797699821.605535,
+      "checked_ts": 1798033626.7532482,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561005",
@@ -114412,7 +115270,7 @@
       "published": "2026-07-16",
       "title": "XXII Sesja Rady Miejskiej w Suchaniu - 2026-07-16 ver.2",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561025": {
       "channel": "Osina",
@@ -114780,7 +115638,7 @@
     },
     "561139": {
       "channel": "Strzelce",
-      "checked_ts": 1797699754.9516287,
+      "checked_ts": 1798033585.8012376,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "561139",
@@ -114789,7 +115647,7 @@
       "published": "2026-08-26",
       "title": "XXXII NADZWYCZAJNA SESJA RADY GMINY STRZELCE 26.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561141": {
       "channel": "Mogilno",
@@ -114806,7 +115664,7 @@
     },
     "561143": {
       "channel": "Suchań",
-      "checked_ts": 1797699820.4011683,
+      "checked_ts": 1798033625.5667021,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561143",
@@ -114815,7 +115673,7 @@
       "published": "2026-08-26",
       "title": "XXIII Sesja Rady Miejskiej w Suchaniu - 2026-08-26",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561145": {
       "channel": "Lębork",
@@ -114858,7 +115716,7 @@
     },
     "561154": {
       "channel": "Stepnica",
-      "checked_ts": 1797699719.5168052,
+      "checked_ts": 1798033550.9580488,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561154",
@@ -114867,7 +115725,7 @@
       "published": "2026-01-01",
       "title": "XVI Sesja Rady Miejskiej w Stepnicy w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561156": {
       "channel": "Siemyśl",
@@ -115404,7 +116262,7 @@
     },
     "561394": {
       "channel": "Suchań",
-      "checked_ts": 1797699819.2160072,
+      "checked_ts": 1798033624.3717353,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561394",
@@ -115413,7 +116271,7 @@
       "published": "2026-09-14",
       "title": "XXIV Sesja Rady Miejskiej w Suchaniu - 2026-09-14",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561403": {
       "channel": "Kiernozia",
@@ -115508,7 +116366,7 @@
     },
     "561433": {
       "channel": "Warnice",
-      "checked_ts": 1797700049.8918703,
+      "checked_ts": 1798033840.4125457,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561433",
@@ -115517,7 +116375,7 @@
       "published": "2026-08-31",
       "title": "XXVIII Nadzwyczajna Sesja Rady Gminy Warnice - 31.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561450": {
       "channel": "Dynów",
@@ -115651,7 +116509,7 @@
     },
     "561529": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699995.3362248,
+      "checked_ts": 1798033787.587037,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561529",
@@ -115660,11 +116518,11 @@
       "published": "2026-06-26",
       "title": "XXII - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 26.06.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561532": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699994.1222336,
+      "checked_ts": 1798033786.3822837,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561532",
@@ -115673,11 +116531,11 @@
       "published": "2026-08-26",
       "title": "XXIII - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 26.08.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561533": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699992.9226937,
+      "checked_ts": 1798033785.1737971,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561533",
@@ -115686,11 +116544,11 @@
       "published": "2026-09-21",
       "title": "XXIV - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 21.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561537": {
       "channel": "Szczecinek Gmina",
-      "checked_ts": 1797699888.253771,
+      "checked_ts": 1798033684.366121,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561537",
@@ -115699,7 +116557,7 @@
       "published": "2026-01-01",
       "title": "XXXIX Sesja Rady Gminy z dnia 17.09.2026r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561544": {
       "channel": "Powiat Kutnowski",
@@ -115781,7 +116639,7 @@
     },
     "561592": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681936.4175427,
+      "checked_ts": 1798033495.63793,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561592",
@@ -115790,7 +116648,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja IX kadencji Rady Gminy Stare Czarnowo z dnia 24 września 2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561593": {
       "channel": "Gorzkowice",
@@ -116223,7 +117081,7 @@
     },
     "561698": {
       "channel": "Suchań",
-      "checked_ts": 1797699817.9996145,
+      "checked_ts": 1798033623.1569924,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "561698",
@@ -116232,7 +117090,7 @@
       "published": "2026-09-29",
       "title": "XXV Sesja Rady Miejskiej w Suchaniu - 2026-09-29",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561699": {
       "channel": "Kutno Gmina",
@@ -116639,7 +117497,7 @@
     },
     "561747": {
       "channel": "Strzelce",
-      "checked_ts": 1797699753.748571,
+      "checked_ts": 1798033584.5974197,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "561747",
@@ -116648,7 +117506,7 @@
       "published": "2026-09-30",
       "title": "XXXIII  NADZWYCZAJNA SESJA RADY GMINY STRZELCE, IX KADENCJI  30.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561748": {
       "channel": "Wielkopolskie",
@@ -116951,7 +117809,7 @@
     },
     "561865": {
       "channel": "Warnice",
-      "checked_ts": 1797700048.6723728,
+      "checked_ts": 1798033839.2014413,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561865",
@@ -116960,7 +117818,7 @@
       "published": "2026-09-30",
       "title": "XXIX Sesja Rady Gminy Warnice - 30.09.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "561866": {
       "channel": "Kamień Pomorski",
@@ -117237,7 +118095,7 @@
     },
     "562077": {
       "channel": "Strzelce",
-      "checked_ts": 1797699752.553101,
+      "checked_ts": 1798033583.402429,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "562077",
@@ -117246,7 +118104,7 @@
       "published": "2026-10-21",
       "title": "XXXIV sesja Rady Gminy Strzelce, IX kadencji, 21.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562079": {
       "channel": "Banie",
@@ -117965,7 +118823,7 @@
     },
     "562147": {
       "channel": "Suchań",
-      "checked_ts": 1797699816.807876,
+      "checked_ts": 1798033621.9614701,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562147",
@@ -117974,11 +118832,11 @@
       "published": "2026-10-27",
       "title": "XXVI Sesja Rady Miejskiej w Suchaniu - 2026-10-27",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562148": {
       "channel": "Szczecinek Gmina",
-      "checked_ts": 1797699887.0570734,
+      "checked_ts": 1798033683.1809235,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562148",
@@ -117987,11 +118845,11 @@
       "published": "2026-01-01",
       "title": "XL Sesja Rady Gminy z dnia 29.10.2026r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562149": {
       "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1797699991.722465,
+      "checked_ts": 1798033783.9734626,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562149",
@@ -118000,7 +118858,7 @@
       "published": "2026-10-23",
       "title": "XXV - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 23.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562150": {
       "channel": "Olszyna",
@@ -118680,7 +119538,7 @@
     },
     "562223": {
       "channel": "Warnice",
-      "checked_ts": 1797700047.4826133,
+      "checked_ts": 1798033837.9983387,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562223",
@@ -118689,7 +119547,7 @@
       "published": "2026-10-30",
       "title": "XXX Sesja Rady Gminy Warnice - 30.10.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562233": {
       "channel": "Miasto Turek",
@@ -118810,7 +119668,7 @@
     },
     "562257": {
       "channel": "Szczecinek Gmina",
-      "checked_ts": 1797699885.8520854,
+      "checked_ts": 1798033681.9654822,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562257",
@@ -118819,7 +119677,7 @@
       "published": "2026-01-01",
       "title": "XLI Sesja Rady Gminy z dnia 9.11.2026r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562258": {
       "channel": "Wielkopolskie",
@@ -119226,7 +120084,7 @@
     },
     "562296": {
       "channel": "Strzelce",
-      "checked_ts": 1797699751.3505497,
+      "checked_ts": 1798033582.2073064,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "562296",
@@ -119235,7 +120093,7 @@
       "published": "2026-11-17",
       "title": "XXXV SESJA RADY GMINY STRZELCE Z DNIA 17.11.2026 r., IX KADENCJA",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562297": {
       "channel": "Dąbrowice",
@@ -119629,7 +120487,7 @@
     },
     "562333": {
       "channel": "Stare Czarnowo",
-      "checked_ts": 1797681935.217779,
+      "checked_ts": 1798033494.4454346,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562333",
@@ -119638,7 +120496,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja IX kadencji Rady Gminy Stare Czarnowo z dnia 19 listopada 2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562334": {
       "channel": "Mielno",
@@ -119655,7 +120513,7 @@
     },
     "562335": {
       "channel": "Stepnica",
-      "checked_ts": 1797699718.3146312,
+      "checked_ts": 1798033549.7707007,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562335",
@@ -119664,7 +120522,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Miejskiej w Stepnicy w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562338": {
       "channel": "Jadów",
@@ -119993,7 +120851,7 @@
     },
     "562384": {
       "channel": "Szczecinek Gmina",
-      "checked_ts": 1797699884.6542594,
+      "checked_ts": 1798033680.7636688,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562384",
@@ -120002,7 +120860,7 @@
       "published": "2026-01-01",
       "title": "XLII Sesja Rady Gminy z dnia 19.11.2026r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562386": {
       "channel": "Ręczno",
@@ -120292,7 +121150,7 @@
     },
     "562415": {
       "channel": "Szczecinek Gmina",
-      "checked_ts": 1797699883.4537306,
+      "checked_ts": 1798033679.5657067,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562415",
@@ -120301,7 +121159,7 @@
       "published": "2026-01-01",
       "title": "XLIII Sesja Rady Gminy z dnia 24.11.2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562416": {
       "channel": "Jaktorów",
@@ -120331,7 +121189,7 @@
     },
     "562418": {
       "channel": "Szczecinek Gmina",
-      "checked_ts": 1797699882.2507792,
+      "checked_ts": 1798033678.3772,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562418",
@@ -120340,7 +121198,7 @@
       "published": "2026-01-01",
       "title": "XLIV Sesja Rady Gminy z dnia 25.11.2026r",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562419": {
       "channel": "Miastko",
@@ -120422,7 +121280,7 @@
     },
     "562428": {
       "channel": "Suchań",
-      "checked_ts": 1797699815.5981948,
+      "checked_ts": 1798033620.7503033,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562428",
@@ -120431,7 +121289,7 @@
       "published": "2026-11-26",
       "title": "XXVII Sesja Rady Miejskiej w Suchaniu - 2026-11-26",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562430": {
       "channel": "Gniewino",
@@ -120877,7 +121735,7 @@
     },
     "562482": {
       "channel": "Warnice",
-      "checked_ts": 1797700046.2710207,
+      "checked_ts": 1798033836.782238,
       "date_source": "data w tytule",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562482",
@@ -120886,7 +121744,7 @@
       "published": "2026-11-30",
       "title": "XXXI Sesja Rady Gminy Warnice - 30.11.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562485": {
       "channel": "Iłów",
@@ -121345,7 +122203,7 @@
     },
     "562578": {
       "channel": "Suchań",
-      "checked_ts": 1797699814.3979948,
+      "checked_ts": 1798033619.5604687,
       "date_source": "data w tytule",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "562578",
@@ -121354,7 +122212,7 @@
       "published": "2026-12-16",
       "title": "XXVIII Sesja Rady Miejskiej w Suchaniu - 2026-12-16",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562579": {
       "channel": "Poświętne",
@@ -121436,7 +122294,7 @@
     },
     "562586": {
       "channel": "Stepnica",
-      "checked_ts": 1797699717.1169703,
+      "checked_ts": 1798033548.5883942,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562586",
@@ -121445,7 +122303,7 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Miejskiej w kadencji 2024-2029",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562589": {
       "channel": "Wicko",
@@ -121605,7 +122463,7 @@
     },
     "562601": {
       "channel": "Strzelce",
-      "checked_ts": 1797699750.14703,
+      "checked_ts": 1798033580.992473,
       "date_source": "data w tytule",
       "group": "10 Lubuskie",
       "id": "562601",
@@ -121614,7 +122472,7 @@
       "published": "2026-12-16",
       "title": "XXXVI sesja Rady Gminy Strzelce, IX kadencji 16.12.2026 r.",
       "tourism": false,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     "562603": {
       "channel": "Powiat Kutnowski",
@@ -121720,6 +122578,19 @@
       "tourism": false,
       "updated": "2026-12-23"
     },
+    "562617": {
+      "channel": "Szczecinek Gmina",
+      "checked_ts": 1798033677.1613235,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "03 Pomorze Zachodnie - pojezierza",
+      "id": "562617",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1257030946.mp4",
+      "page": "https://gminaszczecinek.tv-polska.eu/film/562617-xlv-sesja-rady-gminy-z-dnia-17-12-2026r",
+      "published": "2026-01-01",
+      "title": "XLV Sesja Rady Gminy z dnia 17.12.2026r",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "562620": {
       "channel": "Powiat Żniński",
       "checked_ts": 1797980652.4965482,
@@ -121732,6 +122603,19 @@
       "title": "XX sesja Rady Powiatu w Żninie w dniu 21.12.2026 r.",
       "tourism": false,
       "updated": "2026-12-22"
+    },
+    "562622": {
+      "channel": "Studzienice",
+      "checked_ts": 1798033596.670127,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "562622",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1257242951.mp4",
+      "page": "https://studzienice.tv-polska.eu/film/562622-xxiii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
+      "published": "2026-01-01",
+      "title": "XXIII Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
+      "tourism": false,
+      "updated": "2026-12-23"
     },
     "562623": {
       "channel": "Powiat Malborski",
@@ -121759,6 +122643,19 @@
       "tourism": false,
       "updated": "2026-12-23"
     },
+    "562628": {
+      "channel": "Stare Czarnowo",
+      "checked_ts": 1798033493.2509506,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "562628",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1257292262.mp4",
+      "page": "https://stareczarnowo.tv-polska.eu/film/562628-xxix-sesja-ix-kadencji-rady-gminy-stare-czarnowo-z-dnia-18-grudnia-2026-r-",
+      "published": "2026-01-01",
+      "title": "XXIX Sesja IX kadencji Rady Gminy Stare Czarnowo z dnia 18 grudnia 2026 r.",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
     "562634": {
       "channel": "Rogowo pow. Źniński",
       "checked_ts": 1798005539.9613461,
@@ -121769,6 +122666,19 @@
       "page": "https://rogowopaluki.tv-polska.eu/film/562634-xxxii-sesja-rady-gminy-rogowo-z-dnia-22-grudnia-2026-roku",
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Gminy Rogowo z dnia 22 grudnia 2026 roku",
+      "tourism": false,
+      "updated": "2026-12-23"
+    },
+    "562643": {
+      "channel": "Trzcińsko-Zdrój",
+      "checked_ts": 1798033782.782096,
+      "date_source": "data w tytule",
+      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "id": "562643",
+      "media": "https://film.alfatv.pl/~tv/backup_vimeo/1257566651.mp4",
+      "page": "https://trzcinskozdroj.tv-polska.eu/film/562643-xxvi---sesja-rady-miejskiej-w-trzcinsku---zdroju---27-11-2026-r-",
+      "published": "2026-11-27",
+      "title": "XXVI - Sesja Rady Miejskiej w Trzcińsku - Zdroju - 27.11.2026 r.",
       "tourism": false,
       "updated": "2026-12-23"
     },
@@ -121825,7 +122735,7 @@
       "updated": "2026-12-22"
     }
   },
-  "last_run": "2026-12-23T06:03:48.972959+00:00",
+  "last_run": "2026-12-23T13:51:03.187713+00:00",
   "page_cursors": {
     "alfatv": 4,
     "banie": 10,
@@ -121873,7 +122783,7 @@
     "gminapuck": 12,
     "gminaslupsk": 2,
     "gminastargard": 4,
-    "gminaszczecinek": 10,
+    "gminaszczecinek": 12,
     "gminawolin": 2,
     "gniew": 11,
     "gniewino": 11,
@@ -121982,27 +122892,27 @@
     "smoldzino": 12,
     "sobotka": 12,
     "sokolniki": 2,
-    "stareczarnowo": 8,
+    "stareczarnowo": 10,
     "stargard": 2,
-    "stepnica": 8,
-    "strzelce": 10,
-    "studzienice": 10,
-    "suchan": 10,
+    "stepnica": 10,
+    "strzelce": 2,
+    "studzienice": 2,
+    "suchan": 2,
     "swinoujscie": 2,
-    "szczecin": 2,
+    "szczecin": 4,
     "szczecinek": 2,
     "szczecinzdrona": 2,
     "test": 2,
-    "tomaszowmazowiecki": 4,
+    "tomaszowmazowiecki": 6,
     "trzcianka": 2,
-    "trzcinskozdroj": 9,
+    "trzcinskozdroj": 11,
     "trzebiatow": 2,
     "ugjoniec": 2,
     "ugposwietne": 12,
     "umnowemiasto": 10,
     "walcz": 2,
     "warminskomazurskiezdrona": 2,
-    "warnice": 8,
+    "warnice": 9,
     "wegorzyno": 10,
     "wicko": 8,
     "widuchowa": 10,
