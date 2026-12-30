@@ -1,5 +1,5 @@
 {
-  "cursor": 103,
+  "cursor": 121,
   "items": {
     "100505": {
       "channel": "Suchań",
@@ -15,17 +15,17 @@
       "updated": "2026-12-23"
     },
     "119232": {
-      "channel": "Złocieniec",
-      "checked_ts": 1797343061.5453916,
+      "channel": "Powiat Drawski",
+      "checked_ts": 1798659265.4873106,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "119232",
       "media": "",
-      "page": "https://zlocieniec.tv-polska.eu/film/119232-drawa-i-25-jezior",
+      "page": "https://powiatdrawski.tv-polska.eu/film/119232-drawa-i-25-jezior",
       "published": "2014-01-01",
       "title": "Drawa i 25 jezior",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-30"
     },
     "126976": {
       "channel": "Biały Bór",
@@ -263,7 +263,7 @@
     },
     "13273": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239433.5081363,
+      "checked_ts": 1798658979.6262634,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13273",
@@ -272,7 +272,7 @@
       "published": "2009-01-01",
       "title": "Pełczyce",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "13274": {
       "channel": "Myślibórz",
@@ -471,7 +471,7 @@
     },
     "13301": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797948004.8191037,
+      "checked_ts": 1798659311.0890355,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13301",
@@ -480,11 +480,11 @@
       "published": "2008-01-01",
       "title": "Golczewo",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13302": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797948003.616253,
+      "checked_ts": 1798659309.915641,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13302",
@@ -493,7 +493,7 @@
       "published": "2009-01-01",
       "title": "Kamień Pomorski - Wędrówki po regionie",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13303": {
       "channel": "Mrzeżyno",
@@ -627,7 +627,7 @@
     },
     "13323": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797948002.4172194,
+      "checked_ts": 1798659308.6886559,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13323",
@@ -636,7 +636,7 @@
       "published": "1992-01-01",
       "title": "Międzyzdroje Perła Bałtyku - 1992r.",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13324": {
       "channel": "Świnoujście",
@@ -679,7 +679,7 @@
     },
     "13330": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797948001.2309573,
+      "checked_ts": 1798659307.4920995,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13330",
@@ -688,7 +688,7 @@
       "published": "1991-01-01",
       "title": "Woliński Park Narodowy - 1991r.",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13331": {
       "channel": "Drawsko Pomorskie",
@@ -731,7 +731,7 @@
     },
     "13334": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797948000.0156465,
+      "checked_ts": 1798659306.288591,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13334",
@@ -740,7 +740,7 @@
       "published": "2008-01-01",
       "title": "Międzyzdroje",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13335": {
       "channel": "Widuchowa",
@@ -1238,7 +1238,7 @@
     },
     "13382": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797947998.8163962,
+      "checked_ts": 1798659305.0816848,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13382",
@@ -1247,11 +1247,11 @@
       "published": "2005-01-01",
       "title": "Międzyzdroje - 2005r.",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13383": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1797947974.5482934,
+      "checked_ts": 1798659281.0943673,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13383",
@@ -1260,7 +1260,7 @@
       "published": "2006-01-01",
       "title": "Przyroda Gminy Stepnica - Szansa dla turystyki",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13384": {
       "channel": "Choszczno",
@@ -1342,7 +1342,7 @@
     },
     "13392": {
       "channel": "Police",
-      "checked_ts": 1798264270.3309038,
+      "checked_ts": 1798659063.1961188,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13392",
@@ -1351,7 +1351,7 @@
       "published": "1999-01-01",
       "title": "Gmina Police - 1999r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13394": {
       "channel": "Pyrzyce",
@@ -1368,7 +1368,7 @@
     },
     "13395": {
       "channel": "Piła",
-      "checked_ts": 1798264252.1281185,
+      "checked_ts": 1798659044.90087,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13395",
@@ -1377,7 +1377,7 @@
       "published": "1993-01-01",
       "title": "Piła i okolice - 1993r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13396": {
       "channel": "Stargard",
@@ -1394,7 +1394,7 @@
     },
     "13397": {
       "channel": "Piła",
-      "checked_ts": 1798264250.9279878,
+      "checked_ts": 1798659043.701396,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "13397",
@@ -1403,7 +1403,7 @@
       "published": "1994-01-01",
       "title": "Pilskie - filmowa panorama biznesu - 1994r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13398": {
       "channel": "Kępice",
@@ -1472,7 +1472,7 @@
     },
     "13403": {
       "channel": "Police",
-      "checked_ts": 1798264265.5266087,
+      "checked_ts": 1798659058.3964014,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13403",
@@ -1481,7 +1481,7 @@
       "published": "2008-01-01",
       "title": "Trzebież",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13406": {
       "channel": "Stargard",
@@ -1511,7 +1511,7 @@
     },
     "13409": {
       "channel": "Police",
-      "checked_ts": 1798264269.1286101,
+      "checked_ts": 1798659061.9991891,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13409",
@@ -1520,7 +1520,7 @@
       "published": "1993-01-01",
       "title": "Police - 1993r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13411": {
       "channel": "Powiat Stargardzki",
@@ -1563,7 +1563,7 @@
     },
     "13416": {
       "channel": "Połczyn Zdrój",
-      "checked_ts": 1798264319.5326476,
+      "checked_ts": 1798659124.9010751,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13416",
@@ -1572,7 +1572,7 @@
       "published": "1994-01-01",
       "title": "Połczyn - Zdrój - Cztery pory roku - 1994r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13420": {
       "channel": "Słupsk",
@@ -1615,7 +1615,7 @@
     },
     "13436": {
       "channel": "Połczyn Zdrój",
-      "checked_ts": 1798264318.3314235,
+      "checked_ts": 1798659123.6621313,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13436",
@@ -1624,7 +1624,7 @@
       "published": "2001-01-01",
       "title": "Darz Bór Połczyn Zdrój - 2001r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13438": {
       "channel": "Przelewice",
@@ -1641,7 +1641,7 @@
     },
     "13439": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797947997.6174085,
+      "checked_ts": 1798659303.8940332,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13439",
@@ -1650,7 +1650,7 @@
       "published": "2005-01-01",
       "title": "Kamień Pomorski",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13442": {
       "channel": "Stargard",
@@ -1667,7 +1667,7 @@
     },
     "13443": {
       "channel": "Police",
-      "checked_ts": 1798264267.9315348,
+      "checked_ts": 1798659060.798942,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13443",
@@ -1676,7 +1676,7 @@
       "published": "1999-01-01",
       "title": "Zakłady Chemiczne Police -  XXX-lecie",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13444": {
       "channel": "Trzcianka",
@@ -2122,7 +2122,7 @@
     },
     "13511": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797947995.240028,
+      "checked_ts": 1798659301.4813519,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13511",
@@ -2131,7 +2131,7 @@
       "published": "2010-01-01",
       "title": "Międzyzdroje Inwestycje i Rozwój 2006-2010",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13514": {
       "channel": "Powiat Stargardzki",
@@ -2148,7 +2148,7 @@
     },
     "13518": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797947994.01471,
+      "checked_ts": 1798659300.2757723,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13518",
@@ -2157,7 +2157,7 @@
       "published": "2010-01-01",
       "title": "Golczewo - I Miasto III Rzeczypospolitej",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13519": {
       "channel": "Choszczno",
@@ -2173,47 +2173,47 @@
       "updated": "2026-12-16"
     },
     "13520": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1798377381.1621428,
+      "channel": "Powiat Kamieński",
+      "checked_ts": 1798659299.0922682,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13520",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/13520-dalekie-poczatki",
+      "page": "https://powiatkamienski.tv-polska.eu/film/13520-dalekie-poczatki",
       "published": "2010-01-01",
       "title": "Dalekie początki",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "13521": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1798377379.962258,
+      "channel": "Powiat Kamieński",
+      "checked_ts": 1798659297.899371,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13521",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/13521-historia-miasta-z-molem-w-tle",
+      "page": "https://powiatkamienski.tv-polska.eu/film/13521-historia-miasta-z-molem-w-tle",
       "published": "2010-01-01",
       "title": "Historia miasta z molem w tle",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "13522": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1798377378.765462,
+      "channel": "Powiat Kamieński",
+      "checked_ts": 1798659296.6979568,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13522",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/13522-naturalne-sasiedztwo",
+      "page": "https://powiatkamienski.tv-polska.eu/film/13522-naturalne-sasiedztwo",
       "published": "2010-01-01",
       "title": "Naturalne sąsiedztwo",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "13523": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797947989.214308,
+      "checked_ts": 1798659295.5005445,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13523",
@@ -2222,11 +2222,11 @@
       "published": "2010-01-01",
       "title": "Rozmarzenia popołudnia",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13524": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797947988.0151982,
+      "checked_ts": 1798659294.2786202,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13524",
@@ -2235,11 +2235,11 @@
       "published": "2010-01-01",
       "title": "Sztuka ochrony przyrody",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13525": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1797947986.8168335,
+      "checked_ts": 1798659293.082707,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13525",
@@ -2248,11 +2248,11 @@
       "published": "2010-01-01",
       "title": "Zaproszenie do Międzyzdrojów",
       "tourism": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-30"
     },
     "13526": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1798264495.5885324,
+      "checked_ts": 1798659290.6991482,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13526",
@@ -2261,7 +2261,7 @@
       "published": "2010-01-01",
       "title": "Promenada nie tylko gwiazd",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13527": {
       "channel": "Nowogard",
@@ -2512,7 +2512,7 @@
     },
     "13564": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1798264494.3763871,
+      "checked_ts": 1798659289.4929812,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13564",
@@ -2521,7 +2521,7 @@
       "published": "2011-01-01",
       "title": "Cień morenowego wzgórza",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13568": {
       "channel": "ZWIK Szczecin",
@@ -2551,7 +2551,7 @@
     },
     "13571": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1798264493.1761706,
+      "checked_ts": 1798659288.3105574,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13571",
@@ -2560,7 +2560,7 @@
       "published": "2011-01-01",
       "title": "Międzyzdrojskie plaże",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13572": {
       "channel": "Zapiski Łazęgi",
@@ -2629,7 +2629,7 @@
     },
     "13585": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1798264491.978307,
+      "checked_ts": 1798659287.123827,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13585",
@@ -2638,7 +2638,7 @@
       "published": "2011-01-01",
       "title": "Przebudowa promenady. Etap I",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13587": {
       "channel": "Zapiski Łazęgi",
@@ -2706,17 +2706,17 @@
       "updated": "2026-12-23"
     },
     "13594": {
-      "channel": "Stepnica",
-      "checked_ts": 1798350141.0738182,
+      "channel": "Powiat Goleniowski",
+      "checked_ts": 1798659278.6975915,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13594",
       "media": "",
-      "page": "https://stepnica.tv-polska.eu/film/13594-trzy-porty-stepnicy",
+      "page": "https://powiatgoleniowski.tv-polska.eu/film/13594-trzy-porty-stepnicy",
       "published": "2011-01-01",
       "title": "Trzy porty Stepnicy",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "13597": {
       "channel": "Na Rzecz Wybrzeża",
@@ -2837,7 +2837,7 @@
     },
     "13609": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1798264482.3486161,
+      "checked_ts": 1798659276.288343,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13609",
@@ -2846,11 +2846,11 @@
       "published": "2012-01-01",
       "title": "Widzieńsko",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13611": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1798264481.147691,
+      "checked_ts": 1798659275.110621,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13611",
@@ -2859,11 +2859,11 @@
       "published": "2012-01-01",
       "title": "Kanał Królewski",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13613": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1798264479.956578,
+      "checked_ts": 1798659273.9027057,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13613",
@@ -2872,11 +2872,11 @@
       "published": "2012-01-01",
       "title": "Gmina Stepnica o każdej porze roku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13614": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1798264490.7813394,
+      "checked_ts": 1798659285.8930836,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13614",
@@ -2885,7 +2885,7 @@
       "published": "2012-01-01",
       "title": "Promenada",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13617": {
       "channel": "Manowo",
@@ -3317,17 +3317,17 @@
       "updated": "2026-12-26"
     },
     "13671": {
-      "channel": "Złocieniec",
-      "checked_ts": 1798377413.896441,
+      "channel": "Powiat Drawski",
+      "checked_ts": 1798659267.8762524,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "13671",
       "media": "",
-      "page": "https://zlocieniec.tv-polska.eu/film/13671-spot-reklamowy---gmina-zlocieniec--",
+      "page": "https://powiatdrawski.tv-polska.eu/film/13671-spot-reklamowy---gmina-zlocieniec--",
       "published": "2013-01-01",
       "title": "Spot reklamowy \\\"Gmina Złocieniec\\\"",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "13672": {
       "channel": "Powiat Stargardzki",
@@ -3344,7 +3344,7 @@
     },
     "13677": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1798264478.746242,
+      "checked_ts": 1798659272.6985023,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "13677",
@@ -3353,7 +3353,7 @@
       "published": "2013-01-01",
       "title": "Na wodach Zalewu Szczecińskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13678": {
       "channel": "Zapiski Łazęgi",
@@ -3500,7 +3500,7 @@
     },
     "13692": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1798264489.576621,
+      "checked_ts": 1798659284.6873744,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "13692",
@@ -3509,7 +3509,7 @@
       "published": "2013-01-01",
       "title": "Marina w Wapnicy",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "13693": {
       "channel": "Zapiski Łazęgi",
@@ -4371,7 +4371,7 @@
     },
     "19605": {
       "channel": "Pojezierze Drawskie",
-      "checked_ts": 1798264258.1351345,
+      "checked_ts": 1798659052.2866044,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "19605",
@@ -4380,11 +4380,11 @@
       "published": "2010-01-01",
       "title": "Jan Rudy",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "19606": {
       "channel": "Pojezierze Drawskie",
-      "checked_ts": 1798264256.942894,
+      "checked_ts": 1798659051.0700898,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "19606",
@@ -4393,7 +4393,7 @@
       "published": "2010-01-01",
       "title": "Waldemar Włodarczyk",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "19607": {
       "channel": "Powiat Stargardzki",
@@ -4475,7 +4475,7 @@
     },
     "19616": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1798264477.5489805,
+      "checked_ts": 1798659271.4838736,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19616",
@@ -4484,7 +4484,7 @@
       "published": "2013-01-01",
       "title": "Pożegnanie żaglowców Tall Ship Races 2013",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "19617": {
       "channel": "Powiat Stargardzki",
@@ -4527,7 +4527,7 @@
     },
     "19622": {
       "channel": "Police",
-      "checked_ts": 1798264264.3270192,
+      "checked_ts": 1798659057.1907218,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "19622",
@@ -4536,7 +4536,7 @@
       "published": "2013-01-01",
       "title": "Wyspa Chełminek",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "19625": {
       "channel": "Trzcińsko-Zdrój",
@@ -4709,7 +4709,7 @@
     },
     "216871": {
       "channel": "Powiat Kamieński",
-      "checked_ts": 1798264488.379474,
+      "checked_ts": 1798659283.4945586,
       "date_source": "rok produkcji (dolna granica)",
       "group": "01 Pomorze Zachodnie - wybrzeże",
       "id": "216871",
@@ -4718,7 +4718,7 @@
       "published": "2015-01-01",
       "title": "Trzcinowe żniwa",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "217513": {
       "channel": "Kościoły Pomorza Zachodniego",
@@ -4929,17 +4929,17 @@
       "updated": "2026-12-26"
     },
     "241365": {
-      "channel": "Złocieniec",
-      "checked_ts": 1798377412.7035356,
+      "channel": "Pojezierze Drawskie",
+      "checked_ts": 1798659049.8689878,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "241365",
       "media": "",
-      "page": "https://zlocieniec.tv-polska.eu/film/241365-projekt--ochrona-wod-zlewni-rzek-drawy-i-regi----zakonczenie-projektu",
+      "page": "https://pojezierzedrawskie.tv-polska.eu/film/241365-projekt--ochrona-wod-zlewni-rzek-drawy-i-regi----zakonczenie-projektu",
       "published": "2015-01-01",
       "title": "Projekt \"Ochrona Wód Zlewni Rzek Drawy i Regi\" - zakończenie projektu",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "246715": {
       "channel": "Zapiski Łazęgi",
@@ -5254,17 +5254,17 @@
       "updated": "2026-12-27"
     },
     "300822": {
-      "channel": "Zapiski Łazęgi",
-      "checked_ts": 1798377369.1633608,
+      "channel": "Powiat Drawski",
+      "checked_ts": 1798659264.2754781,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "09 Śląskie i Małopolskie",
+      "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "300822",
       "media": "",
-      "page": "https://zapiskilazegi.tv-polska.eu/film/300822-czaplinek",
+      "page": "https://powiatdrawski.tv-polska.eu/film/300822-czaplinek",
       "published": "2015-01-01",
       "title": "Czaplinek",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "300824": {
       "channel": "Zapiski Łazęgi",
@@ -5358,17 +5358,17 @@
       "updated": "2026-12-29"
     },
     "31926": {
-      "channel": "Złocieniec",
-      "checked_ts": 1797343062.7359776,
+      "channel": "Powiat Drawski",
+      "checked_ts": 1798659266.6592622,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "31926",
       "media": "",
-      "page": "https://zlocieniec.tv-polska.eu/film/31926-wiosna",
+      "page": "https://powiatdrawski.tv-polska.eu/film/31926-wiosna",
       "published": "2014-01-01",
       "title": "Wiosna",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-30"
     },
     "321812": {
       "channel": "Cewice",
@@ -5384,21 +5384,21 @@
       "updated": "2026-12-20"
     },
     "326099": {
-      "channel": "Szczecin z drona",
-      "checked_ts": 1798350292.4025238,
+      "channel": "Pomorze Zachodnie z drona",
+      "checked_ts": 1798659183.7999902,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "326099",
       "media": "",
-      "page": "https://szczecinzdrona.tv-polska.eu/film/326099-swiateczny-szczecin-z-drona-2015",
+      "page": "https://pomorzezachodniezdrona.tv-polska.eu/film/326099-swiateczny-szczecin-z-drona-2015",
       "published": "2015-01-01",
       "title": "Świąteczny Szczecin z drona 2015",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "338159": {
       "channel": "Polska z drona",
-      "checked_ts": 1798264276.5038574,
+      "checked_ts": 1798659069.6871276,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "338159",
@@ -5407,7 +5407,7 @@
       "published": "2018-01-01",
       "title": "Zimowy Szczecin z drona 2018",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "343227": {
       "channel": "Szczecin z drona",
@@ -5762,7 +5762,7 @@
     },
     "418555": {
       "channel": "Pomorskie z drona",
-      "checked_ts": 1798264347.5269911,
+      "checked_ts": 1798659150.1116748,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "418555",
@@ -5771,7 +5771,7 @@
       "published": "2017-01-01",
       "title": "Zalew i Mierzeja Wiślana",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "419943": {
       "channel": "Polska z drona",
@@ -6359,147 +6359,147 @@
       "updated": "2026-12-29"
     },
     "430986": {
-      "channel": "Karnice",
-      "checked_ts": 1798178337.268691,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659088.7687533,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "430986",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/430986-gmina-karnice-z-drona---solectwo-niczonow",
+      "page": "https://polskazdrona.tv-polska.eu/film/430986-gmina-karnice-z-drona---solectwo-niczonow",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Niczonów",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "430987": {
-      "channel": "Karnice",
-      "checked_ts": 1798178336.0596972,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659087.5762491,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "430987",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/430987-gmina-karnice-z-drona---solectwo-modlimowo",
+      "page": "https://polskazdrona.tv-polska.eu/film/430987-gmina-karnice-z-drona---solectwo-modlimowo",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Modlimowo",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "430990": {
-      "channel": "Karnice",
-      "checked_ts": 1798178334.8650923,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659086.3628876,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "430990",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/430990-gmina-karnice-z-drona---solectwo-ledzin",
+      "page": "https://polskazdrona.tv-polska.eu/film/430990-gmina-karnice-z-drona---solectwo-ledzin",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Lędzin",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "430992": {
-      "channel": "Karnice",
-      "checked_ts": 1798178333.6601403,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659083.9795117,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "430992",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/430992-gmina-karnice-z-drona---solectwo-kusin",
+      "page": "https://polskazdrona.tv-polska.eu/film/430992-gmina-karnice-z-drona---solectwo-kusin",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Kusin",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "430994": {
-      "channel": "Karnice",
-      "checked_ts": 1798178332.461293,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659082.758175,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "430994",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/430994-gmina-karnice-z-drona---solectwo-konarzewo",
+      "page": "https://polskazdrona.tv-polska.eu/film/430994-gmina-karnice-z-drona---solectwo-konarzewo",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Konarzewo",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "430997": {
-      "channel": "Karnice",
-      "checked_ts": 1798178331.2687492,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659081.571187,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "430997",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/430997-gmina-karnice-z-drona---solectwo-drozdowo",
+      "page": "https://polskazdrona.tv-polska.eu/film/430997-gmina-karnice-z-drona---solectwo-drozdowo",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Drozdowo",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "431005": {
-      "channel": "Karnice",
-      "checked_ts": 1798178330.0603566,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659080.360662,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "431005",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/431005-gmina-karnice-z-drona---solectwo-drezewo",
+      "page": "https://polskazdrona.tv-polska.eu/film/431005-gmina-karnice-z-drona---solectwo-drezewo",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Dreżewo",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "431006": {
-      "channel": "Karnice",
-      "checked_ts": 1798178328.8670967,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659079.1712902,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "431006",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/431006-gmina-karnice-z-drona---solectwo-czaplin-maly",
+      "page": "https://polskazdrona.tv-polska.eu/film/431006-gmina-karnice-z-drona---solectwo-czaplin-maly",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Czaplin Mały",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "431008": {
-      "channel": "Karnice",
-      "checked_ts": 1797802773.5239701,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659077.9710648,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "431008",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/431008-gmina-karnice-z-drona---solectwo-ciecmierz",
+      "page": "https://polskazdrona.tv-polska.eu/film/431008-gmina-karnice-z-drona---solectwo-ciecmierz",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Ciećmierz",
       "tourism": false,
-      "updated": "2026-12-20"
+      "updated": "2026-12-30"
     },
     "431011": {
-      "channel": "Karnice",
-      "checked_ts": 1797802772.3208754,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659076.7717175,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "431011",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/431011-gmina-karnice-z-drona---solectwo-cerkwica",
+      "page": "https://polskazdrona.tv-polska.eu/film/431011-gmina-karnice-z-drona---solectwo-cerkwica",
       "published": "2017-01-01",
       "title": "Gmina Karnice z drona - Sołectwo Cerkwica",
       "tourism": false,
-      "updated": "2026-12-20"
+      "updated": "2026-12-30"
     },
     "431017": {
-      "channel": "Karnice",
-      "checked_ts": 1797802771.1250813,
+      "channel": "Polska z drona",
+      "checked_ts": 1798659075.5753791,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "431017",
       "media": "",
-      "page": "https://karnice.tv-polska.eu/film/431017-solectwo-karnice-z-drona",
+      "page": "https://polskazdrona.tv-polska.eu/film/431017-solectwo-karnice-z-drona",
       "published": "2017-01-01",
       "title": "Sołectwo Karnice z drona",
       "tourism": false,
-      "updated": "2026-12-20"
+      "updated": "2026-12-30"
     },
     "431268": {
       "channel": "Wolin",
@@ -6737,7 +6737,7 @@
     },
     "433534": {
       "channel": "Polska z drona",
-      "checked_ts": 1798264279.9384382,
+      "checked_ts": 1798659073.0720477,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "433534",
@@ -6746,11 +6746,11 @@
       "published": "2017-01-01",
       "title": "Suchań z drona",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "433546": {
       "channel": "Polska z drona",
-      "checked_ts": 1798264278.7345345,
+      "checked_ts": 1798659071.8736663,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "433546",
@@ -6759,11 +6759,11 @@
       "published": "2017-01-01",
       "title": "Dobrzany z drona",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "434416": {
       "channel": "Polska z drona",
-      "checked_ts": 1798264277.6594782,
+      "checked_ts": 1798659070.8088624,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "434416",
@@ -6772,7 +6772,7 @@
       "published": "2018-01-01",
       "title": "Zalew Szczeciński z drona z komentarzem lektorskim",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "438579": {
       "channel": "alfaTV",
@@ -8464,6 +8464,32 @@
       "tourism": false,
       "updated": "2026-12-25"
     },
+    "454884": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1798659235.3086584,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "454884",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/454884-ii-sesja-rady-powiatu-czluchowskiego-czesc-i",
+      "published": "2018-01-01",
+      "title": "II sesja Rady Powiatu Człuchowskiego część I",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "454885": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1798659234.1181734,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "454885",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/454885-ii-sesja-rady-powiatu-czluchowskiego-czesc-ii",
+      "published": "2018-01-01",
+      "title": "II sesja Rady Powiatu Człuchowskiego część II",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
     "454908": {
       "channel": "Będzino",
       "checked_ts": 1798409834.867201,
@@ -8632,6 +8658,19 @@
       "title": "II Sesja Rady Gminy Gorzkowice kadencji 2018-2023",
       "tourism": false,
       "updated": "2026-12-24"
+    },
+    "455178": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1798659232.919415,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "455178",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/455178-i-sesja-rady-powiatu-czluchowskiego",
+      "published": "2018-01-01",
+      "title": "I sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-30"
     },
     "455190": {
       "channel": "Międzychód",
@@ -9647,6 +9686,19 @@
       "tourism": false,
       "updated": "2026-12-25"
     },
+    "456820": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1798659231.7420115,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "456820",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/456820-iii-sesja-rady-powiatu-czluchowskiego",
+      "published": "2018-01-01",
+      "title": "III Sesja Rady Powiatu Człuchowskiego",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
     "456853": {
       "channel": "Kępice",
       "checked_ts": 1797802805.971885,
@@ -9740,7 +9792,7 @@
     },
     "457182": {
       "channel": "Pomorze Zachodnie z drona",
-      "checked_ts": 1798264372.9691794,
+      "checked_ts": 1798659180.1074634,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "457182",
@@ -9749,7 +9801,7 @@
       "published": "2019-01-01",
       "title": "Powiat Szczecinecki",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "457329": {
       "channel": "Janowiec Wielkopolski",
@@ -10127,6 +10179,19 @@
       "title": "Sesja Rady Gminy Karnice 31.01.2019",
       "tourism": false,
       "updated": "2026-12-20"
+    },
+    "458758": {
+      "channel": "Powiat Człuchowski",
+      "checked_ts": 1798659230.5078862,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "04 Pomorskie i Żuławy",
+      "id": "458758",
+      "media": "",
+      "page": "https://powiatczluchowski.tv-polska.eu/film/458758-iv-sesja-rady-powiatu",
+      "published": "2019-01-01",
+      "title": "IV sesja Rady Powiatu",
+      "tourism": false,
+      "updated": "2026-12-30"
     },
     "458811": {
       "channel": "Kamień Pomorski",
@@ -10923,7 +10988,7 @@
     },
     "461105": {
       "channel": "Police",
-      "checked_ts": 1798264266.729488,
+      "checked_ts": 1798659059.5940444,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "461105",
@@ -10932,7 +10997,7 @@
       "published": "1996-01-01",
       "title": "Grecy z Polic",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "461142": {
       "channel": "Gorzkowice",
@@ -20411,6 +20476,84 @@
       "tourism": false,
       "updated": "2026-12-28"
     },
+    "482129": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659217.3185985,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "482129",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/482129-xi-sesja-rady-gminy-poswietne-viii-kadencji-w-dniu-17-grudnia-2019-cz--i",
+      "published": "2019-01-01",
+      "title": "XI Sesja Rady Gminy Poświętne VIII Kadencji w dniu 17 grudnia 2019 cz. I",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "482130": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659216.1352797,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "482130",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/482130-xi-sesja-rady-gminy-poswietne-viii-kadencji-w-dniu-17-grudnia-2019-cz--ii",
+      "published": "2019-01-01",
+      "title": "XI Sesja Rady Gminy Poświętne VIII Kadencji w dniu 17 grudnia 2019 cz. II",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "482131": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659214.924664,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "482131",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/482131-xi-sesja-rady-gminy-poswietne-viii-kadencji-w-dniu-17-grudnia-2019-cz--iii",
+      "published": "2019-01-01",
+      "title": "XI Sesja Rady Gminy Poświętne VIII Kadencji w dniu 17 grudnia 2019 cz. III",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "482132": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659213.7196927,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "482132",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/482132-xi-sesja-rady-gminy-poswietne-viii-kadencji-w-dniu-17-grudnia-2019-cz--iv",
+      "published": "2019-01-01",
+      "title": "XI Sesja Rady Gminy Poświętne VIII Kadencji w dniu 17 grudnia 2019 cz. IV",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "482133": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659212.5138538,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "482133",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/482133-xii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-21-styczen-2020-cz--i",
+      "published": "2020-01-01",
+      "title": "XII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 21 styczeń 2020 cz. I",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "482134": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659211.3068993,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "482134",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/482134-xii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-21-styczen-2020-cz--ii",
+      "published": "2020-01-01",
+      "title": "XII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 21 styczeń 2020 cz. II",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
     "482165": {
       "channel": "Jaktorów",
       "checked_ts": 1798497058.1457705,
@@ -23297,6 +23440,45 @@
       "tourism": false,
       "updated": "2026-12-24"
     },
+    "488373": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659210.1238635,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488373",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488373-xiii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-25-luty-2020-cz--i",
+      "published": "2020-01-01",
+      "title": "XIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 25 luty 2020 cz. I",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "488383": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659208.9220126,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488383",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488383-xiii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-25-luty-2020-cz-ii",
+      "published": "2020-01-01",
+      "title": "XIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 25 luty 2020 cz.II",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "488393": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659206.5057008,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488393",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488393-xiii-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-25-luty-2020-cz--iiii",
+      "published": "2020-01-01",
+      "title": "XIII Sesja Rady Gminy Poświętne VIII Kadencji z dnia 25 luty 2020 cz. IIII",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
     "488398": {
       "channel": "Olszyna",
       "checked_ts": 1798611894.4466376,
@@ -23375,6 +23557,71 @@
       "tourism": false,
       "updated": "2026-12-27"
     },
+    "488600": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659205.2993,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488600",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488600-xiv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-7-maj-2020-cz--i",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 7 maj 2020 cz. I",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "488602": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659204.110594,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488602",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488602-xiv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-7-maj-2020-cz--ii",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 7 maj 2020 cz. II",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "488604": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659202.9080355,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488604",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488604-xiv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-7-maj-2020-cz--iii",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 7 maj 2020 cz. III",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "488605": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659201.706003,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488605",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488605-xiv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-7-maj-2020-cz--iv",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 7 maj 2020 cz. IV",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
+    "488606": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659200.516797,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488606",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488606-xiv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-7-maj-2020-cz--i-nagranie-zoom",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 7 maj 2020 cz. I Nagranie Zoom",
+      "tourism": false,
+      "updated": "2026-12-30"
+    },
     "488634": {
       "channel": "Rogowo pow. Źniński",
       "checked_ts": 1798005566.3549626,
@@ -23413,6 +23660,19 @@
       "title": "XX Sesja Rady Gminy Rewal - 29.04.2020",
       "tourism": false,
       "updated": "2026-12-26"
+    },
+    "488710": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659199.3027532,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "488710",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/488710-xiv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-7-maj-2020-cz--ii-nagranie-zoom",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 7 maj 2020 cz. II Nagranie Zoom",
+      "tourism": false,
+      "updated": "2026-12-30"
     },
     "488739": {
       "channel": "Barwice",
@@ -24687,6 +24947,19 @@
       "title": "XV Sesja Rady Gminy Rymań z dnia 16 czerwca 2020 roku",
       "tourism": false,
       "updated": "2026-12-13"
+    },
+    "490588": {
+      "channel": "Poświętne",
+      "checked_ts": 1798659198.1117408,
+      "date_source": "rok produkcji (dolna granica)",
+      "group": "07 Mazowsze i Łódzkie",
+      "id": "490588",
+      "media": "",
+      "page": "https://ugposwietne.tv-polska.eu/film/490588-xiv-sesja-rady-gminy-poswietne-viii-kadencji-z-dnia-7-maj-2020-cz--iii-nagranie-zoom",
+      "published": "2020-01-01",
+      "title": "XIV Sesja Rady Gminy Poświętne VIII Kadencji z dnia 7 maj 2020 cz. III Nagranie Zoom",
+      "tourism": false,
+      "updated": "2026-12-30"
     },
     "490592": {
       "channel": "Czarnocin",
@@ -27680,7 +27953,7 @@
     },
     "495656": {
       "channel": "Poświętne",
-      "checked_ts": 1798264377.7718642,
+      "checked_ts": 1798659186.1148572,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "495656",
@@ -27689,7 +27962,7 @@
       "published": "2020-01-01",
       "title": "XVI Sesja Rady Gminy Poświętne VIII Kadencji z dnia 11 sierpień 2020 zoom",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "495710": {
       "channel": "Suchań",
@@ -42617,7 +42890,7 @@
     },
     "513151": {
       "channel": "Piątek",
-      "checked_ts": 1797597941.2706668,
+      "checked_ts": 1798659040.9602861,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "513151",
@@ -42626,7 +42899,7 @@
       "published": "2021-01-01",
       "title": "Film promocyjny",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "513205": {
       "channel": "Mieszkowice",
@@ -42643,7 +42916,7 @@
     },
     "513212": {
       "channel": "Piątek",
-      "checked_ts": 1798264217.2725797,
+      "checked_ts": 1798659013.372983,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "513212",
@@ -42652,7 +42925,7 @@
       "published": "2016-01-01",
       "title": "Las Witowski - Silne Błota",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "513221": {
       "channel": "Powiat Międzychodzki",
@@ -46179,7 +46452,7 @@
     },
     "515912": {
       "channel": "Piątek",
-      "checked_ts": 1797597940.0914268,
+      "checked_ts": 1798659039.7702582,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "515912",
@@ -46188,7 +46461,7 @@
       "published": "2021-01-01",
       "title": "XXXIV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "515916": {
       "channel": "Dobra Gmina",
@@ -46556,7 +46829,7 @@
     },
     "516089": {
       "channel": "Piątek",
-      "checked_ts": 1797597938.8695304,
+      "checked_ts": 1798659038.5972707,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "516089",
@@ -46565,7 +46838,7 @@
       "published": "2021-01-01",
       "title": "XXXV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "516090": {
       "channel": "Bierzwnik",
@@ -47544,7 +47817,7 @@
     },
     "516661": {
       "channel": "Piątek",
-      "checked_ts": 1797597937.6789267,
+      "checked_ts": 1798659037.3659995,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "516661",
@@ -47553,7 +47826,7 @@
       "published": "2021-01-01",
       "title": "XXXVI sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "516664": {
       "channel": "Miasto Turek",
@@ -48597,7 +48870,7 @@
     },
     "517356": {
       "channel": "Piątek",
-      "checked_ts": 1797597936.4698813,
+      "checked_ts": 1798659036.135343,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "517356",
@@ -48606,7 +48879,7 @@
       "published": "2021-01-01",
       "title": "XXXVII sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "517361": {
       "channel": "Gniewoszów",
@@ -51990,7 +52263,7 @@
     },
     "520544": {
       "channel": "Piątek",
-      "checked_ts": 1797001369.429193,
+      "checked_ts": 1798659033.7729428,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "520544",
@@ -51999,7 +52272,7 @@
       "published": "2022-01-01",
       "title": "XL sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "520558": {
       "channel": "Miasto Turek",
@@ -53537,7 +53810,7 @@
     },
     "521581": {
       "channel": "Piątek",
-      "checked_ts": 1797001368.2289445,
+      "checked_ts": 1798659032.585927,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "521581",
@@ -53546,7 +53819,7 @@
       "published": "2022-01-01",
       "title": "XLI sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "521602": {
       "channel": "Gniewoszów",
@@ -53589,7 +53862,7 @@
     },
     "521646": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264442.5791721,
+      "checked_ts": 1798659239.0572844,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "521646",
@@ -53598,7 +53871,7 @@
       "published": "2010-01-01",
       "title": "Stanisław Cybula",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "521671": {
       "channel": "Powiat Łódzki Wschodni",
@@ -53641,7 +53914,7 @@
     },
     "521754": {
       "channel": "Polska z drona",
-      "checked_ts": 1798264275.252595,
+      "checked_ts": 1798659068.3868685,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "521754",
@@ -53650,7 +53923,7 @@
       "published": "2016-01-01",
       "title": "Powiat Drawski - Gmina Czaplinek z drona",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "521755": {
       "channel": "Gniew",
@@ -55630,7 +55903,7 @@
     },
     "523340": {
       "channel": "Piątek",
-      "checked_ts": 1797001367.028092,
+      "checked_ts": 1798659031.3795974,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "523340",
@@ -55639,7 +55912,7 @@
       "published": "2022-01-01",
       "title": "Gmina Piątek – XLII sesji Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "523341": {
       "channel": "Brusy",
@@ -58243,7 +58516,7 @@
     },
     "525271": {
       "channel": "Piątek",
-      "checked_ts": 1797001365.8292124,
+      "checked_ts": 1798659030.1639628,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "525271",
@@ -58252,7 +58525,7 @@
       "published": "2022-01-01",
       "title": "XLIV sesji Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "525275": {
       "channel": "Lębork",
@@ -59543,7 +59816,7 @@
     },
     "526395": {
       "channel": "Piątek",
-      "checked_ts": 1797001364.6268516,
+      "checked_ts": 1798659028.967478,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "526395",
@@ -59552,7 +59825,7 @@
       "published": "2022-01-01",
       "title": "XLV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "526406": {
       "channel": "Czarne",
@@ -61090,7 +61363,7 @@
     },
     "527281": {
       "channel": "Piątek",
-      "checked_ts": 1797001363.4315906,
+      "checked_ts": 1798659027.7767317,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "527281",
@@ -61099,7 +61372,7 @@
       "published": "2022-01-01",
       "title": "XLVI Sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "527284": {
       "channel": "Deszczno",
@@ -61558,7 +61831,7 @@
     },
     "527638": {
       "channel": "Piątek",
-      "checked_ts": 1797001362.230312,
+      "checked_ts": 1798659026.5710487,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "527638",
@@ -61567,7 +61840,7 @@
       "published": "2022-01-01",
       "title": "XLVII sesji Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "527644": {
       "channel": "Powiat Myśliborski",
@@ -63066,7 +63339,7 @@
     },
     "528677": {
       "channel": "Piątek",
-      "checked_ts": 1797001361.0310278,
+      "checked_ts": 1798659025.3936858,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "528677",
@@ -63075,7 +63348,7 @@
       "published": "2022-01-01",
       "title": "XLVIII sesji Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "528685": {
       "channel": "Cisna",
@@ -69163,7 +69436,7 @@
     },
     "531795": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370993.8779294,
+      "checked_ts": 1798659263.0979018,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "531795",
@@ -69172,7 +69445,7 @@
       "published": "2023-01-01",
       "title": "LVI sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "531808": {
       "channel": "Studzienice",
@@ -71919,7 +72192,7 @@
     },
     "533472": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370992.6711712,
+      "checked_ts": 1798659261.8692505,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "533472",
@@ -71928,7 +72201,7 @@
       "published": "2023-01-01",
       "title": "LVII sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "533481": {
       "channel": "Gniew",
@@ -72179,7 +72452,7 @@
     },
     "533601": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370990.2712,
+      "checked_ts": 1798659259.4719,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "533601",
@@ -72188,7 +72461,7 @@
       "published": "2023-01-01",
       "title": "LVIII sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "533602": {
       "channel": "Mielno",
@@ -74298,7 +74571,7 @@
     },
     "534869": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370989.0781684,
+      "checked_ts": 1798659258.2779837,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "534869",
@@ -74307,7 +74580,7 @@
       "published": "2023-01-01",
       "title": "LIX sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "534875": {
       "channel": "Banie",
@@ -74376,7 +74649,7 @@
     },
     "534933": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370987.8732297,
+      "checked_ts": 1798659257.0595388,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "534933",
@@ -74385,7 +74658,7 @@
       "published": "2023-01-01",
       "title": "Nadzwyczajna LX sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "534936": {
       "channel": "Międzyzdroje",
@@ -75845,7 +76118,7 @@
     },
     "535632": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370986.6741595,
+      "checked_ts": 1798659255.8779702,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "535632",
@@ -75854,7 +76127,7 @@
       "published": "2023-01-01",
       "title": "LXI sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "535660": {
       "channel": "Puck Gmina",
@@ -77587,7 +77860,7 @@
     },
     "536614": {
       "channel": "Pełczyce",
-      "checked_ts": 1796282161.7661855,
+      "checked_ts": 1798659010.8354836,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "536614",
@@ -77596,7 +77869,7 @@
       "published": "2023-01-01",
       "title": "XXXIV Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-30"
     },
     "536627": {
       "channel": "Miastko",
@@ -78588,7 +78861,7 @@
     },
     "537113": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370985.4705317,
+      "checked_ts": 1798659254.6714292,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "537113",
@@ -78597,11 +78870,11 @@
       "published": "2023-01-01",
       "title": "Nadzwyczajna LXII sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "537114": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370984.272501,
+      "checked_ts": 1798659253.4709191,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "537114",
@@ -78610,11 +78883,11 @@
       "published": "2023-01-01",
       "title": "Nadzwyczajna LXIII sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "537117": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370983.0717828,
+      "checked_ts": 1798659252.2745922,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "537117",
@@ -78623,7 +78896,7 @@
       "published": "2023-01-01",
       "title": "LXIV sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "537118": {
       "channel": "Smołdzino",
@@ -79186,7 +79459,7 @@
     },
     "537393": {
       "channel": "Pełczyce",
-      "checked_ts": 1796282160.563466,
+      "checked_ts": 1798659009.630164,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "537393",
@@ -79195,7 +79468,7 @@
       "published": "2023-01-01",
       "title": "XXXV Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-30"
     },
     "537395": {
       "channel": "Gniewoszów",
@@ -79875,7 +80148,7 @@
     },
     "537809": {
       "channel": "Pełczyce",
-      "checked_ts": 1796282159.3879356,
+      "checked_ts": 1798659008.4356568,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "537809",
@@ -79884,7 +80157,7 @@
       "published": "2023-01-01",
       "title": "XXXVI Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-30"
     },
     "537841": {
       "channel": "Trzcińsko-Zdrój",
@@ -80304,7 +80577,7 @@
     },
     "538064": {
       "channel": "Połajewo",
-      "checked_ts": 1797598013.2764556,
+      "checked_ts": 1798659121.0810866,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "538064",
@@ -80313,7 +80586,7 @@
       "published": "2023-01-01",
       "title": "XXXV sesja Rady Gminy w Połajewie odbyta dnia 26 października 2023 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "538069": {
       "channel": "Jastarnia",
@@ -80602,30 +80875,30 @@
       "updated": "2026-12-18"
     },
     "538153": {
-      "channel": "Międzyzdroje",
-      "checked_ts": 1797571441.3281398,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659177.7131941,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "538153",
       "media": "",
-      "page": "https://miedzyzdroje.tv-polska.eu/film/538153-mbo-2024-spoleczny-nr-15---zajecia-ogolnorozwojowe-dla-dzieci",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/538153-mbo-2024-spoleczny-nr-15---zajecia-ogolnorozwojowe-dla-dzieci",
       "published": "2023-01-01",
       "title": "MBO 2024 Społeczny nr 15 - Zajęcia ogólnorozwojowe dla dzieci",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "538155": {
-      "channel": "Międzyzdroje",
-      "checked_ts": 1797571440.1319835,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659176.5320396,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "538155",
       "media": "",
-      "page": "https://miedzyzdroje.tv-polska.eu/film/538155-mbo-2024-spoleczne-nr-1--2--3",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/538155-mbo-2024-spoleczne-nr-1--2--3",
       "published": "2023-01-01",
       "title": "MBO 2024 Społeczne nr 1, 2, 3",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "538171": {
       "channel": "Warnice",
@@ -80836,17 +81109,17 @@
       "updated": "2026-12-29"
     },
     "538257": {
-      "channel": "Międzyzdroje",
-      "checked_ts": 1797571438.9288182,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659175.3160703,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "538257",
       "media": "",
-      "page": "https://miedzyzdroje.tv-polska.eu/film/538257-mbo-2024-inwestycyjny-nr-5---stadion-pilkarsko-lekkoatletyczny-na-5-",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/538257-mbo-2024-inwestycyjny-nr-5---stadion-pilkarsko-lekkoatletyczny-na-5-",
       "published": "2023-01-01",
       "title": "MBO 2024 Inwestycyjny nr 5 - Stadion piłkarsko-lekkoatletyczny na 5!",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "538270": {
       "channel": "Dygowo",
@@ -80953,43 +81226,43 @@
       "updated": "2026-12-12"
     },
     "538321": {
-      "channel": "Międzyzdroje",
-      "checked_ts": 1797571437.7260542,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659174.1193833,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "538321",
       "media": "",
-      "page": "https://miedzyzdroje.tv-polska.eu/film/538321-mbo-2024-inwestycyjny-nr-3---profesjonalny-system-naglosnienia-sluzacy-do-organizacji-imprez-w-plenerach",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/538321-mbo-2024-inwestycyjny-nr-3---profesjonalny-system-naglosnienia-sluzacy-do-organizacji-imprez-w-plenerach",
       "published": "2023-01-01",
       "title": "MBO 2024 Inwestycyjny nr 3 - Profesjonalny system nagłośnienia służący do organizacji imprez w plenerach",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "538322": {
-      "channel": "Międzyzdroje",
-      "checked_ts": 1797571435.3419743,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659172.9202209,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "538322",
       "media": "",
-      "page": "https://miedzyzdroje.tv-polska.eu/film/538322-mbo-2024-inwestycyjny-nr-9---harcerskie-laboratorium-przyszlosci",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/538322-mbo-2024-inwestycyjny-nr-9---harcerskie-laboratorium-przyszlosci",
       "published": "2023-01-01",
       "title": "MBO 2024 Inwestycyjny nr 9 - Harcerskie laboratorium przyszłości",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "538323": {
-      "channel": "Międzyzdroje",
-      "checked_ts": 1797571434.147258,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659171.7228496,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "01 Pomorze Zachodnie - wybrzeże",
+      "group": "12 Kanały tematyczne i inne",
       "id": "538323",
       "media": "",
-      "page": "https://miedzyzdroje.tv-polska.eu/film/538323-mbo-2024-spoleczny-nr-6---warsztaty-artystyczne-dla-dzieci-i-mlodziezy",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/538323-mbo-2024-spoleczny-nr-6---warsztaty-artystyczne-dla-dzieci-i-mlodziezy",
       "published": "2023-01-01",
       "title": "MBO 2024 Społeczny nr 6 - Warsztaty artystyczne dla dzieci i młodzieży",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "538325": {
       "channel": "Deszczno",
@@ -81097,7 +81370,7 @@
     },
     "538358": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1796370981.8717823,
+      "checked_ts": 1798659251.066421,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "538358",
@@ -81106,7 +81379,7 @@
       "published": "2023-01-01",
       "title": "LXV sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-04"
+      "updated": "2026-12-30"
     },
     "538359": {
       "channel": "Powiat Drawski",
@@ -82683,7 +82956,7 @@
     },
     "539041": {
       "channel": "Pełczyce",
-      "checked_ts": 1796282158.16655,
+      "checked_ts": 1798659007.2342367,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "539041",
@@ -82692,7 +82965,7 @@
       "published": "2023-01-01",
       "title": "XXXVII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-30"
     },
     "539056": {
       "channel": "Przelewice",
@@ -82878,7 +83151,7 @@
     },
     "539147": {
       "channel": "Połajewo",
-      "checked_ts": 1797598012.0796885,
+      "checked_ts": 1798659119.8953497,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "539147",
@@ -82887,7 +83160,7 @@
       "published": "2023-01-01",
       "title": "XXXVI sesja Rady Gminy w Połajewie odbyta dnia 7 grudnia 2023 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "539164": {
       "channel": "Olszyna",
@@ -83722,17 +83995,17 @@
       "updated": "2026-12-25"
     },
     "539430": {
-      "channel": "Myślibórz",
-      "checked_ts": 1798239267.9019256,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659170.5279531,
       "date_source": "data w tytule",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "539430",
       "media": "",
-      "page": "https://mysliborz.tv-polska.eu/film/539430-lx-srm-31-08-2023",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/539430-lx-srm-31-08-2023",
       "published": "2023-08-31",
       "title": "LX SRM 31.08.2023",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "539433": {
       "channel": "Mieszkowice",
@@ -83748,17 +84021,17 @@
       "updated": "2026-12-10"
     },
     "539434": {
-      "channel": "Myślibórz",
-      "checked_ts": 1798239265.4972756,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659169.3432167,
       "date_source": "data w tytule",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "539434",
       "media": "",
-      "page": "https://mysliborz.tv-polska.eu/film/539434-lxii-srm-30-10-2023",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/539434-lxii-srm-30-10-2023",
       "published": "2023-10-30",
       "title": "LXII SRM 30.10.2023",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "539456": {
       "channel": "Osiek Gmina",
@@ -84243,7 +84516,7 @@
     },
     "539603": {
       "channel": "Połajewo",
-      "checked_ts": 1797598010.8784964,
+      "checked_ts": 1798659118.6767755,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "539603",
@@ -84252,7 +84525,7 @@
       "published": "2023-01-01",
       "title": "XXXVII sesja Rady Gminy w Połajewie odbyta dnia 28 grudnia 2023 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "539606": {
       "channel": "Dobra Gmina",
@@ -85114,7 +85387,7 @@
     },
     "539779": {
       "channel": "Pełczyce",
-      "checked_ts": 1796282156.966023,
+      "checked_ts": 1798659006.0379786,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "539779",
@@ -85123,7 +85396,7 @@
       "published": "2023-01-01",
       "title": "XXXVIII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-30"
     },
     "539780": {
       "channel": "Jaktorów",
@@ -85361,7 +85634,7 @@
     },
     "539800": {
       "channel": "Pełczyce",
-      "checked_ts": 1796282155.7642593,
+      "checked_ts": 1798659004.8278675,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "539800",
@@ -85370,7 +85643,7 @@
       "published": "2024-01-01",
       "title": "XXXIX Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-30"
     },
     "539801": {
       "channel": "Jaktorów",
@@ -86036,17 +86309,17 @@
       "updated": "2026-11-28"
     },
     "540068": {
-      "channel": "Myślibórz",
-      "checked_ts": 1798239264.2966664,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659166.9275284,
       "date_source": "data w tytule",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "540068",
       "media": "",
-      "page": "https://mysliborz.tv-polska.eu/film/540068-lxi----26-09-2023",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/540068-lxi----26-09-2023",
       "published": "2023-09-26",
       "title": "LXI    26.09.2023",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "540076": {
       "channel": "Powiat Żniński",
@@ -88402,30 +88675,30 @@
       "updated": "2026-12-04"
     },
     "541090": {
-      "channel": "Mieszkowice",
-      "checked_ts": 1796942311.3665354,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659165.7310033,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "541090",
       "media": "",
-      "page": "https://mieszkowice.tv-polska.eu/film/541090-uroczyste-obchody-79--rocznicy-wkopania-i-slupa-granicznego-w-czelinie-",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/541090-uroczyste-obchody-79--rocznicy-wkopania-i-slupa-granicznego-w-czelinie-",
       "published": "2024-01-01",
       "title": "Uroczyste obchody 79. rocznicy wkopania I słupa granicznego w Czelinie",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     "541091": {
-      "channel": "Mieszkowice",
-      "checked_ts": 1796942310.1678753,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659164.5259757,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "541091",
       "media": "",
-      "page": "https://mieszkowice.tv-polska.eu/film/541091-inscenizacja-przypominajaca-walki-na-przyczolku-czelinskim-w-wykonaniu-grupy-rekonstrukcyjnej-",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/541091-inscenizacja-przypominajaca-walki-na-przyczolku-czelinskim-w-wykonaniu-grupy-rekonstrukcyjnej-",
       "published": "2024-01-01",
       "title": "Inscenizacja przypominająca walki na przyczółku Czelińskim w wykonaniu grupy rekonstrukcyjnej",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     "541099": {
       "channel": "Miastko",
@@ -88948,17 +89221,17 @@
       "updated": "2026-12-05"
     },
     "541349": {
-      "channel": "Mieszkowice",
-      "checked_ts": 1796942308.966354,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659163.3153648,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "541349",
       "media": "",
-      "page": "https://mieszkowice.tv-polska.eu/film/541349--prace-przygotowawcze-do-uroczystosci-w-rejonie-pamieci-",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/541349--prace-przygotowawcze-do-uroczystosci-w-rejonie-pamieci-",
       "published": "2024-01-01",
       "title": "Prace przygotowawcze do uroczystości w Rejonie Pamięci",
       "tourism": false,
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     "541358": {
       "channel": "Banie",
@@ -89052,30 +89325,30 @@
       "updated": "2026-12-28"
     },
     "541452": {
-      "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1796502785.0898018,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659162.1119692,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "541452",
       "media": "",
-      "page": "https://trzcinskozdroj.tv-polska.eu/film/541452-rozbudowa-i-przebudowa-oczyszczalni-sciekow-komunalnych-w-trzcinsku-zdroju",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/541452-rozbudowa-i-przebudowa-oczyszczalni-sciekow-komunalnych-w-trzcinsku-zdroju",
       "published": "2024-01-01",
       "title": "ROZBUDOWA I PRZEBUDOWA OCZYSZCZALNI ŚCIEKÓW KOMUNALNYCH W TRZCIŃSKU-ZDROJU",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-30"
     },
     "541453": {
-      "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1796502783.8932204,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659160.9272416,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "541453",
       "media": "",
-      "page": "https://trzcinskozdroj.tv-polska.eu/film/541453-budowa-stacji-uzdatniania-wody-w-trzcinsku-zdroju",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/541453-budowa-stacji-uzdatniania-wody-w-trzcinsku-zdroju",
       "published": "2024-01-01",
       "title": "Budowa stacji uzdatniania wody w Trzcińsku-Zdroju",
       "tourism": false,
-      "updated": "2026-12-05"
+      "updated": "2026-12-30"
     },
     "541465": {
       "channel": "Puck Miasto",
@@ -90093,7 +90366,7 @@
     },
     "541851": {
       "channel": "Połajewo",
-      "checked_ts": 1797598009.694706,
+      "checked_ts": 1798659117.4916227,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "541851",
@@ -90102,7 +90375,7 @@
       "published": "2024-01-01",
       "title": "XXXVIII sesja Rady Gminy w Połajewie odbyta dnia 28 marca 2024 r.",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "541855": {
       "channel": "Powiat Myśliborski",
@@ -90612,17 +90885,17 @@
       "updated": "2026-12-02"
     },
     "542194": {
-      "channel": "Trzcińsko-Zdrój",
-      "checked_ts": 1798350406.5148726,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659159.7181501,
       "date_source": "rok produkcji (dolna granica)",
-      "group": "02 Pomorze Zachodnie - Szczecin i okolice",
+      "group": "12 Kanały tematyczne i inne",
       "id": "542194",
       "media": "",
-      "page": "https://trzcinskozdroj.tv-polska.eu/film/542194-prace-inwestycyjne-przebudowy-drogi-w-dobropolu",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/542194-prace-inwestycyjne-przebudowy-drogi-w-dobropolu",
       "published": "2024-01-01",
       "title": "Prace inwestycyjne przebudowy drogi w Dobropolu",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "542206": {
       "channel": "Olszyna",
@@ -91483,17 +91756,17 @@
       "updated": "2026-11-30"
     },
     "542572": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1797342925.633295,
+      "channel": "Połajewo",
+      "checked_ts": 1798659116.2840393,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "542572",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/542572-i-sesja-rady-gminy-w-polajewie---kadencja-2024-2029",
+      "page": "https://polajewo.tv-polska.eu/film/542572-i-sesja-rady-gminy-w-polajewie---kadencja-2024-2029",
       "published": "2024-01-01",
       "title": "I Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-30"
     },
     "542575": {
       "channel": "Bielice",
@@ -91978,7 +92251,7 @@
     },
     "542631": {
       "channel": "Pełczyce",
-      "checked_ts": 1796282154.571109,
+      "checked_ts": 1798659003.6234891,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "542631",
@@ -91987,7 +92260,7 @@
       "published": "2024-01-01",
       "title": "XL Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-30"
     },
     "542632": {
       "channel": "Iłów",
@@ -92108,7 +92381,7 @@
     },
     "542663": {
       "channel": "Pełczyce",
-      "checked_ts": 1796282153.3665245,
+      "checked_ts": 1798659002.4431703,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "542663",
@@ -92117,7 +92390,7 @@
       "published": "2024-01-01",
       "title": "I Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-03"
+      "updated": "2026-12-30"
     },
     "542665": {
       "channel": "Studzienice",
@@ -92718,17 +92991,17 @@
       "updated": "2026-11-28"
     },
     "542831": {
-      "channel": "Drawno",
-      "checked_ts": 1798120450.4565701,
+      "channel": "Pomorze Zachodnie",
+      "checked_ts": 1798659158.523338,
       "date_source": "data w tytule",
-      "group": "03 Pomorze Zachodnie - pojezierza",
+      "group": "12 Kanały tematyczne i inne",
       "id": "542831",
       "media": "",
-      "page": "https://drawno.tv-polska.eu/film/542831-otwarcie-inwestycji-w-konotopiu---21-10-2023",
+      "page": "https://pomorzezachodnie.tv-polska.eu/film/542831-otwarcie-inwestycji-w-konotopiu---21-10-2023",
       "published": "2023-10-21",
       "title": "Otwarcie inwestycji w Konotopiu - 21.10.2023",
       "tourism": false,
-      "updated": "2026-12-24"
+      "updated": "2026-12-30"
     },
     "542838": {
       "channel": "Czerwin",
@@ -93018,7 +93291,7 @@
     },
     "542912": {
       "channel": "Osina",
-      "checked_ts": 1795615176.6248224,
+      "checked_ts": 1798658977.1651468,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "542912",
@@ -93027,7 +93300,7 @@
       "published": "2024-01-01",
       "title": "I Sesja Rady Gminy Osina cz. 6",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "542915": {
       "channel": "Drawno",
@@ -94187,17 +94460,17 @@
       "updated": "2026-12-04"
     },
     "543314": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1797342922.024185,
+      "channel": "Połajewo",
+      "checked_ts": 1798659115.067983,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "543314",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/543314-ii-sesja-rady-gminy-w-polajewie---kadencja-2024-2029",
+      "page": "https://polajewo.tv-polska.eu/film/543314-ii-sesja-rady-gminy-w-polajewie---kadencja-2024-2029",
       "published": "2024-01-01",
       "title": "II Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-30"
     },
     "543324": {
       "channel": "Kiernozia",
@@ -94239,17 +94512,17 @@
       "updated": "2026-11-25"
     },
     "543351": {
-      "channel": "Kępice",
-      "checked_ts": 1796026761.5040894,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659147.7188098,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543351",
       "media": "",
-      "page": "https://kepice.tv-polska.eu/film/543351-ii-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
+      "page": "https://pomorskie.tv-polska.eu/film/543351-ii-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
       "published": "2024-01-01",
       "title": "II sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-30"
     },
     "543356": {
       "channel": "Kocierzew Południowy",
@@ -94890,7 +95163,7 @@
     },
     "543655": {
       "channel": "Pełczyce",
-      "checked_ts": 1795615211.429609,
+      "checked_ts": 1798659000.0327199,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "543655",
@@ -94899,7 +95172,7 @@
       "published": "2024-01-01",
       "title": "II Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "543656": {
       "channel": "Łabiszyn",
@@ -94954,17 +95227,17 @@
       "updated": "2026-11-29"
     },
     "543671": {
-      "channel": "Studzienice",
-      "checked_ts": 1798350233.4820971,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659146.5372415,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543671",
       "media": "",
-      "page": "https://studzienice.tv-polska.eu/film/543671-ii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
+      "page": "https://pomorskie.tv-polska.eu/film/543671-ii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
       "published": "2024-01-01",
       "title": "II Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "543685": {
       "channel": "Cisna",
@@ -95565,82 +95838,82 @@
       "updated": "2026-12-15"
     },
     "543942": {
-      "channel": "Żukowo",
-      "checked_ts": 1796588984.3741324,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659145.320656,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543942",
       "media": "",
-      "page": "https://zukowo.tv-polska.eu/film/543942-lxviii-sesja-rady-miejskiej-w-zukowie",
+      "page": "https://pomorskie.tv-polska.eu/film/543942-lxviii-sesja-rady-miejskiej-w-zukowie",
       "published": "2024-01-01",
       "title": "LXVIII Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-30"
     },
     "543944": {
-      "channel": "Żukowo",
-      "checked_ts": 1796588983.1724389,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659144.1294827,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543944",
       "media": "",
-      "page": "https://zukowo.tv-polska.eu/film/543944-lxix-sesja-rady-miejskiej-w-zukowie",
+      "page": "https://pomorskie.tv-polska.eu/film/543944-lxix-sesja-rady-miejskiej-w-zukowie",
       "published": "2024-01-01",
       "title": "LXIX Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-30"
     },
     "543945": {
-      "channel": "Żukowo",
-      "checked_ts": 1796588981.9709117,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659142.9225967,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543945",
       "media": "",
-      "page": "https://zukowo.tv-polska.eu/film/543945-lxxi-sesja-rady-miejskiej-w-zukowie",
+      "page": "https://pomorskie.tv-polska.eu/film/543945-lxxi-sesja-rady-miejskiej-w-zukowie",
       "published": "2024-01-01",
       "title": "LXXI Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-30"
     },
     "543946": {
-      "channel": "Żukowo",
-      "checked_ts": 1796588980.7715545,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659141.713581,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543946",
       "media": "",
-      "page": "https://zukowo.tv-polska.eu/film/543946-lxxii-sesja-rady-miejskiej-w-zukowie",
+      "page": "https://pomorskie.tv-polska.eu/film/543946-lxxii-sesja-rady-miejskiej-w-zukowie",
       "published": "2024-01-01",
       "title": "LXXII Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-30"
     },
     "543947": {
-      "channel": "Żukowo",
-      "checked_ts": 1796588979.5707247,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659140.5118284,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543947",
       "media": "",
-      "page": "https://zukowo.tv-polska.eu/film/543947-i-sesja-rady-miejskiej-w-zukowie",
+      "page": "https://pomorskie.tv-polska.eu/film/543947-i-sesja-rady-miejskiej-w-zukowie",
       "published": "2024-01-01",
       "title": "I Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-30"
     },
     "543948": {
-      "channel": "Żukowo",
-      "checked_ts": 1796588978.3832924,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659138.1143308,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "543948",
       "media": "",
-      "page": "https://zukowo.tv-polska.eu/film/543948-ii-sesja-rady-miejskiej-w-zukowie",
+      "page": "https://pomorskie.tv-polska.eu/film/543948-ii-sesja-rady-miejskiej-w-zukowie",
       "published": "2024-01-01",
       "title": "II Sesja Rady Miejskiej w Żukowie",
       "tourism": false,
-      "updated": "2026-12-06"
+      "updated": "2026-12-30"
     },
     "543949": {
       "channel": "Żukowo",
@@ -95773,17 +96046,17 @@
       "updated": "2026-12-01"
     },
     "543979": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1797342919.633152,
+      "channel": "Połajewo",
+      "checked_ts": 1798659113.8837922,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "543979",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/543979-iii-sesja-rady-gminy-w-polajewie---kadencja-2024-2029",
+      "page": "https://polajewo.tv-polska.eu/film/543979-iii-sesja-rady-gminy-w-polajewie---kadencja-2024-2029",
       "published": "2024-01-01",
       "title": "III Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-30"
     },
     "543981": {
       "channel": "Kamień Krajeński",
@@ -96853,7 +97126,7 @@
     },
     "544304": {
       "channel": "Osina",
-      "checked_ts": 1795615175.4232976,
+      "checked_ts": 1798658975.9520376,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "544304",
@@ -96862,11 +97135,11 @@
       "published": "2024-01-01",
       "title": "II Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "544305": {
       "channel": "Osina",
-      "checked_ts": 1795615174.2269652,
+      "checked_ts": 1798658974.754475,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "544305",
@@ -96875,7 +97148,7 @@
       "published": "2024-01-01",
       "title": "III Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "544313": {
       "channel": "Dynów",
@@ -97099,17 +97372,17 @@
       "updated": "2026-12-04"
     },
     "544368": {
-      "channel": "Kępice",
-      "checked_ts": 1796026760.301936,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659136.9052062,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "544368",
       "media": "",
-      "page": "https://kepice.tv-polska.eu/film/544368-iii-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
+      "page": "https://pomorskie.tv-polska.eu/film/544368-iii-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
       "published": "2024-01-01",
       "title": "III sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-30"
     },
     "544374": {
       "channel": "Powiat Malborski",
@@ -97529,7 +97802,7 @@
     },
     "544627": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239463.5146668,
+      "checked_ts": 1798658998.8340418,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "544627",
@@ -97538,7 +97811,7 @@
       "published": "2024-01-01",
       "title": "III Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "544628": {
       "channel": "Ilowo Osada",
@@ -97815,7 +98088,7 @@
     },
     "544808": {
       "channel": "Osina",
-      "checked_ts": 1795615173.0262928,
+      "checked_ts": 1798658973.580456,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "544808",
@@ -97824,7 +98097,7 @@
       "published": "2024-01-01",
       "title": "IV Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "544821": {
       "channel": "Sokolniki",
@@ -98555,17 +98828,17 @@
       "updated": "2026-12-27"
     },
     "545330": {
-      "channel": "Kępice",
-      "checked_ts": 1796026759.1041949,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659135.7065718,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "545330",
       "media": "",
-      "page": "https://kepice.tv-polska.eu/film/545330-iv-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
+      "page": "https://pomorskie.tv-polska.eu/film/545330-iv-sesja-ix-kadencji-rady-miejskiej-w-kepicach",
       "published": "2024-01-01",
       "title": "IV sesja IX kadencji Rady Miejskiej w Kępicach",
       "tourism": false,
-      "updated": "2026-11-30"
+      "updated": "2026-12-30"
     },
     "545333": {
       "channel": "Rąbino",
@@ -98750,17 +99023,17 @@
       "updated": "2026-12-25"
     },
     "545468": {
-      "channel": "Studzienice",
-      "checked_ts": 1798350232.2808983,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659134.5128381,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "545468",
       "media": "",
-      "page": "https://studzienice.tv-polska.eu/film/545468-iii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
+      "page": "https://pomorskie.tv-polska.eu/film/545468-iii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
       "published": "2024-01-01",
       "title": "III Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "545470": {
       "channel": "Skąpe",
@@ -99115,7 +99388,7 @@
     },
     "545851": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239462.3224218,
+      "checked_ts": 1798658997.638903,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "545851",
@@ -99124,7 +99397,7 @@
       "published": "2024-01-01",
       "title": "IV Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "545852": {
       "channel": "Stare Czarnowo",
@@ -99388,7 +99661,7 @@
     },
     "545901": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239461.110884,
+      "checked_ts": 1798658996.433462,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "545901",
@@ -99397,7 +99670,7 @@
       "published": "2024-01-01",
       "title": "V Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "545912": {
       "channel": "Czerwin",
@@ -99764,17 +100037,17 @@
       "updated": "2026-12-29"
     },
     "545988": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1797342916.0262833,
+      "channel": "Połajewo",
+      "checked_ts": 1798659112.6875262,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "545988",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/545988-iv-sesja-rady-gminy-w-polajewie---kadencja-2024-2029",
+      "page": "https://polajewo.tv-polska.eu/film/545988-iv-sesja-rady-gminy-w-polajewie---kadencja-2024-2029",
       "published": "2024-01-01",
       "title": "IV Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-30"
     },
     "545989": {
       "channel": "Barcin",
@@ -101221,7 +101494,7 @@
     },
     "546729": {
       "channel": "Osina",
-      "checked_ts": 1795615171.8256483,
+      "checked_ts": 1798658972.3631155,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "546729",
@@ -101230,7 +101503,7 @@
       "published": "2024-01-01",
       "title": "V Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "546736": {
       "channel": "Powiat Kutnowski",
@@ -101403,7 +101676,7 @@
     },
     "546780": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239459.9139307,
+      "checked_ts": 1798658995.2222059,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "546780",
@@ -101412,11 +101685,11 @@
       "published": "2024-01-01",
       "title": "VI Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "546781": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239458.7114723,
+      "checked_ts": 1798658994.0309074,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "546781",
@@ -101425,7 +101698,7 @@
       "published": "2024-01-01",
       "title": "VII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "546786": {
       "channel": "Barwice",
@@ -101715,7 +101988,7 @@
     },
     "546876": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239457.5100198,
+      "checked_ts": 1798658992.828739,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "546876",
@@ -101724,7 +101997,7 @@
       "published": "2024-01-01",
       "title": "VIII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "546877": {
       "channel": "Powiat Nowosolski",
@@ -101754,7 +102027,7 @@
     },
     "546887": {
       "channel": "Osina",
-      "checked_ts": 1795615170.6236057,
+      "checked_ts": 1798658971.149957,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "546887",
@@ -101763,7 +102036,7 @@
       "published": "2024-01-01",
       "title": "VI Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "546889": {
       "channel": "Powiat Człuchowski",
@@ -102078,17 +102351,17 @@
       "updated": "2026-11-29"
     },
     "547017": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1797342914.8241396,
+      "channel": "Połajewo",
+      "checked_ts": 1798659110.2921844,
       "date_source": "data w tytule",
       "group": "06 Kujawy i Wielkopolska",
       "id": "547017",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/547017-v-sesja-rady-gminy-w-polajewie---kadencja-2024-2029-odbyta-dnia-07-11-2024-r-",
+      "page": "https://polajewo.tv-polska.eu/film/547017-v-sesja-rady-gminy-w-polajewie---kadencja-2024-2029-odbyta-dnia-07-11-2024-r-",
       "published": "2024-11-07",
       "title": "V Sesja Rady Gminy w Połajewie - kadencja 2024-2029 odbyta dnia 07.11.2024 r.",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-30"
     },
     "547018": {
       "channel": "Międzyzdroje",
@@ -102585,17 +102858,17 @@
       "updated": "2026-11-28"
     },
     "547363": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1797342910.0209377,
+      "channel": "Połajewo",
+      "checked_ts": 1798659109.0691595,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "547363",
       "media": "",
-      "page": "https://wielkopolskie.tv-polska.eu/film/547363-vi-sesja-rady-gminy-w-polajewie-odbyta-dnia-22-listopada-2024-r---kadencja-2024-2029-",
+      "page": "https://polajewo.tv-polska.eu/film/547363-vi-sesja-rady-gminy-w-polajewie-odbyta-dnia-22-listopada-2024-r---kadencja-2024-2029-",
       "published": "2024-01-01",
       "title": "VI sesja Rady Gminy w Połajewie odbyta dnia 22 listopada 2024 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-15"
+      "updated": "2026-12-30"
     },
     "547373": {
       "channel": "Puck Gmina",
@@ -102755,7 +103028,7 @@
     },
     "547452": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239456.3117597,
+      "checked_ts": 1798658991.6193233,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "547452",
@@ -102764,7 +103037,7 @@
       "published": "2024-01-01",
       "title": "IX Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "547455": {
       "channel": "Miasto Leżajsk",
@@ -102976,7 +103249,7 @@
     },
     "547502": {
       "channel": "Osina",
-      "checked_ts": 1795615169.425847,
+      "checked_ts": 1798658969.9534454,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "547502",
@@ -102985,7 +103258,7 @@
       "published": "2024-01-01",
       "title": "VII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "547503": {
       "channel": "Jastarnia",
@@ -104627,7 +104900,7 @@
     },
     "548069": {
       "channel": "Osina",
-      "checked_ts": 1795615167.0243802,
+      "checked_ts": 1798658968.7724872,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548069",
@@ -104636,7 +104909,7 @@
       "published": "2024-01-01",
       "title": "VIII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "548074": {
       "channel": "Ręczno",
@@ -105082,7 +105355,7 @@
     },
     "548227": {
       "channel": "Osina",
-      "checked_ts": 1795615165.8223658,
+      "checked_ts": 1798658966.3616896,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "548227",
@@ -105091,7 +105364,7 @@
       "published": "2024-01-01",
       "title": "IX Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "548228": {
       "channel": "Zwierzyn",
@@ -105225,7 +105498,7 @@
     },
     "548269": {
       "channel": "Połajewo",
-      "checked_ts": 1797598007.2783806,
+      "checked_ts": 1798659107.897432,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "548269",
@@ -105234,7 +105507,7 @@
       "published": "2025-01-01",
       "title": "VII sesja Rady Gminy w Połajewie odbyta dnia 30 grudnia 2024 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "548270": {
       "channel": "Powiat Człuchowski",
@@ -107487,7 +107760,7 @@
     },
     "549471": {
       "channel": "Osina",
-      "checked_ts": 1795615164.6229296,
+      "checked_ts": 1798658965.1586568,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "549471",
@@ -107496,7 +107769,7 @@
       "published": "2025-01-01",
       "title": "X Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "549473": {
       "channel": "Kępice",
@@ -108904,7 +109177,7 @@
     },
     "550106": {
       "channel": "Połajewo",
-      "checked_ts": 1797598006.076343,
+      "checked_ts": 1798659106.685209,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "550106",
@@ -108913,7 +109186,7 @@
       "published": "2025-01-01",
       "title": "VIII Sesja Rady Gminy w Połajewie odbyta dnia 27 marca 2025 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "550108": {
       "channel": "Trzcińsko-Zdrój",
@@ -110646,7 +110919,7 @@
     },
     "551053": {
       "channel": "Osina",
-      "checked_ts": 1795615163.4223416,
+      "checked_ts": 1798658963.9539068,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "551053",
@@ -110655,7 +110928,7 @@
       "published": "2025-01-01",
       "title": "XI Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "551061": {
       "channel": "Jastarnia",
@@ -111231,7 +111504,7 @@
     },
     "551430": {
       "channel": "Połajewo",
-      "checked_ts": 1797598004.8765364,
+      "checked_ts": 1798659105.4757013,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "551430",
@@ -111240,7 +111513,7 @@
       "published": "2025-01-01",
       "title": "IX Sesja Rady Gminy w Połajewie odbyta dnia 27 maja 2025 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "551439": {
       "channel": "Maszewo",
@@ -112141,7 +112414,7 @@
     },
     "551860": {
       "channel": "Osina",
-      "checked_ts": 1795615162.237919,
+      "checked_ts": 1798658962.7429516,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "551860",
@@ -112150,7 +112423,7 @@
       "published": "2025-01-01",
       "title": "XII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "551879": {
       "channel": "Marianowo",
@@ -113129,7 +113402,7 @@
     },
     "552246": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264452.1783848,
+      "checked_ts": 1798659248.6771748,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552246",
@@ -113138,7 +113411,7 @@
       "published": "2024-01-01",
       "title": "VIII Uroczysta sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "552247": {
       "channel": "Powiat Myśliborski",
@@ -113168,7 +113441,7 @@
     },
     "552249": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264450.9806416,
+      "checked_ts": 1798659247.4704812,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552249",
@@ -113177,11 +113450,11 @@
       "published": "2024-01-01",
       "title": "IX sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "552252": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264449.7785485,
+      "checked_ts": 1798659246.264146,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552252",
@@ -113190,11 +113463,11 @@
       "published": "2025-01-01",
       "title": "X sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "552253": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264448.5985186,
+      "checked_ts": 1798659245.0809457,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552253",
@@ -113203,11 +113476,11 @@
       "published": "2024-01-01",
       "title": "XI sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "552254": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264447.3764675,
+      "checked_ts": 1798659243.8616383,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552254",
@@ -113216,11 +113489,11 @@
       "published": "2025-01-01",
       "title": "XII sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "552256": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264446.179461,
+      "checked_ts": 1798659242.6664453,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552256",
@@ -113229,7 +113502,7 @@
       "published": "2025-01-01",
       "title": "XIII sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "552258": {
       "channel": "Międzychód",
@@ -113246,7 +113519,7 @@
     },
     "552259": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264444.9795518,
+      "checked_ts": 1798659241.4544015,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552259",
@@ -113255,7 +113528,7 @@
       "published": "2025-01-01",
       "title": "XIV sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "552261": {
       "channel": "Gmina Miejska Szczytno",
@@ -113272,7 +113545,7 @@
     },
     "552262": {
       "channel": "Powiat Drawski",
-      "checked_ts": 1798264443.7783709,
+      "checked_ts": 1798659240.2623618,
       "date_source": "rok produkcji (dolna granica)",
       "group": "03 Pomorze Zachodnie - pojezierza",
       "id": "552262",
@@ -113281,7 +113554,7 @@
       "published": "2025-01-01",
       "title": "XV sesja Rady Powiatu Drawskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "552264": {
       "channel": "Mogilno",
@@ -113532,7 +113805,7 @@
     },
     "552377": {
       "channel": "Osina",
-      "checked_ts": 1795615161.0230029,
+      "checked_ts": 1798658961.5448246,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "552377",
@@ -113541,7 +113814,7 @@
       "published": "2025-01-01",
       "title": "XIII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "552392": {
       "channel": "Cisna",
@@ -114312,7 +114585,7 @@
     },
     "552819": {
       "channel": "Połajewo",
-      "checked_ts": 1797598003.6739154,
+      "checked_ts": 1798659104.2789018,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "552819",
@@ -114321,7 +114594,7 @@
       "published": "2025-01-01",
       "title": "X sesja Rady Gminy w Połajewie odbyta dnia 14 lipca 2025 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "552822": {
       "channel": "Osiek Gmina",
@@ -116535,7 +116808,7 @@
     },
     "554133": {
       "channel": "Połajewo",
-      "checked_ts": 1797598002.4784312,
+      "checked_ts": 1798659103.0894856,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "554133",
@@ -116544,7 +116817,7 @@
       "published": "2025-01-01",
       "title": "XI sesja Rady Gminy w Połajewie odbyta dnia 25 września 2025 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "554135": {
       "channel": "Przelewice",
@@ -118589,7 +118862,7 @@
     },
     "555016": {
       "channel": "Osina",
-      "checked_ts": 1795615159.8238301,
+      "checked_ts": 1798658960.3583796,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "555016",
@@ -118598,7 +118871,7 @@
       "published": "2025-01-01",
       "title": "XIV Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "555018": {
       "channel": "Węgorzyno",
@@ -118706,7 +118979,7 @@
     },
     "555089": {
       "channel": "Połajewo",
-      "checked_ts": 1797598001.2747576,
+      "checked_ts": 1798659101.8633258,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "555089",
@@ -118715,7 +118988,7 @@
       "published": "2025-01-01",
       "title": "XII Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     "555090": {
       "channel": "Drawno",
@@ -119343,7 +119616,7 @@
     },
     "555469": {
       "channel": "Połajewo",
-      "checked_ts": 1798264305.1267705,
+      "checked_ts": 1798659099.490329,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "555469",
@@ -119352,7 +119625,7 @@
       "published": "2025-01-01",
       "title": "XIII Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "555477": {
       "channel": "Gmina Miejska Szczytno",
@@ -120578,7 +120851,7 @@
     },
     "556005": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239443.108917,
+      "checked_ts": 1798658989.225053,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556005",
@@ -120587,11 +120860,11 @@
       "published": "2025-01-01",
       "title": "XVII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "556006": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239441.9093487,
+      "checked_ts": 1798658988.026418,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556006",
@@ -120600,7 +120873,7 @@
       "published": "2025-01-01",
       "title": "XIX Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "556008": {
       "channel": "Recz",
@@ -120747,7 +121020,7 @@
     },
     "556053": {
       "channel": "Osina",
-      "checked_ts": 1795615158.621308,
+      "checked_ts": 1798658959.1537654,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556053",
@@ -120756,7 +121029,7 @@
       "published": "2025-01-01",
       "title": "XV Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-11-25"
+      "updated": "2026-12-30"
     },
     "556054": {
       "channel": "Powiat Łódzki Wschodni",
@@ -121605,7 +121878,7 @@
     },
     "556286": {
       "channel": "Osina",
-      "checked_ts": 1797001291.3868163,
+      "checked_ts": 1798658957.9537866,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "556286",
@@ -121614,7 +121887,7 @@
       "published": "2025-01-01",
       "title": "XVI Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     "556289": {
       "channel": "Siekierczyn",
@@ -121683,7 +121956,7 @@
     },
     "556326": {
       "channel": "Połajewo",
-      "checked_ts": 1798264303.9357321,
+      "checked_ts": 1798659098.27437,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "556326",
@@ -121692,7 +121965,7 @@
       "published": "2026-01-01",
       "title": "XIV Sesja Rady Gminy w Połajewie - kadencja 2024-2029",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "556327": {
       "channel": "Przasnysz",
@@ -121774,7 +122047,7 @@
     },
     "556362": {
       "channel": "Piątek",
-      "checked_ts": 1798264226.8787591,
+      "checked_ts": 1798659022.975094,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "556362",
@@ -121783,11 +122056,11 @@
       "published": "2025-01-01",
       "title": "XIX sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "556363": {
       "channel": "Piątek",
-      "checked_ts": 1798264225.6789482,
+      "checked_ts": 1798659021.7652547,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "556363",
@@ -121796,7 +122069,7 @@
       "published": "2025-01-01",
       "title": "XX sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "556378": {
       "channel": "Władysławowo",
@@ -124218,7 +124491,7 @@
     },
     "557511": {
       "channel": "Osina",
-      "checked_ts": 1798239427.5184364,
+      "checked_ts": 1798658955.5551686,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "557511",
@@ -124227,7 +124500,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "557512": {
       "channel": "Rąbino",
@@ -125440,7 +125713,7 @@
     },
     "558098": {
       "channel": "Połajewo",
-      "checked_ts": 1798264302.7343657,
+      "checked_ts": 1798659097.1040144,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "558098",
@@ -125449,7 +125722,7 @@
       "published": "2026-01-01",
       "title": "XV sesja Rady Gminy w Połajewie odbyta dnia 26 marca 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "558100": {
       "channel": "Bielice",
@@ -126259,7 +126532,7 @@
     },
     "558570": {
       "channel": "Osina",
-      "checked_ts": 1798239426.3200905,
+      "checked_ts": 1798658954.3661184,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558570",
@@ -126268,7 +126541,7 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "558571": {
       "channel": "Związek Zachodniopomorskiej Strefy Centralnej",
@@ -126532,7 +126805,7 @@
     },
     "558676": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239440.7165034,
+      "checked_ts": 1798658986.8287227,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558676",
@@ -126541,7 +126814,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "558677": {
       "channel": "Barcin",
@@ -126558,7 +126831,7 @@
     },
     "558681": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239439.5142863,
+      "checked_ts": 1798658985.6328235,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "558681",
@@ -126567,7 +126840,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "558683": {
       "channel": "Boleszkowice",
@@ -127897,7 +128170,7 @@
     },
     "559381": {
       "channel": "Połajewo",
-      "checked_ts": 1798264301.5352483,
+      "checked_ts": 1798659095.8850503,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559381",
@@ -127906,7 +128179,7 @@
       "published": "2026-01-01",
       "title": "XVI sesja Rady Gminy w Połajewie odbyta dnia 28 maja 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "559382": {
       "channel": "Drawno",
@@ -128248,7 +128521,7 @@
     },
     "559465": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1798264418.5810192,
+      "checked_ts": 1798659228.123469,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "559465",
@@ -128257,7 +128530,7 @@
       "published": "2026-01-01",
       "title": "XXVII Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "559470": {
       "channel": "Łęki Szlacheckie",
@@ -128625,7 +128898,7 @@
     },
     "559709": {
       "channel": "Osina",
-      "checked_ts": 1798239425.1146555,
+      "checked_ts": 1798658953.1430101,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "559709",
@@ -128634,7 +128907,7 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "559713": {
       "channel": "Strzelce",
@@ -129288,7 +129561,7 @@
     },
     "559985": {
       "channel": "Połajewo",
-      "checked_ts": 1798264300.3387406,
+      "checked_ts": 1798659094.687326,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "559985",
@@ -129297,7 +129570,7 @@
       "published": "2026-01-01",
       "title": "XVII Sesja Rady Gminy w Połajewie odbyta dnia 24 czerwca 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "559986": {
       "channel": "Rogowo pow. Źniński",
@@ -129808,7 +130081,7 @@
     },
     "560126": {
       "channel": "Piątek",
-      "checked_ts": 1798264224.4857721,
+      "checked_ts": 1798659020.60891,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560126",
@@ -129817,11 +130090,11 @@
       "published": "2026-01-01",
       "title": "XXI sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560127": {
       "channel": "Piątek",
-      "checked_ts": 1798264223.283522,
+      "checked_ts": 1798659019.3881044,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560127",
@@ -129830,11 +130103,11 @@
       "published": "2026-01-01",
       "title": "XXII sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560128": {
       "channel": "Piątek",
-      "checked_ts": 1798264222.0986414,
+      "checked_ts": 1798659018.182974,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560128",
@@ -129843,7 +130116,7 @@
       "published": "2026-01-01",
       "title": "XXIII sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560129": {
       "channel": "Warnice",
@@ -129860,7 +130133,7 @@
     },
     "560130": {
       "channel": "Piątek",
-      "checked_ts": 1798264220.8830035,
+      "checked_ts": 1798659016.9796984,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560130",
@@ -129869,11 +130142,11 @@
       "published": "2026-01-01",
       "title": "XXIV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560131": {
       "channel": "Piątek",
-      "checked_ts": 1798264219.6812472,
+      "checked_ts": 1798659015.7831051,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560131",
@@ -129882,11 +130155,11 @@
       "published": "2026-01-01",
       "title": "XXV sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560132": {
       "channel": "Piątek",
-      "checked_ts": 1798264218.4817538,
+      "checked_ts": 1798659014.584142,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560132",
@@ -129895,7 +130168,7 @@
       "published": "2026-01-01",
       "title": "XXVI sesja Rady Miejskiej w Piątku",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560135": {
       "channel": "Olszyna",
@@ -130107,7 +130380,7 @@
     },
     "560208": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1798264417.38375,
+      "checked_ts": 1798659226.9380147,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560208",
@@ -130116,7 +130389,7 @@
       "published": "2026-01-01",
       "title": "XXVIII Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560211": {
       "channel": "Miasto Turek",
@@ -130315,7 +130588,7 @@
     },
     "560309": {
       "channel": "Połajewo",
-      "checked_ts": 1798264299.1363435,
+      "checked_ts": 1798659093.4742544,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "560309",
@@ -130324,7 +130597,7 @@
       "published": "2026-01-01",
       "title": "XVIII sesja Rady Gminy w Połajewie odbyta dnia 10 lipca 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560313": {
       "channel": "Ilowo Osada",
@@ -130380,7 +130653,7 @@
     },
     "560343": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1798264416.1819654,
+      "checked_ts": 1798659225.7244911,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560343",
@@ -130389,7 +130662,7 @@
       "published": "2026-01-01",
       "title": "XXIX Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560347": {
       "channel": "Gmina Miejska Szczytno",
@@ -130874,7 +131147,7 @@
     },
     "560589": {
       "channel": "Osina",
-      "checked_ts": 1798239423.9187772,
+      "checked_ts": 1798658951.9652956,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "560589",
@@ -130883,7 +131156,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "560590": {
       "channel": "Powiat Kutnowski",
@@ -130952,7 +131225,7 @@
     },
     "560627": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1798264414.9843981,
+      "checked_ts": 1798659224.5219603,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "560627",
@@ -130961,7 +131234,7 @@
       "published": "2026-01-01",
       "title": "XXX Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560645": {
       "channel": "Węgorzyno",
@@ -131680,7 +131953,7 @@
     },
     "560953": {
       "channel": "Poświętne",
-      "checked_ts": 1798264387.3841279,
+      "checked_ts": 1798659195.7240942,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560953",
@@ -131689,7 +131962,7 @@
       "published": "2026-01-01",
       "title": "XVIII Sesja Rady Gminy Poświętne IX Kadencji z dnia 23 lutego 2026 r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560954": {
       "channel": "Ilowo Osada",
@@ -131706,7 +131979,7 @@
     },
     "560958": {
       "channel": "Poświętne",
-      "checked_ts": 1798264386.1945665,
+      "checked_ts": 1798659194.5242474,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560958",
@@ -131715,11 +131988,11 @@
       "published": "2026-01-01",
       "title": "XIX Sesja Rady Gminy Poświętne IX Kadencji z dnia 23 marca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560960": {
       "channel": "Poświętne",
-      "checked_ts": 1798264384.9824557,
+      "checked_ts": 1798659193.3071966,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560960",
@@ -131728,7 +132001,7 @@
       "published": "2026-01-01",
       "title": "XX Sesja Rady Gminy Poświętne IX Kadencji z dnia 1 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560963": {
       "channel": "Szczecinek Gmina",
@@ -131745,7 +132018,7 @@
     },
     "560964": {
       "channel": "Poświętne",
-      "checked_ts": 1798264383.7847524,
+      "checked_ts": 1798659192.1041136,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "560964",
@@ -131754,7 +132027,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Poświętne IX Kadencji z dnia 29 czerwca 2026 r.",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "560965": {
       "channel": "Czarnocin",
@@ -131810,7 +132083,7 @@
     },
     "561025": {
       "channel": "Osina",
-      "checked_ts": 1798239422.717699,
+      "checked_ts": 1798658950.758401,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561025",
@@ -131819,7 +132092,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "561030": {
       "channel": "Rąbino",
@@ -132239,7 +132512,7 @@
     },
     "561150": {
       "channel": "Pomorze Zachodnie",
-      "checked_ts": 1798264353.5673435,
+      "checked_ts": 1798659156.1209228,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "561150",
@@ -132248,7 +132521,7 @@
       "published": "2026-01-01",
       "title": "Regaty żeglarskie w Drawnie",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "561154": {
       "channel": "Stepnica",
@@ -132421,7 +132694,7 @@
     },
     "561205": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1798264413.7865822,
+      "checked_ts": 1798659223.319291,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561205",
@@ -132430,7 +132703,7 @@
       "published": "2026-01-01",
       "title": "XXXI Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "561207": {
       "channel": "Miasto Leżajsk",
@@ -134045,17 +134318,17 @@
       "updated": "2026-12-27"
     },
     "561748": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1798377293.336576,
+      "channel": "Połajewo",
+      "checked_ts": 1798659092.2922564,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "561748",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1231948382.mp4",
-      "page": "https://wielkopolskie.tv-polska.eu/film/561748-xix-sesja-rady-gminy-w-polajewie-odbyta-dnia-30-wrzesnia-2026-r---kadencja-2024-2029-",
+      "page": "https://polajewo.tv-polska.eu/film/561748-xix-sesja-rady-gminy-w-polajewie-odbyta-dnia-30-wrzesnia-2026-r---kadencja-2024-2029-",
       "published": "2026-01-01",
       "title": "XIX sesja Rady Gminy w Połajewie odbyta dnia 30 września 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "561750": {
       "channel": "Łabiszyn",
@@ -134150,7 +134423,7 @@
     },
     "561767": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1798264412.579312,
+      "checked_ts": 1798659222.1330934,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561767",
@@ -134159,7 +134432,7 @@
       "published": "2026-01-01",
       "title": "XXXII Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "561785": {
       "channel": "Iłów",
@@ -134202,7 +134475,7 @@
     },
     "561806": {
       "channel": "Pomorskie",
-      "checked_ts": 1798264325.5495083,
+      "checked_ts": 1798659132.1206582,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "561806",
@@ -134211,7 +134484,7 @@
       "published": "2026-01-01",
       "title": "XXI Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "561807": {
       "channel": "Wicko",
@@ -134228,7 +134501,7 @@
     },
     "561819": {
       "channel": "Osina",
-      "checked_ts": 1798239421.5154338,
+      "checked_ts": 1798658949.5510108,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "561819",
@@ -134237,7 +134510,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "561823": {
       "channel": "Boleszkowice",
@@ -135333,7 +135606,7 @@
     },
     "562145": {
       "channel": "Osina",
-      "checked_ts": 1798239420.3178263,
+      "checked_ts": 1798658948.344988,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562145",
@@ -135342,7 +135615,7 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "562146": {
       "channel": "Lębork",
@@ -135541,7 +135814,7 @@
     },
     "562165": {
       "channel": "Pomorskie",
-      "checked_ts": 1798264324.35118,
+      "checked_ts": 1798659130.9220066,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562165",
@@ -135550,7 +135823,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "562166": {
       "channel": "Jaktorów",
@@ -136216,17 +136489,17 @@
       "updated": "2026-12-27"
     },
     "562258": {
-      "channel": "Wielkopolskie",
-      "checked_ts": 1798377292.1231678,
+      "channel": "Połajewo",
+      "checked_ts": 1798659091.0940776,
       "date_source": "rok produkcji (dolna granica)",
       "group": "06 Kujawy i Wielkopolska",
       "id": "562258",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1247162647.mp4",
-      "page": "https://wielkopolskie.tv-polska.eu/film/562258-xx-sesja-rady-gminy-w-polajewie-odbyta-dnia-12-listopada-2026-r---kadencja-2024-2029-",
+      "page": "https://polajewo.tv-polska.eu/film/562258-xx-sesja-rady-gminy-w-polajewie-odbyta-dnia-12-listopada-2026-r---kadencja-2024-2029-",
       "published": "2026-01-01",
       "title": "XX sesja Rady Gminy w Połajewie odbyta dnia 12 listopada 2026 r. (Kadencja 2024-2029)",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "562261": {
       "channel": "Lębork",
@@ -136516,7 +136789,7 @@
     },
     "562285": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1798264411.3827553,
+      "checked_ts": 1798659220.920726,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562285",
@@ -136525,7 +136798,7 @@
       "published": "2026-01-01",
       "title": "XXXIII Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "562287": {
       "channel": "Dynów",
@@ -136958,7 +137231,7 @@
     },
     "562327": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239438.3159497,
+      "checked_ts": 1798658984.4266222,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562327",
@@ -136967,7 +137240,7 @@
       "published": "2026-01-01",
       "title": "XXII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "562328": {
       "channel": "Drawno",
@@ -136984,7 +137257,7 @@
     },
     "562329": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239437.113265,
+      "checked_ts": 1798658983.2307265,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562329",
@@ -136993,11 +137266,11 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "562330": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239435.9183035,
+      "checked_ts": 1798658982.0366838,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562330",
@@ -137006,11 +137279,11 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "562331": {
       "channel": "Pełczyce",
-      "checked_ts": 1798239434.7143867,
+      "checked_ts": 1798658980.825042,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562331",
@@ -137019,7 +137292,7 @@
       "published": "2026-01-01",
       "title": "XXV Sesja Rady Miejskiej",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "562333": {
       "channel": "Stare Czarnowo",
@@ -138024,7 +138297,7 @@
     },
     "562450": {
       "channel": "Powiat Człuchowski",
-      "checked_ts": 1798264410.1818435,
+      "checked_ts": 1798659219.7172337,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562450",
@@ -138033,7 +138306,7 @@
       "published": "2026-01-01",
       "title": "XXXIV Sesja Rady Powiatu Człuchowskiego",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "562451": {
       "channel": "Rymań",
@@ -138622,7 +138895,7 @@
     },
     "562560": {
       "channel": "Osina",
-      "checked_ts": 1798239419.1169121,
+      "checked_ts": 1798658947.1553898,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "562560",
@@ -138631,7 +138904,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Gminy Osina",
       "tourism": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-30"
     },
     "562561": {
       "channel": "Powiat Szczecinecki",
@@ -138752,7 +139025,7 @@
     },
     "562579": {
       "channel": "Poświętne",
-      "checked_ts": 1798264382.5803113,
+      "checked_ts": 1798659190.927402,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562579",
@@ -138761,11 +139034,11 @@
       "published": "2026-01-01",
       "title": "XXII Sesji Rady Gminy Poświętne IX Kadencji w dniu 7 września 2026",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "562580": {
       "channel": "Poświętne",
-      "checked_ts": 1798264381.3817036,
+      "checked_ts": 1798659189.70478,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562580",
@@ -138774,11 +139047,11 @@
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Gminy Poświętne IX Kadencji w dniu 19 października 2026",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "562581": {
       "channel": "Poświętne",
-      "checked_ts": 1798264380.1787627,
+      "checked_ts": 1798659188.5151186,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562581",
@@ -138787,11 +139060,11 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Gminy Poświętne IX Kadencji w dniu 16 listopada 2026r. cz. I",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "562582": {
       "channel": "Poświętne",
-      "checked_ts": 1798264378.9833977,
+      "checked_ts": 1798659187.3045917,
       "date_source": "rok produkcji (dolna granica)",
       "group": "07 Mazowsze i Łódzkie",
       "id": "562582",
@@ -138800,7 +139073,7 @@
       "published": "2026-01-01",
       "title": "XXIV Sesja Rady Gminy Poświętne IX Kadencji w dniu 16 listopada 2026r. cz. II",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "562584": {
       "channel": "Dobra Gmina",
@@ -139219,17 +139492,17 @@
       "updated": "2026-12-28"
     },
     "562622": {
-      "channel": "Studzienice",
-      "checked_ts": 1798350213.0874507,
+      "channel": "Pomorskie",
+      "checked_ts": 1798659129.7104204,
       "date_source": "rok produkcji (dolna granica)",
       "group": "04 Pomorskie i Żuławy",
       "id": "562622",
       "media": "https://film.alfatv.pl/~tv/backup_vimeo/1257242951.mp4",
-      "page": "https://studzienice.tv-polska.eu/film/562622-xxiii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
+      "page": "https://pomorskie.tv-polska.eu/film/562622-xxiii-sesja-rady-gminy-studzienice--kadencja-2024--2029-",
       "published": "2026-01-01",
       "title": "XXIII Sesja Rady Gminy Studzienice (kadencja 2024 -2029)",
       "tourism": false,
-      "updated": "2026-12-27"
+      "updated": "2026-12-30"
     },
     "562623": {
       "channel": "Powiat Malborski",
@@ -139402,7 +139675,7 @@
     },
     "562645": {
       "channel": "Pomorze Zachodnie",
-      "checked_ts": 1798264352.3470678,
+      "checked_ts": 1798659154.922596,
       "date_source": "rok produkcji (dolna granica)",
       "group": "12 Kanały tematyczne i inne",
       "id": "562645",
@@ -139411,7 +139684,7 @@
       "published": "2026-01-01",
       "title": "Życzenia z okazji Świąt Bożego Narodzenia 2026",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     },
     "562646": {
       "channel": "Drawno",
@@ -139558,7 +139831,7 @@
     },
     "96127": {
       "channel": "Powiat Goleniowski",
-      "checked_ts": 1798264476.3505635,
+      "checked_ts": 1798659270.2945292,
       "date_source": "rok produkcji (dolna granica)",
       "group": "02 Pomorze Zachodnie - Szczecin i okolice",
       "id": "96127",
@@ -139567,10 +139840,10 @@
       "published": "2014-01-01",
       "title": "Miasto Stepnica",
       "tourism": false,
-      "updated": "2026-12-26"
+      "updated": "2026-12-30"
     }
   },
-  "last_run": "2026-12-30T06:25:26.844614+00:00",
+  "last_run": "2026-12-30T19:35:11.089050+00:00",
   "page_cursors": {
     "alfatv": 2,
     "banie": 4,
@@ -139613,7 +139886,7 @@
     "gminakutno": 16,
     "gminamielno": 16,
     "gminaosiek": 5,
-    "gminapiatek": 6,
+    "gminapiatek": 8,
     "gminaprzasnysz": 14,
     "gminapuck": 14,
     "gminaslupsk": 2,
@@ -139679,22 +139952,22 @@
     "nowewarpno": 4,
     "nowogard": 2,
     "olszyna": 14,
-    "osina": 2,
-    "pelczyce": 3,
+    "osina": 4,
+    "pelczyce": 5,
     "pila": 2,
     "pojezierzedrawskie": 2,
-    "polajewo": 2,
+    "polajewo": 4,
     "polczynzdroj": 2,
     "police": 2,
-    "polskazdrona": 4,
-    "pomorskie": 10,
+    "polskazdrona": 6,
+    "pomorskie": 12,
     "pomorskiezdrona": 2,
-    "pomorzezachodnie": 12,
-    "pomorzezachodniezdrona": 14,
-    "powiatczluchowski": 14,
-    "powiatdrawski": 4,
-    "powiatgoleniowski": 2,
-    "powiatkamienski": 2,
+    "pomorzezachodnie": 14,
+    "pomorzezachodniezdrona": 16,
+    "powiatczluchowski": 2,
+    "powiatdrawski": 6,
+    "powiatgoleniowski": 4,
+    "powiatkamienski": 3,
     "powiatkutnowski": 14,
     "powiatmalbork": 2,
     "powiatmiedzychodzki": 10,
@@ -139743,7 +140016,7 @@
     "trzcinskozdroj": 12,
     "trzebiatow": 2,
     "ugjoniec": 2,
-    "ugposwietne": 14,
+    "ugposwietne": 16,
     "umnowemiasto": 2,
     "walcz": 2,
     "warminskomazurskiezdrona": 2,
